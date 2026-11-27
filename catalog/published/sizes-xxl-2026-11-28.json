@@ -1,0 +1,3450 @@
+{
+ "_note": "Size XXL added to ACTIVE adult shirts and shorts, per the plan in sizes-xxl-2026-11-28-plan.json (owner, 2026-11-28: \"מאשר להוסיף XXL ומידות לפי התוכנית. כנל למכנסיים\"). One productVariantsBulkCreate per product (aliased, up to 50 per request): option מידה value XXL, the XL price, SKU {pattern}-XXL, inventory tracked, DENY, taxable, requires shipping, 5 available at Tlalim. Each entry is read back from the storefront products.json after its batch (variant id, SKU, price, the four older sizes unchanged); quantities are checked in Admin (productVariants title:XXL with inventory_quantity <5 / >5). Nothing else on the products was changed.",
+ "shop": "sfgzdp-1m.myshopify.com",
+ "location": "gid://shopify/Location/114120163632 (Tlalim)",
+ "updated": "2026-11-27T21:20:40Z",
+ "progress": {
+  "planned": 1368,
+  "done": 212,
+  "resume_at_plan_index": 212,
+  "resume_at_product": "gid://shopify/Product/15310274101552",
+  "how_to_resume": "Take plan[\"products\"] from resume_at_plan_index on; skip any product whose variants already include XXL (check before creating)."
+ },
+ "failed_checks": [],
+ "done": [
+  {
+   "product_id": "gid://shopify/Product/15332209361200",
+   "handle": "new-york-giants-lawrence-taylor-56-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568773165360",
+   "sku": "SW-NJ-NYG-56-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332209230128",
+   "handle": "new-york-giants-malik-nabers-1-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568774115632",
+   "sku": "SW-NJ-NYG-1-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332209197360",
+   "handle": "new-york-jets-justin-fields-7-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568776343856",
+   "sku": "SW-NJ-NYJ-7-GRN-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332209131824",
+   "handle": "pittsburgh-steelers-tj-watt-90-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568776409392",
+   "sku": "SW-NJ-PIT-90-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332209000752",
+   "handle": "pittsburgh-steelers-tj-watt-90-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568776573232",
+   "sku": "SW-NJ-PIT-90-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332208443696",
+   "handle": "seattle-seahawks-sam-darnold-14-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568776606000",
+   "sku": "SW-NJ-SEA-14-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332208312624",
+   "handle": "seattle-seahawks-sam-darnold-14-navy-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568776769840",
+   "sku": "SW-NJ-SEA-14-NVY-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204740912",
+   "handle": "new-york-jets-breece-hall-20-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568776802608",
+   "sku": "SW-NJ-NYJ-20-GRN-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204118320",
+   "handle": "pittsburgh-steelers-jalen-ramsey-5-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568776835376",
+   "sku": "SW-NJ-PIT-5-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203856176",
+   "handle": "pittsburgh-steelers-troy-polamalu-43-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777031984",
+   "sku": "SW-NJ-PIT-43-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203495728",
+   "handle": "pittsburgh-steelers-aaron-rodgers-8-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777064752",
+   "sku": "SW-NJ-PIT-8-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203233584",
+   "handle": "pittsburgh-steelers-dk-metcalf-4-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777097520",
+   "sku": "SW-NJ-PIT-4-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203004208",
+   "handle": "pittsburgh-steelers-dk-metcalf-4-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777130288",
+   "sku": "SW-NJ-PIT-4-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202414384",
+   "handle": "new-england-patriots-treveyon-henderson-32-navy-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777163056",
+   "sku": "SW-NJ-NE-32-NVY-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332200808752",
+   "handle": "philadelphia-eagles-cooper-dejean-33-midnight-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777195824",
+   "sku": "SW-NJ-PHI-33-MGR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332199727408",
+   "handle": "philadelphia-eagles-jason-kelce-62-green-throwback-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777228592",
+   "sku": "SW-NJ-PHI-62-GRN-T-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332199366960",
+   "handle": "san-francisco-49ers-jerry-rice-80-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777261360",
+   "sku": "SW-NJ-SF-80-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332198056240",
+   "handle": "philadelphia-eagles-devonta-smith-6-midnight-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777294128",
+   "sku": "SW-NJ-PHI-6-MGR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332197794096",
+   "handle": "san-francisco-49ers-joe-montana-16-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777326896",
+   "sku": "SW-NJ-SF-16-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332196909360",
+   "handle": "philadelphia-eagles-aj-brown-11-midnight-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777359664",
+   "sku": "SW-NJ-PHI-11-MGR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332196778288",
+   "handle": "san-francisco-49ers-fred-warner-54-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777392432",
+   "sku": "SW-NJ-SF-54-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332195664176",
+   "handle": "philadelphia-eagles-saquon-barkley-26-green-throwback-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777425200",
+   "sku": "SW-NJ-PHI-26-GRN-T-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332195598640",
+   "handle": "san-francisco-49ers-nick-bosa-97-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777457968",
+   "sku": "SW-NJ-SF-97-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332195139888",
+   "handle": "philadelphia-eagles-saquon-barkley-26-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777490736",
+   "sku": "SW-NJ-PHI-26-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332195107120",
+   "handle": "san-francisco-49ers-george-kittle-85-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777523504",
+   "sku": "SW-NJ-SF-85-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194877744",
+   "handle": "philadelphia-eagles-saquon-barkley-26-midnight-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777556272",
+   "sku": "SW-NJ-PHI-26-MGR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194844976",
+   "handle": "san-francisco-49ers-christian-mccaffrey-23-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777589040",
+   "sku": "SW-NJ-SF-23-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194451760",
+   "handle": "san-francisco-49ers-christian-mccaffrey-23-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777621808",
+   "sku": "SW-NJ-SF-23-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194418992",
+   "handle": "philadelphia-eagles-jalen-hurts-1-green-throwback-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777654576",
+   "sku": "SW-NJ-PHI-1-GRN-T-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194222384",
+   "handle": "san-francisco-49ers-brock-purdy-13-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777687344",
+   "sku": "SW-NJ-SF-13-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194124080",
+   "handle": "philadelphia-eagles-jalen-hurts-1-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777720112",
+   "sku": "SW-NJ-PHI-1-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332193763632",
+   "handle": "san-francisco-49ers-brock-purdy-13-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777752880",
+   "sku": "SW-NJ-SF-13-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332193665328",
+   "handle": "philadelphia-eagles-jalen-hurts-1-midnight-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777785648",
+   "sku": "SW-NJ-PHI-1-MGR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332208804144",
+   "handle": "new-england-patriots-drake-maye-10-navy-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777818416",
+   "sku": "SW-NJ-NE-10-NVY-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332206706992",
+   "handle": "las-vegas-raiders-fernando-mendoza-15-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777851184",
+   "sku": "SW-NJ-LV-15-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332205822256",
+   "handle": "las-vegas-raiders-maxx-crosby-98-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777883952",
+   "sku": "SW-NJ-LV-98-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204511536",
+   "handle": "miami-dolphins-malik-willis-2-aqua-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777916720",
+   "sku": "SW-NJ-MIA-2-AQU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204314928",
+   "handle": "las-vegas-raiders-brock-bowers-89-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777949488",
+   "sku": "SW-NJ-LV-89-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204216624",
+   "handle": "miami-dolphins-devon-achane-28-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568777982256",
+   "sku": "SW-NJ-MIA-28-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204085552",
+   "handle": "las-vegas-raiders-brock-bowers-89-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778015024",
+   "sku": "SW-NJ-LV-89-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203987248",
+   "handle": "miami-dolphins-devon-achane-28-aqua-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778047792",
+   "sku": "SW-NJ-MIA-28-AQU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203823408",
+   "handle": "las-vegas-raiders-ashton-jeanty-2-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778080560",
+   "sku": "SW-NJ-LV-2-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203692336",
+   "handle": "miami-dolphins-dan-marino-13-aqua-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778146096",
+   "sku": "SW-NJ-MIA-13-AQU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203594032",
+   "handle": "los-angeles-chargers-derwin-james-jr-3-powder-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778178864",
+   "sku": "SW-NJ-LAC-3-PBL-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203299120",
+   "handle": "los-angeles-chargers-ladd-mcconkey-15-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778211632",
+   "sku": "SW-NJ-LAC-15-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203036976",
+   "handle": "los-angeles-chargers-ladd-mcconkey-15-powder-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778244400",
+   "sku": "SW-NJ-LAC-15-PBL-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202873136",
+   "handle": "minnesota-vikings-tj-hockenson-87-purple-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778277168",
+   "sku": "SW-NJ-MIN-87-PUR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202742064",
+   "handle": "los-angeles-chargers-justin-herbert-10-navy-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778309936",
+   "sku": "SW-NJ-LAC-10-NVY-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202676528",
+   "handle": "new-england-patriots-stefon-diggs-8-navy-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778342704",
+   "sku": "SW-NJ-NE-8-NVY-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202578224",
+   "handle": "minnesota-vikings-jordan-addison-3-purple-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778408240",
+   "sku": "SW-NJ-MIN-3-PUR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202479920",
+   "handle": "los-angeles-chargers-justin-herbert-10-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778441008",
+   "sku": "SW-NJ-LAC-10-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202316080",
+   "handle": "minnesota-vikings-jj-mccarthy-9-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778473776",
+   "sku": "SW-NJ-MIN-9-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332201955632",
+   "handle": "los-angeles-chargers-justin-herbert-10-powder-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778539312",
+   "sku": "SW-NJ-LAC-10-PBL-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332201693488",
+   "handle": "new-england-patriots-christian-gonzalez-0-navy-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778572080",
+   "sku": "SW-NJ-NE-0-NVY-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332201365808",
+   "handle": "minnesota-vikings-jj-mccarthy-9-purple-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778604848",
+   "sku": "SW-NJ-MIN-9-PUR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332200448304",
+   "handle": "new-england-patriots-tom-brady-12-red-throwback-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778637616",
+   "sku": "SW-NJ-NE-12-RED-T-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332200186160",
+   "handle": "minnesota-vikings-justin-jefferson-18-purple-gold-numbers-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778670384",
+   "sku": "SW-NJ-MIN-18-PUR-GN-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332199235888",
+   "handle": "new-england-patriots-tom-brady-12-navy-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778703152",
+   "sku": "SW-NJ-NE-12-NVY-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332198089008",
+   "handle": "minnesota-vikings-justin-jefferson-18-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778735920",
+   "sku": "SW-NJ-MIN-18-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332197368112",
+   "handle": "new-england-patriots-drake-maye-10-red-throwback-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778768688",
+   "sku": "SW-NJ-NE-10-RED-T-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332196942128",
+   "handle": "minnesota-vikings-justin-jefferson-18-purple-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778801456",
+   "sku": "SW-NJ-MIN-18-PUR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332196679984",
+   "handle": "new-england-patriots-drake-maye-10-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568778834224",
+   "sku": "SW-NJ-NE-10-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332196548912",
+   "handle": "kansas-city-chiefs-xavier-worthy-1-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568782274864",
+   "sku": "SW-NJ-KC-1-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332195467568",
+   "handle": "kansas-city-chiefs-xavier-worthy-1-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568782307632",
+   "sku": "SW-NJ-KC-1-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194976048",
+   "handle": "kansas-city-chiefs-travis-kelce-87-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568782340400",
+   "sku": "SW-NJ-KC-87-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194713904",
+   "handle": "kansas-city-chiefs-travis-kelce-87-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568782504240",
+   "sku": "SW-NJ-KC-87-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332210966832",
+   "handle": "jacksonville-jaguars-travis-hunter-12-aqua-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568782537008",
+   "sku": "SW-NJ-JAX-12-AQU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332210802992",
+   "handle": "denver-broncos-patrick-surtain-ii-2-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568782700848",
+   "sku": "SW-NJ-DEN-2-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332210540848",
+   "handle": "denver-broncos-bo-nix-10-orange-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568782733616",
+   "sku": "SW-NJ-DEN-10-ORG-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332208476464",
+   "handle": "detroit-lions-sam-laporta-87-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568782930224",
+   "sku": "SW-NJ-DET-87-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332208345392",
+   "handle": "detroit-lions-barry-sanders-20-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568782962992",
+   "sku": "SW-NJ-DET-20-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332207952176",
+   "handle": "detroit-lions-aidan-hutchinson-97-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568783126832",
+   "sku": "SW-NJ-DET-97-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332207657264",
+   "handle": "detroit-lions-jared-goff-16-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568783159600",
+   "sku": "SW-NJ-DET-16-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332207231280",
+   "handle": "detroit-lions-jared-goff-16-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568783192368",
+   "sku": "SW-NJ-DET-16-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332206739760",
+   "handle": "detroit-lions-jahmyr-gibbs-0-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568783356208",
+   "sku": "SW-NJ-DET-0-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332206608688",
+   "handle": "detroit-lions-jahmyr-gibbs-0-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568783388976",
+   "sku": "SW-NJ-DET-0-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332205920560",
+   "handle": "detroit-lions-amon-ra-st-brown-14-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568783552816",
+   "sku": "SW-NJ-DET-14-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332205658416",
+   "handle": "detroit-lions-amon-ra-st-brown-14-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568783585584",
+   "sku": "SW-NJ-DET-14-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204839216",
+   "handle": "indianapolis-colts-tyler-warren-84-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568783749424",
+   "sku": "SW-NJ-IND-84-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204675376",
+   "handle": "indianapolis-colts-daniel-jones-17-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568783782192",
+   "sku": "SW-NJ-IND-17-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204413232",
+   "handle": "indianapolis-colts-jonathan-taylor-28-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568783946032",
+   "sku": "SW-NJ-IND-28-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204282160",
+   "handle": "houston-texans-will-anderson-jr-51-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568783978800",
+   "sku": "SW-NJ-HOU-51-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204183856",
+   "handle": "indianapolis-colts-jonathan-taylor-28-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784011568",
+   "sku": "SW-NJ-IND-28-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204052784",
+   "handle": "houston-texans-nico-collins-12-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784044336",
+   "sku": "SW-NJ-HOU-12-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203921712",
+   "handle": "indianapolis-colts-jonathan-taylor-28-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784077104",
+   "sku": "SW-NJ-IND-28-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203725104",
+   "handle": "houston-texans-cj-stroud-7-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784109872",
+   "sku": "SW-NJ-HOU-7-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203430192",
+   "handle": "houston-texans-cj-stroud-7-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784142640",
+   "sku": "SW-NJ-HOU-7-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203135280",
+   "handle": "houston-texans-cj-stroud-7-navy-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784175408",
+   "sku": "SW-NJ-HOU-7-NVY-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332199072048",
+   "handle": "kansas-city-chiefs-patrick-mahomes-15-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784208176",
+   "sku": "SW-NJ-KC-15-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332197597488",
+   "handle": "kansas-city-chiefs-rashee-rice-4-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784240944",
+   "sku": "SW-NJ-KC-4-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332195500336",
+   "handle": "green-bay-packers-tucker-kraft-85-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784273712",
+   "sku": "SW-NJ-GB-85-GRN-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332195172656",
+   "handle": "dallas-cowboys-george-pickens-3-navy-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784306480",
+   "sku": "SW-NJ-DAL-3-NVY-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332195008816",
+   "handle": "green-bay-packers-matthew-golden-0-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784339248",
+   "sku": "SW-NJ-GB-0-GRN-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194910512",
+   "handle": "dallas-cowboys-george-pickens-3-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784372016",
+   "sku": "SW-NJ-DAL-3-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194681136",
+   "handle": "green-bay-packers-brett-favre-4-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784404784",
+   "sku": "SW-NJ-GB-4-GRN-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194550064",
+   "handle": "dallas-cowboys-dak-prescott-4-navy-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784437552",
+   "sku": "SW-NJ-DAL-4-NVY-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194386224",
+   "handle": "kansas-city-chiefs-patrick-mahomes-15-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784470320",
+   "sku": "SW-NJ-KC-15-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194287920",
+   "handle": "green-bay-packers-josh-jacobs-8-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784503088",
+   "sku": "SW-NJ-GB-8-GRN-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194189616",
+   "handle": "dallas-cowboys-dak-prescott-4-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784535856",
+   "sku": "SW-NJ-DAL-4-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332194025776",
+   "handle": "green-bay-packers-micah-parsons-1-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784568624",
+   "sku": "SW-NJ-GB-1-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332193993008",
+   "handle": "dallas-cowboys-ceedee-lamb-88-white-navy-sleeves-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784601392",
+   "sku": "SW-NJ-DAL-88-WHT-NS-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332193927472",
+   "handle": "kansas-city-chiefs-patrick-mahomes-15-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784634160",
+   "sku": "SW-NJ-KC-15-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332193861936",
+   "handle": "green-bay-packers-micah-parsons-1-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784666928",
+   "sku": "SW-NJ-GB-1-GRN-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332193730864",
+   "handle": "green-bay-packers-jordan-love-10-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784699696",
+   "sku": "SW-NJ-GB-10-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332193599792",
+   "handle": "dallas-cowboys-ceedee-lamb-88-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784732464",
+   "sku": "SW-NJ-DAL-88-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332193501488",
+   "handle": "green-bay-packers-jordan-love-10-green-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784765232",
+   "sku": "SW-NJ-GB-10-GRN-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332209525040",
+   "handle": "carolina-panthers-tetairoa-mcmillan-4-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784798000",
+   "sku": "SW-NJ-CAR-4-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332208509232",
+   "handle": "cincinnati-bengals-tee-higgins-5-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784830768",
+   "sku": "SW-NJ-CIN-5-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332208410928",
+   "handle": "baltimore-ravens-ray-lewis-52-purple-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784863536",
+   "sku": "SW-NJ-BAL-52-PUR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332208378160",
+   "handle": "cincinnati-bengals-jamarr-chase-1-orange-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784896304",
+   "sku": "SW-NJ-CIN-1-ORG-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332208083248",
+   "handle": "baltimore-ravens-zay-flowers-4-purple-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784929072",
+   "sku": "SW-NJ-BAL-4-PUR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332207755568",
+   "handle": "baltimore-ravens-kyle-hamilton-14-purple-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784961840",
+   "sku": "SW-NJ-BAL-14-PUR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332207722800",
+   "handle": "cincinnati-bengals-jamarr-chase-1-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568784994608",
+   "sku": "SW-NJ-CIN-1-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332207624496",
+   "handle": "baltimore-ravens-derrick-henry-22-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785027376",
+   "sku": "SW-NJ-BAL-22-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332207591728",
+   "handle": "cincinnati-bengals-jamarr-chase-1-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785060144",
+   "sku": "SW-NJ-CIN-1-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332206870832",
+   "handle": "cincinnati-bengals-joe-burrow-9-orange-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785092912",
+   "sku": "SW-NJ-CIN-9-ORG-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332206805296",
+   "handle": "baltimore-ravens-derrick-henry-22-purple-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785125680",
+   "sku": "SW-NJ-BAL-22-PUR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332206674224",
+   "handle": "cincinnati-bengals-joe-burrow-9-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785158448",
+   "sku": "SW-NJ-CIN-9-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332206641456",
+   "handle": "baltimore-ravens-lamar-jackson-8-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785191216",
+   "sku": "SW-NJ-BAL-8-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332205855024",
+   "handle": "cincinnati-bengals-joe-burrow-9-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785223984",
+   "sku": "SW-NJ-CIN-9-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332205756720",
+   "handle": "baltimore-ravens-lamar-jackson-8-purple-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785256752",
+   "sku": "SW-NJ-BAL-8-PUR-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332204577072",
+   "handle": "chicago-bears-caleb-williams-18-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785289520",
+   "sku": "SW-NJ-CHI-18-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203528496",
+   "handle": "buffalo-bills-keon-coleman-0-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785322288",
+   "sku": "SW-NJ-BUF-0-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203397424",
+   "handle": "atlanta-falcons-drake-london-5-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785355056",
+   "sku": "SW-NJ-ATL-5-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203331888",
+   "handle": "buffalo-bills-dalton-kincaid-86-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785387824",
+   "sku": "SW-NJ-BUF-86-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203168048",
+   "handle": "atlanta-falcons-drake-london-5-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785420592",
+   "sku": "SW-NJ-ATL-5-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332203069744",
+   "handle": "buffalo-bills-dalton-kincaid-86-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785453360",
+   "sku": "SW-NJ-BUF-86-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202938672",
+   "handle": "atlanta-falcons-michael-penix-jr-9-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785486128",
+   "sku": "SW-NJ-ATL-9-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202774832",
+   "handle": "buffalo-bills-james-cook-iii-4-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785518896",
+   "sku": "SW-NJ-BUF-4-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202610992",
+   "handle": "atlanta-falcons-michael-penix-jr-9-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785551664",
+   "sku": "SW-NJ-ATL-9-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202512688",
+   "handle": "buffalo-bills-james-cook-iii-4-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785584432",
+   "sku": "SW-NJ-BUF-4-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202348848",
+   "handle": "atlanta-falcons-bijan-robinson-7-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785617200",
+   "sku": "SW-NJ-ATL-7-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332202217776",
+   "handle": "buffalo-bills-josh-allen-17-red-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785649968",
+   "sku": "SW-NJ-BUF-17-RED-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332201595184",
+   "handle": "atlanta-falcons-bijan-robinson-7-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785682736",
+   "sku": "SW-NJ-ATL-7-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332201234736",
+   "handle": "buffalo-bills-josh-allen-17-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785715504",
+   "sku": "SW-NJ-BUF-17-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332200513840",
+   "handle": "atlanta-falcons-bijan-robinson-7-black-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785748272",
+   "sku": "SW-NJ-ATL-7-BLK-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332200153392",
+   "handle": "buffalo-bills-josh-allen-17-blue-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568785781040",
+   "sku": "SW-NJ-BUF-17-BLU-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332195729712",
+   "handle": "dallas-cowboys-caleb-downs-13-white-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788205872",
+   "sku": "SW-NJ-DAL-13-WHT-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15332193829168",
+   "handle": "dallas-cowboys-ceedee-lamb-88-navy-jersey",
+   "type": "NFL Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788238640",
+   "sku": "SW-NJ-DAL-88-NVY-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310321975600",
+   "handle": "torino-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788271408",
+   "sku": "SW-FJ-TOR-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310321451312",
+   "handle": "torino-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788304176",
+   "sku": "SW-FJ-TOR-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310320730416",
+   "handle": "sporting-cp-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788336944",
+   "sku": "SW-FJ-SCP-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310319649072",
+   "handle": "sporting-cp-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788369712",
+   "sku": "SW-FJ-SCP-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310318534960",
+   "handle": "rangers-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788402480",
+   "sku": "SW-FJ-RAN-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310317420848",
+   "handle": "rangers-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788435248",
+   "sku": "SW-FJ-RAN-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310316273968",
+   "handle": "rangers-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788468016",
+   "sku": "SW-FJ-RAN-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310314275120",
+   "handle": "porto-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788500784",
+   "sku": "SW-FJ-FCP-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310313226544",
+   "handle": "porto-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788533552",
+   "sku": "SW-FJ-FCP-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310312636720",
+   "handle": "lazio-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788566320",
+   "sku": "SW-FJ-LAZ-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310312112432",
+   "handle": "galatasaray-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788599088",
+   "sku": "SW-FJ-GAL-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310311686448",
+   "handle": "galatasaray-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788631856",
+   "sku": "SW-FJ-GAL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310311194928",
+   "handle": "galatasaray-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788664624",
+   "sku": "SW-FJ-GAL-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310310703408",
+   "handle": "fiorentina-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788697392",
+   "sku": "SW-FJ-FIO-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310309654832",
+   "handle": "fenerbahce-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788730160",
+   "sku": "SW-FJ-FEN-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310308606256",
+   "handle": "fenerbahce-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788762928",
+   "sku": "SW-FJ-FEN-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310307590448",
+   "handle": "fenerbahce-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788795696",
+   "sku": "SW-FJ-FEN-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310307033392",
+   "handle": "como-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788828464",
+   "sku": "SW-FJ-COM-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310306509104",
+   "handle": "como-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788861232",
+   "sku": "SW-FJ-COM-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310305493296",
+   "handle": "celtic-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788894000",
+   "sku": "SW-FJ-CLT-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310304444720",
+   "handle": "celtic-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788926768",
+   "sku": "SW-FJ-CLT-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310303592752",
+   "handle": "celtic-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788959536",
+   "sku": "SW-FJ-CLT-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310303232304",
+   "handle": "braga-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568788992304",
+   "sku": "SW-FJ-SCB-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310302806320",
+   "handle": "braga-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789025072",
+   "sku": "SW-FJ-SCB-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310301921584",
+   "handle": "bologna-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789057840",
+   "sku": "SW-FJ-BOL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310301200688",
+   "handle": "besiktas-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789090608",
+   "sku": "SW-FJ-BJK-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310300348720",
+   "handle": "besiktas-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789123376",
+   "sku": "SW-FJ-BJK-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310299070768",
+   "handle": "besiktas-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789156144",
+   "sku": "SW-FJ-BJK-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310298677552",
+   "handle": "benfica-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789188912",
+   "sku": "SW-FJ-SLB-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310297858352",
+   "handle": "benfica-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789221680",
+   "sku": "SW-FJ-SLB-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310297071920",
+   "handle": "benfica-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789254448",
+   "sku": "SW-FJ-SLB-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310296613168",
+   "handle": "atalanta-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789287216",
+   "sku": "SW-FJ-ATA-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310296154416",
+   "handle": "atalanta-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789319984",
+   "sku": "SW-FJ-ATA-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310295728432",
+   "handle": "al-hilal-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789352752",
+   "sku": "SW-FJ-HIL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310295400752",
+   "handle": "al-hilal-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789385520",
+   "sku": "SW-FJ-HIL-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310292156720",
+   "handle": "villarreal-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789418288",
+   "sku": "SW-FJ-VIL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310290452784",
+   "handle": "valencia-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789451056",
+   "sku": "SW-FJ-VAL-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310288847152",
+   "handle": "valencia-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789483824",
+   "sku": "SW-FJ-VAL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310287241520",
+   "handle": "valencia-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789516592",
+   "sku": "SW-FJ-VAL-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310286553392",
+   "handle": "sevilla-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789549360",
+   "sku": "SW-FJ-SEV-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310284914992",
+   "handle": "sevilla-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789582128",
+   "sku": "SW-FJ-SEV-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310284095792",
+   "handle": "real-sociedad-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789614896",
+   "sku": "SW-FJ-RSO-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310281965872",
+   "handle": "real-sociedad-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789647664",
+   "sku": "SW-FJ-RSO-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310280491312",
+   "handle": "real-sociedad-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789680432",
+   "sku": "SW-FJ-RSO-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310279508272",
+   "handle": "real-betis-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789713200",
+   "sku": "SW-FJ-BET-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310278525232",
+   "handle": "real-betis-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789745968",
+   "sku": "SW-FJ-BET-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310278000944",
+   "handle": "real-betis-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789778736",
+   "sku": "SW-FJ-BET-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310277116208",
+   "handle": "girona-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789811504",
+   "sku": "SW-FJ-GIR-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310276559152",
+   "handle": "girona-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789844272",
+   "sku": "SW-FJ-GIR-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310275936560",
+   "handle": "espanyol-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789877040",
+   "sku": "SW-FJ-RCD-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310274789680",
+   "handle": "espanyol-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789909808",
+   "sku": "SW-FJ-RCD-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310274462000",
+   "handle": "espanyol-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789942576",
+   "sku": "SW-FJ-RCD-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310273937712",
+   "handle": "celta-vigo-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568789975344",
+   "sku": "SW-FJ-CEL-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310272856368",
+   "handle": "celta-vigo-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790008112",
+   "sku": "SW-FJ-CEL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310271971632",
+   "handle": "celta-vigo-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790040880",
+   "sku": "SW-FJ-CEL-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310271480112",
+   "handle": "athletic-bilbao-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790073648",
+   "sku": "SW-FJ-ATH-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310270234928",
+   "handle": "athletic-bilbao-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790106416",
+   "sku": "SW-FJ-ATH-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310268858672",
+   "handle": "athletic-bilbao-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790171952",
+   "sku": "SW-FJ-ATH-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310289568048",
+   "handle": "psv-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790204720",
+   "sku": "SW-FJ-PSV-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310288781616",
+   "handle": "psv-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790237488",
+   "sku": "SW-FJ-PSV-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310288027952",
+   "handle": "olympique-marseille-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790270256",
+   "sku": "SW-FJ-OMA-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310286487856",
+   "handle": "olympique-marseille-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790303024",
+   "sku": "SW-FJ-OMA-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310284882224",
+   "handle": "olympique-marseille-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790335792",
+   "sku": "SW-FJ-OMA-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310284128560",
+   "handle": "nice-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790368560",
+   "sku": "SW-FJ-NIC-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310283407664",
+   "handle": "nice-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790401328",
+   "sku": "SW-FJ-NIC-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310281900336",
+   "handle": "monaco-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790434096",
+   "sku": "SW-FJ-MON-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310281113904",
+   "handle": "lyon-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790466864",
+   "sku": "SW-FJ-LYO-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310280163632",
+   "handle": "lyon-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790499632",
+   "sku": "SW-FJ-LYO-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310279704880",
+   "handle": "lille-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790532400",
+   "sku": "SW-FJ-LIL-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310278754608",
+   "handle": "lille-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790565168",
+   "sku": "SW-FJ-LIL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310277214512",
+   "handle": "lens-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790597936",
+   "sku": "SW-FJ-RCL-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310276165936",
+   "handle": "lens-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790630704",
+   "sku": "SW-FJ-RCL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310275019056",
+   "handle": "lens-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568790663472",
+   "sku": "SW-FJ-RCL-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  }
+ ],
+ "batches": [
+  {
+   "plan_index": [
+    0,
+    1
+   ],
+   "recorded": "2026-11-27T21:13:27Z",
+   "missing_on_storefront": []
+  },
+  {
+   "plan_index": [
+    0,
+    2
+   ],
+   "recorded": "2026-11-27T21:14:21Z",
+   "missing_on_storefront": []
+  },
+  {
+   "plan_index": [
+    2,
+    62
+   ],
+   "recorded": "2026-11-27T21:15:47Z",
+   "missing_on_storefront": []
+  },
+  {
+   "plan_index": [
+    62,
+    137
+   ],
+   "recorded": "2026-11-27T21:18:34Z",
+   "missing_on_storefront": []
+  },
+  {
+   "plan_index": [
+    137,
+    212
+   ],
+   "recorded": "2026-11-27T21:20:40Z",
+   "missing_on_storefront": []
+  }
+ ]
+}
