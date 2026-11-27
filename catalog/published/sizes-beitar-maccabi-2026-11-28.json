@@ -2374,5 +2374,624 @@
     "The same 2026-11-27 batch has more Israeli shirts with no size option: maccabi-netanya-away-jersey, maccabi-netanya-home-yellow-jersey-26-27, hapoel-beer-sheva-retro-jersey-1984-85, hapoel-beer-sheva-home-jersey, hapoel-haifa-away-dark-blue-red-jersey-26-27, hapoel-haifa-away-white-red-jersey-26-27 (at least; first 12 league products checked). Not changed here.",
     "The batch uses style:home / style:away tags instead of kit:home / kit:away and has no sportwear filter metafields (audience, team_handle, league_handle, kit), so these products do not show under the team, league and kit filters.",
     "Stock: these sizes show 5 each like the rest of the store (the batch was created with 20 on its one variant); only the owner knows real quantities."
-  ]
+  ],
+  "default_title_products_2026-11-28": {
+    "_note": "Coordinator's request: every ACTIVE product whose only variant is 'Default Title' (query status:active AND has_only_default_variant:true, run after the 17 Beitar/Maccabi TA shirts got sizes). Read only; nothing here was changed.",
+    "count": 67,
+    "summary": {
+      "Basketball Jersey adult": 35,
+      "Basketball Shorts adult": 9,
+      "Basketball Shorts kids": 6,
+      "Football Jersey adult": 13,
+      "Football Jersey kids": 2,
+      "חולצת כדורגל adult (Juventus, Hebrew productType)": 1,
+      "סט כדורגל לילדים kids (Barcelona, Hebrew productType)": 1
+    },
+    "common_facts": "All created 2026-11-27 15:48-17:37 UTC, tag source:yupoo, 20 available on the one variant, no SKU. Not in this list: 1 non-active product with only a default variant (68 in all statuses), and the 17 shirts sized today.",
+    "products": [
+      {
+        "id": "gid://shopify/Product/15456245678384",
+        "handle": "juventus-pink-black-trim-jersey",
+        "title": "חולצת כדורגל יובנטוס ורודה עם עיטורים שחורים",
+        "productType": "חולצת כדורגל",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL like the adult football shirts. Its productType is Hebrew 'חולצת כדורגל' instead of 'Football Jersey'."
+      },
+      {
+        "id": "gid://shopify/Product/15456252068144",
+        "handle": "sw-football-256580331",
+        "title": "סט כדורגל ברצלונה בצבע שמנת עם צלב בורדו | ילדים",
+        "productType": "סט כדורגל לילדים",
+        "audience": "kids",
+        "price": "99.00",
+        "comparable_size_pattern": "Comparable kids sets (Football Kit, e.g. al-nassr-home-kit-2026-27-kids, argentina-home-kit-2026-kids) use 16, 18, 20, 22, 24, 26, 28, but that is jerseyxie's chart; this one is source:yupoo, another supplier. Its productType is Hebrew 'סט כדורגל לילדים' instead of 'Football Kit'."
+      },
+      {
+        "id": "gid://shopify/Product/15456365773104",
+        "handle": "sw-jerseys-209084656",
+        "title": "גופיית כדורסל דני אבדיה #8 פורטלנד טרייל בלייזרס | לבן",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456365805872",
+        "handle": "sw-jerseys-209084713",
+        "title": "גופיית כדורסל דני אבדיה #8 פורטלנד טרייל בלייזרס | שחור",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456370295088",
+        "handle": "beitar-jerusalem-home-jersey-kids",
+        "title": "חולצת בית בית״ר ירושלים | ילדים",
+        "productType": "Football Jersey",
+        "audience": "kids",
+        "price": "99.00",
+        "comparable_size_pattern": "No comparable: no ACTIVE kids product of type Football Jersey has sizes. Kids football in the store is jerseyxie sets (Football Kit) in 16-28. Needs the owner's sizes."
+      },
+      {
+        "id": "gid://shopify/Product/15456370327856",
+        "handle": "maccabi-netanya-away-jersey",
+        "title": "חולצת חוץ מכבי נתניה",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456370360624",
+        "handle": "maccabi-tel-aviv-home-jersey-kids",
+        "title": "חולצת בית מכבי תל אביב | ילדים",
+        "productType": "Football Jersey",
+        "audience": "kids",
+        "price": "99.00",
+        "comparable_size_pattern": "No comparable: no ACTIVE kids product of type Football Jersey has sizes. Kids football in the store is jerseyxie sets (Football Kit) in 16-28. Needs the owner's sizes."
+      },
+      {
+        "id": "gid://shopify/Product/15456370458928",
+        "handle": "hapoel-beer-sheva-retro-jersey-1984-85",
+        "title": "חולצת רטרו הפועל באר שבע 1984/85",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456370524464",
+        "handle": "hapoel-beer-sheva-home-jersey",
+        "title": "חולצת בית הפועל באר שבע",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456370590000",
+        "handle": "toronto-raptors-purple-retro-shorts",
+        "title": "מכנסי כדורסל טורונטו ראפטורס | רטרו סגול",
+        "productType": "Basketball Shorts",
+        "audience": "adult",
+        "price": "119.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. los-angeles-clippers-white-shorts-166561732, sw-shorts-162704069, memphis-grizzlies-2023-shorts; SKU SW-S-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456370622768",
+        "handle": "utah-jazz-00-purple-jersey",
+        "title": "גופיית כדורסל יוטה ג׳אז מספר 00 | סגול",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456370655536",
+        "handle": "utah-jazz-00-white-jersey",
+        "title": "גופיית כדורסל יוטה ג׳אז מספר 00 | לבן",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456370688304",
+        "handle": "charlotte-hornets-7-city-edition-jersey",
+        "title": "גופיית כדורסל שארלוט הורנטס מספר 7 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456372719920",
+        "handle": "boston-celtics-88-white-city-edition-jersey",
+        "title": "גופיית כדורסל בוסטון סלטיקס מספר 88 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456372752688",
+        "handle": "toronto-raptors-3-black-city-edition-jersey",
+        "title": "גופיית כדורסל טורונטו ראפטורס מספר 3 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456372785456",
+        "handle": "toronto-raptors-9-black-city-edition-jersey",
+        "title": "גופיית כדורסל טורונטו ראפטורס מספר 9 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456372850992",
+        "handle": "utah-jazz-19-white-jersey",
+        "title": "גופיית כדורסל יוטה ג׳אז מספר 19 | לבן",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456372883760",
+        "handle": "utah-jazz-23-white-jersey",
+        "title": "גופיית כדורסל יוטה ג׳אז מספר 23 | לבן",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456372916528",
+        "handle": "utah-jazz-19-purple-jersey",
+        "title": "גופיית כדורסל יוטה ג׳אז מספר 19 | סגול",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456372949296",
+        "handle": "utah-jazz-23-purple-jersey",
+        "title": "גופיית כדורסל יוטה ג׳אז מספר 23 | סגול",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456372982064",
+        "handle": "denver-nuggets-32-city-edition-jersey",
+        "title": "גופיית כדורסל דנבר נאגטס מספר 32 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456373047600",
+        "handle": "chicago-bulls-3-city-edition-jersey",
+        "title": "גופיית כדורסל שיקגו בולס מספר 3 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456373080368",
+        "handle": "chicago-bulls-14-city-edition-jersey",
+        "title": "גופיית כדורסל שיקגו בולס מספר 14 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456373113136",
+        "handle": "chicago-bulls-0-city-edition-jersey",
+        "title": "גופיית כדורסל שיקגו בולס מספר 0 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456373145904",
+        "handle": "new-orleans-pelicans-3-city-edition-jersey",
+        "title": "גופיית כדורסל ניו אורלינס פליקנס מספר 3 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456373211440",
+        "handle": "dallas-mavericks-31-green-retro-jersey",
+        "title": "גופיית כדורסל דאלאס מאבריקס מספר 31 | ירוק | רטרו",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456373276976",
+        "handle": "dallas-mavericks-5-green-retro-jersey",
+        "title": "גופיית כדורסל דאלאס מאבריקס מספר 5 | ירוק | רטרו",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456373440816",
+        "handle": "portland-trail-blazers-16-city-edition-jersey",
+        "title": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 16 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456373473584",
+        "handle": "portland-trail-blazers-16-white-jersey",
+        "title": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 16 | לבן",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456373539120",
+        "handle": "minnesota-timberwolves-25-retro-jersey",
+        "title": "גופיית כדורסל מינסוטה טימברוולבס מספר 25 | רטרו",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456373571888",
+        "handle": "new-orleans-pelicans-14-city-edition-jersey",
+        "title": "גופיית כדורסל ניו אורלינס פליקנס מספר 14 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456373637424",
+        "handle": "houston-rockets-28-city-edition-jersey",
+        "title": "גופיית כדורסל יוסטון רוקטס מספר 28 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456373834032",
+        "handle": "hapoel-haifa-away-dark-blue-red-jersey-26-27",
+        "title": "חולצת חוץ הפועל חיפה 26/27 | כחול כהה ואדום",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456373866800",
+        "handle": "hapoel-haifa-away-white-red-jersey-26-27",
+        "title": "חולצת חוץ הפועל חיפה 26/27 | לבן ואדום",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456373899568",
+        "handle": "maccabi-netanya-home-yellow-jersey-26-27",
+        "title": "חולצת בית מכבי נתניה 26/27 | צהוב",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456374456624",
+        "handle": "hapoel-tel-aviv-away-pink-jersey-25-26",
+        "title": "חולצת חוץ הפועל תל אביב 25/26 | ורוד",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456374522160",
+        "handle": "hapoel-tel-aviv-away-black-jersey-25-26",
+        "title": "חולצת חוץ הפועל תל אביב 25/26 | שחור",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456374587696",
+        "handle": "hapoel-tel-aviv-home-red-pattern-jersey-25-26",
+        "title": "חולצת בית הפועל תל אביב 25/26 | אדום עם דוגמה",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456374620464",
+        "handle": "hapoel-tel-aviv-retro-red-white-stripes-jersey-10-11",
+        "title": "חולצת רטרו הפועל תל אביב 10/11 | אדום עם פסים לבנים",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456374653232",
+        "handle": "hapoel-tel-aviv-retro-red-white-shoulders-jersey-1998",
+        "title": "חולצת רטרו הפועל תל אביב 1998 | אדום וכתפיים לבנות",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456374686000",
+        "handle": "hapoel-tel-aviv-home-red-jersey-26-27",
+        "title": "חולצת בית הפועל תל אביב 26/27 | אדום",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456374882608",
+        "handle": "chicago-bulls-black-shorts-kids",
+        "title": "מכנסי כדורסל שיקגו בולס | שחור | ילדים",
+        "productType": "Basketball Shorts",
+        "audience": "kids",
+        "price": "119.00",
+        "comparable_size_pattern": "No comparable: no kids basketball shorts with sizes exist. The nearest are kids basketball jerseys (968-NBA) sold S, M, L, XL with no age chart (e.g. new-york-knicks-11-jalen-brunson-blue-jersey-kids). Needs the owner's or the supplier's (mingfei) sizes."
+      },
+      {
+        "id": "gid://shopify/Product/15456374915376",
+        "handle": "miami-heat-black-city-edition-shorts-kids",
+        "title": "מכנסי כדורסל מיאמי היט | שחור מהדורת עיר | ילדים",
+        "productType": "Basketball Shorts",
+        "audience": "kids",
+        "price": "119.00",
+        "comparable_size_pattern": "No comparable: no kids basketball shorts with sizes exist. The nearest are kids basketball jerseys (968-NBA) sold S, M, L, XL with no age chart (e.g. new-york-knicks-11-jalen-brunson-blue-jersey-kids). Needs the owner's or the supplier's (mingfei) sizes."
+      },
+      {
+        "id": "gid://shopify/Product/15456374980912",
+        "handle": "san-antonio-spurs-black-shorts-kids",
+        "title": "מכנסי כדורסל סן אנטוניו ספרס | שחור | ילדים",
+        "productType": "Basketball Shorts",
+        "audience": "kids",
+        "price": "119.00",
+        "comparable_size_pattern": "No comparable: no kids basketball shorts with sizes exist. The nearest are kids basketball jerseys (968-NBA) sold S, M, L, XL with no age chart (e.g. new-york-knicks-11-jalen-brunson-blue-jersey-kids). Needs the owner's or the supplier's (mingfei) sizes."
+      },
+      {
+        "id": "gid://shopify/Product/15456375013680",
+        "handle": "memphis-grizzlies-light-blue-shorts-kids",
+        "title": "מכנסי כדורסל ממפיס גריזליס | תכלת | ילדים",
+        "productType": "Basketball Shorts",
+        "audience": "kids",
+        "price": "119.00",
+        "comparable_size_pattern": "No comparable: no kids basketball shorts with sizes exist. The nearest are kids basketball jerseys (968-NBA) sold S, M, L, XL with no age chart (e.g. new-york-knicks-11-jalen-brunson-blue-jersey-kids). Needs the owner's or the supplier's (mingfei) sizes."
+      },
+      {
+        "id": "gid://shopify/Product/15456375046448",
+        "handle": "boston-celtics-green-shorts-kids",
+        "title": "מכנסי כדורסל בוסטון סלטיקס | ירוק | ילדים",
+        "productType": "Basketball Shorts",
+        "audience": "kids",
+        "price": "119.00",
+        "comparable_size_pattern": "No comparable: no kids basketball shorts with sizes exist. The nearest are kids basketball jerseys (968-NBA) sold S, M, L, XL with no age chart (e.g. new-york-knicks-11-jalen-brunson-blue-jersey-kids). Needs the owner's or the supplier's (mingfei) sizes."
+      },
+      {
+        "id": "gid://shopify/Product/15456375111984",
+        "handle": "los-angeles-lakers-yellow-shorts-kids",
+        "title": "מכנסי כדורסל לוס אנג׳לס לייקרס | צהוב | ילדים",
+        "productType": "Basketball Shorts",
+        "audience": "kids",
+        "price": "119.00",
+        "comparable_size_pattern": "No comparable: no kids basketball shorts with sizes exist. The nearest are kids basketball jerseys (968-NBA) sold S, M, L, XL with no age chart (e.g. new-york-knicks-11-jalen-brunson-blue-jersey-kids). Needs the owner's or the supplier's (mingfei) sizes."
+      },
+      {
+        "id": "gid://shopify/Product/15456375144752",
+        "handle": "north-carolina-tar-heels-black-shorts",
+        "title": "מכנסי כדורסל צפון קרוליינה טאר הילס | שחור",
+        "productType": "Basketball Shorts",
+        "audience": "adult",
+        "price": "119.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. los-angeles-clippers-white-shorts-166561732, sw-shorts-162704069, memphis-grizzlies-2023-shorts; SKU SW-S-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456375177520",
+        "handle": "toronto-raptors-black-purple-shorts",
+        "title": "מכנסי כדורסל טורונטו ראפטורס | שחור וסגול",
+        "productType": "Basketball Shorts",
+        "audience": "adult",
+        "price": "119.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. los-angeles-clippers-white-shorts-166561732, sw-shorts-162704069, memphis-grizzlies-2023-shorts; SKU SW-S-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456375243056",
+        "handle": "toronto-raptors-black-city-edition-shorts",
+        "title": "מכנסי כדורסל טורונטו ראפטורס | שחור מהדורת עיר",
+        "productType": "Basketball Shorts",
+        "audience": "adult",
+        "price": "119.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. los-angeles-clippers-white-shorts-166561732, sw-shorts-162704069, memphis-grizzlies-2023-shorts; SKU SW-S-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456375275824",
+        "handle": "milwaukee-bucks-black-shorts",
+        "title": "מכנסי כדורסל מילווקי באקס | שחור עם כיסים",
+        "productType": "Basketball Shorts",
+        "audience": "adult",
+        "price": "119.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. los-angeles-clippers-white-shorts-166561732, sw-shorts-162704069, memphis-grizzlies-2023-shorts; SKU SW-S-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456375308592",
+        "handle": "milwaukee-bucks-grey-city-edition-shorts",
+        "title": "מכנסי כדורסל מילווקי באקס | אפור מהדורת עיר",
+        "productType": "Basketball Shorts",
+        "audience": "adult",
+        "price": "119.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. los-angeles-clippers-white-shorts-166561732, sw-shorts-162704069, memphis-grizzlies-2023-shorts; SKU SW-S-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456375374128",
+        "handle": "san-antonio-spurs-royal-blue-city-edition-shorts",
+        "title": "מכנסי כדורסל סן אנטוניו ספרס | כחול רויאל מהדורת עיר",
+        "productType": "Basketball Shorts",
+        "audience": "adult",
+        "price": "119.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. los-angeles-clippers-white-shorts-166561732, sw-shorts-162704069, memphis-grizzlies-2023-shorts; SKU SW-S-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456375439664",
+        "handle": "san-antonio-spurs-green-pockets-shorts",
+        "title": "מכנסי כדורסל סן אנטוניו ספרס | ירוק עם כיסים",
+        "productType": "Basketball Shorts",
+        "audience": "adult",
+        "price": "119.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. los-angeles-clippers-white-shorts-166561732, sw-shorts-162704069, memphis-grizzlies-2023-shorts; SKU SW-S-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456375472432",
+        "handle": "san-antonio-spurs-white-pockets-shorts",
+        "title": "מכנסי כדורסל סן אנטוניו ספרס | לבן עם כיסים",
+        "productType": "Basketball Shorts",
+        "audience": "adult",
+        "price": "119.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. los-angeles-clippers-white-shorts-166561732, sw-shorts-162704069, memphis-grizzlies-2023-shorts; SKU SW-S-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456378716464",
+        "handle": "portland-trail-blazers-1-black-jersey",
+        "title": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 1 | שחור",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456378782000",
+        "handle": "portland-trail-blazers-1-city-edition-jersey",
+        "title": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 1 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456378814768",
+        "handle": "portland-trail-blazers-1-white-jersey",
+        "title": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 1 | לבן",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456378847536",
+        "handle": "boston-celtics-13-city-edition-jersey",
+        "title": "גופיית כדורסל בוסטון סלטיקס מספר 13 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456378913072",
+        "handle": "philadelphia-76ers-23-black-retro-jersey",
+        "title": "גופיית כדורסל פילדלפיה 76׳ מספר 23 | רטרו שחור",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456378945840",
+        "handle": "philadelphia-76ers-23-white-retro-jersey",
+        "title": "גופיית כדורסל פילדלפיה 76׳ מספר 23 | רטרו לבן",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456439173424",
+        "handle": "sw-football-87334958",
+        "title": "חולצת כדורגל ריאל מדריד | ירוק־טורקיז כהה",
+        "productType": "Football Jersey",
+        "audience": "adult",
+        "price": "139.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. maccabi-haifa-home-jersey-2026-27, hapoel-tel-aviv-away-jersey-2026-27, sw-football-250152251). The owner's S-XXL was said only for Beitar/Maccabi TA."
+      },
+      {
+        "id": "gid://shopify/Product/15456439894320",
+        "handle": "philadelphia-76ers-7-jaylen-brown-black-retro-jersey",
+        "title": "גופיית כדורסל פילדלפיה 76׳ | ג׳יילן בראון #7 | רטרו שחור",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456439927088",
+        "handle": "cleveland-cavaliers-1-james-harden-city-edition-jersey",
+        "title": "גופיית כדורסל קליבלנד קאבלירס | ג׳יימס הארדן #1 | מהדורת עיר",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456439959856",
+        "handle": "cleveland-cavaliers-1-james-harden-retro-jersey",
+        "title": "גופיית כדורסל קליבלנד קאבלירס | ג׳יימס הארדן #1 | רטרו",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456439992624",
+        "handle": "new-york-knicks-25-mikal-bridges-jersey",
+        "title": "גופיית כדורסל ניו יורק ניקס | מיקאל ברידג׳ס #25",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      },
+      {
+        "id": "gid://shopify/Product/15456440025392",
+        "handle": "new-york-knicks-00-jordan-clarkson-jersey",
+        "title": "גופיית כדורסל ניו יורק ניקס | ג׳ורדן קלארקסון #00",
+        "productType": "Basketball Jersey",
+        "audience": "adult",
+        "price": "149.00",
+        "comparable_size_pattern": "S, M, L, XL (option מידה; e.g. sw-jerseys-244984876, detroit-pistons-2-blue-jersey-red-side-stripes, san-antonio-spurs-1-victor-wembanyama-grey-jersey; SKU SW-J-{album}-{SIZE})."
+      }
+    ]
+  }
 }
