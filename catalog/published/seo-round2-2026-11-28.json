@@ -1,0 +1,866 @@
+{
+ "_note": "SEO round 2 (2026-11-27/28), driven by Google Search Console (3 months, queries and pages). Same method as round 1 (collection-seo-2026-11-28.json): collectionUpdate (API 2026-10 'collection' argument) sets seo.title/seo.description (= global.title_tag/description_tag) and descriptionHtml in Hebrew; translationsRegister (en, ar) sets meta_title, meta_description, body_html (and title for the new collections), digests = sha256 of the Hebrew value (Shopify normalises <ul><li> with newlines: the kids-football body was re-registered with the stored digest). Undo: collectionUpdate with the before values (null = set to empty string), re-register the before translations; for the new collections, delete them and the two menu items.",
+ "shop": "sfgzdp-1m.myshopify.com (checked before writes)",
+ "owner_correction_2026-11-27": "No stock in Israel; products ship from the supplier abroad. No text says or implies local stock, origin, parallel import or licensing. Facts used: free delivery across Israel, up to 10 business days, exchange/return within 45 days (unworn, unwashed, tags on). Checked by script: no original/authentic/genuine/מקורי/أصلي/stock/import words.",
+ "facts_used": "Every product claim checked on 2026-11-27 against the collection's live products (titles, tags team:/player:/style:/kit:/season:/audience:/source:, productType, option values). Kids ages come only from catalog/size-charts/jerseyxie.json (football kids sets 16-28 = ages 2-3 to 12-13, heights 95-165 cm); 152 of 156 kids football products are jerseyxie sets with sizes 16-28 (e.g. Manchester United kids kits: 16,18,20,22,24,26,28). Kids NBA (968-NBA) and kids NFL (nfl-cyq888) are sold S-XL with no age chart, so no ages are given for them. Name and number printing is mentioned only for football (sport:football, type Football Jersey/Kit). Players are named only where the products carry a player: tag (Luka Doncic 11 and Kyrie Irving 10 Dallas products, Allen Iverson 15 and Tyrese Maxey 6 Sixers products, Embiid, Lillard, Deni Avdija).",
+ "selection": "Striking-distance queries (avg position 4-20) and big kids queries from the GSC export; 15 collections not in round 1 + 4 round-1 collections adjusted carefully (kids, kids-football, manchester-united: kids ages; nfl-jerseys: 'פוטבול' in the title) + 2 new collections + the size guide page.",
+ "collections": {
+  "washington-wizards": {
+   "id": "gid://shopify/Collection/512861438256",
+   "gsc": "\"וושינגטון ויזארדס\" 41 impressions, avg pos 12.2; \"וושינגטון וויזארדס\" 40, pos 11.0; page 91 imp, pos 11.7",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>כל הגופיות של וושינגטון וויזארדס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>All Washington Wizards jerseys in our store. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>جميع قمصان واشنطن ويزاردز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "גופיות וושינגטון וויזארדס: רטרו ומהדורת עיר | SportWear",
+     "meta_description": "גופיות כדורסל של וושינגטון ויזארדס (Wizards): מספר 23 בכמה צבעים, גופיות רטרו, מהדורת עיר 2025 ומכנס רטרו. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>גופיות הכדורסל של וושינגטון וויזארדס.</p><p>רוב הגופיות כאן נושאות את מספר 23: בלבן, בכחול כהה, בוורוד כהה, וגם ברטרו בלבן ובכחול. יש גם גופייה לבנה עם מספר 3 מ-2023 וגופייה לבנה של מהדורת העיר 2025 עם מספר 33, ומכנס רטרו לבן של הקבוצה.</p><p>עוד גופיות בסגנון הזה ב<a href=\"/collections/city-edition\">מהדורת עיר</a> וב<a href=\"/collections/retro\">רטרו</a>, ועוד קבוצות ב<a href=\"/collections/nba\">NBA</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Washington Wizards Jerseys: Retro and City Edition | SportWear",
+     "meta_description": "Washington Wizards basketball jerseys: number 23 in several colours, retro jerseys, the 2025 City Edition and retro shorts. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Washington Wizards basketball jerseys.</p><p>Most jerseys here carry number 23: in white, navy and dark pink, and as white and blue retro jerseys. There is also a white number 3 jersey from 2023, a white 2025 City Edition jersey with number 33, and the team's white retro shorts.</p><p>More in this style under <a href=\"/en/collections/city-edition\">City Edition</a> and <a href=\"/en/collections/retro\">retro</a>, and more teams in the <a href=\"/en/collections/nba\">NBA</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان واشنطن ويزاردز: ريترو وإصدار المدينة | SportWear",
+     "meta_description": "قمصان كرة السلة لفريق واشنطن ويزاردز: الرقم 23 بعدة ألوان، وقمصان ريترو، وإصدار المدينة 2025 وشورت ريترو. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان كرة السلة لفريق واشنطن ويزاردز.</p><p>معظم القمصان هنا تحمل الرقم 23: بالأبيض والكحلي والوردي الداكن، وأيضًا قمصان ريترو بالأبيض والأزرق. ويوجد كذلك قميص أبيض بالرقم 3 من 2023، وقميص أبيض من إصدار المدينة 2025 بالرقم 33، وشورت ريترو أبيض للفريق.</p><p>المزيد بهذا الأسلوب في <a href=\"/ar/collections/city-edition\">إصدار المدينة</a> و<a href=\"/ar/collections/retro\">الريترو</a>، والمزيد من الفرق في <a href=\"/ar/collections/nba\">NBA</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "portland-trail-blazers": {
+   "id": "gid://shopify/Collection/512861471024",
+   "gsc": "\"פורטלנד טרייל בלייזרס\" 34, pos 13.5; \"טרייל בלייזרס\" 14, pos 16.3; page 74, pos 17.3",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>כל הגופיות של פורטלנד טרייל בלייזרס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>All Portland Trail Blazers jerseys in our store. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>جميع قمصان بورتلاند ترايل بليزرز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "גופיות פורטלנד טרייל בלייזרס: דני אבדיה ולילארד | SportWear",
+     "meta_description": "גופיות פורטלנד טרייל בלייזרס: דני אבדיה מספר 8 בלבן ובשחור, דמיאן לילארד מספר 0, ומהדורות עיר. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>גופיות הכדורסל של פורטלנד טרייל בלייזרס.</p><p>יש כאן את הגופיות של דני אבדיה עם מספר 8, בלבן ובשחור, ושל דמיאן לילארד עם מספר 0, בשחור, באדום ובמהדורת עיר בצבע שמנת. לצדן יש גופיות עם המספרים 1, 3 ו-16, חלקן במהדורת עיר.</p><p>לעמוד השחקן: <a href=\"/collections/damian-lillard\">דמיאן לילארד</a>. עוד קבוצות ב<a href=\"/collections/nba\">NBA</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Portland Trail Blazers Jerseys: Deni Avdija and Lillard | SportWear",
+     "meta_description": "Portland Trail Blazers jerseys: Deni Avdija number 8 in white and black, Damian Lillard number 0, and City Editions. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Portland Trail Blazers basketball jerseys.</p><p>Here are Deni Avdija's number 8 jerseys, in white and black, and Damian Lillard's number 0, in black, red and a cream City Edition. Next to them are jerseys with numbers 1, 3 and 16, some of them City Editions.</p><p>Player page: <a href=\"/en/collections/damian-lillard\">Damian Lillard</a>. More teams in the <a href=\"/en/collections/nba\">NBA</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان بورتلاند ترايل بليزرز: ديني أفديا وليلارد | SportWear",
+     "meta_description": "قمصان بورتلاند ترايل بليزرز: ديني أفديا رقم 8 بالأبيض والأسود، وداميان ليلارد رقم 0، وإصدارات المدينة. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان كرة السلة لفريق بورتلاند ترايل بليزرز.</p><p>هنا قمصان ديني أفديا بالرقم 8، بالأبيض والأسود، وقمصان داميان ليلارد بالرقم 0، بالأسود والأحمر وإصدار المدينة بلون الكريم. وإلى جانبها قمصان بالأرقام 1 و3 و16، بعضها من إصدار المدينة.</p><p>صفحة اللاعب: <a href=\"/ar/collections/damian-lillard\">داميان ليلارد</a>. والمزيد من الفرق في <a href=\"/ar/collections/nba\">NBA</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "germany": {
+   "id": "gid://shopify/Collection/512869728560",
+   "gsc": "\"חולצת נבחרת גרמניה בכדורגל\" 46, pos 14.5; \"חולצת נבחרת גרמניה\" 44, pos 16.4; page 115, pos 15.3",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>חולצות הכדורגל של נבחרת גרמניה באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>Germany national team football jerseys in our store. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>قمصان منتخب ألمانيا لكرة القدم في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "חולצת נבחרת גרמניה 2026: בית, חוץ ושלישית | SportWear",
+     "meta_description": "חולצות נבחרת גרמניה בכדורגל 2026: בית, חוץ ושלישית למבוגרים, מהדורת הנצחה, וסטים לילדים במידות 16 עד 28. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>חולצות הכדורגל של נבחרת גרמניה.</p><p>למבוגרים יש את שלוש החולצות של 2026: חולצת הבית, חולצת החוץ והחולצה השלישית, וגם חולצה של מהדורת הנצחה. לילדים יש סטים של חולצה ומכנס, בבית ובחוץ של 2026, במידות 16 עד 28 (בערך גילאי 2 עד 13).</p><p>על החולצות אפשר להוסיף הדפסת שם ומספר בגב, בתוספת תשלום. עוד נבחרות ב<a href=\"/collections/national-teams\">נבחרות</a>, ואת הקבוצות של גרמניה תמצאו ב<a href=\"/collections/bundesliga\">בונדסליגה</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Germany National Team Shirts 2026: Home, Away, Third | SportWear",
+     "meta_description": "Germany football shirts 2026: home, away and third for adults, a commemorative edition, and kids' kits in sizes 16 to 28. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Germany national team football shirts.</p><p>For adults there are all three 2026 shirts: home, away and third, plus a commemorative edition shirt. For kids there are shirt and shorts kits, the 2026 home and away, in sizes 16 to 28 (roughly ages 2 to 13).</p><p>You can add a printed name and number on the back for an extra charge. More national teams under <a href=\"/en/collections/national-teams\">national teams</a>, and Germany's clubs in the <a href=\"/en/collections/bundesliga\">Bundesliga</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قميص منتخب ألمانيا 2026: الأرض والخارج والثالث | SportWear",
+     "meta_description": "قمصان منتخب ألمانيا لكرة القدم 2026: الأرض والخارج والثالث للكبار، وإصدار تذكاري، وأطقم أطفال بمقاسات 16 إلى 28. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان منتخب ألمانيا لكرة القدم.</p><p>للكبار توجد قمصان 2026 الثلاثة: الأرض والخارج والثالث، وكذلك قميص من إصدار تذكاري. وللأطفال أطقم من قميص وشورت، الأرض والخارج لعام 2026، بالمقاسات من 16 إلى 28 (تقريبًا من عمر 2 إلى 13 سنة).</p><p>يمكن إضافة طباعة الاسم والرقم على الظهر مقابل رسوم إضافية. المزيد من المنتخبات في <a href=\"/ar/collections/national-teams\">المنتخبات</a>، وأندية ألمانيا في <a href=\"/ar/collections/bundesliga\">البوندسليغا</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "flamengo": {
+   "id": "gid://shopify/Collection/512900956464",
+   "gsc": "\"פלמנגו\" 64, pos 9.5; \"פלמנגו בגדים\" 8, pos 8.8; page 100, pos 9.9 (we sell 5 Flamengo products)",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>חולצות הכדורגל של פלמנגו באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>Flamengo football jerseys in our store. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>قمصان فلامنغو لكرة القدم في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "חולצות פלמנגו 26/27: בית, חוץ ושלישית | SportWear",
+     "meta_description": "חולצות פלמנגו לעונת 26/27: בית, חוץ ושלישית למבוגרים, וסטים לילדים בבית ובשלישית. הדפסת שם ומספר. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>חולצות הכדורגל של פלמנגו מברזיל.</p><p>לעונת 26/27 יש את שלוש החולצות של הקבוצה למבוגרים, במידות S עד XL: הבית, החוץ והשלישית. לילדים יש סטים של חולצה ומכנס בבית ובשלישית, במידות 16 עד 28 (בערך גילאי 2 עד 13).</p><p>על החולצות אפשר להוסיף הדפסת שם ומספר בגב, בתוספת תשלום. עוד קבוצות מברזיל ומדרום אמריקה ב<a href=\"/collections/other-leagues\">ליגות נוספות</a>, למשל <a href=\"/collections/palmeiras\">פלמייראס</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Flamengo Shirts 26/27: Home, Away and Third | SportWear",
+     "meta_description": "Flamengo shirts for 26/27: home, away and third for adults, and kids' kits in home and third. Name and number printing. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Football shirts of Brazil's Flamengo.</p><p>For 26/27 there are all three adult shirts, in sizes S to XL: home, away and third. For kids there are shirt and shorts kits in home and third, in sizes 16 to 28 (roughly ages 2 to 13).</p><p>You can add a printed name and number on the back for an extra charge. More clubs from Brazil and South America under <a href=\"/en/collections/other-leagues\">other leagues</a>, such as <a href=\"/en/collections/palmeiras\">Palmeiras</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان فلامنغو 26/27: الأرض والخارج والثالث | SportWear",
+     "meta_description": "قمصان فلامنغو لموسم 26/27: الأرض والخارج والثالث للكبار، وأطقم أطفال للأرض والثالث. طباعة الاسم والرقم. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان نادي فلامنغو البرازيلي لكرة القدم.</p><p>لموسم 26/27 توجد قمصان الفريق الثلاثة للكبار، بالمقاسات من S إلى XL: الأرض والخارج والثالث. وللأطفال أطقم من قميص وشورت للأرض والثالث، بالمقاسات من 16 إلى 28 (تقريبًا من عمر 2 إلى 13 سنة).</p><p>يمكن إضافة طباعة الاسم والرقم على الظهر مقابل رسوم إضافية. المزيد من أندية البرازيل وأمريكا الجنوبية في <a href=\"/ar/collections/other-leagues\">دوريات أخرى</a>، مثل <a href=\"/ar/collections/palmeiras\">بالميراس</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "rangers": {
+   "id": "gid://shopify/Collection/512900727088",
+   "gsc": "\"ריינג׳רס\" 26, pos 10.8; page 40, pos 10.2",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>חולצות הכדורגל של ריינג׳רס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>Rangers football jerseys in our store. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>قمصان رينجرز لكرة القدم في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "חולצות ריינג׳רס 26/27 למבוגרים ולילדים | SportWear",
+     "meta_description": "חולצות ריינג׳רס מגלזגו לעונת 26/27: בית, חוץ ושלישית למבוגרים, וסטים לילדים בשלוש הגרסאות. הדפסת שם ומספר. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>חולצות הכדורגל של ריינג׳רס מגלזגו.</p><p>לעונת 26/27 יש את כל שלוש החולצות של הקבוצה, גם למבוגרים וגם לילדים: הבית, החוץ והשלישית. חולצות המבוגרים מגיעות במידות S עד XL, ואצל הילדים כל אחת מהן היא סט של חולצה ומכנס, במידות 16 עד 28 (בערך גילאי 2 עד 13).</p><p>על החולצות אפשר להוסיף הדפסת שם ומספר בגב, בתוספת תשלום. את היריבה העירונית תמצאו ב<a href=\"/collections/celtic\">סלטיק</a>, ועוד קבוצות ב<a href=\"/collections/other-leagues\">ליגות נוספות</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Rangers Shirts 26/27 for Adults and Kids | SportWear",
+     "meta_description": "Glasgow Rangers shirts for 26/27: home, away and third for adults, and kids' kits in all three. Name and number printing. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Football shirts of Glasgow Rangers.</p><p>For 26/27 there are all three of the club's shirts, for adults and for kids: home, away and third. Adult shirts come in sizes S to XL, and for kids each one is a shirt and shorts kit, in sizes 16 to 28 (roughly ages 2 to 13).</p><p>You can add a printed name and number on the back for an extra charge. The city rivals are under <a href=\"/en/collections/celtic\">Celtic</a>, and more clubs under <a href=\"/en/collections/other-leagues\">other leagues</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان رينجرز 26/27 للكبار والأطفال | SportWear",
+     "meta_description": "قمصان رينجرز غلاسكو لموسم 26/27: الأرض والخارج والثالث للكبار، وأطقم أطفال بالنسخ الثلاث. طباعة الاسم والرقم. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان نادي رينجرز من غلاسكو لكرة القدم.</p><p>لموسم 26/27 توجد قمصان الفريق الثلاثة، للكبار وللأطفال: الأرض والخارج والثالث. قمصان الكبار بالمقاسات من S إلى XL، وللأطفال كل منها طقم من قميص وشورت، بالمقاسات من 16 إلى 28 (تقريبًا من عمر 2 إلى 13 سنة).</p><p>يمكن إضافة طباعة الاسم والرقم على الظهر مقابل رسوم إضافية. الغريم في المدينة في <a href=\"/ar/collections/celtic\">سلتيك</a>، والمزيد من الأندية في <a href=\"/ar/collections/other-leagues\">دوريات أخرى</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "philadelphia-76ers": {
+   "id": "gid://shopify/Collection/512860651824",
+   "gsc": "\"פילדלפיה 76\" 24, pos 20.7; page 53, pos 12.9",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>כל הגופיות והמכנסיים של פילדלפיה 76׳ באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>All Philadelphia 76ers jerseys and shorts in our store. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>جميع قمصان وشورتات فيلادلفيا سفنتي سيكسرز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "גופיות פילדלפיה 76: אייברסון, אמביד ומקסי | SportWear",
+     "meta_description": "גופיות פילדלפיה 76׳ (סיקסרס): אלן אייברסון מספר 3 ברטרו, ג׳ואל אמביד מספר 21, טייריס מקסי, מהדורות עיר, מכנסיים וגופיות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>גופיות ומכנסי הכדורסל של פילדלפיה 76׳.</p><p>הרבה מהגופיות כאן הן של אלן אייברסון עם מספר 3, רובן רטרו: בלבן, בכחול, באדום, בירוק ובהדפסי גרפיטי. יש גם גופיות של ג׳ואל אמביד עם מספר 21, של טייריס מקסי, ומהדורות עיר מכמה עונות.</p><p>יש שני מכנסיים של הקבוצה, בכחול ובלבן, וכמה גופיות במידות ילדים. לעמודי השחקנים: <a href=\"/collections/joel-embiid\">ג׳ואל אמביד</a>, <a href=\"/collections/allen-iverson\">אלן אייברסון</a> ו<a href=\"/collections/tyrese-maxey\">טייריס מקסי</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Philadelphia 76ers Jerseys: Iverson, Embiid, Maxey | SportWear",
+     "meta_description": "Philadelphia 76ers jerseys: Allen Iverson's retro 3, Joel Embiid's 21, Tyrese Maxey, City Editions, shorts and kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Philadelphia 76ers basketball jerseys and shorts.</p><p>Many of the jerseys here are Allen Iverson's number 3, most of them retro: white, blue, red, green and graffiti prints. There are also Joel Embiid's number 21, Tyrese Maxey jerseys, and City Editions from several seasons.</p><p>The team has two pairs of shorts, blue and white, and a few jerseys in kids' sizes. Player pages: <a href=\"/en/collections/joel-embiid\">Joel Embiid</a>, <a href=\"/en/collections/allen-iverson\">Allen Iverson</a> and <a href=\"/en/collections/tyrese-maxey\">Tyrese Maxey</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان فيلادلفيا سفنتي سيكسرز: آيفرسون وإمبيد وماكسي | SportWear",
+     "meta_description": "قمصان فيلادلفيا سفنتي سيكسرز: آلن آيفرسون رقم 3 بنسخ ريترو، وجويل إمبيد رقم 21، وتايريز ماكسي، وإصدارات المدينة، وشورتات وقمصان أطفال. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان وشورتات كرة السلة لفريق فيلادلفيا سفنتي سيكسرز.</p><p>كثير من القمصان هنا لآلن آيفرسون بالرقم 3، معظمها ريترو: بالأبيض والأزرق والأحمر والأخضر وبطبعات غرافيتي. وهناك أيضًا قمصان جويل إمبيد بالرقم 21، وقمصان تايريز ماكسي، وإصدارات المدينة من عدة مواسم.</p><p>للفريق شورتان، بالأزرق والأبيض، وبعض القمصان بمقاسات الأطفال. صفحات اللاعبين: <a href=\"/ar/collections/joel-embiid\">جويل إمبيد</a> و<a href=\"/ar/collections/allen-iverson\">آلن آيفرسون</a> و<a href=\"/ar/collections/tyrese-maxey\">تايريز ماكسي</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "joel-embiid": {
+   "id": "gid://shopify/Collection/512862486832",
+   "gsc": "\"ג׳ואל אמביד\" 18, pos 13.0; \"אמביד\" 5, pos 11.0; page 28, pos 11.9",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>גופיות ג׳ואל אמביד באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>Joel Embiid jerseys in our store. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>قمصان جويل إمبيد في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "גופיות ג׳ואל אמביד 21: פילדלפיה 76׳ | SportWear",
+     "meta_description": "גופיות ג׳ואל אמביד מספר 21 של פילדלפיה 76׳: לבן, שחור 2026, מהדורות עיר 19/20, 2023 ו-2025, וגופיית ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>גופיות הכדורסל של ג׳ואל אמביד.</p><p>כל הגופיות נושאות את מספר 21 של פילדלפיה 76׳: שתי גופיות לבנות, גופייה שחורה מ-2026 ושלוש מהדורות עיר, מ-19/20, מ-2023 ומ-2025. יש גם גופייה במידות ילדים, מהדורת עיר בכחול כהה מ-2024.</p><p>עוד גופיות של הקבוצה ב<a href=\"/collections/philadelphia-76ers\">פילדלפיה 76׳</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Joel Embiid 21 Jerseys: Philadelphia 76ers | SportWear",
+     "meta_description": "Joel Embiid number 21 Philadelphia 76ers jerseys: white, black 2026, City Editions 19/20, 2023 and 2025, and a kids' jersey. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Joel Embiid basketball jerseys.</p><p>Every jersey carries his Philadelphia 76ers number 21: two white jerseys, a black one from 2026 and three City Editions, from 19/20, 2023 and 2025. There is also a jersey in kids' sizes, the navy 2024 City Edition.</p><p>More of the team's jerseys under <a href=\"/en/collections/philadelphia-76ers\">Philadelphia 76ers</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان جويل إمبيد 21: فيلادلفيا سفنتي سيكسرز | SportWear",
+     "meta_description": "قمصان جويل إمبيد رقم 21 لفريق فيلادلفيا سفنتي سيكسرز: أبيض، وأسود 2026، وإصدارات المدينة 19/20 و2023 و2025، وقميص أطفال. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان كرة السلة لجويل إمبيد.</p><p>كل القمصان تحمل رقمه 21 مع فيلادلفيا سفنتي سيكسرز: قميصان أبيضان، وقميص أسود من 2026، وثلاثة إصدارات للمدينة من 19/20 و2023 و2025. ويوجد أيضًا قميص بمقاسات الأطفال، إصدار المدينة الكحلي من 2024.</p><p>المزيد من قمصان الفريق في <a href=\"/ar/collections/philadelphia-76ers\">فيلادلفيا سفنتي سيكسرز</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "hapoel-petah-tikva": {
+   "id": "gid://shopify/Collection/512869499184",
+   "gsc": "\"הפועל פתח תקווה חולצה\" 24, pos 5.8; \"חולצה הפועל פתח תקווה\" 20, pos 6.2; \"חנות הפועל פתח תקווה\" 11, pos 8.9; page 338, pos 6.2",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>חולצות הכדורגל של הפועל פתח תקווה באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>Hapoel Petah Tikva football jerseys in our store. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>قمصان هبوعيل بيتاح تكفا لكرة القدم في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "חולצת הפועל פתח תקווה 26/27: בית, חוץ ושלישית | SportWear",
+     "meta_description": "חולצות הפועל פתח תקווה לעונת 26/27: חולצת הבית, חולצת החוץ והחולצה השלישית, עם הדפסת שם ומספר. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>חולצות הכדורגל של הפועל פתח תקווה.</p><p>לעונת 26/27 יש את שלוש החולצות של הקבוצה, במידות מבוגרים S עד XL: חולצת הבית, חולצת החוץ והחולצה השלישית. על החולצות אפשר להוסיף הדפסת שם ומספר בגב, בתוספת תשלום.</p><p>עוד קבוצות מהליגה ב<a href=\"/collections/israeli-premier-league\">ליגת העל</a>, למשל <a href=\"/collections/hapoel-tel-aviv\">הפועל תל אביב</a> ו<a href=\"/collections/maccabi-haifa\">מכבי חיפה</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Hapoel Petah Tikva Shirts 26/27: Home, Away, Third | SportWear",
+     "meta_description": "Hapoel Petah Tikva shirts for 26/27: the home, away and third shirts, with name and number printing. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Hapoel Petah Tikva football shirts.</p><p>For 26/27 there are all three of the club's shirts, in adult sizes S to XL: home, away and third. You can add a printed name and number on the back for an extra charge.</p><p>More clubs from the league under <a href=\"/en/collections/israeli-premier-league\">Israeli Premier League</a>, such as <a href=\"/en/collections/hapoel-tel-aviv\">Hapoel Tel Aviv</a> and <a href=\"/en/collections/maccabi-haifa\">Maccabi Haifa</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان هبوعيل بيتاح تكفا 26/27: الأرض والخارج والثالث | SportWear",
+     "meta_description": "قمصان هبوعيل بيتاح تكفا لموسم 26/27: قميص الأرض وقميص الخارج والقميص الثالث، مع طباعة الاسم والرقم. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان نادي هبوعيل بيتاح تكفا لكرة القدم.</p><p>لموسم 26/27 توجد قمصان الفريق الثلاثة، بمقاسات الكبار من S إلى XL: الأرض والخارج والثالث. ويمكن إضافة طباعة الاسم والرقم على الظهر مقابل رسوم إضافية.</p><p>المزيد من أندية الدوري في <a href=\"/ar/collections/israeli-premier-league\">الدوري الإسرائيلي الممتاز</a>، مثل <a href=\"/ar/collections/hapoel-tel-aviv\">هبوعيل تل أبيب</a> و<a href=\"/ar/collections/maccabi-haifa\">مكابي حيفا</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "nfl-jerseys-kids": {
+   "id": "gid://shopify/Collection/513263337776",
+   "gsc": "page 81, pos 11.6; NFL intent: \"חולצת פוטבול\" 76, pos 13.5; \"חולצות פוטבול אמריקאי\" 31, pos 8.3",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>חולצות פוטבול של קבוצות ה-NFL במידות ילדים. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>NFL team jerseys in kids sizes. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>قمصان فرق NFL بمقاسات الأطفال. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "חולצות פוטבול NFL לילדים: מידות S עד XL | SportWear",
+     "meta_description": "חולצות פוטבול אמריקאי של קבוצות ה-NFL במידות ילדים S עד XL, עם השמות והמספרים של כוכבי הקבוצות. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>חולצות פוטבול של קבוצות ה-NFL, במידות ילדים.</p><p>החולצות נושאות את השם והמספר של כוכבי הקבוצות, כמו חולצות המבוגרים, ומגיעות במידות ילדים S, M, L ו-XL. הספק לא מפרסם טבלה שמתאימה את המידות האלה לגילים, ולכן אם המידה לא מתאימה אפשר להחליף אותה.</p><p>חולצות למבוגרים ב<a href=\"/collections/nfl-jerseys\">חולצות NFL</a>, וקפוצ׳ונים לילדים ב<a href=\"/collections/nfl-hoodies-kids\">קפוצ׳ונים לילדים</a>. כל מוצרי הילדים ב<a href=\"/collections/kids\">ילדים</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Kids' NFL Football Jerseys: Sizes S to XL | SportWear",
+     "meta_description": "American football jerseys of NFL teams in kids' sizes S to XL, with the names and numbers of the teams' stars. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>NFL team jerseys in kids' sizes.</p><p>They carry the names and numbers of the teams' stars, like the adult jerseys, and come in kids' sizes S, M, L and XL. The supplier publishes no chart that matches these sizes to ages, so if the size does not fit, you can exchange it.</p><p>Adult jerseys under <a href=\"/en/collections/nfl-jerseys\">NFL jerseys</a>, and kids' hoodies under <a href=\"/en/collections/nfl-hoodies-kids\">kids' hoodies</a>. Everything for kids under <a href=\"/en/collections/kids\">kids</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان فوتبول NFL للأطفال: مقاسات S إلى XL | SportWear",
+     "meta_description": "قمصان كرة القدم الأمريكية لفرق NFL بمقاسات الأطفال من S إلى XL، بأسماء نجوم الفرق وأرقامهم. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان فرق NFL بمقاسات الأطفال.</p><p>تحمل القمصان أسماء نجوم الفرق وأرقامهم، مثل قمصان الكبار، وتأتي بمقاسات الأطفال S وM وL وXL. لا ينشر المورد جدولًا يربط هذه المقاسات بالأعمار، لذلك إذا لم يناسب المقاس يمكن استبداله.</p><p>قمصان الكبار في <a href=\"/ar/collections/nfl-jerseys\">قمصان NFL</a>، وهوديات الأطفال في <a href=\"/ar/collections/nfl-hoodies-kids\">هوديات الأطفال</a>. وكل منتجات الأطفال في <a href=\"/ar/collections/kids\">الأطفال</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "dallas-mavericks": {
+   "id": "gid://shopify/Collection/512860717360",
+   "gsc": "\"דאלאס מאבריקס\" 29, pos 17.3; page 48, pos 15.8",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>כל הגופיות והמכנסיים של דאלאס מאבריקס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>All Dallas Mavericks jerseys and shorts in our store. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>جميع قمصان وشورتات دالاس مافريكس في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "גופיות דאלאס מאבריקס: דונצ׳יץ׳, אירווינג ועוד | SportWear",
+     "meta_description": "גופיות דאלאס מאבריקס של לוקה דונצ׳יץ׳ וקיירי אירווינג, מהדורות עיר, רטרו, מכנסיים וגופיות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>גופיות ומכנסי הכדורסל של דאלאס מאבריקס.</p><p>יש כאן גופיות של לוקה דונצ׳יץ׳ ושל קיירי אירווינג, בכחול, בתכלת, בלבן, בשחור ובירוק, ולצדן גופיות עם המספרים 2, 3 ו-32, מהדורות עיר מכמה עונות וכמה גופיות רטרו.</p><p>יש גם כמה מכנסיים של הקבוצה וגופיות במידות ילדים. לעמודי השחקנים: <a href=\"/collections/luka-doncic\">לוקה דונצ׳יץ׳</a> ו<a href=\"/collections/kyrie-irving\">קיירי אירווינג</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Dallas Mavericks Jerseys: Doncic, Irving and More | SportWear",
+     "meta_description": "Dallas Mavericks jerseys of Luka Doncic and Kyrie Irving, City Editions, retro, shorts and kids' jerseys. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Dallas Mavericks basketball jerseys and shorts.</p><p>Here are Luka Doncic and Kyrie Irving jerseys, in blue, light blue, white, black and green, next to jerseys with numbers 2, 3 and 32, City Editions from several seasons and a few retro jerseys.</p><p>There are also several pairs of the team's shorts and jerseys in kids' sizes. Player pages: <a href=\"/en/collections/luka-doncic\">Luka Doncic</a> and <a href=\"/en/collections/kyrie-irving\">Kyrie Irving</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان دالاس مافريكس: دونتشيتش وإيرفينغ وغيرهما | SportWear",
+     "meta_description": "قمصان دالاس مافريكس للوكا دونتشيتش وكايري إيرفينغ، وإصدارات المدينة، والريترو، والشورتات وقمصان الأطفال. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان وشورتات كرة السلة لفريق دالاس مافريكس.</p><p>هنا قمصان لوكا دونتشيتش وكايري إيرفينغ، بالأزرق والسماوي والأبيض والأسود والأخضر، وإلى جانبها قمصان بالأرقام 2 و3 و32، وإصدارات المدينة من عدة مواسم وبعض قمصان الريترو.</p><p>وهناك أيضًا عدة شورتات للفريق وقمصان بمقاسات الأطفال. صفحات اللاعبين: <a href=\"/ar/collections/luka-doncic\">لوكا دونتشيتش</a> و<a href=\"/ar/collections/kyrie-irving\">كايري إيرفينغ</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "dennis-rodman": {
+   "id": "gid://shopify/Collection/512862421296",
+   "gsc": "\"דניס רודמן\" 29, pos 17.5; \"רודמן\" 10, pos 15.2; page 49, pos 15.6",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>גופיות דניס רודמן באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>Dennis Rodman jerseys in our store. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>قمصان دينيس رودمان في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "גופיות דניס רודמן 91: שיקגו בולס רטרו | SportWear",
+     "meta_description": "גופיות דניס רודמן מספר 91 של שיקגו בולס: רטרו בשחור, בלבן ובירוק, עם פסים והדפסים, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>גופיות הכדורסל של דניס רודמן.</p><p>כל הגופיות נושאות את מספר 91 של שיקגו בולס, רובן רטרו: בשחור ובלבן עם פסים, בלבן, בירוק ובהדפס. שתיים מהן במידות ילדים, באדום ובשחור-אדום עם פסים.</p><p>עוד גופיות של הקבוצה ב<a href=\"/collections/chicago-bulls\">שיקגו בולס</a>, ושל שותפו לקבוצה ב<a href=\"/collections/michael-jordan\">מייקל ג׳ורדן</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Dennis Rodman 91 Jerseys: Chicago Bulls Retro | SportWear",
+     "meta_description": "Dennis Rodman number 91 Chicago Bulls jerseys: retro in black, white and green, with stripes and prints, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Dennis Rodman basketball jerseys.</p><p>Every jersey carries his Chicago Bulls number 91, most of them retro: black and white with stripes, white, green and a print. Two come in kids' sizes, red and a black and red striped one.</p><p>More of the team's jerseys under <a href=\"/en/collections/chicago-bulls\">Chicago Bulls</a>, and his teammate's under <a href=\"/en/collections/michael-jordan\">Michael Jordan</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان دينيس رودمان 91: شيكاغو بولز ريترو | SportWear",
+     "meta_description": "قمصان دينيس رودمان رقم 91 لفريق شيكاغو بولز: ريترو بالأسود والأبيض والأخضر، بخطوط وطبعات، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان كرة السلة لدينيس رودمان.</p><p>كل القمصان تحمل رقمه 91 مع شيكاغو بولز، ومعظمها ريترو: بالأسود والأبيض مع خطوط، وبالأبيض والأخضر وبطبعة. اثنان منها بمقاسات الأطفال، بالأحمر وبالأسود والأحمر مع خطوط.</p><p>المزيد من قمصان الفريق في <a href=\"/ar/collections/chicago-bulls\">شيكاغو بولز</a>، وقمصان زميله في <a href=\"/ar/collections/michael-jordan\">مايكل جوردان</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "city-edition": {
+   "id": "gid://shopify/Collection/512861700400",
+   "gsc": "owner asked for City Edition; no City Edition query in the export",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>גופיות מהדורת העיר (City Edition) של קבוצות ה-NBA. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>City Edition jerseys from NBA teams. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>قمصان إصدار المدينة (City Edition) لفرق NBA. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "גופיות מהדורת עיר NBA (City Edition) | SportWear",
+     "meta_description": "גופיות City Edition של קבוצות ה-NBA מכמה עונות, מכנסיים של מהדורות העיר וגופיות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>גופיות ומכנסיים של מהדורת העיר (City Edition) של ה-NBA.</p><p>גופיית מהדורת עיר היא גופייה בעיצוב מיוחד שמוקדש לעיר של הקבוצה. כאן תמצאו מהדורות עיר מכמה עונות, מ-19/20 ועד 2025, של קבוצות כמו פילדלפיה 76׳, דאלאס מאבריקס, בוסטון סלטיקס, שארלוט הורנטס, פורטלנד טרייל בלייזרס ווושינגטון וויזארדס.</p><p>יש גם מכנסיים של מהדורות העיר וכמה גופיות במידות ילדים. אפשר לסנן לפי קבוצה, שחקן ומידה. עוד גופיות ב<a href=\"/collections/nba\">NBA</a> וב<a href=\"/collections/retro\">רטרו</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "NBA City Edition Jerseys | SportWear",
+     "meta_description": "City Edition jerseys of NBA teams from several seasons, City Edition shorts and kids' jerseys. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>NBA City Edition jerseys and shorts.</p><p>A City Edition jersey has a special design dedicated to the team's city. Here you will find City Editions from several seasons, from 19/20 to 2025, of teams such as the Philadelphia 76ers, Dallas Mavericks, Boston Celtics, Charlotte Hornets, Portland Trail Blazers and Washington Wizards.</p><p>There are also City Edition shorts and a few jerseys in kids' sizes. Filter by team, player and size. More jerseys under <a href=\"/en/collections/nba\">NBA</a> and <a href=\"/en/collections/retro\">retro</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان إصدار المدينة NBA (City Edition) | SportWear",
+     "meta_description": "قمصان إصدار المدينة لفرق NBA من عدة مواسم، وشورتات إصدار المدينة وقمصان الأطفال. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان وشورتات إصدار المدينة (City Edition) في NBA.</p><p>قميص إصدار المدينة هو قميص بتصميم خاص مخصص لمدينة الفريق. ستجد هنا إصدارات المدينة من عدة مواسم، من 19/20 حتى 2025، لفرق مثل فيلادلفيا سفنتي سيكسرز ودالاس مافريكس وبوسطن سلتيكس وشارلوت هورنتس وبورتلاند ترايل بليزرز وواشنطن ويزاردز.</p><p>وهناك أيضًا شورتات إصدار المدينة وبعض القمصان بمقاسات الأطفال. يمكن التصفية حسب الفريق واللاعب والمقاس. المزيد من القمصان في <a href=\"/ar/collections/nba\">NBA</a> و<a href=\"/ar/collections/retro\">الريترو</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "college-and-wnba": {
+   "id": "gid://shopify/Collection/512861634864",
+   "gsc": "page 22 imp, pos 4.0, 6 clicks",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>גופיות של קבוצות מכללות (NCAA) ושל ליגת ה-WNBA. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>Jerseys from NCAA college teams and the WNBA. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>قمصان فرق الجامعات الأمريكية (NCAA) ودوري WNBA. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "גופיות מכללות NCAA ו-WNBA: אייברסון, בוקרס ועוד | SportWear",
+     "meta_description": "גופיות כדורסל של מכללות NCAA, כמו נורת׳ קרוליינה, ג׳ורג׳טאון ודיוק, ושל ה-WNBA: אינדיאנה פיבר, ניו יורק ליברטי ופייג׳ בוקרס. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>גופיות כדורסל של מכללות אמריקאיות ושל ליגת ה-WNBA.</p><p>מהמכללות יש גופיות רטרו של נורת׳ קרוליינה עם מספר 23, גופיות של ג׳ורג׳טאון עם מספר 3, כולל גופייה של אלן אייברסון, וגופיות של איווה, אינדיאנה סטייט ודיוק, וגם מכנס של נורת׳ קרוליינה. מה-WNBA יש גופיות של אינדיאנה פיבר, של ניו יורק ליברטי ושל פייג׳ בוקרס, וגופייה אחת במידות ילדים.</p><p>לעמודי השחקנים: <a href=\"/collections/allen-iverson\">אלן אייברסון</a> ו<a href=\"/collections/paige-bueckers\">פייג׳ בוקרס</a>. עוד גופיות ותיקות ב<a href=\"/collections/retro\">רטרו</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "College (NCAA) and WNBA Jerseys: Iverson, Bueckers | SportWear",
+     "meta_description": "NCAA college jerseys such as North Carolina, Georgetown and Duke, and WNBA jerseys: Indiana Fever, New York Liberty, Paige Bueckers. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Basketball jerseys of American colleges and the WNBA.</p><p>From the colleges there are North Carolina retro jerseys with number 23, Georgetown jerseys with number 3, including an Allen Iverson jersey, and jerseys of Iowa, Indiana State and Duke, plus North Carolina shorts. From the WNBA there are Indiana Fever, New York Liberty and Paige Bueckers jerseys, and one jersey in kids' sizes.</p><p>Player pages: <a href=\"/en/collections/allen-iverson\">Allen Iverson</a> and <a href=\"/en/collections/paige-bueckers\">Paige Bueckers</a>. More classic jerseys under <a href=\"/en/collections/retro\">retro</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان الجامعات NCAA وWNBA: آيفرسون وبوكرز وغيرهما | SportWear",
+     "meta_description": "قمصان كرة السلة لجامعات NCAA مثل نورث كارولاينا وجورجتاون وديوك، ولدوري WNBA: إنديانا فيفر ونيويورك ليبرتي وبيج بوكرز. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان كرة السلة للجامعات الأمريكية ولدوري WNBA.</p><p>من الجامعات توجد قمصان ريترو لنورث كارولاينا بالرقم 23، وقمصان جورجتاون بالرقم 3، منها قميص لآلن آيفرسون، وقمصان آيوا وإنديانا ستيت وديوك، وشورت لنورث كارولاينا. ومن WNBA توجد قمصان إنديانا فيفر ونيويورك ليبرتي وبيج بوكرز، وقميص واحد بمقاسات الأطفال.</p><p>صفحات اللاعبين: <a href=\"/ar/collections/allen-iverson\">آلن آيفرسون</a> و<a href=\"/ar/collections/paige-bueckers\">بيج بوكرز</a>. والمزيد من القمصان الكلاسيكية في <a href=\"/ar/collections/retro\">الريترو</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "jayson-tatum": {
+   "id": "gid://shopify/Collection/512862191920",
+   "gsc": "\"ג׳ייסון טייטום\" 18, pos 15.1; page 37, pos 12.4",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>גופיות ג׳ייסון טייטום באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>Jayson Tatum jerseys in our store. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>قمصان جايسون تاتوم في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "גופיות ג׳ייסון טייטום 0: בוסטון סלטיקס | SportWear",
+     "meta_description": "גופיות ג׳ייסון טייטום מספר 0 של בוסטון סלטיקס: ירוק, לבן, שחור, מהדורות עיר 2021, 22/23 ו-2024, וגופיית ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>גופיות הכדורסל של ג׳ייסון טייטום.</p><p>כל הגופיות נושאות את מספר 0 של בוסטון סלטיקס: בירוק, בלבן ובשחור, חלקן עם עיטור זהוב, ושלוש מהדורות עיר, מ-2021, מ-22/23 ומ-2024. יש גם גופייה ירוקה במידות ילדים.</p><p>עוד גופיות של הקבוצה ב<a href=\"/collections/boston-celtics\">בוסטון סלטיקס</a>, ושל שותפו ב<a href=\"/collections/jaylen-brown\">ג׳יילן בראון</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Jayson Tatum 0 Jerseys: Boston Celtics | SportWear",
+     "meta_description": "Jayson Tatum number 0 Boston Celtics jerseys: green, white, black, City Editions 2021, 22/23 and 2024, and a kids' jersey. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Jayson Tatum basketball jerseys.</p><p>Every jersey carries his Boston Celtics number 0: green, white and black, some with gold trim, and three City Editions, from 2021, 22/23 and 2024. There is also a green jersey in kids' sizes.</p><p>More of the team's jerseys under <a href=\"/en/collections/boston-celtics\">Boston Celtics</a>, and his teammate's under <a href=\"/en/collections/jaylen-brown\">Jaylen Brown</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان جايسون تاتوم 0: بوسطن سلتيكس | SportWear",
+     "meta_description": "قمصان جايسون تاتوم رقم 0 لفريق بوسطن سلتيكس: أخضر وأبيض وأسود، وإصدارات المدينة 2021 و22/23 و2024، وقميص أطفال. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان كرة السلة لجايسون تاتوم.</p><p>كل القمصان تحمل رقمه 0 مع بوسطن سلتيكس: بالأخضر والأبيض والأسود، بعضها بزخرفة ذهبية، وثلاثة إصدارات للمدينة من 2021 و22/23 و2024. ويوجد أيضًا قميص أخضر بمقاسات الأطفال.</p><p>المزيد من قمصان الفريق في <a href=\"/ar/collections/boston-celtics\">بوسطن سلتيكس</a>، وقمصان زميله في <a href=\"/ar/collections/jaylen-brown\">جايلين براون</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "lamelo-ball": {
+   "id": "gid://shopify/Collection/512862093616",
+   "gsc": "\"למלו בול\" 7, pos 10.7; page 58, pos 6.0",
+   "before": {
+    "he": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>גופיות למלו בול באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>LaMelo Ball jerseys in our store. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": null,
+     "meta_description": null,
+     "body_html": "<p>قمصان لاميلو بول في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "גופיות למלו בול 1: שארלוט הורנטס | SportWear",
+     "meta_description": "גופיות למלו בול מספר 1 של שארלוט הורנטס: תכלת, סגול, לבן, שחור, צהוב 2026, מהדורות עיר וגופיות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>גופיות הכדורסל של למלו בול.</p><p>כל הגופיות נושאות את מספר 1 של שארלוט הורנטס: בתכלת, בסגול, בירוק בהיר, בלבן, בשחור ובצהוב, ושלוש מהדורות עיר, מ-2022, מ-2023 ומ-2024. שתי גופיות במידות ילדים, בירוק בהיר ובלבן.</p><p>עוד גופיות של הקבוצה ב<a href=\"/collections/charlotte-hornets\">שארלוט הורנטס</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "LaMelo Ball 1 Jerseys: Charlotte Hornets | SportWear",
+     "meta_description": "LaMelo Ball number 1 Charlotte Hornets jerseys: light blue, purple, white, black, yellow 2026, City Editions and kids' jerseys. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>LaMelo Ball basketball jerseys.</p><p>Every jersey carries his Charlotte Hornets number 1: light blue, purple, light green, white, black and yellow, and three City Editions, from 2022, 2023 and 2024. Two jerseys come in kids' sizes, light green and white.</p><p>More of the team's jerseys under <a href=\"/en/collections/charlotte-hornets\">Charlotte Hornets</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "قمصان لاميلو بول 1: شارلوت هورنتس | SportWear",
+     "meta_description": "قمصان لاميلو بول رقم 1 لفريق شارلوت هورنتس: سماوي وبنفسجي وأبيض وأسود وأصفر 2026، وإصدارات المدينة وقمصان الأطفال. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان كرة السلة للاميلو بول.</p><p>كل القمصان تحمل رقمه 1 مع شارلوت هورنتس: بالسماوي والبنفسجي والأخضر الفاتح والأبيض والأسود والأصفر، وثلاثة إصدارات للمدينة من 2022 و2023 و2024. وقميصان بمقاسات الأطفال، بالأخضر الفاتح والأبيض.</p><p>المزيد من قمصان الفريق في <a href=\"/ar/collections/charlotte-hornets\">شارلوت هورنتس</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "kids-football": {
+   "id": "gid://shopify/Collection/512864780592",
+   "gsc": "kids intent: \"חולצת כדורגל לבני 12\" 56, pos 43.0; \"חולצת ספורט לילדים\" 47, pos 38.4; page 48, pos 38.4",
+   "round1": "round 1 set SEO title/description only; round 2 adds the ages to the description and the first intro",
+   "before": {
+    "he": {
+     "meta_title": "סטים של כדורגל לילדים 26/27: חולצה ומכנס | SportWear",
+     "meta_description": "סטים של חולצה ומכנס לילדים, בית, חוץ ושלישית 26/27, ברובם במידות 16 עד 28. הדפסת שם ומספר. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>חולצות וסטים לכדורגל במידות ילדים. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>"
+    },
+    "en": {
+     "meta_title": "Kids' Football Kits 26/27: Shirt and Shorts | SportWear",
+     "meta_description": "Kids' shirt and shorts kits, home, away and third 26/27, most in sizes 16 to 28. Name printing. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Football jerseys and kits in kids' sizes. Free home delivery within 10 business days.</p>"
+    },
+    "ar": {
+     "meta_title": "أطقم كرة قدم للأطفال 26/27: قميص وشورت | SportWear",
+     "meta_description": "أطقم أطفال من قميص وشورت، أرض وخارج وثالث 26/27، معظمها بمقاسات 16 إلى 28. طباعة الاسم. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان وأطقم كرة القدم بمقاسات الأطفال. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "סטים של כדורגל לילדים 26/27: חולצה ומכנס | SportWear",
+     "meta_description": "סטים של חולצה ומכנס לילדים, בית, חוץ ושלישית 26/27, ברובם במידות 16 עד 28, בערך לגילאי 2 עד 13. הדפסת שם ומספר. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>סטים של כדורגל לילדים: חולצה ומכנס של הקבוצה.</p><p>רוב הסטים הם חולצות בית, חוץ או שלישית של עונת 26/27, של מועדונים כמו ריאל מדריד, ברצלונה, מנצ׳סטר יונייטד ומנצ׳סטר סיטי, ושל נבחרות. כמעט כל הסטים מגיעים במידות 16 עד 28. לפי טבלת המידות של הספק:</p><ul>\n<li>מידה 16: גילאי 2 עד 3, גובה 95 עד 105 ס״מ</li>\n<li>מידה 18: גילאי 4 עד 5, גובה 105 עד 115 ס״מ</li>\n<li>מידה 20: גילאי 5 עד 6, גובה 115 עד 125 ס״מ</li>\n<li>מידה 22: גילאי 7 עד 8, גובה 125 עד 135 ס״מ</li>\n<li>מידה 24: גילאי 8 עד 9, גובה 135 עד 145 ס״מ</li>\n<li>מידה 26: גילאי 10 עד 11, גובה 145 עד 155 ס״מ</li>\n<li>מידה 28: גילאי 12 עד 13, גובה 155 עד 165 ס״מ</li>\n</ul><p>כך שלילד בן 12 מתאימה בדרך כלל מידה 28, ולבן 10 מידה 26. הגובה מדויק יותר מהגיל, ופרטים נוספים יש ב<a href=\"/pages/size-guide\">מדריך המידות</a>. על החולצה אפשר להוסיף הדפסת שם ומספר בגב, בתוספת תשלום.</p><p>לעמודי הקבוצות: <a href=\"/collections/manchester-united\">מנצ׳סטר יונייטד</a>, <a href=\"/collections/real-madrid\">ריאל מדריד</a> ו<a href=\"/collections/barcelona\">ברצלונה</a>. כל מוצרי הילדים ב<a href=\"/collections/kids\">ילדים</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_title": "Kids' Football Kits 26/27: Shirt and Shorts | SportWear",
+     "meta_description": "Kids' shirt and shorts kits, home, away and third 26/27, most in sizes 16 to 28, roughly ages 2 to 13. Name printing. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Kids' football kits: the team's shirt and shorts.</p><p>Most kits are home, away or third kits of the 26/27 season, of clubs such as Real Madrid, Barcelona, Manchester United and Manchester City, and of national teams. Almost all come in sizes 16 to 28. By the supplier's size chart:</p><ul>\n<li>Size 16: ages 2 to 3, height 95 to 105 cm</li>\n<li>Size 18: ages 4 to 5, height 105 to 115 cm</li>\n<li>Size 20: ages 5 to 6, height 115 to 125 cm</li>\n<li>Size 22: ages 7 to 8, height 125 to 135 cm</li>\n<li>Size 24: ages 8 to 9, height 135 to 145 cm</li>\n<li>Size 26: ages 10 to 11, height 145 to 155 cm</li>\n<li>Size 28: ages 12 to 13, height 155 to 165 cm</li>\n</ul><p>So a 12-year-old usually wears size 28, and a 10-year-old size 26. Height is more precise than age; more in the <a href=\"/en/pages/size-guide\">size guide</a>. You can add a printed name and number on the back of the shirt for an extra charge.</p><p>Team pages: <a href=\"/en/collections/manchester-united\">Manchester United</a>, <a href=\"/en/collections/real-madrid\">Real Madrid</a> and <a href=\"/en/collections/barcelona\">Barcelona</a>. Everything for kids under <a href=\"/en/collections/kids\">kids</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_title": "أطقم كرة قدم للأطفال 26/27: قميص وشورت | SportWear",
+     "meta_description": "أطقم أطفال من قميص وشورت، أرض وخارج وثالث 26/27، معظمها بمقاسات 16 إلى 28، تقريبًا من عمر 2 إلى 13 سنة. طباعة الاسم. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>أطقم كرة القدم للأطفال: قميص الفريق وشورته.</p><p>معظم الأطقم هي أطقم الأرض أو الخارج أو الثالث لموسم 26/27، لأندية مثل ريال مدريد وبرشلونة ومانشستر يونايتد ومانشستر سيتي، وللمنتخبات. وكلها تقريبًا بالمقاسات من 16 إلى 28. حسب جدول مقاسات المورد:</p><ul>\n<li>مقاس 16: عمر 2 إلى 3 سنوات، الطول 95 إلى 105 سم</li>\n<li>مقاس 18: عمر 4 إلى 5 سنوات، الطول 105 إلى 115 سم</li>\n<li>مقاس 20: عمر 5 إلى 6 سنوات، الطول 115 إلى 125 سم</li>\n<li>مقاس 22: عمر 7 إلى 8 سنوات، الطول 125 إلى 135 سم</li>\n<li>مقاس 24: عمر 8 إلى 9 سنوات، الطول 135 إلى 145 سم</li>\n<li>مقاس 26: عمر 10 إلى 11 سنة، الطول 145 إلى 155 سم</li>\n<li>مقاس 28: عمر 12 إلى 13 سنة، الطول 155 إلى 165 سم</li>\n</ul><p>أي أن ابن 12 سنة يلبس عادة المقاس 28، وابن 10 سنوات المقاس 26. الطول أدق من العمر، والمزيد في <a href=\"/ar/pages/size-guide\">دليل المقاسات</a>. يمكن إضافة طباعة الاسم والرقم على ظهر القميص مقابل رسوم إضافية.</p><p>صفحات الفرق: <a href=\"/ar/collections/manchester-united\">مانشستر يونايتد</a> و<a href=\"/ar/collections/real-madrid\">ريال مدريد</a> و<a href=\"/ar/collections/barcelona\">برشلونة</a>. وكل منتجات الأطفال في <a href=\"/ar/collections/kids\">الأطفال</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "kids": {
+   "id": "gid://shopify/Collection/512840466736",
+   "gsc": "\"חולצת ספורט לילדים\" 47, pos 38.4; \"ביגוד ספורט לילדים\" 8, pos 41.4; page 78, pos 34.7",
+   "round1": "done in round 1; adjusted only the keys below (kids sizes as ages, or NFL \"פוטבול\" keyword). before = round 1 after (collection-seo-2026-11-28.json)",
+   "before": {
+    "he": {
+     "meta_description": "סטים של חולצה ומכנס כדורגל, גופיות כדורסל NBA, וחולצות וקפוצ׳ונים NFL, במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>חולצות ספורט במידות ילדים.</p><p>בכדורגל, רוב המוצרים הם סטים של חולצה ומכנס של הקבוצה, בבית, בחוץ או שלישית, רובם מעונת 26/27. הסטים מגיעים ברובם במידות 16 עד 28, ועל החולצה אפשר להוסיף הדפסת שם ומספר בגב, בתוספת תשלום.</p><p>בכדורסל יש גופיות NBA במידות ילדים של לייקרס, בולס, מיאמי היט ועוד. ב-NFL יש חולצות של כוכבי הקבוצות במידות ילדים, וקפוצ׳ונים בגזרת ילדים. אפשר לסנן לפי ענף, קבוצה ומידה.</p><p>הקבוצות האהובות על ילדים בארץ, כמו ריאל מדריד, ברצלונה ומנצ׳סטר סיטי, נמצאות כאן גם בגרסת ילדים. לפי ענף: <a href=\"/collections/kids-football\">כדורגל לילדים</a>, <a href=\"/collections/kids-basketball\">גופיות כדורסל לילדים</a> ו<a href=\"/collections/nfl-jerseys-kids\">חולצות NFL לילדים</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_description": "Football shirt and shorts kits, NBA basketball jerseys, NFL jerseys and hoodies in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Sports shirts in kids' sizes.</p><p>In football, most products are team kits of shirt and shorts, home, away or third, most of them from the 26/27 season. Most kits come in sizes 16 to 28, and you can add a printed name and number on the back of the shirt for an extra charge.</p><p>In basketball there are NBA jerseys in kids' sizes of the Lakers, Bulls, Miami Heat and more. In the NFL there are jerseys of the teams' stars in kids' sizes, and hoodies in a kids' fit. Filter by sport, team and size.</p><p>The teams kids in Israel love, like Real Madrid, FC Barcelona and Manchester City, are here in kids' versions too. By sport: <a href=\"/en/collections/kids-football\">kids' football</a>, <a href=\"/en/collections/kids-basketball\">kids' basketball jerseys</a> and <a href=\"/en/collections/nfl-jerseys-kids\">kids' NFL jerseys</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_description": "أطقم كرة قدم من قميص وشورت، وقمصان NBA، وقمصان وهوديات NFL بمقاسات الأطفال فقط. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان رياضية بمقاسات الأطفال.</p><p>في كرة القدم، معظم المنتجات أطقم للفريق من قميص وشورت، للأرض أو الخارج أو الثالث، ومعظمها من موسم 26/27. تأتي معظم الأطقم بالمقاسات من 16 إلى 28، ويمكن إضافة طباعة الاسم والرقم على ظهر القميص مقابل رسوم إضافية.</p><p>في كرة السلة توجد قمصان NBA بمقاسات الأطفال لليكرز وبولز وميامي هيت وغيرها. وفي NFL توجد قمصان نجوم الفرق بمقاسات الأطفال، وهوديات بقصّة للأطفال. ويمكن التصفية حسب الرياضة والفريق والمقاس.</p><p>الفرق التي يحبها الأطفال، مثل ريال مدريد وبرشلونة ومانشستر سيتي، موجودة هنا بنسخ للأطفال أيضًا. حسب الرياضة: <a href=\"/ar/collections/kids-football\">كرة القدم للأطفال</a> و<a href=\"/ar/collections/kids-basketball\">قمصان كرة سلة للأطفال</a> و<a href=\"/ar/collections/nfl-jerseys-kids\">قمصان NFL للأطفال</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_description": "סטים של חולצה ומכנס כדורגל לגילאי 2 עד 13, גופיות כדורסל NBA, וחולצות וקפוצ׳ונים NFL, במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>חולצות ספורט במידות ילדים.</p><p>בכדורגל, רוב המוצרים הם סטים של חולצה ומכנס של הקבוצה, בבית, בחוץ או שלישית, רובם מעונת 26/27. הסטים מגיעים ברובם במידות 16 עד 28, בערך לגילאי 2 עד 13 (לבן 12 מתאימה בדרך כלל מידה 28), ועל החולצה אפשר להוסיף הדפסת שם ומספר בגב, בתוספת תשלום.</p><p>בכדורסל יש גופיות NBA במידות ילדים של לייקרס, בולס, מיאמי היט ועוד. ב-NFL יש חולצות של כוכבי הקבוצות במידות ילדים, וקפוצ׳ונים בגזרת ילדים. אפשר לסנן לפי ענף, קבוצה ומידה.</p><p>הקבוצות האהובות על ילדים בארץ, כמו ריאל מדריד, ברצלונה ומנצ׳סטר סיטי, נמצאות כאן גם בגרסת ילדים. לפי ענף: <a href=\"/collections/kids-football\">כדורגל לילדים</a>, <a href=\"/collections/kids-basketball\">גופיות כדורסל לילדים</a> ו<a href=\"/collections/nfl-jerseys-kids\">חולצות NFL לילדים</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_description": "Football shirt and shorts kits for ages 2 to 13, NBA basketball jerseys, NFL jerseys and hoodies in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Sports shirts in kids' sizes.</p><p>In football, most products are team kits of shirt and shorts, home, away or third, most of them from the 26/27 season. Most kits come in sizes 16 to 28, roughly ages 2 to 13 (a 12-year-old usually wears 28), and you can add a printed name and number on the back of the shirt for an extra charge.</p><p>In basketball there are NBA jerseys in kids' sizes of the Lakers, Bulls, Miami Heat and more. In the NFL there are jerseys of the teams' stars in kids' sizes, and hoodies in a kids' fit. Filter by sport, team and size.</p><p>The teams kids in Israel love, like Real Madrid, FC Barcelona and Manchester City, are here in kids' versions too. By sport: <a href=\"/en/collections/kids-football\">kids' football</a>, <a href=\"/en/collections/kids-basketball\">kids' basketball jerseys</a> and <a href=\"/en/collections/nfl-jerseys-kids\">kids' NFL jerseys</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_description": "أطقم كرة قدم من قميص وشورت من عمر 2 إلى 13 سنة، وقمصان NBA، وقمصان وهوديات NFL بمقاسات الأطفال فقط. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان رياضية بمقاسات الأطفال.</p><p>في كرة القدم، معظم المنتجات أطقم للفريق من قميص وشورت، للأرض أو الخارج أو الثالث، ومعظمها من موسم 26/27. تأتي معظم الأطقم بالمقاسات من 16 إلى 28، تقريبًا من عمر 2 إلى 13 سنة (ابن 12 سنة يلبس عادة المقاس 28)، ويمكن إضافة طباعة الاسم والرقم على ظهر القميص مقابل رسوم إضافية.</p><p>في كرة السلة توجد قمصان NBA بمقاسات الأطفال لليكرز وبولز وميامي هيت وغيرها. وفي NFL توجد قمصان نجوم الفرق بمقاسات الأطفال، وهوديات بقصّة للأطفال. ويمكن التصفية حسب الرياضة والفريق والمقاس.</p><p>الفرق التي يحبها الأطفال، مثل ريال مدريد وبرشلونة ومانشستر سيتي، موجودة هنا بنسخ للأطفال أيضًا. حسب الرياضة: <a href=\"/ar/collections/kids-football\">كرة القدم للأطفال</a> و<a href=\"/ar/collections/kids-basketball\">قمصان كرة سلة للأطفال</a> و<a href=\"/ar/collections/nfl-jerseys-kids\">قمصان NFL للأطفال</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "manchester-united": {
+   "id": "gid://shopify/Collection/512869138736",
+   "gsc": "\"חולצת מנצ׳סטר יונייטד לילדים\" 74, pos 28.7; \"חולצת המדים של מנצ׳סטר יונייטד לילדים\" 59, pos 31.5",
+   "round1": "done in round 1; adjusted only the keys below (kids sizes as ages, or NFL \"פוטבול\" keyword). before = round 1 after (collection-seo-2026-11-28.json)",
+   "before": {
+    "he": {
+     "meta_description": "מנצ׳סטר יונייטד 26/27: חולצות בית, חוץ ושלישית למבוגרים, וסטים לילדים בשלוש הגרסאות. הדפסת שם. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>חולצות הכדורגל של מנצ׳סטר יונייטד.</p><p>לעונת 26/27 יש את כל שלוש החולצות של הקבוצה, גם למבוגרים וגם לילדים: חולצת הבית האדומה, חולצת החוץ והחולצה השלישית. אצל הילדים כל אחת מהן היא סט של חולצה ומכנס.</p><p>חולצות המבוגרים מגיעות במידות S עד XL, והסטים לילדים במידות 16 עד 28. כך אפשר להלביש את כל המשפחה באותה ערכה, למשל הורה בחולצת הבית וילד בסט הבית.</p><p>על החולצות אפשר להוסיף הדפסת שם ומספר בגב, בתוספת תשלום: של השחקן האהוב או השם שלכם. עוד קבוצות מאנגליה ב<a href=\"/collections/premier-league\">פרמייר ליג</a>, ואת היריבה העירונית תמצאו ב<a href=\"/collections/manchester-city\">מנצ׳סטר סיטי</a>. כל הסטים לילדים נמצאים ב<a href=\"/collections/kids-football\">כדורגל לילדים</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_description": "Man United 26/27: home, away and third shirts for adults, and kids' kits in all three. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Manchester United football shirts.</p><p>For the 26/27 season, all three of the team's shirts are here, for adults and for kids: the red home shirt, the away shirt and the third shirt. For kids, each one is a kit of shirt and shorts.</p><p>Adult shirts come in sizes S to XL, and kids' kits in sizes 16 to 28. That way the whole family can wear the same kit, for example a parent in the home shirt and a child in the home kit.</p><p>You can add a printed name and number on the back of the shirts for an extra charge: your favourite player's or your own. More English teams are in the <a href=\"/en/collections/premier-league\">Premier League</a>, and the city rival is in <a href=\"/en/collections/manchester-city\">Manchester City</a>. All kids' kits are in <a href=\"/en/collections/kids-football\">kids' football</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_description": "مانشستر يونايتد 26/27: قمصان الأرض والخارج والثالث للكبار، وأطقم أطفال بالنسخ الثلاث. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان مانشستر يونايتد لكرة القدم.</p><p>لموسم 26/27 تتوفر قمصان الفريق الثلاثة كلها، للكبار وللأطفال: قميص الأرض الأحمر وقميص الخارج والقميص الثالث. وللأطفال كل واحد منها طقم من قميص وشورت.</p><p>قمصان الكبار بالمقاسات من S إلى XL، وأطقم الأطفال بالمقاسات من 16 إلى 28. وهكذا يمكن أن ترتدي العائلة كلها الطقم نفسه، مثلًا أحد الوالدين بقميص الأرض والطفل بطقم الأرض.</p><p>يمكن إضافة طباعة الاسم والرقم على ظهر القمصان مقابل رسوم إضافية: للاعبك المفضل أو لاسمك. وفرق إنجليزية أخرى في <a href=\"/ar/collections/premier-league\">الدوري الإنجليزي الممتاز</a>، وغريم المدينة في <a href=\"/ar/collections/manchester-city\">مانشستر سيتي</a>. وكل أطقم الأطفال في <a href=\"/ar/collections/kids-football\">كرة القدم للأطفال</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_description": "מנצ׳סטר יונייטד 26/27: חולצות בית, חוץ ושלישית למבוגרים, וסטים לילדים בשלוש הגרסאות, לגילאי 2 עד 13. הדפסת שם. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>חולצות הכדורגל של מנצ׳סטר יונייטד.</p><p>לעונת 26/27 יש את כל שלוש החולצות של הקבוצה, גם למבוגרים וגם לילדים: חולצת הבית האדומה, חולצת החוץ והחולצה השלישית. אצל הילדים כל אחת מהן היא סט של חולצה ומכנס.</p><p>חולצות המבוגרים מגיעות במידות S עד XL, והסטים לילדים במידות 16 עד 28, בערך לגילאי 2 עד 13 (לבן 12 מתאימה בדרך כלל מידה 28). כך אפשר להלביש את כל המשפחה באותה ערכה, למשל הורה בחולצת הבית וילד בסט הבית.</p><p>על החולצות אפשר להוסיף הדפסת שם ומספר בגב, בתוספת תשלום: של השחקן האהוב או השם שלכם. עוד קבוצות מאנגליה ב<a href=\"/collections/premier-league\">פרמייר ליג</a>, ואת היריבה העירונית תמצאו ב<a href=\"/collections/manchester-city\">מנצ׳סטר סיטי</a>. כל הסטים לילדים נמצאים ב<a href=\"/collections/kids-football\">כדורגל לילדים</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>"
+    },
+    "en": {
+     "meta_description": "Man United 26/27: home, away and third shirts for adults, and kids' kits in all three, ages 2 to 13. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Manchester United football shirts.</p><p>For the 26/27 season, all three of the team's shirts are here, for adults and for kids: the red home shirt, the away shirt and the third shirt. For kids, each one is a kit of shirt and shorts.</p><p>Adult shirts come in sizes S to XL, and kids' kits in sizes 16 to 28, roughly ages 2 to 13 (a 12-year-old usually wears 28). That way the whole family can wear the same kit, for example a parent in the home shirt and a child in the home kit.</p><p>You can add a printed name and number on the back of the shirts for an extra charge: your favourite player's or your own. More English teams are in the <a href=\"/en/collections/premier-league\">Premier League</a>, and the city rival is in <a href=\"/en/collections/manchester-city\">Manchester City</a>. All kids' kits are in <a href=\"/en/collections/kids-football\">kids' football</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>"
+    },
+    "ar": {
+     "meta_description": "مانشستر يونايتد 26/27: قمصان الأرض والخارج والثالث للكبار، وأطقم أطفال بالنسخ الثلاث، من عمر 2 إلى 13 سنة. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان مانشستر يونايتد لكرة القدم.</p><p>لموسم 26/27 تتوفر قمصان الفريق الثلاثة كلها، للكبار وللأطفال: قميص الأرض الأحمر وقميص الخارج والقميص الثالث. وللأطفال كل واحد منها طقم من قميص وشورت.</p><p>قمصان الكبار بالمقاسات من S إلى XL، وأطقم الأطفال بالمقاسات من 16 إلى 28، تقريبًا من عمر 2 إلى 13 سنة (ابن 12 سنة يلبس عادة المقاس 28). وهكذا يمكن أن ترتدي العائلة كلها الطقم نفسه، مثلًا أحد الوالدين بقميص الأرض والطفل بطقم الأرض.</p><p>يمكن إضافة طباعة الاسم والرقم على ظهر القمصان مقابل رسوم إضافية: للاعبك المفضل أو لاسمك. وفرق إنجليزية أخرى في <a href=\"/ar/collections/premier-league\">الدوري الإنجليزي الممتاز</a>، وغريم المدينة في <a href=\"/ar/collections/manchester-city\">مانشستر سيتي</a>. وكل أطقم الأطفال في <a href=\"/ar/collections/kids-football\">كرة القدم للأطفال</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+    }
+   }
+  },
+  "nfl-jerseys": {
+   "id": "gid://shopify/Collection/513263305008",
+   "gsc": "\"חולצת פוטבול\" 76, pos 13.5; \"חולצות פוטבול\" 28, pos 22.9; \"חולצות nfl\" 39, pos 5.9; page 253, pos 7.7",
+   "round1": "done in round 1; adjusted only the keys below (kids sizes as ages, or NFL \"פוטבול\" keyword). before = round 1 after (collection-seo-2026-11-28.json)",
+   "before": {
+    "he": {
+     "meta_title": "חולצות NFL: מהומס, הרטס, ג׳וש אלן ועוד | SportWear"
+    },
+    "en": {
+     "meta_title": "NFL Jerseys: Mahomes, Hurts, Josh Allen and More | SportWear"
+    },
+    "ar": {
+     "meta_title": "قمصان NFL: ماهومز وهيرتس وجوش ألين وغيرهم | SportWear"
+    }
+   },
+   "after": {
+    "he": {
+     "meta_title": "חולצות פוטבול NFL: מהומס, הרטס, ג׳וש אלן | SportWear"
+    },
+    "en": {
+     "meta_title": "NFL Football Jerseys: Mahomes, Hurts, Josh Allen | SportWear"
+    },
+    "ar": {
+     "meta_title": "قمصان فوتبول NFL: ماهومز وهيرتس وجوش ألين | SportWear"
+    }
+   }
+  },
+  "beitar-jerusalem": {
+   "id": "gid://shopify/Collection/516374069552",
+   "gsc": "new page (owner asked); no Beitar page existed",
+   "before": null,
+   "after": {
+    "he": {
+     "meta_title": "חולצות בית״ר ירושלים 26/27 ורטרו | SportWear",
+     "meta_description": "חולצות בית״ר ירושלים: בית וחוץ של 26/27 ו-25/26, חולצות רטרו מ-1991/92 ועד 06/07, וחולצת בית לילדים. הדפסת שם ומספר. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>חולצות הכדורגל של בית״ר ירושלים.</p><p>לעונת 26/27 יש את חולצת הבית הצהובה-שחורה ושלוש חולצות חוץ: אפור כהה וצהוב, לבן עם עיטור שחור, וצהוב עם פס שחור. מעונת 25/26 יש חולצת בית וחולצות חוץ בשחור-צהוב, בשחור-לבן ובתכלת, ויש גם חולצת חוץ מ-24/25.</p><p>לאוהבי הנוסטלגיה יש חולצות רטרו מ-1991/92, מ-95/96, מ-96/97 ומ-06/07, ולילדים יש חולצת בית. על החולצות אפשר להוסיף הדפסת שם ומספר בגב, בתוספת תשלום. עוד קבוצות ב<a href=\"/collections/israeli-premier-league\">ליגת העל</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>",
+     "title": "בית״ר ירושלים"
+    },
+    "en": {
+     "meta_title": "Beitar Jerusalem Shirts 26/27 and Retro | SportWear",
+     "meta_description": "Beitar Jerusalem shirts: home and away from 26/27 and 25/26, retro shirts from 1991/92 to 06/07, and a kids' home shirt. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Beitar Jerusalem football shirts.</p><p>For 26/27 there is the yellow and black home shirt and three away shirts: dark grey and yellow, white with black trim, and yellow with a black stripe. From 25/26 there is a home shirt and away shirts in black and yellow, black and white, and light blue, plus an away shirt from 24/25.</p><p>For the nostalgic there are retro shirts from 1991/92, 95/96, 96/97 and 06/07, and for kids a home shirt. You can add a printed name and number on the back for an extra charge. More clubs under <a href=\"/en/collections/israeli-premier-league\">Israeli Premier League</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>",
+     "title": "Beitar Jerusalem"
+    },
+    "ar": {
+     "meta_title": "قمصان بيتار القدس 26/27 والريترو | SportWear",
+     "meta_description": "قمصان بيتار القدس: الأرض والخارج لموسمي 26/27 و25/26، وقمصان ريترو من 1991/92 حتى 06/07، وقميص الأرض للأطفال. طباعة الاسم والرقم. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان نادي بيتار القدس لكرة القدم.</p><p>لموسم 26/27 يوجد قميص الأرض الأصفر والأسود وثلاثة قمصان للخارج: رمادي داكن وأصفر، وأبيض بزخرفة سوداء، وأصفر بخط أسود. ومن موسم 25/26 يوجد قميص الأرض وقمصان الخارج بالأسود والأصفر وبالأسود والأبيض وبالسماوي، وكذلك قميص خارج من 24/25.</p><p>ولمحبي الحنين قمصان ريترو من 1991/92 و95/96 و96/97 و06/07، وللأطفال قميص الأرض. يمكن إضافة طباعة الاسم والرقم على الظهر مقابل رسوم إضافية. المزيد من الأندية في <a href=\"/ar/collections/israeli-premier-league\">الدوري الإسرائيلي الممتاز</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>",
+     "title": "بيتار القدس"
+    }
+   }
+  },
+  "maccabi-tel-aviv": {
+   "id": "gid://shopify/Collection/516374102320",
+   "gsc": "new page (owner asked); no Maccabi Tel Aviv page existed",
+   "before": null,
+   "after": {
+    "he": {
+     "meta_title": "חולצות מכבי תל אביב 26/27: בית, חוץ ורטרו | SportWear",
+     "meta_description": "חולצות מכבי תל אביב: חולצת הבית הצהובה וחולצת החוץ הכחולה של 26/27, חולצת רטרו מ-2015/16, מהדורה מיוחדת וחולצת בית לילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+     "body_html": "<p>חולצות הכדורגל של מכבי תל אביב.</p><p>לעונת 26/27 יש את חולצת הבית הצהובה ואת חולצת החוץ הכחולה עם פסים עדינים. יש גם חולצת רטרו מעונת 2015/16, חולצה של מהדורה מיוחדת וחולצת בית לילדים.</p><p>על החולצות אפשר להוסיף הדפסת שם ומספר בגב, בתוספת תשלום. את היריבה העירונית תמצאו ב<a href=\"/collections/hapoel-tel-aviv\">הפועל תל אביב</a>, ועוד קבוצות ב<a href=\"/collections/israeli-premier-league\">ליגת העל</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>",
+     "title": "מכבי תל אביב"
+    },
+    "en": {
+     "meta_title": "Maccabi Tel Aviv Shirts 26/27: Home, Away and Retro | SportWear",
+     "meta_description": "Maccabi Tel Aviv shirts: the yellow home and blue away shirts of 26/27, a 2015/16 retro shirt, a special edition and a kids' home shirt. Free delivery in Israel, 10 business days, 45-day returns.",
+     "body_html": "<p>Maccabi Tel Aviv football shirts.</p><p>For 26/27 there is the yellow home shirt and the blue away shirt with fine stripes. There is also a retro shirt from 2015/16, a special edition shirt and a kids' home shirt.</p><p>You can add a printed name and number on the back for an extra charge. The city rivals are under <a href=\"/en/collections/hapoel-tel-aviv\">Hapoel Tel Aviv</a>, and more clubs under <a href=\"/en/collections/israeli-premier-league\">Israeli Premier League</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>",
+     "title": "Maccabi Tel Aviv"
+    },
+    "ar": {
+     "meta_title": "قمصان مكابي تل أبيب 26/27: الأرض والخارج والريترو | SportWear",
+     "meta_description": "قمصان مكابي تل أبيب: قميص الأرض الأصفر وقميص الخارج الأزرق لموسم 26/27، وقميص ريترو من 2015/16، وإصدار خاص وقميص الأرض للأطفال. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+     "body_html": "<p>قمصان نادي مكابي تل أبيب لكرة القدم.</p><p>لموسم 26/27 يوجد قميص الأرض الأصفر وقميص الخارج الأزرق بخطوط رفيعة. ويوجد أيضًا قميص ريترو من موسم 2015/16، وقميص من إصدار خاص، وقميص الأرض للأطفال.</p><p>يمكن إضافة طباعة الاسم والرقم على الظهر مقابل رسوم إضافية. الغريم في المدينة في <a href=\"/ar/collections/hapoel-tel-aviv\">هبوعيل تل أبيب</a>، والمزيد من الأندية في <a href=\"/ar/collections/israeli-premier-league\">الدوري الإسرائيلي الممتاز</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>",
+     "title": "مكابي تل أبيب"
+    }
+   }
+  }
+ },
+ "new_collections": {
+  "beitar-jerusalem": {
+   "id": "gid://shopify/Collection/516374069552",
+   "rule": "product tag TAGGED_WITH team:beitar-jerusalem (same pattern as the other team pages: TAG team:<slug>)",
+   "sortOrder": "BEST_SELLING",
+   "products": 14,
+   "published": [
+    "gid://shopify/Publication/309753676080 (Online Store)",
+    "gid://shopify/Publication/309904376112 (Google & YouTube, like hapoel-petah-tikva)"
+   ],
+   "title": {
+    "he": "בית״ר ירושלים",
+    "en": "Beitar Jerusalem",
+    "ar": "بيتار القدس"
+   }
+  },
+  "maccabi-tel-aviv": {
+   "id": "gid://shopify/Collection/516374102320",
+   "rule": "product tag TAGGED_WITH team:maccabi-tel-aviv",
+   "sortOrder": "BEST_SELLING",
+   "products": 5,
+   "published": [
+    "gid://shopify/Publication/309753676080 (Online Store)",
+    "gid://shopify/Publication/309904376112 (Google & YouTube)"
+   ],
+   "title": {
+    "he": "מכבי תל אביב",
+    "en": "Maccabi Tel Aviv",
+    "ar": "مكابي تل أبيب"
+   }
+  },
+  "not_done": "No collector-card metafields (sportwear.card_image/card_color/card_mark) and not MANUAL-sorted like the other team pages: run scripts/catalog/collection-order.py and add cards if wanted."
+ },
+ "menu": {
+  "id": "gid://shopify/Menu/316216410416",
+  "handle": "main-menu",
+  "before": "ליגת העל (MenuItem 805103796528) had 3 children: מכבי חיפה 806000623920, הפועל תל אביב 806000656688, הפועל פתח תקווה 806000689456. The rest of the 236-item tree is unchanged (menuUpdate sent the full tree; every existing item kept its id, title, type and resource; read back after the update).",
+  "after": "ליגת העל children: the same 3, then בית״ר ירושלים (MenuItem 873669460272 -> Collection 516374069552) and מכבי תל אביב (MenuItem 873669493040 -> Collection 516374102320). Translations registered for both links: en Beitar Jerusalem / Maccabi Tel Aviv, ar بيتار القدس / مكابي تل أبيب. An existing link's ar translation checked after the update: not outdated.",
+  "undo": "menuUpdate with the tree minus the two new items."
+ },
+ "page_size_guide": {
+  "id": "gid://shopify/Page/162272117040",
+  "gsc": "\"מדריך מידות\" 59 impressions, avg pos 58.9; page 72 imp, pos 52.0",
+  "before": {
+   "he": {
+    "meta_title": null,
+    "meta_description": null
+   },
+   "en": {
+    "meta_title": null,
+    "meta_description": null
+   },
+   "ar": {
+    "meta_title": null,
+    "meta_description": null
+   }
+  },
+  "after": {
+   "he": {
+    "meta_title": "מדריך מידות: חולצות כדורגל, כדורסל וסטים לילדים | SportWear",
+    "meta_description": "איך לבחור מידה בחולצות כדורגל, בגופיות כדורסל ובסטים לילדים: S עד XL למבוגרים, ו-16 עד 28 לילדים לפי גיל וגובה. החלפה או החזרה עד 45 יום."
+   },
+   "en": {
+    "meta_title": "Size Guide: Football Shirts, Basketball Jerseys, Kids' Kits | SportWear",
+    "meta_description": "How to choose a size for football shirts, basketball jerseys and kids' kits: S to XL for adults, 16 to 28 for kids by age and height. Exchange or return within 45 days."
+   },
+   "ar": {
+    "meta_title": "دليل المقاسات: قمصان كرة القدم وكرة السلة وأطقم الأطفال | SportWear",
+    "meta_description": "كيف تختار المقاس لقمصان كرة القدم وكرة السلة وأطقم الأطفال: من S إلى XL للكبار، ومن 16 إلى 28 للأطفال حسب العمر والطول. استبدال أو إرجاع خلال 45 يومًا."
+   }
+  },
+  "how": "pageUpdate metafields global.title_tag / global.description_tag; body unchanged (the page template renders the theme's size-guide section with the adult and kids charts)."
+ },
+ "skipped": {
+  "golden-state-warriors, miami-heat, real-madrid, barcelona, arsenal, juventus, bayern-munich, maccabi-haifa, hapoel-tel-aviv, los-angeles-lakers, basketball-shorts, football, basketball": "Done in round 1 on 27/28.11; the GSC export (3 months) predates round 1, so their positions do not show a miss of the new texts. Left as they are.",
+  "colour and kit queries (\"חולצת ארסנל ורודה\", \"יובנטוס חולצת מועדון ורודה\", \"חולצת ריאל מדריד סגולה\", \"אימונית של ריאל מדריד\", \"ז׳קטים של ארסנל\")": "Positions 26-44; they need product-level work (alt texts, product titles) or products we do not sell (training wear, jackets); not a collection SEO change.",
+  "brand queries \"sportwear\", \"sportswear\", \"sport wear\"": "Home page, not a collection; out of scope.",
+  "products/manchester-united-home-kit-2026-27-kids (66 imp, pos 23)": "The collection now carries the ages; product SEO not changed in this round.",
+  "toronto-raptors, devin-booker, utah-jazz, phoenix-suns and other pages under 25 impressions": "Low volume; left for a later round."
+ },
+ "data_flags_for_owner": [
+  "All 19 Beitar Jerusalem and Maccabi Tel Aviv products (adult and kids) have no size option: one 'Default Title' variant each (checked 2026-11-28), so the buyer cannot choose a size. The texts name no sizes for them. Round 1's israeli-premier-league intro says adult shirts come in S to XL, which is not true for these 19."
+ ],
+ "verified_live": {
+  "date": "2026-11-28",
+  "method": "curl -H 'Accept: text/html' https://sportwear.co.il{,/en,/ar}/<path>: <title>, meta description and the intro text",
+  "result": "15 of 15 OK (5 pages x he/en/ar); collections show the new intro, the size guide page its new title and description",
+  "lines": [
+   "200 https://sportwear.co.il/collections/hapoel-petah-tikva | חולצת הפועל פתח תקווה 26/27: בית, חוץ ושלישית | SportWear | חולצות הפועל פתח תקווה לעונת 26/27: חולצת הבית, חולצת החוץ ו | intro",
+   "200 https://sportwear.co.il/en/collections/hapoel-petah-tikva | Hapoel Petah Tikva Shirts 26/27: Home, Away, Third | SportWear | Hapoel Petah Tikva shirts for 26/27: the home, away and thir | intro",
+   "200 https://sportwear.co.il/ar/collections/hapoel-petah-tikva | قمصان هبوعيل بيتاح تكفا 26/27: الأرض والخارج والثالث | SportWear | قمصان هبوعيل بيتاح تكفا لموسم 26/27: قميص الأرض وقميص الخارج | intro",
+   "200 https://sportwear.co.il/collections/beitar-jerusalem | חולצות בית״ר ירושלים 26/27 ורטרו | SportWear | חולצות בית״ר ירושלים: בית וחוץ של 26/27 ו-25/26, חולצות רטרו | intro",
+   "200 https://sportwear.co.il/en/collections/beitar-jerusalem | Beitar Jerusalem Shirts 26/27 and Retro | SportWear | Beitar Jerusalem shirts: home and away from 26/27 and 25/26, | intro",
+   "200 https://sportwear.co.il/ar/collections/beitar-jerusalem | قمصان بيتار القدس 26/27 والريترو | SportWear | قمصان بيتار القدس: الأرض والخارج لموسمي 26/27 و25/26، وقمصان | intro",
+   "200 https://sportwear.co.il/collections/kids-football | סטים של כדורגל לילדים 26/27: חולצה ומכנס | SportWear | סטים של חולצה ומכנס לילדים, בית, חוץ ושלישית 26/27, ברובם במ | intro",
+   "200 https://sportwear.co.il/en/collections/kids-football | Kids' Football Kits 26/27: Shirt and Shorts | SportWear | Kids' shirt and shorts kits, home, away and third 26/27, mos | intro",
+   "200 https://sportwear.co.il/ar/collections/kids-football | أطقم كرة قدم للأطفال 26/27: قميص وشورت | SportWear | أطقم أطفال من قميص وشورت، أرض وخارج وثالث 26/27، معظمها بمقا | intro",
+   "200 https://sportwear.co.il/collections/washington-wizards | גופיות וושינגטון וויזארדס: רטרו ומהדורת עיר | SportWear | גופיות כדורסל של וושינגטון ויזארדס (Wizards): מספר 23 בכמה צ | intro",
+   "200 https://sportwear.co.il/en/collections/washington-wizards | Washington Wizards Jerseys: Retro and City Edition | SportWear | Washington Wizards basketball jerseys: number 23 in several  | intro",
+   "200 https://sportwear.co.il/ar/collections/washington-wizards | قمصان واشنطن ويزاردز: ريترو وإصدار المدينة | SportWear | قمصان كرة السلة لفريق واشنطن ويزاردز: الرقم 23 بعدة ألوان، و | intro",
+   "200 https://sportwear.co.il/pages/size-guide | מדריך מידות: חולצות כדורגל, כדורסל וסטים לילדים | SportWear | איך לבחור מידה בחולצות כדורגל, בגופיות כדורסל ובסטים לילדים: ",
+   "200 https://sportwear.co.il/en/pages/size-guide | Size Guide: Football Shirts, Basketball Jerseys, Kids' Kits | SportWear | How to choose a size for football shirts, basketball jerseys ",
+   "200 https://sportwear.co.il/ar/pages/size-guide | دليل المقاسات: قمصان كرة القدم وكرة السلة وأطقم الأطفال | SportWear | كيف تختار المقاس لقمصان كرة القدم وكرة السلة وأطقم الأطفال:"
+  ]
+ }
+}
