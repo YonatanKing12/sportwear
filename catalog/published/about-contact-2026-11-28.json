@@ -1,0 +1,182 @@
+{
+  "_note": "About page, business details on the contact page and the Organization JSON-LD, so Google Merchant Center sees one business with one address (טללים 1, קיבוץ טללים 8554500). Asked for after a Merchant Center review flagged an address mismatch (footer Tlalim vs local pickup in Herzliya/Raanana) and no About page. Done 2026-11-28 (store clock 2026-11-27 ~21:15-21:45 UTC). Products were not touched (another agent is working on them). Pickup and shipping settings were only read: the owner removes local pickup himself.",
+  "shop": "sfgzdp-1m.myshopify.com (checked with shop { myshopifyDomain } before any write)",
+  "facts_used": {
+    "business_details": "From Theme settings > Business details on the live theme (identical in the repo's config/settings_data.json) and /home/user/deliverables/sportwear/policies-to-paste.md: business_name 'תדלוק פשוט בע״מ' (U+05F4 gershayim), business_id '515847184', business_address 'טללים 1, קיבוץ טללים 8554500', support_phone '0547842680', support_email 'Yonatan@SimpleRefueling.com'. No WhatsApp number and no social profiles are set, so no WhatsApp and no sameAs.",
+    "content": "Owner-confirmed facts given in the task: Israeli online store; football shirts, basketball jerseys and shorts, NFL jerseys and hoodies, adults and kids; ships directly from the supplier abroad; free shipping in Israel, up to 10 business days; returns within 45 days; paid name printing on the back ₪35. Nothing else was claimed: no founding year, team, customer counts, reviews, originality or licensing."
+  },
+  "competitor_structure": "hoopers.co.il/pages/אודותינו (fetched 2026-11-27, structure only): hero, story, what we sell, events, stats, how it works (printing, shipping, returns), club/app/service channels, short FAQ. It shows no company ID, address, phone or email; its contact page shows only an email, Instagram and a chat widget. Our page adds the full business details block, which is what the Merchant Center review asked for.",
+  "address_audit": {
+    "checked": "Live theme 190791844144 (all templates, sections, snippets, config, locales), the repo, the 6 store pages + the new one, 4 blog articles, the 3 live shop policies, the menus, locations and delivery profiles (read only), the storefront HTML of /, /pages/contact in he/en/ar, and the deliverables.",
+    "places_with_an_address": [
+      {
+        "where": "Footer bottom line, every page, he/en/ar (sections/footer.liquid reading settings.business_address)",
+        "shows": "טללים 1, קיבוץ טללים 8554500",
+        "change": "none needed"
+      },
+      {
+        "where": "/pages/contact, business details section (sections/business-details.liquid)",
+        "shows": "טללים 1, קיבוץ טללים 8554500",
+        "change": "none to the address; phone and email added to the block (see theme_files)"
+      },
+      {
+        "where": "Theme settings > Business details (config/settings_data.json business_address)",
+        "shows": "טללים 1, קיבוץ טללים 8554500",
+        "change": "none"
+      },
+      {
+        "where": "/pages/about (new)",
+        "shows": "טללים 1, קיבוץ טללים 8554500",
+        "change": "created"
+      },
+      {
+        "where": "/home/user/deliverables/sportwear/policies-to-paste.md (business details table, refund/terms/contact-information texts in he/en/ar)",
+        "shows": "Only טללים 1, קיבוץ טללים 8554500; the contact-information policy already says online only, no physical shop, no pickup",
+        "change": "none needed"
+      },
+      {
+        "where": "Shopify admin store address (shop.shopAddress) and the only location 'Tlalim' (gid://shopify/Location/114120163632)",
+        "shows": "address1 'Tlalim', city 'Tlalim', zip 8554500, IL (no street number 1)",
+        "change": "not changed (store setting outside this task); the checklist asks the owner to set it to טללים 1, קיבוץ טללים 8554500"
+      },
+      {
+        "where": "Live refund policy (owner's Shopify template text)",
+        "shows": "'[INSERT RETURN ADDRESS]' placeholder, no real address",
+        "change": "none (the connector cannot write policies; the replacement text in policies-to-paste.md has no other address)"
+      }
+    ],
+    "pickup_cities_found": "None in site text. Locale strings 'לרוב לנקודת איסוף' / 'Pickup point, mostly' / 'غالباً إلى نقطة استلام' (store-comparison section, product page) describe OTHER stores' delivery, not ours: left as is. 'herzliya' appears only in two lifestyle photo file names (sw-look-sporting-herzliya-promenade-45.jpg in templates/index.json shop-the-look, sw-look-sporting-herzliya-promenade-sq.jpg in the sporting-cp-home-jersey-2026-27 product gallery, alt text has no city): not an address, left as is.",
+    "local_pickup_in_admin": "Read only: one location (Tlalim) with localPickupSettingsV2 null, one delivery profile with one method 'משלוח חינם עד הבית' ₪0 for IL. No pickup was visible through the Admin API on 2026-11-27 21:20 UTC; it may live in an app or in Merchant Center itself. Not touched."
+  },
+  "changes": [
+    {
+      "resource": "Page",
+      "id": "gid://shopify/Page/164605985072",
+      "action": "pageCreate",
+      "before": "none (no page with handle about; /pages/about returned 404)",
+      "after": {
+        "handle": "about",
+        "title": "אודות",
+        "isPublished": true,
+        "templateSuffix": null,
+        "seo": {
+          "global.title_tag": "אודות: חנות אונליין לחולצות כדורגל, כדורסל ו-NFL | SportWear",
+          "global.description_tag": "מי עומד מאחורי SportWear: חנות אונליין ישראלית של תדלוק פשוט בע״מ. חולצות כדורגל, כדורסל ו-NFL למבוגרים ולילדים, משלוח חינם עד 10 ימי עסקים, החזרה עד 45 יום."
+        },
+        "body_he": "<p><strong>SportWear היא חנות אונליין ישראלית לחולצות של הקבוצות שאתם אוהבים: חולצות כדורגל, גופיות ומכנסי כדורסל, חולצות וקפוצ׳ונים של NFL, למבוגרים ולילדים.</strong></p>\n\n<h2>מי אנחנו</h2>\n<p>האתר מופעל בידי תדלוק פשוט בע״מ, חברה ישראלית. אנחנו חנות אונליין בלבד, בלי חנות פיזית ובלי איסוף עצמי: מזמינים באתר, והחבילה מגיעה עד הבית. כל פרטי העסק מופיעים בסוף העמוד.</p>\n\n<h2>מה יש אצלנו</h2>\n<ul>\n  <li><a href=\"/collections/football\">חולצות כדורגל</a> של מועדונים ונבחרות למבוגרים, וסטים של חולצה ומכנס ל<a href=\"/collections/kids-football\">ילדים</a>.</li>\n  <li><a href=\"/collections/basketball-jerseys\">גופיות כדורסל</a> ו<a href=\"/collections/basketball-shorts\">מכנסי כדורסל</a>, וגם <a href=\"/collections/kids-basketball\">גופיות לילדים</a>.</li>\n  <li><a href=\"/collections/nfl-jerseys\">חולצות NFL</a> ו<a href=\"/collections/nfl-hoodies\">קפוצ׳ונים</a>, למבוגרים ולילדים.</li>\n</ul>\n<p>בעמוד של כל מוצר מופיעות המידות שלו. איך בוחרים מידה, מוסבר ב<a href=\"/pages/size-guide\">מדריך המידות</a>.</p>\n\n<h2>הדפסת שם על הגב</h2>\n<p>בחולצות שמופיעה בהן האפשרות אפשר להוסיף הדפסה של שם אישי על הגב, ב-₪35 לפריט. בוחרים אותה בעמוד המוצר.</p>\n\n<h2>איך מזמינים ומתי זה מגיע</h2>\n<ol>\n  <li>בוחרים מוצר ומידה, ומוסיפים לעגלה.</li>\n  <li>משלמים בקופה של האתר.</li>\n  <li>ההזמנה נשלחת ישירות מהספק בחו״ל עד הדלת שלכם.</li>\n</ol>\n<ul>\n  <li>המשלוח חינם בכל הזמנה, לכל כתובת בישראל.</li>\n  <li>ההזמנה מגיעה תוך 10 ימי עסקים לכל היותר מהיום שהיא אושרה. ימי עסקים הם ימים א׳ עד ה׳, בלי שבתות וחגים.</li>\n  <li>ארץ המשלוח תלויה במלאי, והיא לא בהכרח ארץ הייצור.</li>\n</ul>\n\n<h2>החזרות והחלפות</h2>\n<p>יש לכם 45 יום מהיום שקיבלתם את המוצר כדי להחזיר או להחליף אותו, כשהוא לא נלבש (מדידה זה בסדר), לא נכבס וכל התוויות עליו. בנוסף עומדת לכם תמיד זכות הביטול לפי חוק הגנת הצרכן. כל הפרטים ב<a href=\"/pages/shipping-returns\">משלוחים והחזרות</a>.</p>\n\n<h2>איך יוצרים קשר</h2>\n<p>כתבו לנו ב<a href=\"/pages/contact\">עמוד צור קשר</a>, או בטלפון ובאימייל שלמטה. מזמינים לקבוצה, לחוג או לבית ספר? ראו <a href=\"/pages/team-orders\">הזמנות לקבוצות</a>.</p>\n\n<h2>פרטי העסק</h2>\n<ul>\n  <li><strong>שם העסק:</strong> תדלוק פשוט בע״מ</li>\n  <li><strong>מס׳ עוסק/ח.פ.:</strong> <bdi>515847184</bdi></li>\n  <li><strong>כתובת:</strong> <bdi>טללים 1, קיבוץ טללים 8554500</bdi></li>\n  <li><strong>טלפון:</strong> <a href=\"tel:0547842680\" dir=\"ltr\">0547842680</a></li>\n  <li><strong>אימייל:</strong> <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a></li>\n</ul>\n<p>זו כתובת העסק הרשומה, ואין בה חנות או איסוף. כדי להחזיר מוצר פונים אלינו קודם, ונשלח את כל ההוראות.</p>\n"
+      },
+      "why_default_template": "The business details are in the page body so the page is complete now; a page.about template would only show on the storefront after the theme is published."
+    },
+    {
+      "resource": "Page translations",
+      "id": "gid://shopify/Page/164605985072",
+      "action": "translationsRegister (en, ar: title, body_html, meta_title, meta_description; handle not translated)",
+      "en": {
+        "title": "About Us",
+        "meta_title": "About us: an online store for football, basketball and NFL shirts | SportWear",
+        "meta_description": "Who is behind SportWear: an Israeli online store run by תדלוק פשוט בע״מ. Football, basketball and NFL shirts for adults and kids, free delivery within 10 business days, returns up to 45 days.",
+        "body_html": "<p><strong>SportWear is an Israeli online store for the shirts of the teams you love: football shirts, basketball jerseys and shorts, NFL jerseys and hoodies, for adults and kids.</strong></p>\n\n<h2>Who we are</h2>\n<p>The site is run by תדלוק פשוט בע״מ, an Israeli company. We are an online-only store, with no physical shop and no pickup: you order on the site and the parcel comes to your door. All the business details are at the end of this page.</p>\n\n<h2>What we sell</h2>\n<ul>\n  <li><a href=\"/en/collections/football\">Football shirts</a> of clubs and national teams for adults, and shirt and shorts sets for <a href=\"/en/collections/kids-football\">kids</a>.</li>\n  <li><a href=\"/en/collections/basketball-jerseys\">Basketball jerseys</a> and <a href=\"/en/collections/basketball-shorts\">basketball shorts</a>, plus <a href=\"/en/collections/kids-basketball\">jerseys for kids</a>.</li>\n  <li><a href=\"/en/collections/nfl-jerseys\">NFL jerseys</a> and <a href=\"/en/collections/nfl-hoodies\">hoodies</a>, for adults and kids.</li>\n</ul>\n<p>Every product page lists its own sizes. How to choose a size is explained in the <a href=\"/en/pages/size-guide\">size guide</a>.</p>\n\n<h2>Name printing on the back</h2>\n<p>On shirts that show the option, you can add a personal name printed on the back for ₪35 per item. You choose it on the product page.</p>\n\n<h2>How ordering and delivery work</h2>\n<ol>\n  <li>Pick a product and a size, and add it to the cart.</li>\n  <li>Pay at the site's checkout.</li>\n  <li>Your order ships directly from the supplier abroad to your door.</li>\n</ol>\n<ul>\n  <li>Shipping is free on every order, to any address in Israel.</li>\n  <li>Your order arrives within 10 business days at most from the day it is confirmed. Business days are Sunday to Thursday, not counting Saturdays and holidays.</li>\n  <li>The dispatch country depends on stock and is not necessarily the country of manufacture.</li>\n</ul>\n\n<h2>Returns and exchanges</h2>\n<p>You have 45 days from the day you receive a product to return or exchange it, as long as it is unworn (trying it on is fine), unwashed and has all its tags. Your right to cancel under the Consumer Protection Law always applies as well. All the details are in <a href=\"/en/pages/shipping-returns\">Shipping &amp; Returns</a>.</p>\n\n<h2>How to reach us</h2>\n<p>Write to us on the <a href=\"/en/pages/contact\">Contact Us page</a>, or use the phone and email below. Ordering for a team, a club or a school? See <a href=\"/en/pages/team-orders\">Team orders</a>.</p>\n\n<h2>Business details</h2>\n<ul>\n  <li><strong>Business name:</strong> תדלוק פשוט בע״מ</li>\n  <li><strong>Business ID:</strong> <bdi>515847184</bdi></li>\n  <li><strong>Address:</strong> <bdi>טללים 1, קיבוץ טללים 8554500</bdi></li>\n  <li><strong>Phone:</strong> <a href=\"tel:0547842680\" dir=\"ltr\">0547842680</a></li>\n  <li><strong>Email:</strong> <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a></li>\n</ul>\n<p>This is the registered business address, with no shop or pickup there. To return a product, contact us first and we will send you all the instructions.</p>\n"
+      },
+      "ar": {
+        "title": "من نحن",
+        "meta_title": "من نحن: متجر إلكتروني لقمصان كرة القدم وكرة السلة وNFL | SportWear",
+        "meta_description": "من يقف وراء SportWear: متجر إلكتروني إسرائيلي تديره תדלוק פשוט בע״מ. قمصان كرة القدم وكرة السلة وNFL للكبار والأطفال، شحن مجاني خلال 10 أيام عمل، وإرجاع حتى 45 يومًا.",
+        "body_html": "<p><strong>SportWear متجر إلكتروني إسرائيلي لقمصان الفرق التي تحبّونها: قمصان كرة القدم، وقمصان وشورتات كرة السلة، وقمصان وهوديات NFL، للكبار والأطفال.</strong></p>\n\n<h2>من نحن</h2>\n<p>يدير الموقع תדלוק פשוט בע״מ، وهي شركة إسرائيلية. نحن متجر إلكتروني فقط، بلا متجر فعلي وبلا استلام ذاتي: تطلبون عبر الموقع ويصل الطرد إلى باب البيت. تجدون كل بيانات المصلحة في آخر هذه الصفحة.</p>\n\n<h2>ماذا نبيع</h2>\n<ul>\n  <li><a href=\"/ar/collections/football\">قمصان كرة القدم</a> للأندية والمنتخبات للكبار، وأطقم قميص وشورت <a href=\"/ar/collections/kids-football\">للأطفال</a>.</li>\n  <li><a href=\"/ar/collections/basketball-jerseys\">قمصان كرة السلة</a> و<a href=\"/ar/collections/basketball-shorts\">شورتات كرة السلة</a>، وكذلك <a href=\"/ar/collections/kids-basketball\">قمصان للأطفال</a>.</li>\n  <li><a href=\"/ar/collections/nfl-jerseys\">قمصان NFL</a> و<a href=\"/ar/collections/nfl-hoodies\">الهوديات</a>، للكبار والأطفال.</li>\n</ul>\n<p>في صفحة كل منتج تظهر مقاساته. كيف تختارون المقاس، تجدون الشرح في <a href=\"/ar/pages/size-guide\">دليل المقاسات</a>.</p>\n\n<h2>طباعة الاسم على الظهر</h2>\n<p>في القمصان التي يظهر فيها هذا الخيار يمكن إضافة طباعة اسم شخصي على الظهر، مقابل ₪35 للقطعة. تختارونها في صفحة المنتج.</p>\n\n<h2>كيف تطلبون ومتى يصل الطلب</h2>\n<ol>\n  <li>تختارون المنتج والمقاس، وتضيفونه إلى السلة.</li>\n  <li>تدفعون في صفحة الدفع في الموقع.</li>\n  <li>يُشحن الطلب مباشرةً من المورّد في الخارج إلى باب بيتكم.</li>\n</ol>\n<ul>\n  <li>الشحن مجاني لكل طلب، إلى أي عنوان في إسرائيل.</li>\n  <li>يصل الطلب خلال 10 أيام عمل على الأكثر من يوم تأكيده. أيام العمل من الأحد إلى الخميس، من دون السبت والأعياد.</li>\n  <li>بلد الشحن يتعلق بالمخزون، وليس بالضرورة بلد التصنيع.</li>\n</ul>\n\n<h2>الإرجاع والاستبدال</h2>\n<p>لديكم 45 يومًا من يوم استلام المنتج لإرجاعه أو استبداله، إذا لم يُلبس (القياس لا بأس به)، ولم يُغسل، وجميع البطاقات ما زالت عليه. وإلى جانب ذلك يبقى لكم دائمًا حق الإلغاء بموجب قانون حماية المستهلك. كل التفاصيل في <a href=\"/ar/pages/shipping-returns\">الشحن والإرجاع</a>.</p>\n\n<h2>كيف تتواصلون معنا</h2>\n<p>راسلونا في <a href=\"/ar/pages/contact\">صفحة تواصل معنا</a>، أو عبر الهاتف والبريد الإلكتروني أدناه. تطلبون لفريق أو نادٍ أو مدرسة؟ انظروا <a href=\"/ar/pages/team-orders\">طلبات الفرق</a>.</p>\n\n<h2>بيانات المصلحة التجارية</h2>\n<ul>\n  <li><strong>اسم المصلحة:</strong> תדלוק פשוט בע״מ</li>\n  <li><strong>رقم المشتغل/الشركة:</strong> <bdi>515847184</bdi></li>\n  <li><strong>العنوان:</strong> <bdi>טללים 1, קיבוץ טללים 8554500</bdi></li>\n  <li><strong>الهاتف:</strong> <a href=\"tel:0547842680\" dir=\"ltr\">0547842680</a></li>\n  <li><strong>البريد الإلكتروني:</strong> <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a></li>\n</ul>\n<p>هذا هو العنوان المسجّل للمصلحة، ولا يوجد فيه متجر أو استلام. لإرجاع منتج تواصلوا معنا أولًا، وسنرسل لكم كل التعليمات.</p>\n"
+      }
+    },
+    {
+      "resource": "Menu",
+      "id": "gid://shopify/Menu/316216443184",
+      "handle": "footer",
+      "action": "menuUpdate: new item 'אודות' (PAGE about) between 'הזמנות לקבוצות' and 'צור קשר'; every existing item passed with its id, so ids and translations were kept (checked after: Link/805104320816 ar 'تواصل معنا', Link/805104386352 en 'Search')",
+      "before": [
+        "805104189744 מדריך מידות",
+        "805104222512 משלוחים והחזרות",
+        "805104255280 שאלות נפוצות",
+        "873669951792 מדריכים (BLOG)",
+        "805104288048 הזמנות לקבוצות",
+        "805104320816 צור קשר",
+        "805104353584 הצהרת נגישות",
+        "805104386352 חיפוש (SEARCH)"
+      ],
+      "after": [
+        "805104189744 מדריך מידות",
+        "805104222512 משלוחים והחזרות",
+        "805104255280 שאלות נפוצות",
+        "873669951792 מדריכים (BLOG)",
+        "805104288048 הזמנות לקבוצות",
+        "873673228592 אודות (NEW)",
+        "805104320816 צור קשר",
+        "805104353584 הצהרת נגישות",
+        "805104386352 חיפוש (SEARCH)"
+      ],
+      "new_item_translations": {
+        "id": "gid://shopify/Link/873673228592",
+        "en": "About Us",
+        "ar": "من نحن"
+      }
+    },
+    {
+      "resource": "Menu main-menu",
+      "id": "gid://shopify/Menu/316216410416",
+      "action": "none: it has no info area (only collections and team orders)"
+    },
+    {
+      "resource": "Theme files",
+      "theme": "gid://shopify/OnlineStoreTheme/190791844144 'SportWear — Navigation & Card Polish QA 2026-11-27' (MAIN)",
+      "action": "theme_bash + theme_commit 999eda97207b89c22ec6e0e80edbb0a33805ee2a; saved, awaiting publish (not published)",
+      "files": [
+        {
+          "file": "snippets/structured-data.liquid",
+          "before_md5_saved": "b7e7ecef8772d790c5a46dd0ff224828 (= repo HEAD before)",
+          "before_md5_published": "3c4c27987896663c2aafb1e9e2c1e150",
+          "after_md5": "f0f80cf1353072b89b3714e2bba7445d (= repo)",
+          "change": "Organization gets legalName, taxID, address (PostalAddress: streetAddress, addressLocality, postalCode, addressCountry IL), telephone and email at the top level; contactPoint telephone in +972 form. sameAs unchanged: no social profile is set or linked."
+        },
+        {
+          "file": "templates/page.contact.json",
+          "before": "business_details.settings.show_channels false (block showed name, ID, address)",
+          "after": "show_channels true (block shows name, ID, address, phone, email; WhatsApp too once a number is set)",
+          "after_normalized_md5": "78b21a6e61c7c106fb0c3239c1042eba (jq -S -c, same in repo and theme)"
+        }
+      ]
+    }
+  ],
+  "organization_jsonld_rendered_after_publish": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SportWear",
+    "url": "https://sportwear.co.il/",
+    "legalName": "תדלוק פשוט בע״מ",
+    "taxID": "515847184",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "טללים 1",
+      "addressLocality": "קיבוץ טללים",
+      "postalCode": "8554500",
+      "addressCountry": "IL"
+    },
+    "telephone": "+972547842680",
+    "email": "Yonatan@SimpleRefueling.com",
+    "logo": "(theme favicon image, 512px)",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "areaServed": "IL",
+      "availableLanguage": ["he", "en", "ar"],
+      "telephone": "+972547842680",
+      "email": "Yonatan@SimpleRefueling.com"
+    }
+  },
+  "verified": {
+    "storefront_2026-11-27": "/pages/about, /en/pages/about, /ar/pages/about return 200 with the right <title>, meta description, H1 (אודות / About Us / من نحن), canonical, and the footer link (אודות / About Us / من نحن). All 12 body links checked return 200.",
+    "theme": "theme_bash md5 of the saved files equals the repo; pending edits empty. The Admin API still lists the published versions (unchanged until publish).",
+    "lint": "npm run theme:validate snippets/structured-data.liquid: passed. npm run theme:check: no finding in the touched files (the 7 errors it reports are in content-size-table.liquid and sw-cart-disclosure.liquid, untouched). prettier --check: clean. The JSON-LD was rendered with liquidjs for three address shapes."
+  },
+  "open": [
+    "The owner publishes the live theme so the contact page block and the JSON-LD go live.",
+    "Admin store address and the Tlalim location lack the street number (see address_audit).",
+    "Local pickup: none visible via API; the owner checks Shipping and delivery and Merchant Center (checklist).",
+    "Merchant Center entries: /home/user/deliverables/sportwear/merchant-center-checklist.md."
+  ]
+}
