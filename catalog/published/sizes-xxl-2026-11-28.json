@@ -2,12 +2,12 @@
  "_note": "Size XXL added to ACTIVE adult shirts and shorts, per the plan in sizes-xxl-2026-11-28-plan.json (owner, 2026-11-28: \"מאשר להוסיף XXL ומידות לפי התוכנית. כנל למכנסיים\"). One productVariantsBulkCreate per product (aliased, up to 50 per request): option מידה value XXL, the XL price, SKU {pattern}-XXL, inventory tracked, DENY, taxable, requires shipping, 5 available at Tlalim. Each entry is read back from the storefront products.json after its batch (variant id, SKU, price, the four older sizes unchanged); quantities are checked in Admin (productVariants title:XXL with inventory_quantity <5 / >5). Nothing else on the products was changed.",
  "shop": "sfgzdp-1m.myshopify.com",
  "location": "gid://shopify/Location/114120163632 (Tlalim)",
- "updated": "2026-11-27T21:37:49Z",
+ "updated": "2026-11-27T21:41:14Z",
  "progress": {
   "planned": 1368,
-  "done": 865,
-  "resume_at_plan_index": 865,
-  "resume_at_product": "gid://shopify/Product/15308650021168",
+  "done": 998,
+  "resume_at_plan_index": 998,
+  "resume_at_product": "gid://shopify/Product/15308631048496",
   "how_to_resume": "Take plan[\"products\"] from resume_at_plan_index on; skip any product whose variants already include XXL (check before creating)."
  },
  "failed_checks": [],
@@ -13851,6 +13851,2134 @@
     "compare_at_ok": true,
     "other_variants_unchanged": true
    }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308650021168",
+   "handle": "sw-jerseys-149585456",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867537200",
+   "sku": "SW-J-149585456-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308649922864",
+   "handle": "sw-jerseys-149880170",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867602736",
+   "sku": "SW-J-149880170-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308649857328",
+   "handle": "sw-jerseys-150257656",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867635504",
+   "sku": "SW-J-150257656-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308649791792",
+   "handle": "sw-jerseys-150258329",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867668272",
+   "sku": "SW-J-150258329-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308649726256",
+   "handle": "sw-jerseys-150866093",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867701040",
+   "sku": "SW-J-150866093-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308649660720",
+   "handle": "sw-jerseys-150931985",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867733808",
+   "sku": "SW-J-150931985-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308649562416",
+   "handle": "sw-jerseys-151427310",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867766576",
+   "sku": "SW-J-151427310-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308649496880",
+   "handle": "sw-jerseys-151771453",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867799344",
+   "sku": "SW-J-151771453-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648907056",
+   "handle": "sw-jerseys-127573797",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867832112",
+   "sku": "SW-J-127573797-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648808752",
+   "handle": "sw-jerseys-128865155",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867864880",
+   "sku": "SW-J-128865155-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648710448",
+   "handle": "sw-jerseys-128866462",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867897648",
+   "sku": "SW-J-128866462-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648677680",
+   "handle": "sw-jerseys-129398025",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867930416",
+   "sku": "SW-J-129398025-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648579376",
+   "handle": "sw-jerseys-129501644",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867963184",
+   "sku": "SW-J-129501644-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648448304",
+   "handle": "sw-jerseys-132028570",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568867995952",
+   "sku": "SW-J-132028570-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648382768",
+   "handle": "sw-jerseys-132029421",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868028720",
+   "sku": "SW-J-132029421-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648317232",
+   "handle": "sw-jerseys-134342815",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868061488",
+   "sku": "SW-J-134342815-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648251696",
+   "handle": "sw-jerseys-134343704",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868094256",
+   "sku": "SW-J-134343704-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648218928",
+   "handle": "sw-jerseys-134344038",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868127024",
+   "sku": "SW-J-134344038-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648153392",
+   "handle": "sw-jerseys-135857311",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868159792",
+   "sku": "SW-J-135857311-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648087856",
+   "handle": "sw-jerseys-136506294",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868192560",
+   "sku": "SW-J-136506294-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308648055088",
+   "handle": "sw-jerseys-137279976",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868225328",
+   "sku": "SW-J-137279976-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308647989552",
+   "handle": "sw-jerseys-137280224",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868258096",
+   "sku": "SW-J-137280224-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308647924016",
+   "handle": "sw-jerseys-137504649",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868290864",
+   "sku": "SW-J-137504649-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308647858480",
+   "handle": "sw-jerseys-138859708",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868323632",
+   "sku": "SW-J-138859708-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308647792944",
+   "handle": "sw-jerseys-138860032",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868356400",
+   "sku": "SW-J-138860032-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308647629104",
+   "handle": "sw-jerseys-143011890",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868389168",
+   "sku": "SW-J-143011890-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308643008816",
+   "handle": "sw-jerseys-128865382",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868421936",
+   "sku": "SW-J-128865382-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642910512",
+   "handle": "sw-jerseys-129397492",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868454704",
+   "sku": "SW-J-129397492-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642844976",
+   "handle": "sw-jerseys-129501322",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868487472",
+   "sku": "SW-J-129501322-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642812208",
+   "handle": "sw-jerseys-130850498",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868520240",
+   "sku": "SW-J-130850498-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642746672",
+   "handle": "sw-jerseys-132028207",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868553008",
+   "sku": "SW-J-132028207-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642713904",
+   "handle": "sw-jerseys-132028764",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868585776",
+   "sku": "SW-J-132028764-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642648368",
+   "handle": "sw-jerseys-132029643",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868618544",
+   "sku": "SW-J-132029643-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642582832",
+   "handle": "sw-jerseys-134343400",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868684080",
+   "sku": "SW-J-134343400-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642550064",
+   "handle": "sw-jerseys-134343871",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868716848",
+   "sku": "SW-J-134343871-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642484528",
+   "handle": "sw-jerseys-135856145",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868749616",
+   "sku": "SW-J-135856145-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642451760",
+   "handle": "sw-jerseys-135857824",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868815152",
+   "sku": "SW-J-135857824-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642386224",
+   "handle": "sw-jerseys-137279898",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868847920",
+   "sku": "SW-J-137279898-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642353456",
+   "handle": "sw-jerseys-137280095",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868880688",
+   "sku": "SW-J-137280095-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642255152",
+   "handle": "sw-jerseys-137504467",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868913456",
+   "sku": "SW-J-137504467-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642189616",
+   "handle": "sw-jerseys-138859561",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868946224",
+   "sku": "SW-J-138859561-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642124080",
+   "handle": "sw-jerseys-138859942",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568868978992",
+   "sku": "SW-J-138859942-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308642058544",
+   "handle": "sw-jerseys-138860211",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869011760",
+   "sku": "SW-J-138860211-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308641993008",
+   "handle": "sw-jerseys-143011647",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869044528",
+   "sku": "SW-J-143011647-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308641829168",
+   "handle": "sw-jerseys-143753531",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869077296",
+   "sku": "SW-J-143753531-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308635603248",
+   "handle": "sw-jerseys-127573841",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869110064",
+   "sku": "SW-J-127573841-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308635504944",
+   "handle": "sw-jerseys-128865212",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869142832",
+   "sku": "SW-J-128865212-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308635472176",
+   "handle": "sw-jerseys-129397228",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869175600",
+   "sku": "SW-J-129397228-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308635373872",
+   "handle": "sw-jerseys-129499130",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869208368",
+   "sku": "SW-J-129499130-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308635308336",
+   "handle": "sw-jerseys-130839928",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869241136",
+   "sku": "SW-J-130839928-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308635210032",
+   "handle": "sw-jerseys-130850729",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869273904",
+   "sku": "SW-J-130850729-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308635111728",
+   "handle": "sw-jerseys-132028643",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869306672",
+   "sku": "SW-J-132028643-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308635078960",
+   "handle": "sw-jerseys-132029521",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869339440",
+   "sku": "SW-J-132029521-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634947888",
+   "handle": "sw-jerseys-134343157",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869372208",
+   "sku": "SW-J-134343157-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634915120",
+   "handle": "sw-jerseys-134343761",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869404976",
+   "sku": "SW-J-134343761-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634816816",
+   "handle": "sw-jerseys-134344073",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869437744",
+   "sku": "SW-J-134344073-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634685744",
+   "handle": "sw-jerseys-135857559",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869470512",
+   "sku": "SW-J-135857559-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634620208",
+   "handle": "sw-jerseys-136506375",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869503280",
+   "sku": "SW-J-136506375-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634489136",
+   "handle": "sw-jerseys-137279996",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869536048",
+   "sku": "SW-J-137279996-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634423600",
+   "handle": "sw-jerseys-137280277",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869568816",
+   "sku": "SW-J-137280277-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634292528",
+   "handle": "sw-jerseys-137504668",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869601584",
+   "sku": "SW-J-137504668-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634226992",
+   "handle": "sw-jerseys-138859815",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869634352",
+   "sku": "SW-J-138859815-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634095920",
+   "handle": "sw-jerseys-138860101",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869667120",
+   "sku": "SW-J-138860101-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633997616",
+   "handle": "sw-jerseys-143011453",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869699888",
+   "sku": "SW-J-143011453-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633899312",
+   "handle": "sw-jerseys-143011957",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568869732656",
+   "sku": "SW-J-143011957-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308640485680",
+   "handle": "sw-jerseys-107501913",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568870912304",
+   "sku": "SW-J-107501913-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308640452912",
+   "handle": "sw-jerseys-107722150",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568870945072",
+   "sku": "SW-J-107722150-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308640223536",
+   "handle": "sw-jerseys-110047649",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568870977840",
+   "sku": "SW-J-110047649-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308640125232",
+   "handle": "sw-jerseys-110672660",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871010608",
+   "sku": "SW-J-110672660-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308640092464",
+   "handle": "sw-jerseys-112868704",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871043376",
+   "sku": "SW-J-112868704-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308639994160",
+   "handle": "sw-jerseys-113863857",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871076144",
+   "sku": "SW-J-113863857-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308639895856",
+   "handle": "sw-jerseys-115260002",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871108912",
+   "sku": "SW-J-115260002-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308639797552",
+   "handle": "sw-jerseys-115261389",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871141680",
+   "sku": "SW-J-115261389-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308639633712",
+   "handle": "sw-jerseys-117743286",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871174448",
+   "sku": "SW-J-117743286-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308639568176",
+   "handle": "sw-jerseys-117745194",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871207216",
+   "sku": "SW-J-117745194-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308639469872",
+   "handle": "sw-jerseys-119830752",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871239984",
+   "sku": "SW-J-119830752-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308639404336",
+   "handle": "sw-jerseys-120280717",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871272752",
+   "sku": "SW-J-120280717-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308639240496",
+   "handle": "sw-jerseys-121582112",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871305520",
+   "sku": "SW-J-121582112-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308639142192",
+   "handle": "sw-jerseys-121584297",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871338288",
+   "sku": "SW-J-121584297-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308639076656",
+   "handle": "sw-jerseys-121956294",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871371056",
+   "sku": "SW-J-121956294-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308639011120",
+   "handle": "sw-jerseys-121956703",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871403824",
+   "sku": "SW-J-121956703-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308638912816",
+   "handle": "sw-jerseys-122172986",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871436592",
+   "sku": "SW-J-122172986-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634652976",
+   "handle": "sw-jerseys-89419160",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871469360",
+   "sku": "SW-J-89419160-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634587440",
+   "handle": "sw-jerseys-89623442",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871502128",
+   "sku": "SW-J-89623442-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634456368",
+   "handle": "sw-jerseys-89845435",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871534896",
+   "sku": "SW-J-89845435-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634325296",
+   "handle": "sw-jerseys-89978891",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871567664",
+   "sku": "SW-J-89978891-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634128688",
+   "handle": "sw-jerseys-90453326",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871600432",
+   "sku": "SW-J-90453326-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308634030384",
+   "handle": "sw-jerseys-90737589",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871633200",
+   "sku": "SW-J-90737589-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633932080",
+   "handle": "sw-jerseys-91363244",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871665968",
+   "sku": "SW-J-91363244-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633801008",
+   "handle": "sw-jerseys-92772550",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871698736",
+   "sku": "SW-J-92772550-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633735472",
+   "handle": "sw-jerseys-93379115",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871764272",
+   "sku": "SW-J-93379115-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633604400",
+   "handle": "sw-jerseys-93738017",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871797040",
+   "sku": "SW-J-93738017-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633538864",
+   "handle": "sw-jerseys-93839168",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871829808",
+   "sku": "SW-J-93839168-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633342256",
+   "handle": "sw-jerseys-94399475",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871862576",
+   "sku": "SW-J-94399475-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633211184",
+   "handle": "sw-jerseys-94907849",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871895344",
+   "sku": "SW-J-94907849-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633047344",
+   "handle": "sw-jerseys-95223890",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871928112",
+   "sku": "SW-J-95223890-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632949040",
+   "handle": "sw-jerseys-95542347",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871960880",
+   "sku": "SW-J-95542347-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632752432",
+   "handle": "sw-jerseys-95721158",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568871993648",
+   "sku": "SW-J-95721158-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632621360",
+   "handle": "sw-jerseys-96557626",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872026416",
+   "sku": "SW-J-96557626-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632490288",
+   "handle": "sw-jerseys-96559371",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872059184",
+   "sku": "SW-J-96559371-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633637168",
+   "handle": "sw-football-218913663",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872091952",
+   "sku": "SW-F-218913663-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633571632",
+   "handle": "sw-football-221883773",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872124720",
+   "sku": "SW-F-221883773-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633375024",
+   "handle": "sw-football-222643012",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872157488",
+   "sku": "SW-F-222643012-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633309488",
+   "handle": "sw-football-223763898",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872190256",
+   "sku": "SW-F-223763898-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633178416",
+   "handle": "sw-football-228361436",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872223024",
+   "sku": "SW-F-228361436-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308633014576",
+   "handle": "sw-football-233520444",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872354096",
+   "sku": "SW-F-233520444-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632785200",
+   "handle": "sw-football-238620266",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872386864",
+   "sku": "SW-F-238620266-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632686896",
+   "handle": "sw-football-239331208",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872419632",
+   "sku": "SW-F-239331208-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632523056",
+   "handle": "sw-football-240291494",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872452400",
+   "sku": "SW-F-240291494-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632391984",
+   "handle": "sw-football-242180581",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872485168",
+   "sku": "SW-F-242180581-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632293680",
+   "handle": "sw-football-246424483",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872517936",
+   "sku": "SW-F-246424483-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632195376",
+   "handle": "sw-football-247596274",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872550704",
+   "sku": "SW-F-247596274-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632064304",
+   "handle": "sw-football-249247076",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872583472",
+   "sku": "SW-F-249247076-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631966000",
+   "handle": "sw-football-250582309",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872616240",
+   "sku": "SW-F-250582309-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631867696",
+   "handle": "sw-football-252374837",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872649008",
+   "sku": "SW-F-252374837-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631769392",
+   "handle": "sw-football-253986162",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872681776",
+   "sku": "SW-F-253986162-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631671088",
+   "handle": "memphis-grizzlies-2023-shorts",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568872714544",
+   "sku": "SW-S-127671587-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631572784",
+   "handle": "sw-shorts-162704069",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568872747312",
+   "sku": "SW-S-162704069-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631474480",
+   "handle": "los-angeles-clippers-white-shorts-166561732",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568872780080",
+   "sku": "SW-S-166561732-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632850736",
+   "handle": "sw-jerseys-143991246",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872812848",
+   "sku": "SW-J-143991246-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632719664",
+   "handle": "sw-jerseys-143991683",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872845616",
+   "sku": "SW-J-143991683-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632457520",
+   "handle": "sw-jerseys-146484515",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872878384",
+   "sku": "SW-J-146484515-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632162608",
+   "handle": "sw-jerseys-148097182",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872911152",
+   "sku": "SW-J-148097182-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308632031536",
+   "handle": "sw-jerseys-148745501",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872943920",
+   "sku": "SW-J-148745501-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631900464",
+   "handle": "sw-jerseys-149291152",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568872976688",
+   "sku": "SW-J-149291152-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631834928",
+   "handle": "sw-jerseys-149291809",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568873009456",
+   "sku": "SW-J-149291809-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631703856",
+   "handle": "sw-jerseys-149584815",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568873042224",
+   "sku": "SW-J-149584815-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631507248",
+   "handle": "sw-jerseys-149880278",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568873074992",
+   "sku": "SW-J-149880278-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631408944",
+   "handle": "sw-jerseys-150257808",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568873107760",
+   "sku": "SW-J-150257808-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631343408",
+   "handle": "sw-jerseys-150258483",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568873140528",
+   "sku": "SW-J-150258483-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631212336",
+   "handle": "sw-jerseys-150866153",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568873173296",
+   "sku": "SW-J-150866153-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631179568",
+   "handle": "sw-jerseys-150932079",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568873206064",
+   "sku": "SW-J-150932079-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308631081264",
+   "handle": "sw-jerseys-151427404",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568873238832",
+   "sku": "SW-J-151427404-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
   }
  ],
  "batches": [
@@ -13978,6 +16106,22 @@
     865
    ],
    "recorded": "2026-11-27T21:37:49Z",
+   "missing_on_storefront": []
+  },
+  {
+   "plan_index": [
+    865,
+    930
+   ],
+   "recorded": "2026-11-27T21:39:19Z",
+   "missing_on_storefront": []
+  },
+  {
+   "plan_index": [
+    930,
+    998
+   ],
+   "recorded": "2026-11-27T21:41:14Z",
    "missing_on_storefront": []
   }
  ]
