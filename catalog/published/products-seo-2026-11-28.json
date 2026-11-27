@@ -1,0 +1,2211 @@
+{
+ "_note": "SEO work on the imported products (tags source:yupoo and source:xingkong-sports, handles sw-*), on the owner's approval of 27.11 ('תטפל בהכל'). Built by scripts/catalog/product-seo.py from each product's title, tags and metafields (classification.json names; nothing invented: no fabric, fit, price, stock, shipping or originality claims). Written with aliased productUpdate (descriptionHtml, seo.title where it adds a player or colour the title lacks, handle with redirectNewHandle: true so Shopify creates the 301) and translationsRegister (en/ar body_html and meta_title; digests are sha256 of the Hebrew value, checked against translatableResource on 2 products). Before values are the Hebrew descriptionHtml/seo.title as exported on 2026-11-28 before any write; the en/ar values replaced were the ones registered on 2026-09-27 from the old Hebrew text by scripts/catalog/translate-titles.py (catalog/translations/older-products.json), or none (the 85 products imported in November had no translations).",
+ "date": "2026-11-28",
+ "shop": "sfgzdp-1m.myshopify.com",
+ "status": {
+  "job1_descriptions": {
+   "done": 90,
+   "batches": [
+    "b01 (25: the 15 November shorts with no description, then the shortest shorts)",
+    "b02 (65: every other product with no description, incl. 31 football shirts of Israeli clubs)"
+   ],
+   "remaining": "all other ACTIVE sw-* products: plan order in scripts/catalog/product-seo.py build output, resume with the products whose descriptionHtml is still the old two-line text (title + sizes); 6 skipped by design (SKIP_GEN)"
+  },
+  "job2_seo_titles": "set together with job 1 only (4 products got a colour from the photo alt texts); not started for the rest (548 planned, mostly a player name)",
+  "job3_handles": "set together with job 1 (89 products; 1 home-page handle kept); the rest not started"
+ },
+ "skipped": {
+  "sw-football-222641859": "skipped: no team",
+  "sw-football-217853848": "skipped: no team",
+  "sw-jerseys-102486969": "skipped: see SKIP_GEN",
+  "sw-jerseys-115260939": "skipped: see SKIP_GEN",
+  "sw-jerseys-89381412": "skipped: no team",
+  "sw-football-256580331": "skipped: see SKIP_GEN"
+ },
+ "kept_handles_home_page": [
+  "sw-shorts-162704069",
+  "sw-jerseys-97381444",
+  "sw-jerseys-96896163",
+  "sw-jerseys-244984876",
+  "sw-football-252374837",
+  "sw-football-250582309"
+ ],
+ "handle_map": {
+  "sw-shorts-137207738": "toronto-raptors-purple-retro-shorts",
+  "sw-shorts-219158008": "chicago-bulls-black-shorts-kids",
+  "sw-shorts-219157906": "miami-heat-black-city-edition-shorts-kids",
+  "sw-shorts-219157887": "san-antonio-spurs-black-shorts-kids",
+  "sw-shorts-219157886": "memphis-grizzlies-light-blue-shorts-kids",
+  "sw-shorts-219157884": "boston-celtics-green-shorts-kids",
+  "sw-shorts-219156776": "los-angeles-lakers-yellow-shorts-kids",
+  "sw-shorts-219148925": "north-carolina-tar-heels-black-shorts",
+  "sw-shorts-219156319": "toronto-raptors-black-purple-shorts",
+  "sw-shorts-219156254": "toronto-raptors-black-city-edition-shorts",
+  "sw-shorts-219162596": "milwaukee-bucks-black-shorts",
+  "sw-shorts-219156282": "milwaukee-bucks-grey-city-edition-shorts",
+  "sw-shorts-219156712": "san-antonio-spurs-royal-blue-city-edition-shorts",
+  "sw-shorts-219162501": "san-antonio-spurs-green-pockets-shorts",
+  "sw-shorts-219162845": "san-antonio-spurs-white-pockets-shorts",
+  "sw-shorts-127671587": "memphis-grizzlies-2023-shorts",
+  "sw-shorts-166561732": "los-angeles-clippers-white-shorts",
+  "sw-shorts-182185968": "los-angeles-clippers-white-2025-shorts",
+  "sw-shorts-121082769": "phoenix-suns-city-edition-2021-shorts",
+  "sw-shorts-130836699": "los-angeles-clippers-city-edition-2023-shorts",
+  "sw-shorts-97018163": "los-angeles-clippers-black-city-edition-2021-shorts",
+  "sw-shorts-134500600": "philadelphia-76ers-white-shorts",
+  "sw-shorts-117771218": "dallas-mavericks-blue-shorts",
+  "sw-shorts-102715980": "los-angeles-lakers-white-shorts",
+  "sw-football-249242458": "juventus-pink-black-trim-jersey",
+  "sw-football-264347396": "maccabi-tel-aviv-special-edition-jersey",
+  "sw-football-264347142": "beitar-jerusalem-home-jersey-kids",
+  "sw-football-263865378": "maccabi-netanya-away-jersey",
+  "sw-football-263769049": "maccabi-tel-aviv-home-jersey-kids",
+  "sw-football-263372805": "maccabi-tel-aviv-retro-jersey-2015-16",
+  "sw-football-263039000": "hapoel-beer-sheva-retro-jersey-1984-85",
+  "sw-football-260619218": "beitar-jerusalem-retro-jersey-1991-92",
+  "sw-football-260205651": "hapoel-beer-sheva-home-jersey",
+  "sw-jerseys-253376467": "utah-jazz-00-purple-jersey",
+  "sw-jerseys-253376441": "utah-jazz-00-white-jersey",
+  "sw-jerseys-252961584": "charlotte-hornets-7-city-edition-jersey",
+  "sw-jerseys-248774587": "boston-celtics-88-white-city-edition-jersey",
+  "sw-jerseys-221706903": "toronto-raptors-3-black-city-edition-jersey",
+  "sw-jerseys-221706388": "toronto-raptors-9-black-city-edition-jersey",
+  "sw-jerseys-219635747": "utah-jazz-19-white-jersey",
+  "sw-jerseys-219635700": "utah-jazz-23-white-jersey",
+  "sw-jerseys-219635602": "utah-jazz-19-purple-jersey",
+  "sw-jerseys-219635422": "utah-jazz-23-purple-jersey",
+  "sw-jerseys-219634452": "denver-nuggets-32-city-edition-jersey",
+  "sw-jerseys-219633729": "chicago-bulls-3-city-edition-jersey",
+  "sw-jerseys-219633623": "chicago-bulls-14-city-edition-jersey",
+  "sw-jerseys-219633257": "chicago-bulls-0-city-edition-jersey",
+  "sw-jerseys-213848648": "new-orleans-pelicans-3-city-edition-jersey",
+  "sw-jerseys-216320436": "dallas-mavericks-31-green-retro-jersey",
+  "sw-jerseys-216320415": "dallas-mavericks-5-green-retro-jersey",
+  "sw-jerseys-210402986": "portland-trail-blazers-16-city-edition-jersey",
+  "sw-jerseys-209084671": "portland-trail-blazers-16-white-jersey",
+  "sw-jerseys-209083044": "minnesota-timberwolves-25-retro-jersey",
+  "sw-jerseys-151101070": "new-orleans-pelicans-14-city-edition-jersey",
+  "sw-jerseys-160275115": "houston-rockets-28-city-edition-jersey",
+  "sw-football-257882682": "beitar-jerusalem-away-white-jersey-24-25",
+  "sw-football-257882401": "beitar-jerusalem-away-black-yellow-jersey-25-26",
+  "sw-football-257882086": "beitar-jerusalem-away-black-white-jersey-25-26",
+  "sw-football-257876633": "beitar-jerusalem-away-dark-grey-yellow-jersey-26-27",
+  "sw-football-257742943": "hapoel-haifa-away-dark-blue-red-jersey-26-27",
+  "sw-football-257742855": "hapoel-haifa-away-white-red-jersey-26-27",
+  "sw-football-257742188": "maccabi-netanya-home-yellow-jersey-26-27",
+  "sw-football-257741062": "beitar-jerusalem-home-yellow-black-jersey-25-26",
+  "sw-football-257740943": "beitar-jerusalem-away-light-blue-jersey-25-26",
+  "sw-football-257740544": "beitar-jerusalem-retro-yellow-wide-black-stripes-jersey-95-96",
+  "sw-football-257740436": "beitar-jerusalem-retro-black-yellow-jersey-96-97",
+  "sw-football-257739914": "beitar-jerusalem-retro-yellow-jersey-06-07",
+  "sw-football-257739067": "beitar-jerusalem-away-white-jersey-26-27",
+  "sw-football-257738926": "beitar-jerusalem-away-yellow-black-stripe-jersey-26-27",
+  "sw-football-257738487": "beitar-jerusalem-home-yellow-black-jersey-26-27",
+  "sw-football-257738274": "maccabi-tel-aviv-away-blue-fine-stripes-jersey-26-27",
+  "sw-football-257736848": "maccabi-tel-aviv-home-yellow-jersey-26-27",
+  "sw-football-257736299": "hapoel-tel-aviv-away-pink-jersey-25-26",
+  "sw-football-257736046": "hapoel-tel-aviv-away-black-jersey-25-26",
+  "sw-football-257735419": "hapoel-tel-aviv-home-red-pattern-jersey-25-26",
+  "sw-football-257735252": "hapoel-tel-aviv-retro-red-white-stripes-jersey-10-11",
+  "sw-football-257734344": "hapoel-tel-aviv-retro-red-white-shoulders-jersey-1998",
+  "sw-football-257730550": "hapoel-tel-aviv-home-red-jersey-26-27",
+  "sw-jerseys-252960101": "portland-trail-blazers-1-black-jersey",
+  "sw-jerseys-250040803": "portland-trail-blazers-1-city-edition-jersey",
+  "sw-jerseys-250040259": "portland-trail-blazers-1-white-jersey",
+  "sw-jerseys-253375421": "boston-celtics-13-city-edition-jersey",
+  "sw-jerseys-248771469": "philadelphia-76ers-23-black-retro-jersey",
+  "sw-jerseys-248771422": "philadelphia-76ers-23-white-retro-jersey",
+  "sw-jerseys-250037084": "philadelphia-76ers-7-jaylen-brown-black-retro-jersey",
+  "sw-jerseys-230511445": "cleveland-cavaliers-1-james-harden-city-edition-jersey",
+  "sw-jerseys-230511114": "cleveland-cavaliers-1-james-harden-retro-jersey",
+  "sw-jerseys-218046699": "new-york-knicks-25-mikal-bridges-jersey",
+  "sw-jerseys-218046483": "new-york-knicks-00-jordan-clarkson-jersey"
+ },
+ "products": {
+  "sw-shorts-137207738": {
+   "id": "gid://shopify/Product/15456370590000",
+   "title": "מכנסי כדורסל טורונטו ראפטורס | רטרו סגול",
+   "handle": {
+    "before": "sw-shorts-137207738",
+    "after": "toronto-raptors-purple-retro-shorts"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של טורונטו ראפטורס בצבע סגול בעיצוב רטרו.</p>\n<p>טורונטו ראפטורס משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>Toronto Raptors basketball shorts in purple, in a retro design.</p>\n<p>Toronto Raptors play in the NBA.</p>",
+     "ar": "<p>شورت كرة سلة لفريق تورونتو رابتورز باللون البنفسجي بتصميم ريترو.</p>\n<p>يلعب تورونتو رابتورز في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "84057f169fe042c681054af70785ce7a4ccad483605c509489e6d109664fb563"
+   }
+  },
+  "sw-shorts-219158008": {
+   "id": "gid://shopify/Product/15456374882608",
+   "title": "מכנסי כדורסל שיקגו בולס | שחור | ילדים",
+   "handle": {
+    "before": "sw-shorts-219158008",
+    "after": "chicago-bulls-black-shorts-kids"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>שיקגו בולס: מכנסי כדורסל בצבע שחור, לילדים.</p>\n<p>שיקגו בולס משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>Chicago Bulls: basketball shorts in black, for kids.</p>\n<p>Chicago Bulls play in the NBA.</p>",
+     "ar": "<p>شيكاغو بولز: شورت كرة سلة باللون الأسود، للأطفال.</p>\n<p>يلعب شيكاغو بولز في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "7c8bb1a58cb0edb278b42ab4fb8ef43b2cb808dde46199f24ea0ea78343acd94"
+   }
+  },
+  "sw-shorts-219157906": {
+   "id": "gid://shopify/Product/15456374915376",
+   "title": "מכנסי כדורסל מיאמי היט | שחור מהדורת עיר | ילדים",
+   "handle": {
+    "before": "sw-shorts-219157906",
+    "after": "miami-heat-black-city-edition-shorts-kids"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מיאמי היט: מכנסי כדורסל בצבע שחור במהדורת העיר, לילדים.</p>\n<p>מיאמי היט משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>Miami Heat: basketball shorts in black, City Edition, for kids.</p>\n<p>Miami Heat play in the NBA.</p>",
+     "ar": "<p>ميامي هيت: شورت كرة سلة باللون الأسود بإصدار المدينة، للأطفال.</p>\n<p>يلعب ميامي هيت في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "afe4453f6b904bc97c8595fbe8eec009388bc34db791085123733c1cd4e5e0c3"
+   }
+  },
+  "sw-shorts-219157887": {
+   "id": "gid://shopify/Product/15456374980912",
+   "title": "מכנסי כדורסל סן אנטוניו ספרס | שחור | ילדים",
+   "handle": {
+    "before": "sw-shorts-219157887",
+    "after": "san-antonio-spurs-black-shorts-kids"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של סן אנטוניו ספרס בצבע שחור, לילדים.</p>\n<p>סן אנטוניו ספרס משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>San Antonio Spurs basketball shorts in black, for kids.</p>\n<p>San Antonio Spurs play in the NBA.</p>",
+     "ar": "<p>شورت كرة سلة لفريق سان أنطونيو سبيرز باللون الأسود، للأطفال.</p>\n<p>يلعب سان أنطونيو سبيرز في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "47becce694f6551253dfd54288a8ea7715000b766eb307f9f5a453d0cf397a93"
+   }
+  },
+  "sw-shorts-219157886": {
+   "id": "gid://shopify/Product/15456375013680",
+   "title": "מכנסי כדורסל ממפיס גריזליס | תכלת | ילדים",
+   "handle": {
+    "before": "sw-shorts-219157886",
+    "after": "memphis-grizzlies-light-blue-shorts-kids"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של ממפיס גריזליס בצבע תכלת, לילדים.</p>\n<p>ממפיס גריזליס משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>Memphis Grizzlies basketball shorts in light blue, for kids.</p>\n<p>Memphis Grizzlies play in the NBA.</p>",
+     "ar": "<p>شورت كرة سلة لفريق ممفيس غريزليز باللون السماوي، للأطفال.</p>\n<p>يلعب ممفيس غريزليز في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "f6174e0f5371a9cc1c9b798c404c11ee9c4b22ed0ea52d55fd4a0e9a0f0a7ef4"
+   }
+  },
+  "sw-shorts-219157884": {
+   "id": "gid://shopify/Product/15456375046448",
+   "title": "מכנסי כדורסל בוסטון סלטיקס | ירוק | ילדים",
+   "handle": {
+    "before": "sw-shorts-219157884",
+    "after": "boston-celtics-green-shorts-kids"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של בוסטון סלטיקס בצבע ירוק, לילדים.</p>\n<p>בוסטון סלטיקס משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>Boston Celtics basketball shorts in green, for kids.</p>\n<p>Boston Celtics play in the NBA.</p>",
+     "ar": "<p>شورت كرة سلة لفريق بوسطن سيلتيكس باللون الأخضر، للأطفال.</p>\n<p>يلعب بوسطن سيلتيكس في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "a326fee3f496e1bbe0c0cc407cce2ac0f74785ff36f8f0991e4e88e914041fe5"
+   }
+  },
+  "sw-shorts-219156776": {
+   "id": "gid://shopify/Product/15456375111984",
+   "title": "מכנסי כדורסל לוס אנג׳לס לייקרס | צהוב | ילדים",
+   "handle": {
+    "before": "sw-shorts-219156776",
+    "after": "los-angeles-lakers-yellow-shorts-kids"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>לוס אנג׳לס לייקרס: מכנסי כדורסל בצבע צהוב, לילדים.</p>\n<p>לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>Los Angeles Lakers: basketball shorts in yellow, for kids.</p>\n<p>Los Angeles Lakers play in the NBA.</p>",
+     "ar": "<p>لوس أنجلوس ليكرز: شورت كرة سلة باللون الأصفر، للأطفال.</p>\n<p>يلعب لوس أنجلوس ليكرز في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "330c8ab87a8269981d58b8ba6cbb68e8fb397473a701b5350bbb9670467954f4"
+   }
+  },
+  "sw-shorts-219148925": {
+   "id": "gid://shopify/Product/15456375144752",
+   "title": "מכנסי כדורסל צפון קרוליינה טאר הילס | שחור",
+   "handle": {
+    "before": "sw-shorts-219148925",
+    "after": "north-carolina-tar-heels-black-shorts"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>צפון קרוליינה טאר הילס: מכנסי כדורסל בצבע שחור.</p>\n<p>צפון קרוליינה טאר הילס משחקת במכללות (NCAA).</p>\n</div>",
+     "en": "<p>North Carolina Tar Heels: basketball shorts in black.</p>\n<p>North Carolina Tar Heels play in the NCAA.</p>",
+     "ar": "<p>نورث كارولينا تار هيلز: شورت كرة سلة باللون الأسود.</p>\n<p>يلعب نورث كارولينا تار هيلز في الدوري الجامعي الأمريكي.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "530fc2f0becfc1c36279e2e7be280a6c4a0f066808c91c45e76b7e434bc78608"
+   }
+  },
+  "sw-shorts-219156319": {
+   "id": "gid://shopify/Product/15456375177520",
+   "title": "מכנסי כדורסל טורונטו ראפטורס | שחור וסגול",
+   "handle": {
+    "before": "sw-shorts-219156319",
+    "after": "toronto-raptors-black-purple-shorts"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של טורונטו ראפטורס בצבעים שחור וסגול.</p>\n<p>טורונטו ראפטורס משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>Toronto Raptors basketball shorts in black and purple.</p>\n<p>Toronto Raptors play in the NBA.</p>",
+     "ar": "<p>شورت كرة سلة لفريق تورونتو رابتورز باللونين الأسود والبنفسجي.</p>\n<p>يلعب تورونتو رابتورز في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "260f8d09a4f48f5a81f985edcc7af9204dd25798c74677a4a544ac971d052eb5"
+   }
+  },
+  "sw-shorts-219156254": {
+   "id": "gid://shopify/Product/15456375243056",
+   "title": "מכנסי כדורסל טורונטו ראפטורס | שחור מהדורת עיר",
+   "handle": {
+    "before": "sw-shorts-219156254",
+    "after": "toronto-raptors-black-city-edition-shorts"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של טורונטו ראפטורס בצבע שחור במהדורת העיר.</p>\n<p>טורונטו ראפטורס משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>Toronto Raptors basketball shorts in black, City Edition.</p>\n<p>Toronto Raptors play in the NBA.</p>",
+     "ar": "<p>شورت كرة سلة لفريق تورونتو رابتورز باللون الأسود بإصدار المدينة.</p>\n<p>يلعب تورونتو رابتورز في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "7de056226ce9d8e9b3bb7d5715ebbd0b3c1605b07d335165c6044723abcc62fc"
+   }
+  },
+  "sw-shorts-219162596": {
+   "id": "gid://shopify/Product/15456375275824",
+   "title": "מכנסי כדורסל מילווקי באקס | שחור עם כיסים",
+   "handle": {
+    "before": "sw-shorts-219162596",
+    "after": "milwaukee-bucks-black-shorts"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של מילווקי באקס בצבע שחור.</p>\n<p>מילווקי באקס משחקת ב־NBA.</p>\n<ul>\n<li>פרט מזהה: שחור עם כיסים.</li>\n</ul>\n</div>",
+     "en": "<p>Milwaukee Bucks basketball shorts in black.</p>\n<p>Milwaukee Bucks play in the NBA.</p>\n<ul>\n<li>Look: black, with pockets.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق ميلووكي باكس باللون الأسود.</p>\n<p>يلعب ميلووكي باكس في NBA.</p>\n<ul>\n<li>التفاصيل: أسود، بجيوب.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "19a4f5661c76232ab57486e3184f49101bc8e20feb03c54dcf2d6f5e9bfd7521"
+   }
+  },
+  "sw-shorts-219156282": {
+   "id": "gid://shopify/Product/15456375308592",
+   "title": "מכנסי כדורסל מילווקי באקס | אפור מהדורת עיר",
+   "handle": {
+    "before": "sw-shorts-219156282",
+    "after": "milwaukee-bucks-grey-city-edition-shorts"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של מילווקי באקס בצבע אפור במהדורת העיר.</p>\n<p>מילווקי באקס משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>Milwaukee Bucks basketball shorts in grey, City Edition.</p>\n<p>Milwaukee Bucks play in the NBA.</p>",
+     "ar": "<p>شورت كرة سلة لفريق ميلووكي باكس باللون الرمادي بإصدار المدينة.</p>\n<p>يلعب ميلووكي باكس في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "a5c7c9eca6e5e30e973cf549f7a88300e6d1e90ee3cd05373562633168c663c0"
+   }
+  },
+  "sw-shorts-219156712": {
+   "id": "gid://shopify/Product/15456375374128",
+   "title": "מכנסי כדורסל סן אנטוניו ספרס | כחול רויאל מהדורת עיר",
+   "handle": {
+    "before": "sw-shorts-219156712",
+    "after": "san-antonio-spurs-royal-blue-city-edition-shorts"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של סן אנטוניו ספרס בצבע כחול רויאל מהדורת עיר.</p>\n<p>סן אנטוניו ספרס משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>San Antonio Spurs basketball shorts in royal blue, City Edition.</p>\n<p>San Antonio Spurs play in the NBA.</p>",
+     "ar": "<p>شورت كرة سلة لفريق سان أنطونيو سبيرز باللون الأزرق الملكي، إصدار المدينة.</p>\n<p>يلعب سان أنطونيو سبيرز في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "3dcadb761c1648ce71251a85fb450474dbea82cdc5858c19c6f48b799c16ae8a"
+   }
+  },
+  "sw-shorts-219162501": {
+   "id": "gid://shopify/Product/15456375439664",
+   "title": "מכנסי כדורסל סן אנטוניו ספרס | ירוק עם כיסים",
+   "handle": {
+    "before": "sw-shorts-219162501",
+    "after": "san-antonio-spurs-green-pockets-shorts"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של סן אנטוניו ספרס בצבע ירוק עם כיסים.</p>\n<p>סן אנטוניו ספרס משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>San Antonio Spurs basketball shorts in green, with pockets.</p>\n<p>San Antonio Spurs play in the NBA.</p>",
+     "ar": "<p>شورت كرة سلة لفريق سان أنطونيو سبيرز باللون الأخضر، بجيوب.</p>\n<p>يلعب سان أنطونيو سبيرز في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "746095636970747d5a9a2b690b78051606f02b6ec12a9d2ef28199758d68fcca"
+   }
+  },
+  "sw-shorts-219162845": {
+   "id": "gid://shopify/Product/15456375472432",
+   "title": "מכנסי כדורסל סן אנטוניו ספרס | לבן עם כיסים",
+   "handle": {
+    "before": "sw-shorts-219162845",
+    "after": "san-antonio-spurs-white-pockets-shorts"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של סן אנטוניו ספרס בצבע לבן עם כיסים.</p>\n<p>סן אנטוניו ספרס משחקת ב־NBA.</p>\n</div>",
+     "en": "<p>San Antonio Spurs basketball shorts in white, with pockets.</p>\n<p>San Antonio Spurs play in the NBA.</p>",
+     "ar": "<p>شورت كرة سلة لفريق سان أنطونيو سبيرز باللون الأبيض، بجيوب.</p>\n<p>يلعب سان أنطونيو سبيرز في NBA.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "e6ad1a45f260364b8314b59eeab9213ae2702c3de5fa3ded49c522ce5063569b"
+   }
+  },
+  "sw-shorts-127671587": {
+   "id": "gid://shopify/Product/15308631671088",
+   "title": "מכנסי כדורסל ממפיס גריזליס 2023",
+   "handle": {
+    "before": "sw-shorts-127671587",
+    "after": "memphis-grizzlies-2023-shorts"
+   },
+   "descriptionHtml": {
+    "before": "<div dir=\"rtl\">\n<p>מכנסי כדורסל ממפיס גריזליס 2023</p>\n<p>מידות לבחירה: S, M, L, XL.</p>\n</div>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של ממפיס גריזליס דגם 2023.</p>\n<p>ממפיס גריזליס משחקת ב־NBA.</p>\n<ul>\n<li>מידות מבוגרים: S, M, L, XL.</li>\n</ul>\n</div>",
+     "en": "<p>Memphis Grizzlies basketball shorts, the 2023 version.</p>\n<p>Memphis Grizzlies play in the NBA.</p>\n<ul>\n<li>Adult sizes: S, M, L, XL.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق ممفيس غريزليز إصدار 2023.</p>\n<p>يلعب ممفيس غريزليز في NBA.</p>\n<ul>\n<li>مقاسات الكبار: S، M، L، XL.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "53e9a0e4da047c3ca91f0559746d22ab67041762a39b07d27f179e3900b9fa29"
+   }
+  },
+  "sw-shorts-166561732": {
+   "id": "gid://shopify/Product/15308631474480",
+   "title": "מכנסי כדורסל לוס אנג׳לס קליפרס לבן",
+   "handle": {
+    "before": "sw-shorts-166561732",
+    "after": "los-angeles-clippers-white-shorts"
+   },
+   "descriptionHtml": {
+    "before": "<div dir=\"rtl\">\n<p>מכנסי כדורסל לוס אנג׳לס קליפרס לבן</p>\n<p>מידות לבחירה: S, M, L, XL.</p>\n</div>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של לוס אנג׳לס קליפרס בצבע לבן.</p>\n<p>לוס אנג׳לס קליפרס משחקת ב־NBA.</p>\n<ul>\n<li>מידות מבוגרים: S, M, L, XL.</li>\n</ul>\n</div>",
+     "en": "<p>Los Angeles Clippers basketball shorts in white.</p>\n<p>Los Angeles Clippers play in the NBA.</p>\n<ul>\n<li>Adult sizes: S, M, L, XL.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق لوس أنجلوس كليبرز باللون الأبيض.</p>\n<p>يلعب لوس أنجلوس كليبرز في NBA.</p>\n<ul>\n<li>مقاسات الكبار: S، M، L، XL.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "52984db0b2680b40000565cf164a35ddfbe6e6ebe566b11b55eb17a1dde31c0d"
+   }
+  },
+  "sw-shorts-162704069": {
+   "id": "gid://shopify/Product/15308631572784",
+   "title": "מכנסי כדורסל שארלוט הורנטס רטרו 2024",
+   "handle": {
+    "before": "sw-shorts-162704069",
+    "after": "sw-shorts-162704069"
+   },
+   "descriptionHtml": {
+    "before": "<div dir=\"rtl\">\n<p>מכנסי כדורסל שארלוט הורנטס רטרו 2024</p>\n<p>מידות לבחירה: S, M, L, XL.</p>\n</div>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של שארלוט הורנטס בעיצוב רטרו דגם 2024.</p>\n<p>שארלוט הורנטס משחקת ב־NBA.</p>\n<ul>\n<li>מידות מבוגרים: S, M, L, XL.</li>\n</ul>\n</div>",
+     "en": "<p>Charlotte Hornets basketball shorts in a retro design, the 2024 version.</p>\n<p>Charlotte Hornets play in the NBA.</p>\n<ul>\n<li>Adult sizes: S, M, L, XL.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق شارلوت هورنتس بتصميم ريترو إصدار 2024.</p>\n<p>يلعب شارلوت هورنتس في NBA.</p>\n<ul>\n<li>مقاسات الكبار: S، M، L، XL.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "1dcef8984116fe4c288ad6465b992de6d097cf7d94c1c9d9d04a0e2a4ec0d121"
+   }
+  },
+  "sw-shorts-182185968": {
+   "id": "gid://shopify/Product/15308705136944",
+   "title": "מכנסי כדורסל לוס אנג׳לס קליפרס לבן 2025",
+   "handle": {
+    "before": "sw-shorts-182185968",
+    "after": "los-angeles-clippers-white-2025-shorts"
+   },
+   "descriptionHtml": {
+    "before": "<div dir=\"rtl\">\n<p>מכנסי כדורסל לוס אנג׳לס קליפרס לבן 2025</p>\n<p>מידות לבחירה: S, M, L, XL.</p>\n</div>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של לוס אנג׳לס קליפרס בצבע לבן דגם 2025.</p>\n<p>לוס אנג׳לס קליפרס משחקת ב־NBA.</p>\n<ul>\n<li>מידות מבוגרים: S, M, L, XL.</li>\n<li>מתאימים בעיצוב לגופיות לוס אנג׳לס קליפרס עם המספרים 2 (קוואי לנארד), 0 ו־13 (פול ג׳ורג׳). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>Los Angeles Clippers basketball shorts in white, the 2025 version.</p>\n<p>Los Angeles Clippers play in the NBA.</p>\n<ul>\n<li>Adult sizes: S, M, L, XL.</li>\n<li>They match the Los Angeles Clippers jerseys numbered 2 (Kawhi Leonard), 0 and 13 (Paul George) in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق لوس أنجلوس كليبرز باللون الأبيض إصدار 2025.</p>\n<p>يلعب لوس أنجلوس كليبرز في NBA.</p>\n<ul>\n<li>مقاسات الكبار: S، M، L، XL.</li>\n<li>يتطابق تصميمه مع قمصان لوس أنجلوس كليبرز بالأرقام 2 (كاواي ليونارد)، 0 و13 (بول جورج). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "bdf6e316ce3926f0dd8b5850ff82284f1dc4321419267a88901571d29e9c627b"
+   }
+  },
+  "sw-shorts-121082769": {
+   "id": "gid://shopify/Product/15308705399088",
+   "title": "מכנסי כדורסל פיניקס סאנס מהדורת עיר 2021",
+   "handle": {
+    "before": "sw-shorts-121082769",
+    "after": "phoenix-suns-city-edition-2021-shorts"
+   },
+   "descriptionHtml": {
+    "before": "<div dir=\"rtl\">\n<p>מכנסי כדורסל פיניקס סאנס מהדורת עיר 2021</p>\n<p>מידות לבחירה: S, M, L, XL.</p>\n</div>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>פיניקס סאנס: מכנסי כדורסל במהדורת העיר 2021.</p>\n<p>פיניקס סאנס משחקת ב־NBA.</p>\n<ul>\n<li>מידות מבוגרים: S, M, L, XL.</li>\n<li>מתאימים בעיצוב לגופיות פיניקס סאנס עם המספרים 35 (קווין דוראנט), 3 ו־22. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>Phoenix Suns: basketball shorts, City Edition 2021.</p>\n<p>Phoenix Suns play in the NBA.</p>\n<ul>\n<li>Adult sizes: S, M, L, XL.</li>\n<li>They match the Phoenix Suns jerseys numbered 35 (Kevin Durant), 3 and 22 in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>فينيكس صنز: شورت كرة سلة بإصدار المدينة 2021.</p>\n<p>يلعب فينيكس صنز في NBA.</p>\n<ul>\n<li>مقاسات الكبار: S، M، L، XL.</li>\n<li>يتطابق تصميمه مع قمصان فينيكس صنز بالأرقام 35 (كيفن دورانت)، 3 و22. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "0a089cf0f3ae098c91564d0e06957e051a2177b842ed6732d6aebf5bfb6ef905"
+   }
+  },
+  "sw-shorts-130836699": {
+   "id": "gid://shopify/Product/15308705300784",
+   "title": "מכנסי כדורסל לוס אנג׳לס קליפרס מהדורת עיר 2023",
+   "handle": {
+    "before": "sw-shorts-130836699",
+    "after": "los-angeles-clippers-city-edition-2023-shorts"
+   },
+   "descriptionHtml": {
+    "before": "<div dir=\"rtl\">\n<p>מכנסי כדורסל לוס אנג׳לס קליפרס מהדורת עיר 2023</p>\n<p>מידות לבחירה: S, M, L, XL.</p>\n</div>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של לוס אנג׳לס קליפרס במהדורת העיר 2023.</p>\n<p>לוס אנג׳לס קליפרס משחקת ב־NBA.</p>\n<ul>\n<li>מידות מבוגרים: S, M, L, XL.</li>\n<li>מתאימים בעיצוב לגופיות לוס אנג׳לס קליפרס עם המספרים 2 (קוואי לנארד) ו־13 (פול ג׳ורג׳). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>Los Angeles Clippers basketball shorts, City Edition 2023.</p>\n<p>Los Angeles Clippers play in the NBA.</p>\n<ul>\n<li>Adult sizes: S, M, L, XL.</li>\n<li>They match the Los Angeles Clippers jerseys numbered 2 (Kawhi Leonard) and 13 (Paul George) in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق لوس أنجلوس كليبرز بإصدار المدينة 2023.</p>\n<p>يلعب لوس أنجلوس كليبرز في NBA.</p>\n<ul>\n<li>مقاسات الكبار: S، M، L، XL.</li>\n<li>يتطابق تصميمه مع قمصان لوس أنجلوس كليبرز بالأرقام 2 (كاواي ليونارد) و13 (بول جورج). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "8bc3ef7b96a2af280f877c288e815d966f30e92d9c558d28ef30165216ff8239"
+   }
+  },
+  "sw-shorts-97018163": {
+   "id": "gid://shopify/Product/15308705661232",
+   "title": "מכנסי כדורסל לוס אנג׳לס קליפרס שחור מהדורת עיר 2021",
+   "handle": {
+    "before": "sw-shorts-97018163",
+    "after": "los-angeles-clippers-black-city-edition-2021-shorts"
+   },
+   "descriptionHtml": {
+    "before": "<div dir=\"rtl\">\n<p>מכנסי כדורסל לוס אנג׳לס קליפרס שחור מהדורת עיר 2021</p>\n<p>מידות לבחירה: S, M, L, XL.</p>\n</div>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של לוס אנג׳לס קליפרס בצבע שחור במהדורת העיר 2021.</p>\n<p>לוס אנג׳לס קליפרס משחקת ב־NBA.</p>\n<ul>\n<li>מידות מבוגרים: S, M, L, XL.</li>\n<li>מתאימים בעיצוב לגופיית לוס אנג׳לס קליפרס עם המספר 2 (קוואי לנארד). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>Los Angeles Clippers basketball shorts in black, City Edition 2021.</p>\n<p>Los Angeles Clippers play in the NBA.</p>\n<ul>\n<li>Adult sizes: S, M, L, XL.</li>\n<li>They match the Los Angeles Clippers jersey with number 2 (Kawhi Leonard) in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق لوس أنجلوس كليبرز باللون الأسود بإصدار المدينة 2021.</p>\n<p>يلعب لوس أنجلوس كليبرز في NBA.</p>\n<ul>\n<li>مقاسات الكبار: S، M، L، XL.</li>\n<li>يتطابق تصميمه مع قميص لوس أنجلوس كليبرز بالرقم 2 (كاواي ليونارد). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "8fcb262c689a406cbc182cfece006ff5cafd59f233074fc0affd91f7798ddea6"
+   }
+  },
+  "sw-shorts-134500600": {
+   "id": "gid://shopify/Product/15308705235248",
+   "title": "מכנסי כדורסל פילדלפיה 76׳ לבן",
+   "handle": {
+    "before": "sw-shorts-134500600",
+    "after": "philadelphia-76ers-white-shorts"
+   },
+   "descriptionHtml": {
+    "before": "<div dir=\"rtl\">\n<p>מכנסי כדורסל פילדלפיה 76׳ לבן</p>\n<p>מידות לבחירה: S, M, L, XL.</p>\n</div><p dir=\"rtl\">המחיר הוא לזוג מכנסיים אחד בצבע לבן.</p>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של פילדלפיה 76׳ בצבע לבן.</p>\n<p>פילדלפיה 76׳ משחקת ב־NBA.</p>\n<ul>\n<li>מידות מבוגרים: S, M, L, XL.</li>\n<li>מתאימים בעיצוב לגופיות פילדלפיה 76׳ עם המספרים 21 (ג׳ואל אמביד), 1, 20 ו־8. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>Philadelphia 76ers basketball shorts in white.</p>\n<p>Philadelphia 76ers play in the NBA.</p>\n<ul>\n<li>Adult sizes: S, M, L, XL.</li>\n<li>They match the Philadelphia 76ers jerseys numbered 21 (Joel Embiid), 1, 20 and 8 in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق فيلادلفيا سفنتي سيكسرز باللون الأبيض.</p>\n<p>يلعب فيلادلفيا سفنتي سيكسرز في NBA.</p>\n<ul>\n<li>مقاسات الكبار: S، M، L، XL.</li>\n<li>يتطابق تصميمه مع قمصان فيلادلفيا سفنتي سيكسرز بالأرقام 21 (جويل إمبيد)، 1، 20 و8. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "c33bbf7424f804feaf3725871ad882c6a2b9bc8083bbd4b781b31ba607624ac3"
+   }
+  },
+  "sw-shorts-117771218": {
+   "id": "gid://shopify/Product/15308705431856",
+   "title": "מכנסי כדורסל דאלאס מאבריקס כחול",
+   "handle": {
+    "before": "sw-shorts-117771218",
+    "after": "dallas-mavericks-blue-shorts"
+   },
+   "descriptionHtml": {
+    "before": "<div dir=\"rtl\">\n<p>מכנסי כדורסל דאלאס מאבריקס כחול</p>\n<p>מידות לבחירה: S, M, L, XL.</p>\n</div><p dir=\"rtl\">המחיר הוא לזוג מכנסיים אחד בצבע כחול.</p>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>דאלאס מאבריקס: מכנסי כדורסל בצבע כחול.</p>\n<p>דאלאס מאבריקס משחקת ב־NBA.</p>\n<ul>\n<li>מידות מבוגרים: S, M, L, XL.</li>\n</ul>\n</div>",
+     "en": "<p>Dallas Mavericks: basketball shorts in blue.</p>\n<p>Dallas Mavericks play in the NBA.</p>\n<ul>\n<li>Adult sizes: S, M, L, XL.</li>\n</ul>",
+     "ar": "<p>دالاس مافريكس: شورت كرة سلة باللون الأزرق.</p>\n<p>يلعب دالاس مافريكس في NBA.</p>\n<ul>\n<li>مقاسات الكبار: S، M، L، XL.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "d32d3ba835bdb992e955f0c1a29a725d298f51b874c6ed967c4d1efb0509c933"
+   }
+  },
+  "sw-shorts-102715980": {
+   "id": "gid://shopify/Product/15308705530160",
+   "title": "מכנסי כדורסל לוס אנג׳לס לייקרס לבן",
+   "handle": {
+    "before": "sw-shorts-102715980",
+    "after": "los-angeles-lakers-white-shorts"
+   },
+   "descriptionHtml": {
+    "before": "<div dir=\"rtl\">\n<p>מכנסי כדורסל לוס אנג׳לס לייקרס לבן</p>\n<p>מידות לבחירה: S, M, L, XL.</p>\n</div><p dir=\"rtl\">המחיר הוא לזוג מכנסיים אחד בצבע לבן.</p>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>לוס אנג׳לס לייקרס: מכנסי כדורסל בצבע לבן.</p>\n<p>לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>מידות מבוגרים: S, M, L, XL.</li>\n<li>מתאימים בעיצוב לגופיות לוס אנג׳לס לייקרס עם המספרים 23 (לברון ג׳יימס), 77 (לוקה דונצ׳יץ׳), 24 (קובי בראיינט) ו־0. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>Los Angeles Lakers: basketball shorts in white.</p>\n<p>Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Adult sizes: S, M, L, XL.</li>\n<li>They match the Los Angeles Lakers jerseys numbered 23 (LeBron James), 77 (Luka Dončić), 24 (Kobe Bryant) and 0 in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>لوس أنجلوس ليكرز: شورت كرة سلة باللون الأبيض.</p>\n<p>يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>مقاسات الكبار: S، M، L، XL.</li>\n<li>يتطابق تصميمه مع قمصان لوس أنجلوس ليكرز بالأرقام 23 (ليبرون جيمس)، 77 (لوكا دونتشيتش)، 24 (كوبي براينت) و0. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "5bd8bb5fbe0fc3821ec1a4cd014faae3871f1514ca1013cf46ca1c0f657dbebc"
+   }
+  },
+  "sw-football-249242458": {
+   "id": "gid://shopify/Product/15456245678384",
+   "title": "חולצת כדורגל יובנטוס ורודה עם עיטורים שחורים",
+   "handle": {
+    "before": "sw-football-249242458",
+    "after": "juventus-pink-black-trim-jersey"
+   },
+   "descriptionHtml": {
+    "before": "<p>חולצת כדורגל ורודה עם שרוולים קצרים, עיטורים שחורים וצווארון וי.</p>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת כדורגל של יובנטוס, בצבע ורוד עם עיטורים שחורים.</p>\n<p>יובנטוס משחקת בסרייה A.</p>\n</div>",
+     "en": "<p>Juventus football shirt, in pink with black trim.</p>\n<p>Juventus play in Serie A.</p>",
+     "ar": "<p>قميص كرة قدم لفريق يوفنتوس، باللون الوردي مع زخارف سوداء.</p>\n<p>يلعب يوفنتوس في الدوري الإيطالي.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "4e5a0315aa095366232950c8b6fc81aff95a2bdfd4a863f54a284c70faf7583a"
+   }
+  },
+  "sw-football-264347396": {
+   "id": "gid://shopify/Product/15456370229552",
+   "title": "חולצת כדורגל מכבי תל אביב | מהדורה מיוחדת",
+   "handle": {
+    "before": "sw-football-264347396",
+    "after": "maccabi-tel-aviv-special-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת כדורגל של מכבי תל אביב, במהדורה מיוחדת.</p>\n<p>מכבי תל אביב משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Maccabi Tel Aviv football shirt, Special Edition.</p>\n<p>Maccabi Tel Aviv play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص كرة قدم لفريق مكابي تل أبيب، بإصدار خاص.</p>\n<p>يلعب مكابي تل أبيب في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "119c21f54127f43fc14c870a7db2f0a000aa328d6147bb28a3f1b17a9b100cc8"
+   }
+  },
+  "sw-football-264347142": {
+   "id": "gid://shopify/Product/15456370295088",
+   "title": "חולצת בית בית״ר ירושלים | ילדים",
+   "handle": {
+    "before": "sw-football-264347142",
+    "after": "beitar-jerusalem-home-jersey-kids"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הבית של בית״ר ירושלים, לילדים.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי הבית. בית״ר ירושלים משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Beitar Jerusalem home shirt, for kids.</p>\n<p>This is the shirt the team wears at home games. Beitar Jerusalem play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص بيتار القدس الأساسي، للأطفال.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته على أرضه. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "46d81cc54d7b263157fb6c92df436550c6b39b883592a0f2c3f4f6a8153162e6"
+   }
+  },
+  "sw-football-263865378": {
+   "id": "gid://shopify/Product/15456370327856",
+   "title": "חולצת חוץ מכבי נתניה",
+   "handle": {
+    "before": "sw-football-263865378",
+    "after": "maccabi-netanya-away-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של מכבי נתניה.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. מכבי נתניה משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Maccabi Netanya away shirt.</p>\n<p>This is the shirt the team wears at away games. Maccabi Netanya play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص مكابي نتانيا الاحتياطي.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب مكابي نتانيا في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "e49148d55a2d52b878f6dfbb1751a42591cf7a192c44d15ebc9bf24ade719393"
+   }
+  },
+  "sw-football-263769049": {
+   "id": "gid://shopify/Product/15456370360624",
+   "title": "חולצת בית מכבי תל אביב | ילדים",
+   "handle": {
+    "before": "sw-football-263769049",
+    "after": "maccabi-tel-aviv-home-jersey-kids"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הבית של מכבי תל אביב, לילדים.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי הבית. מכבי תל אביב משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Maccabi Tel Aviv home shirt, for kids.</p>\n<p>This is the shirt the team wears at home games. Maccabi Tel Aviv play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص مكابي تل أبيب الأساسي، للأطفال.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته على أرضه. يلعب مكابي تل أبيب في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "309b60daf664e7cc20508cda3739ab21443581df9fe1fd9293ed1b7501743fdd"
+   }
+  },
+  "sw-football-263372805": {
+   "id": "gid://shopify/Product/15456370426160",
+   "title": "חולצת רטרו מכבי תל אביב 2015/16",
+   "handle": {
+    "before": "sw-football-263372805",
+    "after": "maccabi-tel-aviv-retro-jersey-2015-16"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הרטרו של מכבי תל אביב מעונת 2015/16.</p>\n<p>עיצוב רטרו בהשראת חולצה קלאסית של מכבי תל אביב. מכבי תל אביב משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Maccabi Tel Aviv retro shirt from the 2015/16 season.</p>\n<p>A retro design based on a classic Maccabi Tel Aviv shirt. Maccabi Tel Aviv play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص مكابي تل أبيب الريترو من موسم 2015/16.</p>\n<p>تصميم ريترو مستوحى من قميص كلاسيكي لفريق مكابي تل أبيب. يلعب مكابي تل أبيب في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "3f28c820e12c565aef70a353d0fc0c57b9566a0ec6950dd33c6ecb627d5f8c71"
+   }
+  },
+  "sw-football-263039000": {
+   "id": "gid://shopify/Product/15456370458928",
+   "title": "חולצת רטרו הפועל באר שבע 1984/85",
+   "handle": {
+    "before": "sw-football-263039000",
+    "after": "hapoel-beer-sheva-retro-jersey-1984-85"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הרטרו של הפועל באר שבע מעונת 1984/85.</p>\n<p>עיצוב רטרו בהשראת חולצה קלאסית של הפועל באר שבע. הפועל באר שבע משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Hapoel Be'er Sheva retro shirt from the 1984/85 season.</p>\n<p>A retro design based on a classic Hapoel Be'er Sheva shirt. Hapoel Be'er Sheva play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص هبوعيل بئر السبع الريترو من موسم 1984/85.</p>\n<p>تصميم ريترو مستوحى من قميص كلاسيكي لفريق هبوعيل بئر السبع. يلعب هبوعيل بئر السبع في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "7b904e26efe116d6930de82bbbb35babe002b4bf67b248a9510fad3ce2ebbaf4"
+   }
+  },
+  "sw-football-260619218": {
+   "id": "gid://shopify/Product/15456370491696",
+   "title": "חולצת רטרו בית״ר ירושלים 1991/92",
+   "handle": {
+    "before": "sw-football-260619218",
+    "after": "beitar-jerusalem-retro-jersey-1991-92"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הרטרו של בית״ר ירושלים מעונת 1991/92.</p>\n<p>עיצוב רטרו בהשראת חולצה קלאסית של בית״ר ירושלים. בית״ר ירושלים משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Beitar Jerusalem retro shirt from the 1991/92 season.</p>\n<p>A retro design based on a classic Beitar Jerusalem shirt. Beitar Jerusalem play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص بيتار القدس الريترو من موسم 1991/92.</p>\n<p>تصميم ريترو مستوحى من قميص كلاسيكي لفريق بيتار القدس. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "8ef7d0681fe555cbadb74cb4a0c20ab134bb08eb9703684ccfcc0e86ce93127a"
+   }
+  },
+  "sw-football-260205651": {
+   "id": "gid://shopify/Product/15456370524464",
+   "title": "חולצת בית הפועל באר שבע",
+   "handle": {
+    "before": "sw-football-260205651",
+    "after": "hapoel-beer-sheva-home-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הבית של הפועל באר שבע.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי הבית. הפועל באר שבע משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Hapoel Be'er Sheva home shirt.</p>\n<p>This is the shirt the team wears at home games. Hapoel Be'er Sheva play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص هبوعيل بئر السبع الأساسي.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته على أرضه. يلعب هبوعيل بئر السبع في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "3b07f325a07be858d95dee041b102265f3cd62a36b34da214534c48221c3151d"
+   }
+  },
+  "sw-jerseys-253376467": {
+   "id": "gid://shopify/Product/15456370622768",
+   "title": "גופיית כדורסל יוטה ג׳אז מספר 00 | סגול",
+   "handle": {
+    "before": "sw-jerseys-253376467",
+    "after": "utah-jazz-00-purple-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>יוטה ג׳אז, מספר 00: גופיית כדורסל בצבע סגול.</p>\n<p>יוטה ג׳אז משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Utah Jazz #00: a basketball jersey in purple.</p>\n<p>Utah Jazz play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>يوتا جاز، رقم 00: قميص كرة سلة باللون البنفسجي.</p>\n<p>يلعب يوتا جاز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "eb57db4acb05697f5d40cb33251ba507fd2be7cdc368d5acba815890bb0e23ff"
+   }
+  },
+  "sw-jerseys-253376441": {
+   "id": "gid://shopify/Product/15456370655536",
+   "title": "גופיית כדורסל יוטה ג׳אז מספר 00 | לבן",
+   "handle": {
+    "before": "sw-jerseys-253376441",
+    "after": "utah-jazz-00-white-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>יוטה ג׳אז, מספר 00: גופיית כדורסל בצבע לבן.</p>\n<p>יוטה ג׳אז משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Utah Jazz #00: a basketball jersey in white.</p>\n<p>Utah Jazz play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>يوتا جاز، رقم 00: قميص كرة سلة باللون الأبيض.</p>\n<p>يلعب يوتا جاز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "db3b9fffe84dee463c926213a8c0e22264501f2331d39df563e46039629a0784"
+   }
+  },
+  "sw-jerseys-252961584": {
+   "id": "gid://shopify/Product/15456370688304",
+   "title": "גופיית כדורסל שארלוט הורנטס מספר 7 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-252961584",
+    "after": "charlotte-hornets-7-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של שארלוט הורנטס במהדורת העיר עם המספר 7.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. הקבוצה: שארלוט הורנטס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A Charlotte Hornets jersey with number 7, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Team: Charlotte Hornets, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص شارلوت هورنتس بإصدار المدينة بالرقم 7.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. الفريق: شارلوت هورنتس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "bb924652e667f3d59079df5bbdb31ce2a8d551af3f38c7b688bbb21253fa1f6f"
+   }
+  },
+  "sw-jerseys-248774587": {
+   "id": "gid://shopify/Product/15456372719920",
+   "title": "גופיית כדורסל בוסטון סלטיקס מספר 88 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-248774587",
+    "after": "boston-celtics-88-white-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופיית כדורסל של בוסטון סלטיקס עם המספר 88, בצבע לבן במהדורת העיר.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. הקבוצה: בוסטון סלטיקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Boston Celtics basketball jersey with number 88, in white, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Team: Boston Celtics, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص كرة سلة لفريق بوسطن سيلتيكس بالرقم 88، باللون الأبيض بإصدار المدينة.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. الفريق: بوسطن سيلتيكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל בוסטון סלטיקס מספר 88 לבן מהדורת עיר",
+     "en": "Boston Celtics #88 Basketball Jersey – White City Edition",
+     "ar": "قميص كرة سلة بوسطن سيلتيكس رقم 88 أبيض"
+    }
+   },
+   "digests": {
+    "body_html": "2f251ff2579fd72ceb72eb989efda68ed3a40355c212cb618780ba82484cf829",
+    "meta_title": "fc3dbadeb76740b00204c188ac5ae619615a34308e90775f3c84bfab6a129b13"
+   }
+  },
+  "sw-jerseys-221706903": {
+   "id": "gid://shopify/Product/15456372752688",
+   "title": "גופיית כדורסל טורונטו ראפטורס מספר 3 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-221706903",
+    "after": "toronto-raptors-3-black-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של טורונטו ראפטורס בצבע שחור במהדורת העיר עם המספר 3.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. טורונטו ראפטורס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A Toronto Raptors jersey with number 3, in black, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Toronto Raptors play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص تورونتو رابتورز باللون الأسود بإصدار المدينة بالرقم 3.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. يلعب تورونتو رابتورز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל טורונטו ראפטורס מספר 3 שחור מהדורת עיר",
+     "en": "Toronto Raptors #3 Basketball Jersey – Black City Edition",
+     "ar": "قميص كرة سلة تورونتو رابتورز رقم 3 أسود"
+    }
+   },
+   "digests": {
+    "body_html": "4baf540c4e4494837ef4274e416488a46ee60029d744e42cdc5f391671ebe070",
+    "meta_title": "27dcf3821527492b1cb3bd10acb7db6a7f0907b93607359f15c128d004b5054e"
+   }
+  },
+  "sw-jerseys-221706388": {
+   "id": "gid://shopify/Product/15456372785456",
+   "title": "גופיית כדורסל טורונטו ראפטורס מספר 9 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-221706388",
+    "after": "toronto-raptors-9-black-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של טורונטו ראפטורס בצבע שחור במהדורת העיר עם המספר 9.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. הקבוצה: טורונטו ראפטורס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A Toronto Raptors jersey with number 9, in black, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Team: Toronto Raptors, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص تورونتو رابتورز باللون الأسود بإصدار المدينة بالرقم 9.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. الفريق: تورونتو رابتورز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל טורונטו ראפטורס מספר 9 שחור מהדורת עיר",
+     "en": "Toronto Raptors #9 Basketball Jersey – Black City Edition",
+     "ar": "قميص كرة سلة تورونتو رابتورز رقم 9 أسود"
+    }
+   },
+   "digests": {
+    "body_html": "01b929f4db63f08dba9a7e051d83ad62aee36616db77d586a6201400fb09f9f1",
+    "meta_title": "0a7581f4be1087e60aef1e874deffa47a2f1e86e80a7fe62bbbc48a70e479b4e"
+   }
+  },
+  "sw-jerseys-219635747": {
+   "id": "gid://shopify/Product/15456372850992",
+   "title": "גופיית כדורסל יוטה ג׳אז מספר 19 | לבן",
+   "handle": {
+    "before": "sw-jerseys-219635747",
+    "after": "utah-jazz-19-white-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופיית כדורסל של יוטה ג׳אז עם המספר 19, בצבע לבן.</p>\n<p>הקבוצה: יוטה ג׳אז, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Utah Jazz basketball jersey with number 19, in white.</p>\n<p>Team: Utah Jazz, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص كرة سلة لفريق يوتا جاز بالرقم 19، باللون الأبيض.</p>\n<p>الفريق: يوتا جاز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "c2a870159794ee13bc05e2523e2e4d5e1c5994f27c44bce100c108efe78462d1"
+   }
+  },
+  "sw-jerseys-219635700": {
+   "id": "gid://shopify/Product/15456372883760",
+   "title": "גופיית כדורסל יוטה ג׳אז מספר 23 | לבן",
+   "handle": {
+    "before": "sw-jerseys-219635700",
+    "after": "utah-jazz-23-white-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של יוטה ג׳אז בצבע לבן עם המספר 23.</p>\n<p>יוטה ג׳אז משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A Utah Jazz jersey with number 23, in white.</p>\n<p>Utah Jazz play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص يوتا جاز باللون الأبيض بالرقم 23.</p>\n<p>يلعب يوتا جاز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "de761c58130c084e6402c572ff438658e910931cb847a5e024a913db647ff6d1"
+   }
+  },
+  "sw-jerseys-219635602": {
+   "id": "gid://shopify/Product/15456372916528",
+   "title": "גופיית כדורסל יוטה ג׳אז מספר 19 | סגול",
+   "handle": {
+    "before": "sw-jerseys-219635602",
+    "after": "utah-jazz-19-purple-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של יוטה ג׳אז בצבע סגול עם המספר 19.</p>\n<p>הקבוצה: יוטה ג׳אז, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A Utah Jazz jersey with number 19, in purple.</p>\n<p>Team: Utah Jazz, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص يوتا جاز باللون البنفسجي بالرقم 19.</p>\n<p>الفريق: يوتا جاز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "b4f77cc67c7c7bce0054451d426f3d37c9ab25766e70b67a1a3060a3ba3d6c89"
+   }
+  },
+  "sw-jerseys-219635422": {
+   "id": "gid://shopify/Product/15456372949296",
+   "title": "גופיית כדורסל יוטה ג׳אז מספר 23 | סגול",
+   "handle": {
+    "before": "sw-jerseys-219635422",
+    "after": "utah-jazz-23-purple-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופיית כדורסל של יוטה ג׳אז עם המספר 23, בצבע סגול.</p>\n<p>יוטה ג׳אז משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Utah Jazz basketball jersey with number 23, in purple.</p>\n<p>Utah Jazz play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص كرة سلة لفريق يوتا جاز بالرقم 23، باللون البنفسجي.</p>\n<p>يلعب يوتا جاز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "b3945841c5898d4ab3dd1553d17a9c5ff90b825cd348e0d61461003c4f592df1"
+   }
+  },
+  "sw-jerseys-219634452": {
+   "id": "gid://shopify/Product/15456372982064",
+   "title": "גופיית כדורסל דנבר נאגטס מספר 32 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-219634452",
+    "after": "denver-nuggets-32-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>דנבר נאגטס, מספר 32: גופיית כדורסל במהדורת העיר.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. הקבוצה: דנבר נאגטס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Denver Nuggets #32: a basketball jersey, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Team: Denver Nuggets, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>دنفر ناغتس، رقم 32: قميص كرة سلة بإصدار المدينة.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. الفريق: دنفر ناغتس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "aaeb78ef4f0fde73f1c20aba1c6ee9b59a4b2e63ccddb16b3a4799c2190f3529"
+   }
+  },
+  "sw-jerseys-219633729": {
+   "id": "gid://shopify/Product/15456373047600",
+   "title": "גופיית כדורסל שיקגו בולס מספר 3 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-219633729",
+    "after": "chicago-bulls-3-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופיית כדורסל של שיקגו בולס עם המספר 3, במהדורת העיר.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. הקבוצה: שיקגו בולס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Chicago Bulls basketball jersey with number 3, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Team: Chicago Bulls, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص كرة سلة لفريق شيكاغو بولز بالرقم 3، بإصدار المدينة.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. الفريق: شيكاغو بولز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "6feb23c52340182203019d46028c44d478c0b5b84110c9bf8cd3555c2081a450"
+   }
+  },
+  "sw-jerseys-219633623": {
+   "id": "gid://shopify/Product/15456373080368",
+   "title": "גופיית כדורסל שיקגו בולס מספר 14 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-219633623",
+    "after": "chicago-bulls-14-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של שיקגו בולס במהדורת העיר עם המספר 14.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. שיקגו בולס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A Chicago Bulls jersey with number 14, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Chicago Bulls play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص شيكاغو بولز بإصدار المدينة بالرقم 14.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. يلعب شيكاغو بولز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "8626a8fc5edabc554807fcbdbbd5ccade49a1e661d9987f0f999251fd5c36a1f"
+   }
+  },
+  "sw-jerseys-219633257": {
+   "id": "gid://shopify/Product/15456373113136",
+   "title": "גופיית כדורסל שיקגו בולס מספר 0 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-219633257",
+    "after": "chicago-bulls-0-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של שיקגו בולס במהדורת העיר עם המספר 0.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. שיקגו בולס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A Chicago Bulls jersey with number 0, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Chicago Bulls play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص شيكاغو بولز بإصدار المدينة بالرقم 0.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. يلعب شيكاغو بولز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "0fd97ff00783fed77c4e579adcdbaf064bbc6f8c7d16aed5aaf97b8f941e4070"
+   }
+  },
+  "sw-jerseys-213848648": {
+   "id": "gid://shopify/Product/15456373145904",
+   "title": "גופיית כדורסל ניו אורלינס פליקנס מספר 3 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-213848648",
+    "after": "new-orleans-pelicans-3-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופיית כדורסל של ניו אורלינס פליקנס עם המספר 3, במהדורת העיר.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. הקבוצה: ניו אורלינס פליקנס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>New Orleans Pelicans basketball jersey with number 3, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Team: New Orleans Pelicans, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص كرة سلة لفريق نيو أورلينز بيليكانز بالرقم 3، بإصدار المدينة.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. الفريق: نيو أورلينز بيليكانز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "d86880e961c0efdd2b138d90c0a6dc16228ff57447bfd274f71fa4ef18a7f59d"
+   }
+  },
+  "sw-jerseys-216320436": {
+   "id": "gid://shopify/Product/15456373211440",
+   "title": "גופיית כדורסל דאלאס מאבריקס מספר 31 | ירוק | רטרו",
+   "handle": {
+    "before": "sw-jerseys-216320436",
+    "after": "dallas-mavericks-31-green-retro-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של דאלאס מאבריקס בצבע ירוק בעיצוב רטרו עם המספר 31.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של דאלאס מאבריקס. הקבוצה: דאלאס מאבריקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A Dallas Mavericks jersey with number 31, in green, in a retro design.</p>\n<p>A retro design inspired by classic Dallas Mavericks jerseys. Team: Dallas Mavericks, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص دالاس مافريكس باللون الأخضر بتصميم ريترو بالرقم 31.</p>\n<p>تصميم ريترو مستوحى من قمصان دالاس مافريكس الكلاسيكية. الفريق: دالاس مافريكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "3012094851476aeb29d23ee185f81717955f0939e304ad72c041342d85f8424f"
+   }
+  },
+  "sw-jerseys-216320415": {
+   "id": "gid://shopify/Product/15456373276976",
+   "title": "גופיית כדורסל דאלאס מאבריקס מספר 5 | ירוק | רטרו",
+   "handle": {
+    "before": "sw-jerseys-216320415",
+    "after": "dallas-mavericks-5-green-retro-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופיית כדורסל של דאלאס מאבריקס עם המספר 5, בצבע ירוק בעיצוב רטרו.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של דאלאס מאבריקס. דאלאס מאבריקס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Dallas Mavericks basketball jersey with number 5, in green, in a retro design.</p>\n<p>A retro design inspired by classic Dallas Mavericks jerseys. Dallas Mavericks play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص كرة سلة لفريق دالاس مافريكس بالرقم 5، باللون الأخضر بتصميم ريترو.</p>\n<p>تصميم ريترو مستوحى من قمصان دالاس مافريكس الكلاسيكية. يلعب دالاس مافريكس في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "40c887e5ea7dae67b78faa3016f1bc776513b131ee7d6c1a956a4dfc44efd48d"
+   }
+  },
+  "sw-jerseys-210402986": {
+   "id": "gid://shopify/Product/15456373440816",
+   "title": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 16 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-210402986",
+    "after": "portland-trail-blazers-16-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופיית כדורסל של פורטלנד טרייל בלייזרס עם המספר 16, במהדורת העיר.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. הקבוצה: פורטלנד טרייל בלייזרס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Portland Trail Blazers basketball jersey with number 16, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Team: Portland Trail Blazers, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص كرة سلة لفريق بورتلاند ترايل بليزرز بالرقم 16، بإصدار المدينة.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. الفريق: بورتلاند ترايل بليزرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "972ebaf0cc661b908fa7380263708524105dd700e2e3ad1dcc4696ce039c801e"
+   }
+  },
+  "sw-jerseys-209084671": {
+   "id": "gid://shopify/Product/15456373473584",
+   "title": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 16 | לבן",
+   "handle": {
+    "before": "sw-jerseys-209084671",
+    "after": "portland-trail-blazers-16-white-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>פורטלנד טרייל בלייזרס, מספר 16: גופיית כדורסל בצבע לבן.</p>\n<p>הקבוצה: פורטלנד טרייל בלייזרס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Portland Trail Blazers #16: a basketball jersey in white.</p>\n<p>Team: Portland Trail Blazers, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>بورتلاند ترايل بليزرز، رقم 16: قميص كرة سلة باللون الأبيض.</p>\n<p>الفريق: بورتلاند ترايل بليزرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "4bf9b48f855de0d5186a603e3a903403892e186b0b1f64b93188bd61dd6b3016"
+   }
+  },
+  "sw-jerseys-209083044": {
+   "id": "gid://shopify/Product/15456373539120",
+   "title": "גופיית כדורסל מינסוטה טימברוולבס מספר 25 | רטרו",
+   "handle": {
+    "before": "sw-jerseys-209083044",
+    "after": "minnesota-timberwolves-25-retro-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מינסוטה טימברוולבס, מספר 25: גופיית כדורסל בעיצוב רטרו.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של מינסוטה טימברוולבס. הקבוצה: מינסוטה טימברוולבס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Minnesota Timberwolves #25: a basketball jersey in a retro design.</p>\n<p>A retro design inspired by classic Minnesota Timberwolves jerseys. Team: Minnesota Timberwolves, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>مينيسوتا تمبروولفز، رقم 25: قميص كرة سلة بتصميم ريترو.</p>\n<p>تصميم ريترو مستوحى من قمصان مينيسوتا تمبروولفز الكلاسيكية. الفريق: مينيسوتا تمبروولفز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "bdf4804f24d6d55a579abf5ca8e2b3939726d6ae33fac50d1fd160eea24a9ec2"
+   }
+  },
+  "sw-jerseys-151101070": {
+   "id": "gid://shopify/Product/15456373571888",
+   "title": "גופיית כדורסל ניו אורלינס פליקנס מספר 14 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-151101070",
+    "after": "new-orleans-pelicans-14-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של ניו אורלינס פליקנס במהדורת העיר עם המספר 14.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. ניו אורלינס פליקנס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A New Orleans Pelicans jersey with number 14, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. New Orleans Pelicans play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص نيو أورلينز بيليكانز بإصدار المدينة بالرقم 14.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. يلعب نيو أورلينز بيليكانز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "c0ae295f294eb6aa039e3e5daed9f03ae30a2574bcb0dbafc08c95ead4a8ba29"
+   }
+  },
+  "sw-jerseys-160275115": {
+   "id": "gid://shopify/Product/15456373637424",
+   "title": "גופיית כדורסל יוסטון רוקטס מספר 28 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-160275115",
+    "after": "houston-rockets-28-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של יוסטון רוקטס במהדורת העיר עם המספר 28.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. יוסטון רוקטס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A Houston Rockets jersey with number 28, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Houston Rockets play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص هيوستن روكتس بإصدار المدينة بالرقم 28.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. يلعب هيوستن روكتس في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "b0dabe0901527998266b59ce40ba9a6299bc710bbb5300234b8bd49d6e397072"
+   }
+  },
+  "sw-football-257882682": {
+   "id": "gid://shopify/Product/15456373670192",
+   "title": "חולצת חוץ בית״ר ירושלים 24/25 | לבן עם פסים אלכסוניים",
+   "handle": {
+    "before": "sw-football-257882682",
+    "after": "beitar-jerusalem-away-white-jersey-24-25"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של בית״ר ירושלים לעונת 24/25, בצבע לבן.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. בית״ר ירושלים משחקת בליגת העל.</p>\n<ul>\n<li>פרט מזהה: לבן עם פסים אלכסוניים.</li>\n</ul>\n</div>",
+     "en": "<p>Beitar Jerusalem away shirt for the 24/25 season, in white.</p>\n<p>This is the shirt the team wears at away games. Beitar Jerusalem play in the Israeli Premier League.</p>\n<ul>\n<li>Look: white with diagonal stripes.</li>\n</ul>",
+     "ar": "<p>قميص بيتار القدس الاحتياطي لموسم 24/25، باللون الأبيض.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>\n<ul>\n<li>التفاصيل: أبيض بخطوط مائلة.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "777840f4e82ead380521409cd3d438d977aceaf065365918d3e130aafd893d6c"
+   }
+  },
+  "sw-football-257882401": {
+   "id": "gid://shopify/Product/15456373702960",
+   "title": "חולצת חוץ בית״ר ירושלים 25/26 | שחור וצהוב",
+   "handle": {
+    "before": "sw-football-257882401",
+    "after": "beitar-jerusalem-away-black-yellow-jersey-25-26"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של בית״ר ירושלים לעונת 25/26, בצבעים שחור וצהוב.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. בית״ר ירושלים משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Beitar Jerusalem away shirt for the 25/26 season, in black and yellow.</p>\n<p>This is the shirt the team wears at away games. Beitar Jerusalem play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص بيتار القدس الاحتياطي لموسم 25/26، باللونين الأسود والأصفر.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "89c98c77d9d7e5fb95c62e7c1b83e93014834ac927c81b28874546d00c0b5ee5"
+   }
+  },
+  "sw-football-257882086": {
+   "id": "gid://shopify/Product/15456373735728",
+   "title": "חולצת חוץ בית״ר ירושלים 25/26 | שחור ולבן",
+   "handle": {
+    "before": "sw-football-257882086",
+    "after": "beitar-jerusalem-away-black-white-jersey-25-26"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של בית״ר ירושלים לעונת 25/26, בצבעים שחור ולבן.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. בית״ר ירושלים משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Beitar Jerusalem away shirt for the 25/26 season, in black and white.</p>\n<p>This is the shirt the team wears at away games. Beitar Jerusalem play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص بيتار القدس الاحتياطي لموسم 25/26، باللونين الأسود والأبيض.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "4254d89621d36c233bd11c2dac04452af8273c07d12e54b240a9ebc62043da09"
+   }
+  },
+  "sw-football-257876633": {
+   "id": "gid://shopify/Product/15456373768496",
+   "title": "חולצת חוץ בית״ר ירושלים 26/27 | אפור כהה וצהוב",
+   "handle": {
+    "before": "sw-football-257876633",
+    "after": "beitar-jerusalem-away-dark-grey-yellow-jersey-26-27"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של בית״ר ירושלים לעונת 26/27, בצבעים אפור כהה וצהוב.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. בית״ר ירושלים משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Beitar Jerusalem away shirt for the 26/27 season, in dark grey and yellow.</p>\n<p>This is the shirt the team wears at away games. Beitar Jerusalem play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص بيتار القدس الاحتياطي لموسم 26/27، باللونين الرمادي الداكن والأصفر.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "970f2b04b5b047f2496a1ade1ce56ed4857b91abac476db50bcaf84d6fc76d78"
+   }
+  },
+  "sw-football-257742943": {
+   "id": "gid://shopify/Product/15456373834032",
+   "title": "חולצת חוץ הפועל חיפה 26/27 | כחול כהה ואדום",
+   "handle": {
+    "before": "sw-football-257742943",
+    "after": "hapoel-haifa-away-dark-blue-red-jersey-26-27"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של הפועל חיפה לעונת 26/27, בצבעים כחול כהה ואדום.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. הפועל חיפה משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Hapoel Haifa away shirt for the 26/27 season, in dark blue and red.</p>\n<p>This is the shirt the team wears at away games. Hapoel Haifa play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص هبوعيل حيفا الاحتياطي لموسم 26/27، باللونين الأزرق الداكن والأحمر.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب هبوعيل حيفا في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "f15c1ec46579caa145332957bc2ad30777852e839e8c0bfcf045c1ff4917dc35"
+   }
+  },
+  "sw-football-257742855": {
+   "id": "gid://shopify/Product/15456373866800",
+   "title": "חולצת חוץ הפועל חיפה 26/27 | לבן ואדום",
+   "handle": {
+    "before": "sw-football-257742855",
+    "after": "hapoel-haifa-away-white-red-jersey-26-27"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של הפועל חיפה לעונת 26/27, בצבעים לבן ואדום.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. הפועל חיפה משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Hapoel Haifa away shirt for the 26/27 season, in white and red.</p>\n<p>This is the shirt the team wears at away games. Hapoel Haifa play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص هبوعيل حيفا الاحتياطي لموسم 26/27، باللونين الأبيض والأحمر.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب هبوعيل حيفا في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "a5ea2716eaf493a368a4a40d8b5415410a29f85f8629f489df569cbaf1640dce"
+   }
+  },
+  "sw-football-257742188": {
+   "id": "gid://shopify/Product/15456373899568",
+   "title": "חולצת בית מכבי נתניה 26/27 | צהוב",
+   "handle": {
+    "before": "sw-football-257742188",
+    "after": "maccabi-netanya-home-yellow-jersey-26-27"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הבית של מכבי נתניה לעונת 26/27, בצבע צהוב.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי הבית. מכבי נתניה משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Maccabi Netanya home shirt for the 26/27 season, in yellow.</p>\n<p>This is the shirt the team wears at home games. Maccabi Netanya play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص مكابي نتانيا الأساسي لموسم 26/27، باللون الأصفر.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته على أرضه. يلعب مكابي نتانيا في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "6ba356c61aa43f8e606db068edfbac395bfbe2b3b2338ad1990f8e3a3c3d9905"
+   }
+  },
+  "sw-football-257741062": {
+   "id": "gid://shopify/Product/15456373932336",
+   "title": "חולצת בית בית״ר ירושלים 25/26 | צהוב ושחור",
+   "handle": {
+    "before": "sw-football-257741062",
+    "after": "beitar-jerusalem-home-yellow-black-jersey-25-26"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הבית של בית״ר ירושלים לעונת 25/26, בצבעים צהוב ושחור.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי הבית. בית״ר ירושלים משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Beitar Jerusalem home shirt for the 25/26 season, in yellow and black.</p>\n<p>This is the shirt the team wears at home games. Beitar Jerusalem play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص بيتار القدس الأساسي لموسم 25/26، باللونين الأصفر والأسود.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته على أرضه. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "a960dc0030aea7fd45f4d49a33f939040f538de986e64a1c07372e1364f958e9"
+   }
+  },
+  "sw-football-257740943": {
+   "id": "gid://shopify/Product/15456373997872",
+   "title": "חולצת חוץ בית״ר ירושלים 25/26 | תכלת",
+   "handle": {
+    "before": "sw-football-257740943",
+    "after": "beitar-jerusalem-away-light-blue-jersey-25-26"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של בית״ר ירושלים לעונת 25/26, בצבע תכלת.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. בית״ר ירושלים משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Beitar Jerusalem away shirt for the 25/26 season, in light blue.</p>\n<p>This is the shirt the team wears at away games. Beitar Jerusalem play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص بيتار القدس الاحتياطي لموسم 25/26، باللون السماوي.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "57b456f68dcc0b60475f613dfc98d59b7740d36f560ce5ddaa46502738d105b9"
+   }
+  },
+  "sw-football-257740544": {
+   "id": "gid://shopify/Product/15456374128944",
+   "title": "חולצת רטרו בית״ר ירושלים 95/96 | צהוב עם פסים שחורים רחבים",
+   "handle": {
+    "before": "sw-football-257740544",
+    "after": "beitar-jerusalem-retro-yellow-wide-black-stripes-jersey-95-96"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הרטרו של בית״ר ירושלים מעונת 95/96, בצבע צהוב עם פסים שחורים רחבים.</p>\n<p>עיצוב רטרו בהשראת חולצה קלאסית של בית״ר ירושלים. בית״ר ירושלים משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Beitar Jerusalem retro shirt from the 95/96 season, in yellow with wide black stripes.</p>\n<p>A retro design based on a classic Beitar Jerusalem shirt. Beitar Jerusalem play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص بيتار القدس الريترو من موسم 95/96، باللون الأصفر بخطوط سوداء عريضة.</p>\n<p>تصميم ريترو مستوحى من قميص كلاسيكي لفريق بيتار القدس. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "bb459dbb5326192cd0801541d22049080c65c10f2fd817c3c9feb99e9b34cf97"
+   }
+  },
+  "sw-football-257740436": {
+   "id": "gid://shopify/Product/15456374161712",
+   "title": "חולצת רטרו בית״ר ירושלים 96/97 | שחור וצהוב",
+   "handle": {
+    "before": "sw-football-257740436",
+    "after": "beitar-jerusalem-retro-black-yellow-jersey-96-97"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הרטרו של בית״ר ירושלים מעונת 96/97, בצבעים שחור וצהוב.</p>\n<p>עיצוב רטרו בהשראת חולצה קלאסית של בית״ר ירושלים. בית״ר ירושלים משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Beitar Jerusalem retro shirt from the 96/97 season, in black and yellow.</p>\n<p>A retro design based on a classic Beitar Jerusalem shirt. Beitar Jerusalem play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص بيتار القدس الريترو من موسم 96/97، باللونين الأسود والأصفر.</p>\n<p>تصميم ريترو مستوحى من قميص كلاسيكي لفريق بيتار القدس. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "6e1fcd08861769f3e208b2d3cfb429b65fd571d036c83e187f0bf12374439920"
+   }
+  },
+  "sw-football-257739914": {
+   "id": "gid://shopify/Product/15456374194480",
+   "title": "חולצת רטרו בית״ר ירושלים 06/07 | פסים צהובים ושחורים",
+   "handle": {
+    "before": "sw-football-257739914",
+    "after": "beitar-jerusalem-retro-yellow-jersey-06-07"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הרטרו של בית״ר ירושלים מעונת 06/07, בצבע צהוב.</p>\n<p>עיצוב רטרו בהשראת חולצה קלאסית של בית״ר ירושלים. בית״ר ירושלים משחקת בליגת העל.</p>\n<ul>\n<li>פרט מזהה: פסים צהובים ושחורים.</li>\n</ul>\n</div>",
+     "en": "<p>Beitar Jerusalem retro shirt from the 06/07 season, in yellow.</p>\n<p>A retro design based on a classic Beitar Jerusalem shirt. Beitar Jerusalem play in the Israeli Premier League.</p>\n<ul>\n<li>Look: yellow and black stripes.</li>\n</ul>",
+     "ar": "<p>قميص بيتار القدس الريترو من موسم 06/07، باللون الأصفر.</p>\n<p>تصميم ريترو مستوحى من قميص كلاسيكي لفريق بيتار القدس. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>\n<ul>\n<li>التفاصيل: خطوط صفراء وسوداء.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "93a90fd63847ce66c860f96efcc1429ad61227f5ce3eaae7afaee3dc233cc31d"
+   }
+  },
+  "sw-football-257739067": {
+   "id": "gid://shopify/Product/15456374260016",
+   "title": "חולצת חוץ בית״ר ירושלים 26/27 | לבן עם עיטור שחור",
+   "handle": {
+    "before": "sw-football-257739067",
+    "after": "beitar-jerusalem-away-white-jersey-26-27"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של בית״ר ירושלים לעונת 26/27, בצבע לבן.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. בית״ר ירושלים משחקת בליגת העל.</p>\n<ul>\n<li>פרט מזהה: לבן עם עיטור שחור.</li>\n</ul>\n</div>",
+     "en": "<p>Beitar Jerusalem away shirt for the 26/27 season, in white.</p>\n<p>This is the shirt the team wears at away games. Beitar Jerusalem play in the Israeli Premier League.</p>\n<ul>\n<li>Look: white with black trim.</li>\n</ul>",
+     "ar": "<p>قميص بيتار القدس الاحتياطي لموسم 26/27، باللون الأبيض.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>\n<ul>\n<li>التفاصيل: أبيض بزخرفة سوداء.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "e6cfe5f38663496dece7511bc97fc09406577d18354a89ccb8bdabd9c54f6895"
+   }
+  },
+  "sw-football-257738926": {
+   "id": "gid://shopify/Product/15456374292784",
+   "title": "חולצת חוץ בית״ר ירושלים 26/27 | צהוב עם פס שחור",
+   "handle": {
+    "before": "sw-football-257738926",
+    "after": "beitar-jerusalem-away-yellow-black-stripe-jersey-26-27"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של בית״ר ירושלים לעונת 26/27, בצבע צהוב עם פס שחור.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. בית״ר ירושלים משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Beitar Jerusalem away shirt for the 26/27 season, in yellow with a black stripe.</p>\n<p>This is the shirt the team wears at away games. Beitar Jerusalem play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص بيتار القدس الاحتياطي لموسم 26/27، باللون الأصفر بخط أسود.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "82e288845eb474cc66f46cd6cb34992b3e0f0f466948e9b5f34170a4caa6d6b1"
+   }
+  },
+  "sw-football-257738487": {
+   "id": "gid://shopify/Product/15456374325552",
+   "title": "חולצת בית בית״ר ירושלים 26/27 | צהוב ושחור",
+   "handle": {
+    "before": "sw-football-257738487",
+    "after": "beitar-jerusalem-home-yellow-black-jersey-26-27"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הבית של בית״ר ירושלים לעונת 26/27, בצבעים צהוב ושחור.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי הבית. בית״ר ירושלים משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Beitar Jerusalem home shirt for the 26/27 season, in yellow and black.</p>\n<p>This is the shirt the team wears at home games. Beitar Jerusalem play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص بيتار القدس الأساسي لموسم 26/27، باللونين الأصفر والأسود.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته على أرضه. يلعب بيتار القدس في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "3b4ee773d075505d8cb5174d0d2845619ad97688a7eaef348465d120be032a97"
+   }
+  },
+  "sw-football-257738274": {
+   "id": "gid://shopify/Product/15456374391088",
+   "title": "חולצת חוץ מכבי תל אביב 26/27 | כחול עם פסים עדינים",
+   "handle": {
+    "before": "sw-football-257738274",
+    "after": "maccabi-tel-aviv-away-blue-fine-stripes-jersey-26-27"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של מכבי תל אביב לעונת 26/27, בצבע כחול עם פסים עדינים.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. מכבי תל אביב משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Maccabi Tel Aviv away shirt for the 26/27 season, in blue with fine stripes.</p>\n<p>This is the shirt the team wears at away games. Maccabi Tel Aviv play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص مكابي تل أبيب الاحتياطي لموسم 26/27، باللون الأزرق بخطوط ناعمة.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب مكابي تل أبيب في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "7c365d22e7bb6c08b93348fdcdf589feea032c34ddc9024420a76fa576409398"
+   }
+  },
+  "sw-football-257736848": {
+   "id": "gid://shopify/Product/15456374423856",
+   "title": "חולצת בית מכבי תל אביב 26/27 | צהוב",
+   "handle": {
+    "before": "sw-football-257736848",
+    "after": "maccabi-tel-aviv-home-yellow-jersey-26-27"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הבית של מכבי תל אביב לעונת 26/27, בצבע צהוב.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי הבית. מכבי תל אביב משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Maccabi Tel Aviv home shirt for the 26/27 season, in yellow.</p>\n<p>This is the shirt the team wears at home games. Maccabi Tel Aviv play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص مكابي تل أبيب الأساسي لموسم 26/27، باللون الأصفر.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته على أرضه. يلعب مكابي تل أبيب في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "5b6e1b20e020c0c5edb70b930f4fec8db2ae6c1bbcecb63af1b81a58874546fc"
+   }
+  },
+  "sw-football-257736299": {
+   "id": "gid://shopify/Product/15456374456624",
+   "title": "חולצת חוץ הפועל תל אביב 25/26 | ורוד",
+   "handle": {
+    "before": "sw-football-257736299",
+    "after": "hapoel-tel-aviv-away-pink-jersey-25-26"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של הפועל תל אביב לעונת 25/26, בצבע ורוד.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. הפועל תל אביב משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Hapoel Tel Aviv away shirt for the 25/26 season, in pink.</p>\n<p>This is the shirt the team wears at away games. Hapoel Tel Aviv play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص هبوعيل تل أبيب الاحتياطي لموسم 25/26، باللون الوردي.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب هبوعيل تل أبيب في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "f9fd063d0455d1e18ba1bb9aa095e5b397fbde1947f7d273d278e062acdd207e"
+   }
+  },
+  "sw-football-257736046": {
+   "id": "gid://shopify/Product/15456374522160",
+   "title": "חולצת חוץ הפועל תל אביב 25/26 | שחור",
+   "handle": {
+    "before": "sw-football-257736046",
+    "after": "hapoel-tel-aviv-away-black-jersey-25-26"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת החוץ של הפועל תל אביב לעונת 25/26, בצבע שחור.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי החוץ. הפועל תל אביב משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Hapoel Tel Aviv away shirt for the 25/26 season, in black.</p>\n<p>This is the shirt the team wears at away games. Hapoel Tel Aviv play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص هبوعيل تل أبيب الاحتياطي لموسم 25/26، باللون الأسود.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته خارج أرضه. يلعب هبوعيل تل أبيب في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "1049ea30c99c4b5a2fa74409ebb44d3b2c7fed653ee333c6882aae3773243622"
+   }
+  },
+  "sw-football-257735419": {
+   "id": "gid://shopify/Product/15456374587696",
+   "title": "חולצת בית הפועל תל אביב 25/26 | אדום עם דוגמה",
+   "handle": {
+    "before": "sw-football-257735419",
+    "after": "hapoel-tel-aviv-home-red-pattern-jersey-25-26"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הבית של הפועל תל אביב לעונת 25/26, בצבע אדום עם דוגמה.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי הבית. הפועל תל אביב משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Hapoel Tel Aviv home shirt for the 25/26 season, in red with a pattern.</p>\n<p>This is the shirt the team wears at home games. Hapoel Tel Aviv play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص هبوعيل تل أبيب الأساسي لموسم 25/26، باللون الأحمر بنقشة.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته على أرضه. يلعب هبوعيل تل أبيب في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "2f26af925f703db234edabb7eb3680f5c882db4cabb77fac301ffe318fe836ac"
+   }
+  },
+  "sw-football-257735252": {
+   "id": "gid://shopify/Product/15456374620464",
+   "title": "חולצת רטרו הפועל תל אביב 10/11 | אדום עם פסים לבנים",
+   "handle": {
+    "before": "sw-football-257735252",
+    "after": "hapoel-tel-aviv-retro-red-white-stripes-jersey-10-11"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הרטרו של הפועל תל אביב מעונת 10/11, בצבע אדום עם פסים לבנים.</p>\n<p>עיצוב רטרו בהשראת חולצה קלאסית של הפועל תל אביב. הפועל תל אביב משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Hapoel Tel Aviv retro shirt from the 10/11 season, in red with white stripes.</p>\n<p>A retro design based on a classic Hapoel Tel Aviv shirt. Hapoel Tel Aviv play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص هبوعيل تل أبيب الريترو من موسم 10/11، باللون الأحمر بخطوط بيضاء.</p>\n<p>تصميم ريترو مستوحى من قميص كلاسيكي لفريق هبوعيل تل أبيب. يلعب هبوعيل تل أبيب في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "0a7f4a344630714583ae7fd9694c1f16b77b83990ab0dc0970ac04d8311efb3c"
+   }
+  },
+  "sw-football-257734344": {
+   "id": "gid://shopify/Product/15456374653232",
+   "title": "חולצת רטרו הפועל תל אביב 1998 | אדום וכתפיים לבנות",
+   "handle": {
+    "before": "sw-football-257734344",
+    "after": "hapoel-tel-aviv-retro-red-white-shoulders-jersey-1998"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הרטרו של הפועל תל אביב מעונת 1998, בצבע אדום וכתפיים לבנות.</p>\n<p>עיצוב רטרו בהשראת חולצה קלאסית של הפועל תל אביב. הפועל תל אביב משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Hapoel Tel Aviv retro shirt from the 1998 season, in red with white shoulders.</p>\n<p>A retro design based on a classic Hapoel Tel Aviv shirt. Hapoel Tel Aviv play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص هبوعيل تل أبيب الريترو من موسم 1998، باللون الأحمر بكتفين بيضاوين.</p>\n<p>تصميم ريترو مستوحى من قميص كلاسيكي لفريق هبوعيل تل أبيب. يلعب هبوعيل تل أبيب في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "ec85842d6a0fa19d9666b01ba504f0f5aceefd4ed01d256372d0a714850dfb9c"
+   }
+  },
+  "sw-football-257730550": {
+   "id": "gid://shopify/Product/15456374686000",
+   "title": "חולצת בית הפועל תל אביב 26/27 | אדום",
+   "handle": {
+    "before": "sw-football-257730550",
+    "after": "hapoel-tel-aviv-home-red-jersey-26-27"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>חולצת הבית של הפועל תל אביב לעונת 26/27, בצבע אדום.</p>\n<p>זו החולצה שהקבוצה לובשת במשחקי הבית. הפועל תל אביב משחקת בליגת העל.</p>\n</div>",
+     "en": "<p>Hapoel Tel Aviv home shirt for the 26/27 season, in red.</p>\n<p>This is the shirt the team wears at home games. Hapoel Tel Aviv play in the Israeli Premier League.</p>",
+     "ar": "<p>قميص هبوعيل تل أبيب الأساسي لموسم 26/27، باللون الأحمر.</p>\n<p>هذا هو القميص الذي يرتديه الفريق في مبارياته على أرضه. يلعب هبوعيل تل أبيب في الدوري الإسرائيلي الممتاز.</p>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "1ac59800046c9ab01d8fea35e24f007340bfb352e35b78f27661a284f9a13712"
+   }
+  },
+  "sw-jerseys-252960101": {
+   "id": "gid://shopify/Product/15456378716464",
+   "title": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 1 | שחור",
+   "handle": {
+    "before": "sw-jerseys-252960101",
+    "after": "portland-trail-blazers-1-black-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של פורטלנד טרייל בלייזרס בצבע שחור עם המספר 1.</p>\n<p>הקבוצה: פורטלנד טרייל בלייזרס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A Portland Trail Blazers jersey with number 1, in black.</p>\n<p>Team: Portland Trail Blazers, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص بورتلاند ترايل بليزرز باللون الأسود بالرقم 1.</p>\n<p>الفريق: بورتلاند ترايل بليزرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "c5f7112cf5968e2fbfd7f70f5a0a326ca38eabce25a4bb3298402ab8339fb8b3"
+   }
+  },
+  "sw-jerseys-250040803": {
+   "id": "gid://shopify/Product/15456378782000",
+   "title": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 1 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-250040803",
+    "after": "portland-trail-blazers-1-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופיית כדורסל של פורטלנד טרייל בלייזרס עם המספר 1, במהדורת העיר.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. פורטלנד טרייל בלייזרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Portland Trail Blazers basketball jersey with number 1, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Portland Trail Blazers play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص كرة سلة لفريق بورتلاند ترايل بليزرز بالرقم 1، بإصدار المدينة.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. يلعب بورتلاند ترايل بليزرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "46015340fd9a202a999c385f2cc4a614f20f7fbc9f8156e84b826a87afd3decd"
+   }
+  },
+  "sw-jerseys-250040259": {
+   "id": "gid://shopify/Product/15456378814768",
+   "title": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 1 | לבן",
+   "handle": {
+    "before": "sw-jerseys-250040259",
+    "after": "portland-trail-blazers-1-white-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופיית כדורסל של פורטלנד טרייל בלייזרס עם המספר 1, בצבע לבן.</p>\n<p>הקבוצה: פורטלנד טרייל בלייזרס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Portland Trail Blazers basketball jersey with number 1, in white.</p>\n<p>Team: Portland Trail Blazers, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص كرة سلة لفريق بورتلاند ترايل بليزرز بالرقم 1، باللون الأبيض.</p>\n<p>الفريق: بورتلاند ترايل بليزرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "188e4a419f5696e162938c930ce0e4884dda396e65d6d4eb0a965e91d777fd07"
+   }
+  },
+  "sw-jerseys-253375421": {
+   "id": "gid://shopify/Product/15456378847536",
+   "title": "גופיית כדורסל בוסטון סלטיקס מספר 13 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-253375421",
+    "after": "boston-celtics-13-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופיית כדורסל של בוסטון סלטיקס עם המספר 13, במהדורת העיר.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. בוסטון סלטיקס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Boston Celtics basketball jersey with number 13, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Boston Celtics play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص كرة سلة لفريق بوسطن سيلتيكس بالرقم 13، بإصدار المدينة.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. يلعب بوسطن سيلتيكس في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "178f861a5a8f96daa13d5720ec9ff744904a3f9d5d30eb5a4e861d0f44171ef7"
+   }
+  },
+  "sw-jerseys-248771469": {
+   "id": "gid://shopify/Product/15456378913072",
+   "title": "גופיית כדורסל פילדלפיה 76׳ מספר 23 | רטרו שחור",
+   "handle": {
+    "before": "sw-jerseys-248771469",
+    "after": "philadelphia-76ers-23-black-retro-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של פילדלפיה 76׳ בצבע שחור בעיצוב רטרו עם המספר 23.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של פילדלפיה 76׳. פילדלפיה 76׳ משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A Philadelphia 76ers jersey with number 23, in black, in a retro design.</p>\n<p>A retro design inspired by classic Philadelphia 76ers jerseys. Philadelphia 76ers play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص فيلادلفيا سفنتي سيكسرز باللون الأسود بتصميم ريترو بالرقم 23.</p>\n<p>تصميم ريترو مستوحى من قمصان فيلادلفيا سفنتي سيكسرز الكلاسيكية. يلعب فيلادلفيا سفنتي سيكسرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "5a90849e689d24f2b48c59547a084ec87b3693e3a83a02eb2f1d5ab25af1c0c2"
+   }
+  },
+  "sw-jerseys-248771422": {
+   "id": "gid://shopify/Product/15456378945840",
+   "title": "גופיית כדורסל פילדלפיה 76׳ מספר 23 | רטרו לבן",
+   "handle": {
+    "before": "sw-jerseys-248771422",
+    "after": "philadelphia-76ers-23-white-retro-jersey"
+   },
+   "descriptionHtml": {
+    "before": "",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופיית כדורסל של פילדלפיה 76׳ עם המספר 23, בצבע לבן בעיצוב רטרו.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של פילדלפיה 76׳. הקבוצה: פילדלפיה 76׳, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Philadelphia 76ers basketball jersey with number 23, in white, in a retro design.</p>\n<p>A retro design inspired by classic Philadelphia 76ers jerseys. Team: Philadelphia 76ers, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص كرة سلة لفريق فيلادلفيا سفنتي سيكسرز بالرقم 23، باللون الأبيض بتصميم ريترو.</p>\n<p>تصميم ريترو مستوحى من قمصان فيلادلفيا سفنتي سيكسرز الكلاسيكية. الفريق: فيلادلفيا سفنتي سيكسرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "a157695dbf24b4b7a6b8e6d69ba0cec4281f5f85a962d349d666bb4ef7193324"
+   }
+  },
+  "sw-jerseys-250037084": {
+   "id": "gid://shopify/Product/15456439894320",
+   "title": "גופיית כדורסל פילדלפיה 76׳ | ג׳יילן בראון #7 | רטרו שחור",
+   "handle": {
+    "before": "sw-jerseys-250037084",
+    "after": "philadelphia-76ers-7-jaylen-brown-black-retro-jersey"
+   },
+   "descriptionHtml": {
+    "before": "<p>גופיית כדורסל פילדלפיה 76׳, ג׳יילן בראון #7, רטרו שחורה.</p>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>פילדלפיה 76׳, מספר 7 של ג׳יילן בראון: גופיית כדורסל בצבע שחור בעיצוב רטרו.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של פילדלפיה 76׳. פילדלפיה 76׳ משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Philadelphia 76ers #7 (Jaylen Brown): a basketball jersey in black, in a retro design.</p>\n<p>A retro design inspired by classic Philadelphia 76ers jerseys. Philadelphia 76ers play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>فيلادلفيا سفنتي سيكسرز، رقم 7 (جايلن براون): قميص كرة سلة باللون الأسود بتصميم ريترو.</p>\n<p>تصميم ريترو مستوحى من قمصان فيلادلفيا سفنتي سيكسرز الكلاسيكية. يلعب فيلادلفيا سفنتي سيكسرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "7da9839c2a892a49dcbcd2614fffd4ac4df7af2238badce1821f92a5a72d3f12"
+   }
+  },
+  "sw-jerseys-230511445": {
+   "id": "gid://shopify/Product/15456439927088",
+   "title": "גופיית כדורסל קליבלנד קאבלירס | ג׳יימס הארדן #1 | מהדורת עיר",
+   "handle": {
+    "before": "sw-jerseys-230511445",
+    "after": "cleveland-cavaliers-1-james-harden-city-edition-jersey"
+   },
+   "descriptionHtml": {
+    "before": "<p>גופיית כדורסל קליבלנד קאבלירס, ג׳יימס הארדן #1, מהדורת עיר.</p>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>קליבלנד קאבלירס, מספר 1 של ג׳יימס הארדן: גופיית כדורסל במהדורת העיר.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. קליבלנד קאבלירס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Cleveland Cavaliers #1 (James Harden): a basketball jersey, City Edition.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Cleveland Cavaliers play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>كليفلاند كافالييرز، رقم 1 (جيمس هاردن): قميص كرة سلة بإصدار المدينة.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. يلعب كليفلاند كافالييرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "0b73264e415b964d6e61f81cdf2581060d5f452b68ecd2324d6ed68fbad0967c"
+   }
+  },
+  "sw-jerseys-230511114": {
+   "id": "gid://shopify/Product/15456439959856",
+   "title": "גופיית כדורסל קליבלנד קאבלירס | ג׳יימס הארדן #1 | רטרו",
+   "handle": {
+    "before": "sw-jerseys-230511114",
+    "after": "cleveland-cavaliers-1-james-harden-retro-jersey"
+   },
+   "descriptionHtml": {
+    "before": "<p>גופיית כדורסל קליבלנד קאבלירס, ג׳יימס הארדן #1, מהדורת רטרו.</p>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופיית כדורסל של קליבלנד קאבלירס עם המספר 1 של ג׳יימס הארדן, בעיצוב רטרו.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של קליבלנד קאבלירס. קליבלנד קאבלירס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>Cleveland Cavaliers basketball jersey with James Harden's number 1, in a retro design.</p>\n<p>A retro design inspired by classic Cleveland Cavaliers jerseys. Cleveland Cavaliers play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص كرة سلة لفريق كليفلاند كافالييرز بالرقم 1 الخاص بـجيمس هاردن، بتصميم ريترو.</p>\n<p>تصميم ريترو مستوحى من قمصان كليفلاند كافالييرز الكلاسيكية. يلعب كليفلاند كافالييرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "1d740c6e37814a1ac1ddf3e85efe76ab3f141b000b718e4d58fce5d032f47020"
+   }
+  },
+  "sw-jerseys-218046699": {
+   "id": "gid://shopify/Product/15456439992624",
+   "title": "גופיית כדורסל ניו יורק ניקס | מיקאל ברידג׳ס #25",
+   "handle": {
+    "before": "sw-jerseys-218046699",
+    "after": "new-york-knicks-25-mikal-bridges-jersey"
+   },
+   "descriptionHtml": {
+    "before": "<p>גופיית כדורסל ניו יורק ניקס, מיקאל ברידג׳ס #25.</p>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של ניו יורק ניקס עם המספר 25 של מיקאל ברידג׳ס.</p>\n<p>הקבוצה: ניו יורק ניקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A New York Knicks jersey with Mikal Bridges's number 25.</p>\n<p>Team: New York Knicks, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص نيويورك نيكس بالرقم 25 الخاص بـميكال بريدجز.</p>\n<p>الفريق: نيويورك نيكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "61cf289d4b0c85e6d5a31ab0f657ce7f9264ce5ecfd28afd1086c23a11e6731e"
+   }
+  },
+  "sw-jerseys-218046483": {
+   "id": "gid://shopify/Product/15456440025392",
+   "title": "גופיית כדורסל ניו יורק ניקס | ג׳ורדן קלארקסון #00",
+   "handle": {
+    "before": "sw-jerseys-218046483",
+    "after": "new-york-knicks-00-jordan-clarkson-jersey"
+   },
+   "descriptionHtml": {
+    "before": "<p>גופיית כדורסל ניו יורק ניקס, ג׳ורדן קלארקסון #00.</p>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>גופייה של ניו יורק ניקס עם המספר 00 של ג׳ורדן קלארקסון.</p>\n<p>הקבוצה: ניו יורק ניקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+     "en": "<p>A New York Knicks jersey with Jordan Clarkson's number 00.</p>\n<p>Team: New York Knicks, NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+     "ar": "<p>قميص نيويورك نيكس بالرقم 00 الخاص بـجوردان كلاركسون.</p>\n<p>الفريق: نيويورك نيكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>"
+    }
+   },
+   "seo_title": {
+    "before": null,
+    "after": null
+   },
+   "digests": {
+    "body_html": "c7dd3403fbade780762e91d8213230bb30218b34123dfcb1fbac9851e582d93b"
+   }
+  }
+ }
+}
