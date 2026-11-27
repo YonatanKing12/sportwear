@@ -36,10 +36,11 @@
     echo 'calc((100vw - 44px) / 2)'
   endcapture
 
+  # Eager only as the page's first section: below the hero, eager tiles compete with the hero (LCP) image.
   assign tile_loading = 'lazy'
-  unless section.index > 3
+  if section.index == 1
     assign tile_loading = 'eager'
-  endunless
+  endif
 -%}
 
 {%- if tile_count > 0 -%}

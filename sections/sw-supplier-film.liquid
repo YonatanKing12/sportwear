@@ -72,16 +72,23 @@
           assign file_source = mp4_options[1] | default: mp4_options.first
           assign video_src = file_source.url | default: fallback_video
           assign cover = film.preview_image | image_url: width: 540
+          assign cover_image = film.preview_image
           assign seconds = film.duration | divided_by: 1000.0 | round
         else
           assign video_src = fallback_video
           assign cover = fallback_image
+          assign cover_image = nil
           assign seconds = 0
         endif
       -%}
       <li class="sw-reels__item">
         <button type="button" class="sw-reels__clip" data-sw-video="{{ video_src | escape }}" data-sw-poster="{{ cover | escape }}" data-sw-title="{{ caption | escape }}" aria-haspopup="dialog" aria-label="{{ play_label }}: {{ caption | escape }}">
-          <img src="{{ cover }}" loading="lazy" width="540" height="675" alt="">
+          {%- if cover_image != blank -%}
+            {%- # The track shows 58% of its width per clip on phones, 38% from 580px and 27% from 900px. -%}
+            {{ cover_image | image_url: width: 540 | image_tag: widths: '240, 360, 540, 720', sizes: '(min-width: 900px) 27vw, (min-width: 580px) 38vw, 58vw', loading: 'lazy', width: 540, height: 675, alt: '' }}
+          {%- else -%}
+            <img src="{{ cover }}" loading="lazy" width="540" height="675" alt="">
+          {%- endif -%}
           <span class="sw-reels__play" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.8c0-.78.86-1.26 1.52-.85l9.14 5.7a1 1 0 0 1 0 1.7l-9.14 5.7A1 1 0 0 1 8 17.2z"/></svg></span>
           <span class="sw-reels__caption">
             <strong>{{ caption }}</strong>

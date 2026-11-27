@@ -10,7 +10,9 @@
   @param {number} position - 1-based position of this media in the gallery
   @param {number} count - Number of media in the gallery
   @param {string} sizes - The sizes attribute for the image
-  @param {boolean} [lcp] - This is the page's LCP image: load it eagerly, with high priority, and preload it
+  @param {boolean} [lcp] - This is the page's LCP image: load it eagerly and with high priority (the preload is in <head>: snippets/lcp-preload.liquid)
+  @param {boolean} [deferred] - Off screen at load: the image waits for the gallery script (snippets/image.liquid)
+  @param {string} [widths] - srcset widths, passed to snippets/image.liquid
   @param {string} [zoom_id] - Id of the zoom dialog (sw-drawer); enables the zoom button on images
   @param {number} [zoom_index] - 0-based index of this image inside the zoom dialog
 
@@ -23,11 +25,12 @@
   endcapture
   assign img_loading = 'lazy'
   assign img_priority = 'auto'
-  assign img_preload = false
+  assign img_deferred = false
   if lcp
     assign img_loading = 'eager'
     assign img_priority = 'high'
-    assign img_preload = true
+  elsif deferred
+    assign img_deferred = true
   endif
 -%}
 {%- if media.media_type == 'image' -%}
@@ -37,7 +40,8 @@
       sizes: sizes,
       loading: img_loading,
       fetchpriority: img_priority,
-      preload: img_preload,
+      deferred: img_deferred,
+      widths: widths,
       alt: media_alt,
       class: 'product-media__image'
     -%}
@@ -70,7 +74,8 @@
         sizes: sizes,
         loading: img_loading,
         fetchpriority: img_priority,
-        preload: img_preload,
+        deferred: img_deferred,
+        widths: widths,
         alt: '',
         class: 'product-media__image'
       -%}

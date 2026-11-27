@@ -12,6 +12,12 @@
 {%- endcomment -%}
 {%- liquid
   assign scheme = section.settings.color_scheme
+  # The phone photo spans the screen, except in the day scheme, framed 14px in from each side
+  # (assets/soft-storefront.css, .sw-soft .hero-slideshow.color-scheme-day).
+  assign mobile_sizes = '100vw'
+  if scheme.id == 'scheme-day'
+    assign mobile_sizes = 'calc(100vw - 28px)'
+  endif
   assign slide_count = section.blocks.size
   assign autoplay = section.settings.autoplay
   if slide_count < 2
@@ -123,8 +129,8 @@
                       mobile_image
                       | image_url: width: 1200
                       | image_tag:
-                        widths: '600, 900, 1200',
-                        sizes: '100vw',
+                        widths: '600, 720, 900, 1200',
+                        sizes: mobile_sizes,
                         loading: image_loading,
                         fetchpriority: image_priority,
                         preload: image_preload,

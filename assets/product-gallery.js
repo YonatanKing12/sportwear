@@ -9,6 +9,9 @@
  *   dialog to the image that was clicked.
  * - Deferred media: swaps a video, external video or 3D model poster for its player on demand.
  * - Variant media: shows the media of the variant chosen in the product form (EVENTS.variantChanged).
+ * - Off-screen slides: their images wait in data-srcset / data-src (snippets/image.liquid, deferred)
+ *   so the first image, the LCP, has the network to itself. They load once the page has loaded and
+ *   the browser is idle, or as soon as the shopper touches, hovers, focuses or scrolls the gallery.
  */
 import { EVENTS, prefersReducedMotion, subscribe } from '@theme/core';
 
@@ -42,6 +45,7 @@ class SwProductGallery extends HTMLElement {
   #settleTimer = 0;
   /** @type {Array<() => void>} */
   #subscriptions = [];
+  #idleHandle = 0;
 
   get #list() {
     return /** @type {HTMLElement | null} */ (this.querySelector('[data-gallery-list]'));
@@ -55,6 +59,11 @@ class SwProductGallery extends HTMLElement {
   connectedCallback() {
     this.#list?.addEventListener('scroll', this.#onScroll, { passive: true });
     this.addEventListener('click', this.#onClick);
+    for (const type of ['pointerover', 'touchstart', 'focusin']) {
+      this.addEventListener(type, this.#loadDeferredImages, { once: true, passive: true });
+    }
+    if (document.readyState === 'complete') this.#whenIdle();
+    else window.addEventListener('load', this.#whenIdle, { once: true });
     this.#subscriptions = [
       subscribe(EVENTS.drawerOpen, this.#onDrawerOpen),
       subscribe(EVENTS.variantChanged, this.#onVariantChanged),
@@ -64,6 +73,8 @@ class SwProductGallery extends HTMLElement {
 
   disconnectedCallback() {
     this.#list?.removeEventListener('scroll', this.#onScroll);
+    window.removeEventListener('load', this.#whenIdle);
+    if (this.#idleHandle && 'cancelIdleCallback' in window) window.cancelIdleCallback(this.#idleHandle);
     this.removeEventListener('click', this.#onClick);
     for (const unsubscribe of this.#subscriptions) unsubscribe();
     this.#subscriptions = [];
@@ -71,7 +82,29 @@ class SwProductGallery extends HTMLElement {
     clearTimeout(this.#settleTimer);
   }
 
+  #whenIdle = () => {
+    if ('requestIdleCallback' in window) {
+      this.#idleHandle = window.requestIdleCallback(this.#loadDeferredImages, { timeout: 3000 });
+    } else {
+      window.setTimeout(this.#loadDeferredImages, 1000);
+    }
+  };
+
+  /** Gives the off-screen slides their real srcset and src (they keep loading="lazy"). */
+  #loadDeferredImages = () => {
+    for (const image of this.querySelectorAll('img[data-deferred-image]')) {
+      if (!(image instanceof HTMLImageElement)) continue;
+      const { srcset, src } = image.dataset;
+      image.removeAttribute('data-deferred-image');
+      if (srcset) image.srcset = srcset;
+      if (src) image.src = src;
+      image.removeAttribute('data-srcset');
+      image.removeAttribute('data-src');
+    }
+  };
+
   #onScroll = () => {
+    this.#loadDeferredImages();
     cancelAnimationFrame(this.#frame);
     this.#frame = requestAnimationFrame(() => this.#update());
     clearTimeout(this.#settleTimer);
@@ -162,6 +195,7 @@ class SwProductGallery extends HTMLElement {
 
   /** @param {MouseEvent} event */
   #onClick = (event) => {
+    this.#loadDeferredImages();
     const target = event.target instanceof Element ? event.target : null;
     if (!target) return;
 
@@ -234,6 +268,7 @@ class SwProductGallery extends HTMLElement {
   /** @param {{ sectionId?: string, variant?: { mediaId?: number | null } | null }} detail */
   #onVariantChanged = ({ sectionId, variant }) => {
     if (sectionId !== this.dataset.sectionId || !variant?.mediaId) return;
+    this.#loadDeferredImages();
     const list = this.#list;
     const item = list?.querySelector(`:scope > [data-media-id="${CSS.escape(String(variant.mediaId))}"]`);
     if (!list || !(item instanceof HTMLElement)) return;

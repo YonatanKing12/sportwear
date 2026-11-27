@@ -1,0 +1,37 @@
+{%- doc -%}
+  Preloads the product page's LCP image, the first slide of the main product gallery, from <head>.
+  The browser otherwise finds that <img> only after parsing the header, the menus and the drawers.
+  imagesrcset and imagesizes repeat the gallery's own srcset and sizes (snippets/product-gallery.liquid:
+  gallery_widths and sizes_first), so the preload fetches the same candidate the <img> picks.
+  Shopify's srcset leaves out widths above the image's own width; so does this list.
+  Only on product pages whose main product section comes first (it holds the LCP image there).
+{%- enddoc -%}
+{%- if request.page_type == 'product' and product != blank -%}
+  {%- liquid
+    assign lcp_media = product.selected_or_first_available_variant.featured_media | default: product.featured_media
+    assign lcp_image = lcp_media.preview_image
+    assign lcp_srcset = ''
+    if lcp_image != blank
+      assign lcp_widths = '360, 540, 720, 900, 1080, 1200, 1440, 1920' | split: ', '
+      for width in lcp_widths
+        assign width_number = width | plus: 0
+        if width_number <= lcp_image.width
+          assign lcp_url = lcp_image | image_url: width: width_number
+          if lcp_srcset != ''
+            assign lcp_srcset = lcp_srcset | append: ', '
+          endif
+          assign lcp_srcset = lcp_srcset | append: lcp_url | append: ' ' | append: width | append: 'w'
+        endif
+      endfor
+    endif
+  -%}
+  {%- if lcp_srcset != '' -%}
+    <link
+      rel="preload"
+      as="image"
+      fetchpriority="high"
+      imagesrcset="{{ lcp_srcset }}"
+      imagesizes="(min-width: 990px) calc((min(100vw, 1440px) - 112px) * 0.55 - 88px), (min-width: 750px) calc(100vw - 64px), 100vw"
+    >
+  {%- endif -%}
+{%- endif -%}

@@ -8,6 +8,7 @@
   @param {string} [loading] - 'lazy' (default) or 'eager'
   @param {string} [fetchpriority] - 'auto' (default) or 'high'
   @param {boolean} [preload] - Send a preload Link header (LCP image only)
+  @param {boolean} [deferred] - Hold the download until a script asks for it: srcset and src move to data-srcset / data-src, a transparent pixel keeps the box, and a <noscript> copy shows the image without JavaScript. For slides off screen at load (the product gallery: assets/product-gallery.js)
   @param {string} [alt] - Alt text override; pass '' for decorative images. Defaults to the image alt.
   @param {string} [class] - Classes for the img element
   @param {string} [placeholder] - placeholder_svg_tag name (default 'product-apparel-1')
@@ -34,6 +35,13 @@
     endif
     if preload
       echo image | image_url: width: 1920 | image_tag: widths: img_widths, sizes: img_sizes, loading: img_loading, fetchpriority: img_priority, alt: img_alt, class: img_class, preload: true
+    elsif deferred
+      capture img_html
+        echo image | image_url: width: 1920 | image_tag: widths: img_widths, sizes: img_sizes, loading: 'lazy', alt: img_alt, class: img_class
+      endcapture
+      assign img_deferred = img_html | replace: ' srcset="', ' data-srcset="' | replace: ' src="', ' src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="' | replace_first: '<img ', '<img data-deferred-image '
+      echo img_deferred
+      echo '<noscript>' | append: img_html | append: '</noscript>'
     else
       echo image | image_url: width: 1920 | image_tag: widths: img_widths, sizes: img_sizes, loading: img_loading, fetchpriority: img_priority, alt: img_alt, class: img_class
     endif
