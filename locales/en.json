@@ -975,7 +975,7 @@
       "quality_check": {
         "label": "Checked before shipping",
         "ours": "Every item checked",
-        "ours_note": "Here in Israel, before it ships to you",
+        "ours_note": "Before it ships to you",
         "theirs": "Straight from the supplier, mostly",
         "theirs_note": "Sent from a warehouse abroad, with no check stated by the store"
       },
@@ -991,7 +991,7 @@
       "delivery": {
         "label": "Delivery time",
         "ours": "Up to 10 business days",
-        "ours_note": "From our stock in Israel, to your door",
+        "ours_note": "Directly from the supplier, to your door",
         "theirs": "Up to 14-35 business days",
         "theirs_note": "At most of them, some or all orders ship from abroad"
       },
@@ -1036,12 +1036,12 @@
     "setup": "Set an active discount code before displaying this offer."
   },
   "purchase_disclosure": {
-    "import_label": "Import method",
+    "import_label": "Shipping",
     "condition_label": "Item condition",
     "country_label": "Country of manufacture",
     "notes_label": "Item details",
-    "guide_heading": "Parallel imports, item condition and defects",
-    "import_text": "New parallel-import shirts ship directly from the supplier abroad. The dispatch country is not necessarily the country of manufacture.",
+    "guide_heading": "Shipping from abroad, item condition and defects",
+    "import_text": "Items ship directly from the supplier abroad to your door. The dispatch country depends on stock and is not necessarily the country of manufacture.",
     "secondhand_text": "If a pre-owned item is offered, it will be clearly marked on its product page. Any known flaw will be noted in that item's description.",
     "minor_label": "Examples of minor cosmetic variation",
     "minor_text": "A short loose thread or slightly uneven stitching, with the seam closed and intact. These examples do not describe a specific item.",
@@ -1051,6 +1051,6 @@
     "contact": "Email customer support",
     "review_heading": "Review order details",
     "review_link": "Review order details",
-    "acknowledgment": "I have read the item details and the information about parallel imports, item condition and defects."
+    "acknowledgment": "I have read the item details and the information about shipping from abroad, item condition and defects."
   }
 }
