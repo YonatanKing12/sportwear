@@ -1,0 +1,82 @@
+{
+  "_note": "Blog guides published on 2026-11-28 (session date 27.11 UTC evening) in the blog 'news', with SEO title/description (global.title_tag / global.description_tag) and en/ar translations (translationsRegister: title, body_html, summary_html, meta_title, meta_description; handles are not translated). Content rules: no originality/licensing claims; shipping 'directly from the supplier abroad' (owner, 27.11); prices only from catalog/pricing.json; kits listed only where an ACTIVE product exists (checked by GraphQL on 27.11: 57 ACTIVE 26/27 products across the 11 clubs named). Links in en/ar bodies use the /en and /ar prefixes. Shop checked first: sfgzdp-1m.myshopify.com.",
+  "shop": "sfgzdp-1m.myshopify.com",
+  "date": "2026-11-28",
+  "blog": {
+    "id": "gid://shopify/Blog/122944586032",
+    "handle": "news",
+    "title": { "before": "News", "after": "מדריכים", "translations": { "en": "Guides", "ar": "أدلة" } },
+    "seo_hidden_metafield": {
+      "before": { "id": "gid://shopify/Metafield/189649261920560", "namespace": "seo", "key": "hidden", "type": "number_integer", "value": "1" },
+      "after": "deleted (metafieldsDelete); /blogs/news no longer has noindex and the blogs sitemap is listed in sitemap.xml for he, /en, /ar"
+    }
+  },
+  "articles": [
+    {
+      "id": "gid://shopify/Article/625982832944",
+      "handle": "size-guide-football-basketball-jerseys",
+      "url": "https://sportwear.co.il/blogs/news/size-guide-football-basketball-jerseys",
+      "title": "מדריך מידות לחולצות כדורגל וכדורסל: איך בוחרים מידה נכונה",
+      "seo_title": "מדריך מידות לחולצות כדורגל וכדורסל למבוגרים וילדים | SportWear",
+      "sources": ["catalog/size-charts/jerseyxie.json (football-adult-fan S-XL, football-kids-set 16-28)", "catalog/size-charts/xingkong-sports.json (nba-shorts-fan S-XL)", "catalog/size-charts/968-nba.json (kids S-XL: no age chart, said so)"],
+      "collections_linked": ["football", "kids-football", "basketball-jerseys", "basketball-shorts"],
+      "pages_linked": ["/pages/size-guide", "/pages/shipping-returns", "/pages/contact"],
+      "words_he_rendered": 909
+    },
+    {
+      "id": "gid://shopify/Article/625982865712",
+      "handle": "kits-2026-27-home-away-third",
+      "url": "https://sportwear.co.il/blogs/news/kits-2026-27-home-away-third",
+      "title": "ערכות 26/27: חולצות הבית, החוץ והשלישית של הקבוצות הגדולות",
+      "seo_title": "חולצות כדורגל 26/27: בית, חוץ ושלישית לקבוצות הגדולות | SportWear",
+      "kits_listed": {
+        "real-madrid": { "adult": ["home", "third"], "kids": ["home", "away", "third"] },
+        "barcelona": { "adult": ["home", "away", "third", "fourth"], "kids": ["home", "away", "third"] },
+        "atletico-madrid": { "adult": ["home", "away", "third"], "kids": ["away", "third"] },
+        "arsenal": { "adult": ["home", "away", "third"], "kids": ["home", "away", "third"] },
+        "manchester-united": { "adult": ["home", "away", "third"], "kids": ["home", "away", "third"] },
+        "manchester-city": { "adult": ["home", "away", "third"], "kids": ["home", "third"] },
+        "chelsea": { "adult": ["home", "away", "third"], "kids": ["home", "away"] },
+        "bayern-munich": { "adult": ["home", "away", "third"], "kids": ["home", "away", "third"] },
+        "ac-milan": { "adult": ["home", "away", "third"], "kids": ["home", "away"] },
+        "inter-milan": { "adult": ["home", "away"], "kids": ["away"] },
+        "paris-saint-germain": { "adult": ["home", "away"], "kids": ["home", "away"] }
+      },
+      "not_listed": "Liverpool and Juventus (no 26/27 product in the store); sw-football-236063085 (Real Madrid third, yupoo) is DRAFT, so only the jerseyxie third counts",
+      "collections_linked": ["season-2026-27", "real-madrid", "barcelona", "atletico-madrid", "la-liga", "arsenal", "manchester-united", "manchester-city", "chelsea", "premier-league", "bayern-munich", "ac-milan", "inter-milan", "paris-saint-germain", "kids-football"],
+      "words_he_rendered": 720
+    },
+    {
+      "id": "gid://shopify/Article/625982898480",
+      "handle": "gift-for-young-sports-fan",
+      "url": "https://sportwear.co.il/blogs/news/gift-for-young-sports-fan",
+      "title": "מתנה לילד אוהד ספורט: איך לבחור חולצה ומידה",
+      "seo_title": "מתנה לילד אוהד ספורט: איך בוחרים חולצה ומידה | SportWear",
+      "collections_linked": ["kids", "kids-football", "kids-basketball", "nfl-jerseys-kids", "nfl-hoodies-kids"],
+      "prices_used": { "kids football set": 99, "kids basketball jersey": 89, "kids NFL jersey": 89, "kids hoodie": 249 },
+      "words_he_rendered": 739
+    },
+    {
+      "id": "gid://shopify/Article/625982931248",
+      "handle": "nfl-jerseys-guide",
+      "url": "https://sportwear.co.il/blogs/news/nfl-jerseys-guide",
+      "title": "חולצות NFL: מדריך לקבוצות ולשחקנים",
+      "seo_title": "חולצות NFL: מדריך לקבוצות ולשחקנים | SportWear",
+      "players_source": "catalog/sources/nfl-cyq888/status.json (status created; 191 ACTIVE source:nfl-cyq888 products checked 27.11)",
+      "collections_linked": ["nfl", "kansas-city-chiefs", "philadelphia-eagles", "buffalo-bills", "detroit-lions", "san-francisco-49ers", "baltimore-ravens", "dallas-cowboys", "green-bay-packers", "new-england-patriots", "cincinnati-bengals", "minnesota-vikings", "nfl-jerseys", "nfl-jerseys-kids", "nfl-hoodies"],
+      "prices_used": { "adult NFL jersey": 139, "kids NFL jersey": 89, "NFL hoodie": 249 },
+      "words_he_rendered": 739
+    }
+  ],
+  "footer_menu": {
+    "id": "gid://shopify/Menu/316216443184",
+    "handle": "footer",
+    "title": "שירות לקוחות",
+    "why": "the footer's customer-service column is the content/info column (size guide, shipping, FAQ, team orders, contact, accessibility, search)",
+    "before": ["מדריך מידות", "משלוחים והחזרות", "שאלות נפוצות", "הזמנות לקבוצות", "צור קשר", "הצהרת נגישות", "חיפוש"],
+    "after": ["מדריך מידות", "משלוחים והחזרות", "שאלות נפוצות", "מדריכים", "הזמנות לקבוצות", "צור קשר", "הצהרת נגישות", "חיפוש"],
+    "added_item": { "id": "gid://shopify/MenuItem/873669951792", "title": "מדריכים", "type": "BLOG", "resource": "gid://shopify/Blog/122944586032", "translations": { "en": "Guides", "ar": "أدلة" } },
+    "note": "menuUpdate sent every existing item with its id, so the existing items and their translations are unchanged"
+  },
+  "verified": "2026-11-28: all 12 URLs (4 articles x he, /en, /ar) return 200 with the right <html lang> and H1; /blogs/news has no noindex; footer shows מדריכים / Guides / أدلة"
+}
