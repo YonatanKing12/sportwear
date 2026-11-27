@@ -13,7 +13,24 @@
       "Bash(node .claude/skills/shopify/scripts/validate.mjs:*)",
       "Bash(node .claude/skills/shopify/scripts/search_docs.mjs:*)",
       "Bash(node scripts/catalog/fetch-page.mjs:*)",
-      "Bash(node scripts/catalog/validate.mjs:*)"
+      "Bash(node scripts/catalog/validate.mjs:*)",
+      "Bash",
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "WebSearch",
+      "mcp__Shopify"
+    ],
+    "ask": [
+      "mcp__Shopify__theme_publish"
+    ],
+    "deny": [
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(rm -rf /:*)"
     ]
   },
   "hooks": {
