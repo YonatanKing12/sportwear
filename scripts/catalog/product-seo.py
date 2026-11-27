@@ -558,7 +558,11 @@ def new_handle(p, f):
         bits.append('jersey' if f['kind'] == 'jersey' else 'shorts')
     if f['kids']:
         bits.append('kids')
-    return '-'.join(b for b in bits if b)
+    out = []
+    for w in '-'.join(b for b in bits if b).split('-'):  # kit 'special' + 'special-edition', 'print' twice
+        if not out or w != out[-1]:
+            out.append(w)
+    return '-'.join(out)
 
 
 def digest(v):
@@ -599,7 +603,7 @@ def build(products_path, plan_path):
                 plan[h]['handle'] = nh + '-' + h.rsplit('-', 1)[1]
     for h, x in plan.items():
         if x.get('handle') and len(x['handle']) > 80:
-            x['handle'] = x['handle'][:80].rsplit('-', 1)[0]
+            x['handle'] = re.sub(r'(-(and|with|in|of|on))+$', '', x['handle'][:80].rsplit('-', 1)[0])  # no dangling 'and'
         if 'body' in x:
             x['digest'] = {'body_html': digest(x['body']['he'])}
             if x.get('seo'):
