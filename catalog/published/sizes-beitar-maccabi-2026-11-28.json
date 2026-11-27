@@ -1,0 +1,2378 @@
+{
+  "_note": "Sizes S-XXL added to the Beitar Jerusalem and Maccabi Tel Aviv football shirts that had no size option. Owner, 2026-11-28: \"המידות הן S עד XXL כמו בשאר\". Done 2026-11-28 (store clock 2026-11-27 ~20:50-21:05 UTC).",
+  "shop": "sfgzdp-1m.myshopify.com (checked with shop { myshopifyDomain } before any write)",
+  "found": "19 products tagged team:beitar-jerusalem (14) or team:maccabi-tel-aviv (5), all created 2026-11-27 17:14-17:17 UTC, ACTIVE, productType Football Jersey, vendor SportWear, one 'Default Title' variant each, 20 available at Tlalim, no sportwear.* metafields. 17 adult (₪139), 2 kids (₪99).",
+  "pattern_copied": {
+    "compared_with": [
+      "maccabi-haifa-home-jersey-2026-27",
+      "hapoel-petah-tikva-away-jersey-2026-27",
+      "hapoel-tel-aviv-away-jersey-2026-27",
+      "sw-football-250152251 (Porto, source:yupoo)",
+      "sw-football-252374837 (Roma, source:yupoo)"
+    ],
+    "what_they_have": "Option 'מידה' (en 'Size', ar 'المقاس' registered on the option) with S, M, L, XL; same price on every size; taxable; inventory tracked; inventoryPolicy DENY; requiresShipping; weight 0 kg; 5 available per variant at Tlalim. SKU SW-FJ-{TEAM}-{KIT}-{SEASON}-A-{SIZE} on jerseyxie products, SW-F-{album}-{SIZE} on source:yupoo products. Size chart metafield only on jerseyxie products.",
+    "finding_on_xxl": "No live comparable product goes to XXL: every adult football shirt checked stops at XL (taxonomy.json lists XXL as an optional adult size, spelled 'XXL'). XXL was added here only because the owner said so for these products.",
+    "applied": "Option 'מידה' with S, M, L, XL, XXL; price kept from the single variant; taxable, tracked, DENY, requiresShipping as before; 5 available per size (the store's pattern, replacing the batch's 20); SKU SW-F-{album}-{SIZE} (these are source:yupoo products and several share team, kit and season, so the album id keeps SKUs unique). No size_chart metafield: the jerseyxie chart is only for jerseyxie products and has no matching chart for this supplier."
+  },
+  "how": "Per product: productOptionsCreate (the 'מידה' option with S replaces the placeholder Title option, so the existing variant becomes S and keeps its id and price), productVariantsBulkCreate (M, L, XL, XXL, 5 each), productVariantsBulkUpdate (SKU on S). Then one inventorySetQuantities (available, reason correction, changeFromQuantity 20 -> 5) for the 17 S variants, and translationsRegister for the option name (en Size, ar المقاس). No price, title, handle, description, SEO, image, status or publication was touched.",
+  "storefront_filters": "The size filter in Search & Discovery reads the variant option 'מידה', so these products now carry the same size values as the rest. There is no size metafield in the store's filter model (catalog skill: audience, team_handle, league_handle, styles, player, kit). Those other filter metafields are still missing on all 19 (and on the other 2026-11-27 Israeli products) and were not set here: out of scope.",
+  "products": [
+    {
+      "id": "gid://shopify/Product/15456370229552",
+      "handle": "maccabi-tel-aviv-special-edition-jersey",
+      "album": "264347396",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568007999792",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584297161008",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977446564144",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568007999792",
+            "title": "S",
+            "sku": "SW-F-264347396-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584297161008",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568759763248",
+            "title": "M",
+            "sku": "SW-F-264347396-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088082224",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568759796016",
+            "title": "L",
+            "sku": "SW-F-264347396-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088114992",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568759828784",
+            "title": "XL",
+            "sku": "SW-F-264347396-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088147760",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568759861552",
+            "title": "XXL",
+            "sku": "SW-F-264347396-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088180528",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456370426160",
+      "handle": "maccabi-tel-aviv-retro-jersey-2015-16",
+      "album": "263372805",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568008163632",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584297324848",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977446629680",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568008163632",
+            "title": "S",
+            "sku": "SW-F-263372805-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584297324848",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568759927088",
+            "title": "M",
+            "sku": "SW-F-263372805-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088246064",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568759959856",
+            "title": "L",
+            "sku": "SW-F-263372805-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088278832",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568759992624",
+            "title": "XL",
+            "sku": "SW-F-263372805-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088311600",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568760025392",
+            "title": "XXL",
+            "sku": "SW-F-263372805-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088344368",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456370491696",
+      "handle": "beitar-jerusalem-retro-jersey-1991-92",
+      "album": "260619218",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568008261936",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584297423152",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977446662448",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568008261936",
+            "title": "S",
+            "sku": "SW-F-260619218-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584297423152",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568760058160",
+            "title": "M",
+            "sku": "SW-F-260619218-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088377136",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568760090928",
+            "title": "L",
+            "sku": "SW-F-260619218-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088409904",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568760123696",
+            "title": "XL",
+            "sku": "SW-F-260619218-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088442672",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568760156464",
+            "title": "XXL",
+            "sku": "SW-F-260619218-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088475440",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456373670192",
+      "handle": "beitar-jerusalem-away-white-jersey-24-25",
+      "album": "257882682",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568011931952",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301093168",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977446695216",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568011931952",
+            "title": "S",
+            "sku": "SW-F-257882682-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301093168",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568760189232",
+            "title": "M",
+            "sku": "SW-F-257882682-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088508208",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568760222000",
+            "title": "L",
+            "sku": "SW-F-257882682-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088540976",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568760254768",
+            "title": "XL",
+            "sku": "SW-F-257882682-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088573744",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568760287536",
+            "title": "XXL",
+            "sku": "SW-F-257882682-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585088606512",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456373702960",
+      "handle": "beitar-jerusalem-away-black-yellow-jersey-25-26",
+      "album": "257882401",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568011964720",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301125936",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977447252272",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568011964720",
+            "title": "S",
+            "sku": "SW-F-257882401-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301125936",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568760975664",
+            "title": "M",
+            "sku": "SW-F-257882401-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089294640",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761008432",
+            "title": "L",
+            "sku": "SW-F-257882401-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089327408",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761041200",
+            "title": "XL",
+            "sku": "SW-F-257882401-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089360176",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761073968",
+            "title": "XXL",
+            "sku": "SW-F-257882401-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089392944",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456373735728",
+      "handle": "beitar-jerusalem-away-black-white-jersey-25-26",
+      "album": "257882086",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568011997488",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301158704",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977447317808",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568011997488",
+            "title": "S",
+            "sku": "SW-F-257882086-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301158704",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761106736",
+            "title": "M",
+            "sku": "SW-F-257882086-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089425712",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761139504",
+            "title": "L",
+            "sku": "SW-F-257882086-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089458480",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761172272",
+            "title": "XL",
+            "sku": "SW-F-257882086-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089491248",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761205040",
+            "title": "XXL",
+            "sku": "SW-F-257882086-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089524016",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456373768496",
+      "handle": "beitar-jerusalem-away-dark-grey-yellow-jersey-26-27",
+      "album": "257876633",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012030256",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301191472",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977447383344",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012030256",
+            "title": "S",
+            "sku": "SW-F-257876633-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301191472",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761270576",
+            "title": "M",
+            "sku": "SW-F-257876633-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089589552",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761303344",
+            "title": "L",
+            "sku": "SW-F-257876633-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089622320",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761336112",
+            "title": "XL",
+            "sku": "SW-F-257876633-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089655088",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761368880",
+            "title": "XXL",
+            "sku": "SW-F-257876633-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089687856",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456373932336",
+      "handle": "beitar-jerusalem-home-yellow-black-jersey-25-26",
+      "album": "257741062",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012194096",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301355312",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977447448880",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012194096",
+            "title": "S",
+            "sku": "SW-F-257741062-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301355312",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761434416",
+            "title": "M",
+            "sku": "SW-F-257741062-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089753392",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761467184",
+            "title": "L",
+            "sku": "SW-F-257741062-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089786160",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761499952",
+            "title": "XL",
+            "sku": "SW-F-257741062-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089818928",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761532720",
+            "title": "XXL",
+            "sku": "SW-F-257741062-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585089851696",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456373997872",
+      "handle": "beitar-jerusalem-away-light-blue-jersey-25-26",
+      "album": "257740943",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012226864",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301388080",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977447678256",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012226864",
+            "title": "S",
+            "sku": "SW-F-257740943-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301388080",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761794864",
+            "title": "M",
+            "sku": "SW-F-257740943-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090113840",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761827632",
+            "title": "L",
+            "sku": "SW-F-257740943-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090146608",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761860400",
+            "title": "XL",
+            "sku": "SW-F-257740943-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090179376",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761893168",
+            "title": "XXL",
+            "sku": "SW-F-257740943-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090212144",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456374128944",
+      "handle": "beitar-jerusalem-retro-yellow-wide-black-stripes-jersey-95-96",
+      "album": "257740544",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012357936",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301519152",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977447743792",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012357936",
+            "title": "S",
+            "sku": "SW-F-257740544-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301519152",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761958704",
+            "title": "M",
+            "sku": "SW-F-257740544-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090277680",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568761991472",
+            "title": "L",
+            "sku": "SW-F-257740544-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090310448",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568762024240",
+            "title": "XL",
+            "sku": "SW-F-257740544-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090343216",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568762057008",
+            "title": "XXL",
+            "sku": "SW-F-257740544-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090375984",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456374161712",
+      "handle": "beitar-jerusalem-retro-black-yellow-jersey-96-97",
+      "album": "257740436",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012423472",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301584688",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977447776560",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012423472",
+            "title": "S",
+            "sku": "SW-F-257740436-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301584688",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568762089776",
+            "title": "M",
+            "sku": "SW-F-257740436-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090408752",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568762122544",
+            "title": "L",
+            "sku": "SW-F-257740436-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090441520",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568762155312",
+            "title": "XL",
+            "sku": "SW-F-257740436-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090474288",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568762188080",
+            "title": "XXL",
+            "sku": "SW-F-257740436-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090507056",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456374194480",
+      "handle": "beitar-jerusalem-retro-yellow-jersey-06-07",
+      "album": "257739914",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012456240",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301617456",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977447842096",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012456240",
+            "title": "S",
+            "sku": "SW-F-257739914-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301617456",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568762253616",
+            "title": "M",
+            "sku": "SW-F-257739914-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090572592",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568762286384",
+            "title": "L",
+            "sku": "SW-F-257739914-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090605360",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568762319152",
+            "title": "XL",
+            "sku": "SW-F-257739914-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090638128",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568762351920",
+            "title": "XXL",
+            "sku": "SW-F-257739914-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585090670896",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456374260016",
+      "handle": "beitar-jerusalem-away-white-jersey-26-27",
+      "album": "257739067",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012489008",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301650224",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977449021744",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012489008",
+            "title": "S",
+            "sku": "SW-F-257739067-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301650224",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764023088",
+            "title": "M",
+            "sku": "SW-F-257739067-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585092342064",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764055856",
+            "title": "L",
+            "sku": "SW-F-257739067-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585092374832",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764088624",
+            "title": "XL",
+            "sku": "SW-F-257739067-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585092407600",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764121392",
+            "title": "XXL",
+            "sku": "SW-F-257739067-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585092440368",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456374292784",
+      "handle": "beitar-jerusalem-away-yellow-black-stripe-jersey-26-27",
+      "album": "257738926",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012554544",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301715760",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977449185584",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012554544",
+            "title": "S",
+            "sku": "SW-F-257738926-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301715760",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764285232",
+            "title": "M",
+            "sku": "SW-F-257738926-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585092604208",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764318000",
+            "title": "L",
+            "sku": "SW-F-257738926-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585092636976",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764350768",
+            "title": "XL",
+            "sku": "SW-F-257738926-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585092669744",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764383536",
+            "title": "XXL",
+            "sku": "SW-F-257738926-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585092702512",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456374325552",
+      "handle": "beitar-jerusalem-home-yellow-black-jersey-26-27",
+      "album": "257738487",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012587312",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301748528",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977445712176",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012587312",
+            "title": "S",
+            "sku": "SW-F-257738487-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301748528",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568758550832",
+            "title": "M",
+            "sku": "SW-F-257738487-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585086869808",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568758583600",
+            "title": "L",
+            "sku": "SW-F-257738487-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585086902576",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568758616368",
+            "title": "XL",
+            "sku": "SW-F-257738487-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585086935344",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568758649136",
+            "title": "XXL",
+            "sku": "SW-F-257738487-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585086968112",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456374391088",
+      "handle": "maccabi-tel-aviv-away-blue-fine-stripes-jersey-26-27",
+      "album": "257738274",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012620080",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301781296",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977449251120",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012620080",
+            "title": "S",
+            "sku": "SW-F-257738274-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301781296",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764449072",
+            "title": "M",
+            "sku": "SW-F-257738274-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585092768048",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764481840",
+            "title": "L",
+            "sku": "SW-F-257738274-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585092800816",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764514608",
+            "title": "XL",
+            "sku": "SW-F-257738274-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585092833584",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764547376",
+            "title": "XXL",
+            "sku": "SW-F-257738274-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585092866352",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Product/15456374423856",
+      "handle": "maccabi-tel-aviv-home-yellow-jersey-26-27",
+      "album": "257736848",
+      "audience": "adult",
+      "status": "ACTIVE (unchanged)",
+      "before": {
+        "options": [
+          {
+            "name": "Title",
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012685616",
+            "title": "Default Title",
+            "sku": null,
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301846832",
+              "tracked": true,
+              "requiresShipping": true,
+              "weight_kg": 0
+            },
+            "available_at_tlalim": 20
+          }
+        ]
+      },
+      "after": {
+        "option": {
+          "id": "gid://shopify/ProductOption/17977449414960",
+          "name": "מידה",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "translations": {
+            "en": "Size",
+            "ar": "المقاس"
+          }
+        },
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/68568012685616",
+            "title": "S",
+            "sku": "SW-F-257736848-S",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70584301846832",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "the former Default Title variant, same id and price; its quantity went 20 -> 5"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764776752",
+            "title": "M",
+            "sku": "SW-F-257736848-M",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585093095728",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764809520",
+            "title": "L",
+            "sku": "SW-F-257736848-L",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585093128496",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764842288",
+            "title": "XL",
+            "sku": "SW-F-257736848-XL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585093161264",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68568764875056",
+            "title": "XXL",
+            "sku": "SW-F-257736848-XXL",
+            "price": "139.00",
+            "compareAtPrice": null,
+            "taxable": true,
+            "inventoryPolicy": "DENY",
+            "inventoryItem": {
+              "id": "gid://shopify/InventoryItem/70585093194032",
+              "tracked": true,
+              "requiresShipping": true
+            },
+            "available_at_tlalim": 5,
+            "note": "new"
+          }
+        ]
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "id": "gid://shopify/Product/15456370295088",
+      "handle": "beitar-jerusalem-home-jersey-kids",
+      "audience": "kids",
+      "price": "99.00",
+      "variants_unchanged": [
+        {
+          "id": "gid://shopify/ProductVariant/68568008065328",
+          "title": "Default Title",
+          "sku": null,
+          "price": "99.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "id": "gid://shopify/InventoryItem/70584297226544",
+            "tracked": true,
+            "requiresShipping": true,
+            "weight_kg": 0
+          },
+          "available_at_tlalim": 20
+        }
+      ],
+      "reason": "Kids shirt (Football Jersey, ₪99, not a jersey+shorts set) from a yupoo supplier with no kids size chart. The only kids football size pattern in the store is jerseyxie's own 16-28 for its sets, and the S-XXL instruction is the adult range, so no size was invented. Left as is (one Default Title variant, 20 available). Waiting on the owner: which kids sizes these come in."
+    },
+    {
+      "id": "gid://shopify/Product/15456370360624",
+      "handle": "maccabi-tel-aviv-home-jersey-kids",
+      "audience": "kids",
+      "price": "99.00",
+      "variants_unchanged": [
+        {
+          "id": "gid://shopify/ProductVariant/68568008130864",
+          "title": "Default Title",
+          "sku": null,
+          "price": "99.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "id": "gid://shopify/InventoryItem/70584297292080",
+            "tracked": true,
+            "requiresShipping": true,
+            "weight_kg": 0
+          },
+          "available_at_tlalim": 20
+        }
+      ],
+      "reason": "Kids shirt (Football Jersey, ₪99, not a jersey+shorts set) from a yupoo supplier with no kids size chart. The only kids football size pattern in the store is jerseyxie's own 16-28 for its sets, and the S-XXL instruction is the adult range, so no size was invented. Left as is (one Default Title variant, 20 available). Waiting on the owner: which kids sizes these come in."
+    }
+  ],
+  "collection_text": {
+    "collection": {
+      "id": "gid://shopify/Collection/512840761648",
+      "handle": "israeli-premier-league"
+    },
+    "field": "body_html (he) and its en/ar translations",
+    "before": {
+      "he": "חולצות המבוגרים מגיעות במידות S עד XL, ויש גם כמה חולצות ילדים של בית״ר ומכבי תל אביב.",
+      "en": "Adult shirts come in sizes S to XL, and there are a few kids' shirts of Beitar and Maccabi Tel Aviv.",
+      "ar": "قمصان الكبار متوفرة بالمقاسات من S إلى XL، وهناك بعض قمصان الأطفال لبيتار ومكابي تل أبيب."
+    },
+    "after": {
+      "he": "חולצות המבוגרים מגיעות במידות S עד XL (של בית״ר ומכבי תל אביב עד XXL), ויש גם כמה חולצות ילדים של בית״ר ומכבי תל אביב.",
+      "en": "Adult shirts come in sizes S to XL (Beitar and Maccabi Tel Aviv up to XXL), and there are a few kids' shirts of Beitar and Maccabi Tel Aviv.",
+      "ar": "قمصان الكبار متوفرة بالمقاسات من S إلى XL (ولبيتار ومكابي تل أبيب حتى XXL)، وهناك بعض قمصان الأطفال لبيتار ومكابي تل أبيب."
+    },
+    "why_not_plain_S_to_XXL": "The page also lists Maccabi Haifa, Hapoel Tel Aviv and Hapoel Petah Tikva shirts, which are S to XL only; a blanket 'S עד XXL' would be untrue for them.",
+    "digest_after": "6452535e82c2208f2a58af9cb526d2aa95d3bf550da484c2209ca512b3372bf0 (en and ar registered against it, not outdated)",
+    "rest_of_text": "unchanged"
+  },
+  "flags_for_owner": [
+    "Other clubs' adult shirts stop at XL. If 'like the rest' means every adult shirt should offer XXL, that is a separate change across the catalog.",
+    "The two kids shirts (beitar-jerusalem-home-jersey-kids, maccabi-tel-aviv-home-jersey-kids) still have no sizes: which kids sizes do they come in?",
+    "The same 2026-11-27 batch has more Israeli shirts with no size option: maccabi-netanya-away-jersey, maccabi-netanya-home-yellow-jersey-26-27, hapoel-beer-sheva-retro-jersey-1984-85, hapoel-beer-sheva-home-jersey, hapoel-haifa-away-dark-blue-red-jersey-26-27, hapoel-haifa-away-white-red-jersey-26-27 (at least; first 12 league products checked). Not changed here.",
+    "The batch uses style:home / style:away tags instead of kit:home / kit:away and has no sportwear filter metafields (audience, team_handle, league_handle, kit), so these products do not show under the team, league and kit filters.",
+    "Stock: these sizes show 5 each like the rest of the store (the batch was created with 20 on its one variant); only the owner knows real quantities."
+  ]
+}
