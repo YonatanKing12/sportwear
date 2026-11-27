@@ -65,6 +65,18 @@
     assign og_image_alt = og_title
   endunless
 
+  # Search results and the automatic vendor and type lists are thin, near-endless variations of the
+  # catalog: kept out of the index, while their links are still followed.
+  assign robots_noindex = false
+  if request.page_type == 'search'
+    assign robots_noindex = true
+  elsif request.page_type == 'collection'
+    assign path_tail = request.path | split: '/collections/' | last
+    if path_tail == 'vendors' or path_tail == 'types'
+      assign robots_noindex = true
+    endif
+  endif
+
   if request.page_type == 'product'
     assign og_type = 'product'
   elsif request.page_type == 'article'
@@ -85,6 +97,9 @@
   <meta name="description" content="{{ meta_description | escape }}">
 {%- endif %}
 <link rel="canonical" href="{{ canonical_url }}">
+{%- if robots_noindex %}
+  <meta name="robots" content="noindex, follow">
+{%- endif %}
 
 <meta property="og:site_name" content="{{ shop.name | escape }}">
 <meta property="og:url" content="{{ og_url }}">
