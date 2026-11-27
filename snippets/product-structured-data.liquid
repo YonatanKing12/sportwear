@@ -1,0 +1,165 @@
+{%- doc -%}
+  Product JSON-LD for the main product section, in place of Shopify's structured_data filter (which
+  names the vendor as the brand). A product with variants is a ProductGroup whose variants vary by
+  size (and by color when the product has a color option); a product without options is one Product.
+
+  - No brand: the products carry club and league marks, so claiming a brand would be wrong, and the
+    store itself is not the brand. SportWear appears as the seller only.
+  - Every offer: new item, price in the shop currency, availability from the variant, free delivery
+    in Israel within 10 business days (handling up to 2 plus transit up to 8; only while
+    free_shipping_threshold is 0, the store's setting, so the data never claims a rate the store
+    doesn't charge), and the 45-day return policy for Israel (the customer pays the return shipping:
+    legal/README.md).
+  - Kids products (metafield sportwear.audience or tag audience:kids) get a PeopleAudience of ages 5
+    to 13, Google's "kids" age group; women's products a female audience.
+
+  @param {product} product - The product
+
+  @example
+  {% render 'product-structured-data', product: product %}
+{%- enddoc -%}
+{%- liquid
+  assign site_url = request.origin | append: routes.root_url
+  assign title_comma = 'general.comma' | t | append: ' '
+  assign product_name = product.title | replace: ' | ', title_comma
+  assign product_url = request.origin | append: product.url
+  # Paragraphs, line breaks and list items become spaces before the tags go.
+  assign description = product.description | replace: '</p>', ' </p>' | replace: '<br', ' <br' | replace: '</li>', ' </li>'
+  assign description = description | strip_html | strip_newlines | replace: '  ', ' ' | strip | truncate: 5000
+
+  assign audience = product.metafields.sportwear.audience.value | default: ''
+  if audience == ''
+    if product.tags contains 'audience:kids'
+      assign audience = 'kids'
+    elsif product.tags contains 'audience:women'
+      assign audience = 'women'
+    endif
+  endif
+
+  # Which option is the size and which the color, by name in the store's languages.
+  assign size_names = 'size,sizes,מידה,מידות,مقاس,المقاس,المقاسات' | split: ','
+  assign color_names = 'color,colour,צבע,لون,اللون' | split: ','
+  assign size_index = -1
+  assign color_index = -1
+  for option in product.options_with_values
+    assign option_name = option.name | downcase | strip
+    if size_names contains option_name
+      assign size_index = forloop.index0
+    elsif color_names contains option_name
+      assign color_index = forloop.index0
+    endif
+  endfor
+
+  assign images = ''
+  for image in product.images limit: 10
+    assign image_src = image | image_url: width: 1920 | prepend: 'https:'
+    assign images = images | append: image_src | append: '|'
+  endfor
+  assign images = images | split: '|' | compact
+-%}
+{%- capture offer_extras -%}
+  "itemCondition": "https://schema.org/NewCondition",
+  "seller": {"@type": "Organization", "name": {{ shop.name | json }}, "url": {{ site_url | json }}},
+  {%- if settings.free_shipping_threshold == 0 %}
+  "shippingDetails": {
+    "@type": "OfferShippingDetails",
+    "shippingRate": {"@type": "MonetaryAmount", "value": 0, "currency": {{ cart.currency.iso_code | json }}},
+    "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IL"},
+    "deliveryTime": {
+      "@type": "ShippingDeliveryTime",
+      "businessDays": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["https://schema.org/Sunday", "https://schema.org/Monday", "https://schema.org/Tuesday", "https://schema.org/Wednesday", "https://schema.org/Thursday"]
+      },
+      "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 2, "unitCode": "DAY"},
+      "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 8, "unitCode": "DAY"}
+    }
+  },
+  {%- endif %}
+  "hasMerchantReturnPolicy": {
+    "@type": "MerchantReturnPolicy",
+    "applicableCountry": "IL",
+    "returnPolicyCountry": "IL",
+    "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+    "merchantReturnDays": 45,
+    "returnMethod": "https://schema.org/ReturnByMail",
+    "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
+  }
+{%- endcapture -%}
+{%- capture audience_json -%}
+  {%- if audience == 'kids' -%}
+    "audience": {"@type": "PeopleAudience", "suggestedGender": "unisex", "suggestedMinAge": 5, "suggestedMaxAge": 13},
+  {%- elsif audience == 'women' -%}
+    "audience": {"@type": "PeopleAudience", "suggestedGender": "female"},
+  {%- endif -%}
+{%- endcapture -%}
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    {%- if product.has_only_default_variant %}
+      {%- assign only = product.selected_or_first_available_variant %}
+      {%- assign cents = only.price | modulo: 100 %}
+      "@type": "Product",
+      "@id": {{ product_url | append: '#product' | json }},
+      "name": {{ product_name | json }},
+      "url": {{ product_url | json }},
+      {%- if only.sku != blank %}"sku": {{ only.sku | json }},{% endif %}
+      {%- if product.type != blank %}"category": {{ product.type | json }},{% endif %}
+      {%- if description != blank %}"description": {{ description | json }},{% endif %}
+      {%- if images.size > 0 %}"image": {{ images | json }},{% endif %}
+      {{ audience_json }}
+      "offers": {
+        "@type": "Offer",
+        "url": {{ product_url | json }},
+        "price": "{{ only.price | divided_by: 100 }}.{% if cents < 10 %}0{% endif %}{{ cents }}",
+        "priceCurrency": {{ cart.currency.iso_code | json }},
+        "availability": "https://schema.org/{% if only.available %}InStock{% else %}OutOfStock{% endif %}",
+        {{ offer_extras }}
+      }
+    {%- else %}
+      "@type": "ProductGroup",
+      "@id": {{ product_url | append: '#product' | json }},
+      "productGroupID": {{ product.id | append: '' | json }},
+      "name": {{ product_name | json }},
+      "url": {{ product_url | json }},
+      {%- if product.type != blank %}"category": {{ product.type | json }},{% endif %}
+      {%- if description != blank %}"description": {{ description | json }},{% endif %}
+      {%- if images.size > 0 %}"image": {{ images | json }},{% endif %}
+      {{ audience_json }}
+      "variesBy": [
+        {%- if size_index >= 0 %}"https://schema.org/size"{% endif -%}
+        {%- if size_index >= 0 and color_index >= 0 %}, {% endif -%}
+        {%- if color_index >= 0 %}"https://schema.org/color"{% endif -%}
+      ],
+      "hasVariant": [
+        {%- for item in product.variants limit: 100 %}
+          {%- liquid
+            assign variant_url = request.origin | append: item.url
+            assign variant_image = item.featured_image | default: product.featured_image
+            assign cents = item.price | modulo: 100
+            assign variant_name = product_name | append: ' - ' | append: item.title
+          -%}
+          {
+            "@type": "Product",
+            "@id": {{ variant_url | append: '#variant' | json }},
+            "name": {{ variant_name | json }},
+            "url": {{ variant_url | json }},
+            {%- if item.sku != blank %}"sku": {{ item.sku | json }},{% endif %}
+            {%- if variant_image != blank %}"image": {{ variant_image | image_url: width: 1920 | prepend: 'https:' | json }},{% endif %}
+            {%- if size_index >= 0 %}"size": {{ item.options[size_index] | json }},{% endif %}
+            {%- if color_index >= 0 %}"color": {{ item.options[color_index] | json }},{% endif %}
+            {{ audience_json }}
+            "offers": {
+              "@type": "Offer",
+              "url": {{ variant_url | json }},
+              "price": "{{ item.price | divided_by: 100 }}.{% if cents < 10 %}0{% endif %}{{ cents }}",
+              "priceCurrency": {{ cart.currency.iso_code | json }},
+              "availability": "https://schema.org/{% if item.available %}InStock{% else %}OutOfStock{% endif %}",
+              {{ offer_extras }}
+            }
+          }{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+    {%- endif %}
+  }
+</script>

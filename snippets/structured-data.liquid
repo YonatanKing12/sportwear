@@ -16,6 +16,10 @@
       endif
     endfor
     assign same_as = same_as | split: '|' | compact
+
+    # The logo: the theme's logo image if one is set, else the SW mark (the favicon setting, a
+    # 512px square in Content > Files: design/logo/sw-favicon.png).
+    assign logo_image = settings.logo | default: settings.favicon | default: images['sw-favicon.png']
   -%}
   <script type="application/ld+json">
     {
@@ -23,8 +27,8 @@
       "@type": "Organization",
       "name": {{ shop.name | json }},
       "url": {{ site_url | json }}
-      {%- if settings.logo != blank -%}
-        ,"logo": {{ settings.logo | image_url: width: 600 | prepend: 'https:' | json }}
+      {%- if logo_image != blank -%}
+        ,"logo": {{ logo_image | image_url: width: 512 | prepend: 'https:' | json }}
       {%- endif -%}
       {%- if same_as.size > 0 -%}
         ,"sameAs": {{ same_as | json }}

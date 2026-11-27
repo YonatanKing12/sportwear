@@ -596,9 +596,7 @@
   {%- endif -%}
 </div>
 
-<script type="application/ld+json">
-  {{ product | structured_data }}
-</script>
+{%- render 'product-structured-data', product: product -%}
 <script type="module" src="{{ 'product-info.js' | asset_url }}"></script>
 <script type="module" src="{{ 'product-gallery.js' | asset_url }}"></script>
 
