@@ -2,12 +2,12 @@
  "_note": "Size XXL added to ACTIVE adult shirts and shorts, per the plan in sizes-xxl-2026-11-28-plan.json (owner, 2026-11-28: \"מאשר להוסיף XXL ומידות לפי התוכנית. כנל למכנסיים\"). One productVariantsBulkCreate per product (aliased, up to 50 per request): option מידה value XXL, the XL price, SKU {pattern}-XXL, inventory tracked, DENY, taxable, requires shipping, 5 available at Tlalim. Each entry is read back from the storefront products.json after its batch (variant id, SKU, price, the four older sizes unchanged); quantities are checked in Admin (productVariants title:XXL with inventory_quantity <5 / >5). Nothing else on the products was changed.",
  "shop": "sfgzdp-1m.myshopify.com",
  "location": "gid://shopify/Location/114120163632 (Tlalim)",
- "updated": "2026-11-27T21:44:32Z",
+ "updated": "2026-11-27T21:47:41Z",
  "progress": {
   "planned": 1368,
-  "done": 1130,
-  "resume_at_plan_index": 1130,
-  "resume_at_product": "gid://shopify/Product/15308602310960",
+  "done": 1254,
+  "resume_at_plan_index": 1254,
+  "resume_at_product": "gid://shopify/Product/15308559548720",
   "how_to_resume": "Take plan[\"products\"] from resume_at_plan_index on; skip any product whose variants already include XXL (check before creating)."
  },
  "failed_checks": [],
@@ -18091,6 +18091,1990 @@
     "compare_at_ok": true,
     "other_variants_unchanged": true
    }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308602310960",
+   "handle": "philadelphia-76ers-3-allen-iverson-green-retro-97-98-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879235376",
+   "sku": "SW-J-158637176-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308602245424",
+   "handle": "sacramento-kings-55-grey-retro-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879268144",
+   "sku": "SW-J-159474839-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308602212656",
+   "handle": "washington-wizards-23-dark-blue-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879300912",
+   "sku": "SW-J-160789925-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308602147120",
+   "handle": "iowa-black-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879333680",
+   "sku": "SW-J-162811433-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308602114352",
+   "handle": "los-angeles-clippers-2-kawhi-leonard-white-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879366448",
+   "sku": "SW-J-163398756-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308602016048",
+   "handle": "indiana-fever-22-dark-blue-jersey-sponsor-lettering-under-number",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879399216",
+   "sku": "SW-J-164118671-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308601917744",
+   "handle": "new-york-knicks-0-blue-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879431984",
+   "sku": "SW-J-164994561-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308601884976",
+   "handle": "chicago-bulls-23-michael-jordan-black-retro-tribute-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879497520",
+   "sku": "SW-J-164996202-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308601852208",
+   "handle": "dallas-mavericks-77-luka-doncic-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879530288",
+   "sku": "SW-J-165920571-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308601819440",
+   "handle": "los-angeles-lakers-24-kobe-bryant-retro-print-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879563056",
+   "sku": "SW-J-167568118-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308601786672",
+   "handle": "boston-celtics-0-jayson-tatum-jersey-black-with-green-trim",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879595824",
+   "sku": "SW-J-168442039-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308601753904",
+   "handle": "chicago-bulls-23-michael-jordan-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879628592",
+   "sku": "SW-J-168443049-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308601721136",
+   "handle": "boston-celtics-9-green-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879661360",
+   "sku": "SW-J-168444102-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598935856",
+   "handle": "usa-6-dark-blue-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879694128",
+   "sku": "SW-J-169735483-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598870320",
+   "handle": "milwaukee-bucks-34-giannis-antetokounmpo-black-jersey-milwaukee-lettering",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879726896",
+   "sku": "SW-J-169737311-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598772016",
+   "handle": "los-angeles-lakers-9-snakeskin-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879759664",
+   "sku": "SW-J-170956844-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598706480",
+   "handle": "usa-7-dark-blue-jersey-outlined-number-and-flag-chest",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879792432",
+   "sku": "SW-J-171731287-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598608176",
+   "handle": "chicago-bulls-23-michael-jordan-beige-retro-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879825200",
+   "sku": "SW-J-174168564-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598542640",
+   "handle": "memphis-grizzlies-12-ja-morant-white-jersey-grizzlies-logo-and-feather-patch",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879857968",
+   "sku": "SW-J-178552312-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598444336",
+   "handle": "minnesota-timberwolves-11-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879890736",
+   "sku": "SW-J-181428176-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598346032",
+   "handle": "golden-state-warriors-30-stephen-curry-dark-blue-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879923504",
+   "sku": "SW-J-181429704-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598280496",
+   "handle": "phoenix-suns-35-kevin-durant-purple-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879956272",
+   "sku": "SW-J-181431057-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598182192",
+   "handle": "minnesota-timberwolves-5-anthony-edwards-gradient-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568879989040",
+   "sku": "SW-J-182156215-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598149424",
+   "handle": "north-carolina-23-black-retro-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880021808",
+   "sku": "SW-J-182157119-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598083888",
+   "handle": "minnesota-timberwolves-11-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880054576",
+   "sku": "SW-J-182545883-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598018352",
+   "handle": "boston-celtics-7-jaylen-brown-black-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880087344",
+   "sku": "SW-J-183134188-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597952816",
+   "handle": "golden-state-warriors-30-stephen-curry-black-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880120112",
+   "sku": "SW-J-183134274-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597920048",
+   "handle": "golden-state-warriors-10-white-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880152880",
+   "sku": "SW-J-188303519-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308599394608",
+   "handle": "indiana-pacers-43-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880185648",
+   "sku": "SW-J-168443213-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308599329072",
+   "handle": "los-angeles-lakers-9-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880218416",
+   "sku": "SW-J-169087919-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597854512",
+   "handle": "los-angeles-lakers-24-kobe-bryant-yellow-jersey-purple-side-stripes",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880251184",
+   "sku": "SW-J-188304509-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597821744",
+   "handle": "los-angeles-lakers-77-luka-doncic-gradient-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880283952",
+   "sku": "SW-J-188305333-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308599263536",
+   "handle": "philadelphia-76ers-8-blue-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880316720",
+   "sku": "SW-J-169737053-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308599230768",
+   "handle": "usa-6-white-2024-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880349488",
+   "sku": "SW-J-170956526-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308599198000",
+   "handle": "indiana-pacers-43-yellow-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880382256",
+   "sku": "SW-J-170957168-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308560826672",
+   "handle": "dallas-mavericks-3-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880415024",
+   "sku": "SW-J-193351133-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308599165232",
+   "handle": "chicago-bulls-23-michael-jordan-white-jersey-outlined-lettering-and-number",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880447792",
+   "sku": "SW-J-174168397-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308599099696",
+   "handle": "seattle-supersonics-35-kevin-durant-yellow-retro-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880513328",
+   "sku": "SW-J-178550869-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598968624",
+   "handle": "los-angeles-lakers-23-lebron-james-city-edition-gradient-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880546096",
+   "sku": "SW-J-181429503-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598804784",
+   "handle": "oklahoma-city-thunder-2-shai-gilgeous-alexander-black-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880578864",
+   "sku": "SW-J-182155944-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598739248",
+   "handle": "denver-nuggets-15-nikola-jokic-white-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880611632",
+   "sku": "SW-J-182156863-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598640944",
+   "handle": "los-angeles-lakers-4-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880644400",
+   "sku": "SW-J-182545815-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598575408",
+   "handle": "los-angeles-clippers-2-kawhi-leonard-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880677168",
+   "sku": "SW-J-183134176-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598477104",
+   "handle": "toronto-raptors-15-vince-carter-black-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880709936",
+   "sku": "SW-J-183134235-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598411568",
+   "handle": "new-york-knicks-3-city-edition-pinstripe-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880742704",
+   "sku": "SW-J-188303085-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598313264",
+   "handle": "chicago-bulls-23-michael-jordan-retro-print-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880775472",
+   "sku": "SW-J-188304137-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308598247728",
+   "handle": "los-angeles-lakers-77-luka-doncic-black-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880808240",
+   "sku": "SW-J-188305098-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597723440",
+   "handle": "usa-4-dark-blue-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880841008",
+   "sku": "SW-J-169735394-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597690672",
+   "handle": "memphis-grizzlies-12-ja-morant-black-jersey-gold-trim",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880873776",
+   "sku": "SW-J-169737251-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597625136",
+   "handle": "philadelphia-76ers-8-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880906544",
+   "sku": "SW-J-170956715-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597592368",
+   "handle": "usa-5-dark-blue-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880939312",
+   "sku": "SW-J-171731188-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597494064",
+   "handle": "chicago-bulls-23-michael-jordan-black-retro-jersey-white-outlined-lettering",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568880972080",
+   "sku": "SW-J-174168469-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597395760",
+   "handle": "usa-10-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568881004848",
+   "sku": "SW-J-181427532-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597362992",
+   "handle": "los-angeles-lakers-24-kobe-bryant-city-edition-gradient-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568881037616",
+   "sku": "SW-J-181429598-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597330224",
+   "handle": "phoenix-suns-1-devin-booker-purple-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568881070384",
+   "sku": "SW-J-181430900-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597264688",
+   "handle": "minnesota-timberwolves-3-black-retro-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568881103152",
+   "sku": "SW-J-182156103-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597231920",
+   "handle": "miami-heat-22-jimmy-butler-red-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568881135920",
+   "sku": "SW-J-182156993-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597166384",
+   "handle": "philadelphia-76ers-8-white-city-edition-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568881168688",
+   "sku": "SW-J-182545833-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597133616",
+   "handle": "sacramento-kings-5-purple-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568881234224",
+   "sku": "SW-J-183134181-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597068080",
+   "handle": "philadelphia-76ers-21-joel-embiid-white-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568881266992",
+   "sku": "SW-J-183134257-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308597035312",
+   "handle": "golden-state-warriors-10-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568881299760",
+   "sku": "SW-J-188303373-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308596969776",
+   "handle": "los-angeles-lakers-24-kobe-bryant-white-jersey-v-neck-and-yellow-side-stripes",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568881332528",
+   "sku": "SW-J-188304310-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308596937008",
+   "handle": "los-angeles-lakers-77-luka-doncic-yellow-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568885133616",
+   "sku": "SW-J-188305232-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308560892208",
+   "handle": "dallas-mavericks-3-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568885166384",
+   "sku": "SW-J-193350997-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308560466224",
+   "handle": "toronto-raptors-15-vince-carter-red-retro-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568885362992",
+   "sku": "SW-J-193353068-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308596216112",
+   "handle": "usa-7-dark-blue-jersey-red-number-and-red-side-stripes",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568885395760",
+   "sku": "SW-J-169736910-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308596183344",
+   "handle": "los-angeles-lakers-4-yellow-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568885428528",
+   "sku": "SW-J-170956437-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308596117808",
+   "handle": "los-angeles-lakers-23-lebron-james-yellow-jersey-graffiti-print",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568885625136",
+   "sku": "SW-J-170957091-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308596085040",
+   "handle": "los-angeles-lakers-8-kobe-bryant-purple-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568885690672",
+   "sku": "SW-J-174168159-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308596019504",
+   "handle": "golden-state-warriors-30-stephen-curry-white-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568885887280",
+   "sku": "SW-J-178550688-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308595953968",
+   "handle": "san-antonio-spurs-1-victor-wembanyama-white-jersey-gold-trim",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568885920048",
+   "sku": "SW-J-181427157-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308595921200",
+   "handle": "memphis-grizzlies-12-ja-morant-red-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568885952816",
+   "sku": "SW-J-181429340-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308595855664",
+   "handle": "dallas-mavericks-white-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568885985584",
+   "sku": "SW-J-181430067-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308595822896",
+   "handle": "chicago-bulls-33-scottie-pippen-white-retro-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568886182192",
+   "sku": "SW-J-181434382-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308595757360",
+   "handle": "miami-heat-14-tyler-herro-red-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568886214960",
+   "sku": "SW-J-182156676-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308595691824",
+   "handle": "philadelphia-76ers-0-tyrese-maxey-white-city-edition-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568886247728",
+   "sku": "SW-J-182545759-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308595659056",
+   "handle": "milwaukee-bucks-34-giannis-antetokounmpo-blue-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568886444336",
+   "sku": "SW-J-182546072-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308595593520",
+   "handle": "los-angeles-clippers-13-paul-george-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568886477104",
+   "sku": "SW-J-183134209-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308595560752",
+   "handle": "milwaukee-bucks-0-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568886509872",
+   "sku": "SW-J-183135816-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308595495216",
+   "handle": "all-star-23-white-retro-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568886706480",
+   "sku": "SW-J-188303907-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308595462448",
+   "handle": "los-angeles-lakers-77-luka-doncic-blue-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568886739248",
+   "sku": "SW-J-188304969-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308561056048",
+   "handle": "duke-2-blue-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568886772016",
+   "sku": "SW-J-193350770-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308560597296",
+   "handle": "orlando-magic-5-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568886968624",
+   "sku": "SW-J-193351496-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308560269616",
+   "handle": "golden-state-warriors-0-black-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568887001392",
+   "sku": "SW-J-199487783-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308594348336",
+   "handle": "dallas-mavericks-11-kyrie-irving-green-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568887034160",
+   "sku": "SW-J-169088843-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308594315568",
+   "handle": "usa-11-dark-blue-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568887230768",
+   "sku": "SW-J-169735593-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308594217264",
+   "handle": "charlotte-hornets-1-lamelo-ball-black-2024-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568887296304",
+   "sku": "SW-J-170956283-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308594184496",
+   "handle": "usa-11-white-2024-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568887525680",
+   "sku": "SW-J-170956896-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308594118960",
+   "handle": "usa-10-dark-blue-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568887558448",
+   "sku": "SW-J-171731467-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308594053424",
+   "handle": "los-angeles-lakers-24-kobe-bryant-black-jersey-yellow-trim",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568887591216",
+   "sku": "SW-J-174168641-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308593987888",
+   "handle": "seattle-supersonics-34-ray-allen-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568887787824",
+   "sku": "SW-J-178552466-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308593922352",
+   "handle": "dallas-mavericks-11-kyrie-irving-white-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568887820592",
+   "sku": "SW-J-181428257-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308593824048",
+   "handle": "minnesota-timberwolves-3-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568887853360",
+   "sku": "SW-J-181434162-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308593791280",
+   "handle": "minnesota-timberwolves-5-anthony-edwards-city-edition-gradient-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568888049968",
+   "sku": "SW-J-182156398-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308593725744",
+   "handle": "north-carolina-23-retro-multicolor-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568888082736",
+   "sku": "SW-J-182157284-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308593660208",
+   "handle": "philadelphia-76ers-20-blue-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568888115504",
+   "sku": "SW-J-182545944-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308593627440",
+   "handle": "los-angeles-lakers-9-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568888312112",
+   "sku": "SW-J-183134195-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308593561904",
+   "handle": "new-york-knicks-32-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568888344880",
+   "sku": "SW-J-183134311-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308593529136",
+   "handle": "golden-state-warriors-10-black-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568888377648",
+   "sku": "SW-J-188303645-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308593463600",
+   "handle": "los-angeles-lakers-77-luka-doncic-white-jersey-turquoise-number-and-yellow-trim",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568888574256",
+   "sku": "SW-J-188304731-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308593430832",
+   "handle": "los-angeles-lakers-77-luka-doncic-snakeskin-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568888607024",
+   "sku": "SW-J-188305667-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592939312",
+   "handle": "usa-7-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568888803632",
+   "sku": "SW-J-169736789-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592873776",
+   "handle": "usa-4-white-2024-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568888836400",
+   "sku": "SW-J-170956360-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592808240",
+   "handle": "los-angeles-lakers-23-lebron-james-black-jersey-solid-gold-lettering",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568888869168",
+   "sku": "SW-J-170956991-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592709936",
+   "handle": "toronto-raptors-15-vince-carter-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568889065776",
+   "sku": "SW-J-178550496-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592644400",
+   "handle": "boston-celtics-0-jayson-tatum-black-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568889098544",
+   "sku": "SW-J-181426858-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592611632",
+   "handle": "new-york-knicks-11-jalen-brunson-pinstripe-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568889295152",
+   "sku": "SW-J-181428339-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592578864",
+   "handle": "boston-celtics-33-larry-bird-black-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568889327920",
+   "sku": "SW-J-181429961-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592447792",
+   "handle": "miami-heat-13-red-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568889360688",
+   "sku": "SW-J-182156618-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592415024",
+   "handle": "denver-nuggets-27-white-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568889557296",
+   "sku": "SW-J-182157340-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592349488",
+   "handle": "new-york-knicks-32-blue-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568889590064",
+   "sku": "SW-J-182546009-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592316720",
+   "handle": "boston-celtics-9-green-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568889786672",
+   "sku": "SW-J-183134202-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592251184",
+   "handle": "washington-wizards-33-white-city-edition-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568889819440",
+   "sku": "SW-J-183134332-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592185648",
+   "handle": "golden-state-warriors-10-blue-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568889852208",
+   "sku": "SW-J-188303737-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308592152880",
+   "handle": "los-angeles-lakers-77-luka-doncic-white-jersey-purple-number-and-yellow-trim",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568890048816",
+   "sku": "SW-J-188304855-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308561514800",
+   "handle": "los-angeles-lakers-77-luka-doncic-purple-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568890081584",
+   "sku": "SW-J-188306140-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308561154352",
+   "handle": "indiana-pacers-0-white-jersey-indy-lettering",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568890114352",
+   "sku": "SW-J-193350481-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308560630064",
+   "handle": "sacramento-kings-5-black-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568890442032",
+   "sku": "SW-J-193351369-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308560335152",
+   "handle": "memphis-grizzlies-23-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568890474800",
+   "sku": "SW-J-193353588-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308561023280",
+   "handle": "dallas-mavericks-3-white-2025-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568890507568",
+   "sku": "SW-J-193350893-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308560531760",
+   "handle": "golden-state-warriors-10-dark-blue-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568890704176",
+   "sku": "SW-J-193351654-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308559974704",
+   "handle": "oklahoma-city-thunder-2-shai-gilgeous-alexander-white-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568890736944",
+   "sku": "SW-J-199487824-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308560433456",
+   "handle": "minnesota-timberwolves-21-kevin-garnett-white-retro-jersey",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568890769712",
+   "sku": "SW-J-193353202-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15308559843632",
+   "handle": "los-angeles-lakers-8-kobe-bryant-white-retro-jersey-lakers-lettering-and-purple",
+   "type": "Basketball Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568890966320",
+   "sku": "SW-J-199487913-XXL",
+   "price": "149.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
   }
  ],
  "batches": [
@@ -18250,6 +20234,22 @@
     1130
    ],
    "recorded": "2026-11-27T21:44:32Z",
+   "missing_on_storefront": []
+  },
+  {
+   "plan_index": [
+    1130,
+    1192
+   ],
+   "recorded": "2026-11-27T21:45:56Z",
+   "missing_on_storefront": []
+  },
+  {
+   "plan_index": [
+    1192,
+    1254
+   ],
+   "recorded": "2026-11-27T21:47:41Z",
    "missing_on_storefront": []
   }
  ]
