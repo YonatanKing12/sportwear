@@ -107,7 +107,7 @@
                               {%- assign guide_kind = guide_kind | strip -%}
                               {%- if guide_kind != blank -%}
                                 <li class="menu-drawer__guided">
-                                  {% render 'guided-navigation', kind: guide_kind, mode: 'menu' %}
+                                  {%- if guide_kind == 'kids' -%}{%- render 'sw-kids-menu', surface: 'mobile' -%}{%- else -%}{%- render 'guided-navigation', kind: guide_kind, mode: 'menu' -%}{%- endif -%}
                                 </li>
                               {%- else -%}
                                 {%- if link.url != blank and link.url != '#' -%}

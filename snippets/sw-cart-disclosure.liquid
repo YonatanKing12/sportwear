@@ -1,0 +1,23 @@
+{% doc %}
+  Review current cart disclosures and require an unchecked native cart confirmation before submit.
+  @param {cart} cart - The current cart.
+  @param {string} id_prefix - Unique prefix for the cart instance.
+{% enddoc %}
+<div class="sw-disclosure sw-disclosure__review" id="{{ id_prefix }}-PurchaseReview" tabindex="-1">
+  <strong>{{ 'purchase_disclosure.review_heading' | t }}</strong>
+  {%- for item in cart.items -%}
+    {%- capture facts -%}{%- render 'sw-item-disclosure', variant: item.variant -%}{%- endcapture -%}
+    {%- assign facts = facts | strip -%}
+    {%- if facts != blank -%}
+      <div>
+        <strong>{{ item.title | escape }}</strong>
+        {{ facts }}
+      </div>
+    {%- endif -%}
+  {%- endfor -%}
+  {%- render 'sw-disclosure-guide' -%}
+  <label class="sw-disclosure__confirmation" for="{{ id_prefix }}-PurchaseConfirm">
+    <input type="checkbox" id="{{ id_prefix }}-PurchaseConfirm" name="attributes[SportWear purchase disclosure]" value="acknowledged-v1" data-cart-focus="purchase-confirmation" required>
+    <span>{{ 'purchase_disclosure.acknowledgment' | t }}</span>
+  </label>
+</div>

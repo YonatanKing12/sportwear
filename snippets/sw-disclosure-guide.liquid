@@ -1,0 +1,35 @@
+{% doc %}
+  Lay out the store's plain-language parallel import and condition guidance.
+  @param {boolean} [expanded] - Show the examples immediately at cart confirmation.
+{% enddoc %}
+<details class="sw-disclosure__guide"{% if expanded %} open{% endif %}>
+  <summary>{{ 'purchase_disclosure.guide_heading' | t }}</summary>
+  <div class="sw-disclosure__guide-body">
+    <p>{{ 'purchase_disclosure.import_text' | t }}</p>
+    <p>{{ 'purchase_disclosure.secondhand_text' | t }}</p>
+    <div class="sw-disclosure__examples">
+      <div><strong>{{ 'purchase_disclosure.minor_label' | t }}</strong><p>{{ 'purchase_disclosure.minor_text' | t }}</p></div>
+      <div><strong>{{ 'purchase_disclosure.fault_label' | t }}</strong><p>{{ 'purchase_disclosure.fault_text' | t }}</p></div>
+    </div>
+    <p>{{ 'purchase_disclosure.rights_text' | t }}</p>
+    <a href="mailto:Yonatan@SimpleRefueling.com">{{ 'purchase_disclosure.contact' | t }}</a>
+  </div>
+</details>
+{% stylesheet %}
+  .sw-disclosure { padding-block: .625rem; font-size: 1rem; text-align: start; min-inline-size: 0; }
+  .sw-disclosure__guide > summary { cursor: pointer; padding-block: .625rem; min-block-size: 44px; text-decoration: underline; line-height: 1.45; }
+  .sw-disclosure__guide-body { padding-block-end: .75rem; line-height: 1.6; }
+  .sw-disclosure__guide-body p { margin-block: 0 .65rem; }
+  .sw-disclosure__guide a { text-decoration: underline; }
+  .sw-disclosure__examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .75rem; margin-block: .75rem; }
+  .sw-disclosure__examples > div { border: 1px solid currentColor; border-radius: .625rem; padding: .65rem; overflow-wrap: anywhere; }
+  .sw-disclosure__examples p { margin-block-end: 0; }
+  .sw-disclosure__facts { margin-block: .25rem .75rem; overflow-wrap: anywhere; }
+  .sw-disclosure__facts > div + div { margin-block-start: .4rem; }
+  .sw-disclosure__facts dt { font-weight: 700; }
+  .sw-disclosure__facts dd { margin-inline-start: 0; }
+  .sw-disclosure__review { scroll-margin-block: 5rem 8rem; }
+  .sw-disclosure__confirmation { display: flex; gap: .625rem; align-items: flex-start; min-block-size: 44px; padding-block: .5rem; cursor: pointer; }
+  .sw-disclosure__confirmation input { appearance: auto; inline-size: 1.2rem; block-size: 1.2rem; flex: none; margin: .15rem 0 0; scroll-margin-block: 5rem 8rem; }
+  .sw-disclosure__confirmation input:focus-visible, .sw-disclosure__guide summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+{% endstylesheet %}

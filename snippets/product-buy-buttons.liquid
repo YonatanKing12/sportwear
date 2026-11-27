@@ -173,18 +173,7 @@
       role="alert"
       data-form-error
     ></p>
-    {%- if block.settings.show_dynamic_checkout and print_eligible == false -%}
-      <div
-        class="product-buy__checkout"
-        data-product-dynamic="checkout"
-        data-dynamic-attrs
-        {% if checkout_hidden %}
-          hidden
-        {% endif %}
-      >
-        {{ form | payment_button }}
-      </div>
-    {%- endif -%}
+    {%- comment -%}Route product purchases through cart disclosure review, not express buy-now.{%- endcomment -%}
   {%- endform -%}
 </sw-product-form>
 

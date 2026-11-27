@@ -109,6 +109,12 @@
                 </div>
               {%- endif -%}
             </dl>
+            {%- assign a11y_page = pages['accessibility'] -%}
+            {%- if a11y_page != blank -%}
+              <p class="contact-form__accessibility">
+                <a href="{{ a11y_page.url }}">{{ a11y_page.title | escape }}</a>
+              </p>
+            {%- endif -%}
           {%- else -%}
             <p class="contact-form__editor-note">{{ 'contact.editor.no_channels' | t }}</p>
           {%- endif -%}

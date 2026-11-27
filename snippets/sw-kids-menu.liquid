@@ -1,0 +1,60 @@
+{%- doc -%}
+  Featured routes for the kids header panel and drawer. Uses the same child collections
+  as guided navigation, keeping translated collection labels and store-owned photos.
+  @param {string} surface - 'desktop' for the header or 'mobile' for the drawer
+{%- enddoc -%}
+{%- liquid
+  assign kids = collections['kids']
+  assign kids_routes = 'kids-football,kids-basketball,nfl-jerseys-kids' | split: ','
+  assign kids_cta = 'header.menu.shop_all_title' | t: title: kids.title
+-%}
+<div class="sw-kids-menu sw-kids-menu--{{ surface }}">
+  {%- if surface == 'desktop' -%}
+    <div class="sw-kids-menu__head">
+      <p class="sw-kids-menu__heading">{{ kids.title | escape }}</p>
+      {%- if kids.url != blank -%}
+        <a class="sw-kids-menu__all" href="{{ kids.url }}">
+          {{- kids_cta | escape -}}
+          {%- render 'icon', name: 'arrow-forward', size: 17 -%}
+        </a>
+      {%- endif -%}
+    </div>
+  {%- endif -%}
+  <ul class="sw-kids-menu__list" role="list">
+    {%- for key in kids_routes -%}
+      {%- assign target = collections[key] -%}
+      {%- if target != blank and target.all_products_count > 0 -%}
+        {%- liquid
+          assign target_photo = target.image
+          if target_photo == blank
+            for sample in target.products limit: 5
+              if sample.featured_media.preview_image != blank
+                assign target_photo = sample.featured_media.preview_image
+                break
+              endif
+            endfor
+          endif
+        -%}
+        <li>
+          <a href="{{ target.url }}" class="sw-kids-menu__tile"{% if collection.handle == target.handle %} aria-current="page"{% endif %}>
+            <span class="sw-kids-menu__media">
+              {%- if target_photo != blank -%}
+                {%- render 'image', image: target_photo, alt: '', loading: 'lazy', sizes: '(min-width: 1200px) 440px, 84px', widths: '84, 168, 320, 440, 640, 880', class: 'sw-kids-menu__image' -%}
+              {%- else -%}
+                {{- 'product-apparel-1' | placeholder_svg_tag: 'sw-kids-menu__image placeholder-svg' -}}
+              {%- endif -%}
+            </span>
+            <span class="sw-kids-menu__tile-label">{{ target.title | escape }}</span>
+            <span class="sw-kids-menu__arrow" aria-hidden="true">{%- render 'icon', name: 'arrow-forward', size: 17 -%}</span>
+          </a>
+        </li>
+      {%- endif -%}
+    {%- endfor -%}
+  </ul>
+  {%- if surface == 'mobile' and kids.url != blank -%}
+    <a class="sw-kids-menu__all sw-kids-menu__all--mobile" href="{{ kids.url }}">
+      {{- kids_cta | escape -}}
+      {%- render 'icon', name: 'arrow-forward', size: 17 -%}
+    </a>
+  {%- endif -%}
+</div>

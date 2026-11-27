@@ -16,6 +16,7 @@
 
 {%- if item_count > 0 -%}
   <sw-trust-marquee
+    data-static
     data-label-pause="{{ 'home.hero_slideshow.pause' | t }}"
     data-label-play="{{ 'home.hero_slideshow.play' | t }}"
     class="trust-strip color-{{ scheme.id }}{% if on_dark %} trust-strip--on-dark{% endif %}"

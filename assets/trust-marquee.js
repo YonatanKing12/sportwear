@@ -7,7 +7,7 @@ class TrustMarquee extends HTMLElement {
     const track = this.querySelector('.trust-strip__track');
     const list = track?.querySelector('.trust-strip__list');
     const button = this;
-    if (!list) return;
+    if (!list || this.hasAttribute('data-static')) return;
     const motion = matchMedia('(prefers-reduced-motion: reduce)');
     const sync = () => {
       track.querySelector('[data-clone]')?.remove();

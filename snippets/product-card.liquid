@@ -17,6 +17,58 @@
   assign card_heading = heading_tag | default: 'h3'
   assign card_loading = loading | default: 'lazy'
 
+  # Keep the full Shopify title on the product page. Omit only the white-trim note in cards.
+  assign card_title = product.title
+  if card_title contains ' | '
+    assign card_title_main = card_title | split: ' | ' | first
+    assign card_title_detail = card_title | remove_first: card_title_main | remove_first: ' | ' | strip
+    if card_title_detail == 'עיטור לבן'
+      assign card_title = card_title_main
+    endif
+  endif
+
+  assign compact_meta = ''
+  assign size_option = false
+  if product != blank
+    for option in product.options
+      assign option_key = option | strip | downcase
+      case option_key
+        when 'מידה', 'size', 'المقاس', 'مقاس'
+          assign size_option = true
+          break
+      endcase
+    endfor
+
+    # Split only the catalog's explicit Hebrew jersey convention, never change Shopify's title.
+    assign nfl_prefix = 'חולצת פוטבול '
+    assign basketball_prefix = 'גופיית כדורסל '
+    assign nfl_prefix_length = nfl_prefix | size
+    assign basketball_prefix_length = basketball_prefix | size
+    assign nfl_probe = card_title | slice: 0, nfl_prefix_length
+    assign basketball_probe = card_title | slice: 0, basketball_prefix_length
+    if card_title contains ' מספר '
+      if nfl_probe == nfl_prefix or basketball_probe == basketball_prefix
+        assign core_title = card_title | split: ' מספר ' | first
+        assign suffix = card_title | remove_first: core_title | remove_first: ' מספר ' | strip
+        assign jersey_number = suffix | split: ' ' | first
+        assign numeric_check = jersey_number | remove: '0' | remove: '1' | remove: '2' | remove: '3' | remove: '4' | remove: '5' | remove: '6' | remove: '7' | remove: '8' | remove: '9'
+        if jersey_number != blank and numeric_check == blank
+          assign detail = suffix | remove_first: jersey_number | strip
+          assign compact_meta = 'מס׳ ' | append: jersey_number
+          if detail != blank
+            assign compact_meta = compact_meta | append: ' · ' | append: detail
+          endif
+          if nfl_probe == nfl_prefix
+            assign card_title = core_title | remove_first: nfl_prefix | prepend: 'חולצת '
+            assign compact_meta = compact_meta | prepend: 'NFL · '
+          else
+            assign card_title = core_title | remove_first: basketball_prefix | prepend: 'גופיית '
+          endif
+        endif
+      endif
+    endif
+  endif
+
   assign subtitle = ''
   if product != blank
     case settings.card_subtitle
@@ -39,19 +91,8 @@
       assign is_new = true
     endif
 
-    # When a model photo leads the gallery, use the existing clean product view in grids.
-    # Keep the model as the hover image; never use a fabric close-up as a full product view.
-    assign primary_image = product.featured_media.preview_image
-    if primary_image.src contains '-model-'
-      for media in product.media
-        if media.media_type == 'image'
-          unless media.preview_image.src contains '-model-' or media.preview_image.src contains 'sw-detail-'
-            assign primary_image = media.preview_image
-            break
-          endunless
-        endif
-      endfor
-    endif
+    # The hover photo is the second studio view (the back). The supplier's fabric close-ups (files
+    # sw-detail-*) stay on the product page, so a grid keeps one look.
     assign secondary_image = null
     if settings.card_secondary_image and product.media.size > 1
       assign second_media = product.media[1]
@@ -59,16 +100,13 @@
         assign secondary_image = second_media.preview_image
       endunless
     endif
-    if settings.card_secondary_image and primary_image.src != product.featured_media.preview_image.src
-      assign secondary_image = product.featured_media.preview_image
-    endif
   endif
 -%}
-<article class="product-card{% if class != blank %} {{ class }}{% endif %}">
+<article class="product-card{% if settings.card_subtitle == 'team' or settings.card_subtitle == 'vendor' %} product-card--with-subtitle{% endif %}{% if class != blank %} {{ class }}{% endif %}">
   <div class="product-card__media media-tile">
     {%- if product != blank -%}
       {%- render 'image',
-        image: primary_image,
+        image: product.featured_media.preview_image,
         sizes: card_sizes,
         widths: '240, 360, 480, 720, 960',
         loading: card_loading,
@@ -114,14 +152,25 @@
           after it, since a line may otherwise break right after a dash.
         {%- endcomment -%}
         <a class="product-card__link" href="{{ product.url }}">
-          {%- render 'product-title', title: product.title -%}
+          {%- render 'product-title', title: card_title -%}
         </a>
       {%- else -%}
         {{ 'general.placeholders.product_title' | t }}
       {%- endif -%}
     </{{ card_heading }}>
     {%- if product != blank -%}
-      {%- render 'price', product: product, class: 'product-card__price' -%}
+      {%- if compact_meta != blank -%}
+        <p class="product-card__meta">{{ compact_meta | escape }}</p>
+      {%- endif -%}
+      <div class="product-card__purchase">
+        {%- render 'price', product: product, class: 'product-card__price' -%}
+        {%- if product.available and size_option -%}
+          <a class="product-card__choose-size" href="{{ product.url }}#ProductSizes">
+            <span>{{ 'products.buy.select_size' | t }}</span>
+            <span class="visually-hidden">: {{ product.title | escape }}</span>
+          </a>
+        {%- endif -%}
+      </div>
     {%- endif -%}
   </div>
 </article>

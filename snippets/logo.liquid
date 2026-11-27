@@ -50,6 +50,9 @@
         </span>
       {%- endunless -%}
     </span>
+    {%- if logo_style == 'mark' -%}
+      <span class="sw-soft-logo-name" aria-hidden="true">{{ shop.name | escape }}</span>
+    {%- endif -%}
     <span class="visually-hidden">{{ shop.name }}</span>
   {%- endif -%}
 {%- endcapture -%}

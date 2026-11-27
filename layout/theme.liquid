@@ -60,9 +60,10 @@
     <script type="module" src="{{ 'core.js' | asset_url }}"></script>
 
     {{ content_for_header }}
+    {{ 'soft-storefront.css' | asset_url | stylesheet_tag }}
   </head>
 
-  <body class="color-{{ settings.body_color_scheme.id }}">
+  <body class="sw-soft color-{{ settings.body_color_scheme.id }}">
     <a class="skip-link" href="#MainContent">{{ 'accessibility.skip_to_content' | t }}</a>
 
     {% sections 'header-group' %}

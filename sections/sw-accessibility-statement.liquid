@@ -1,0 +1,53 @@
+{%- liquid
+  assign legal_name = settings.business_name | default: shop.name
+  assign phone_href = settings.support_phone | strip | remove: ' ' | remove: '-'
+  assign contact_page = pages['contact']
+-%}
+<div class="section color-scheme-day sw-accessibility" style="--section-pt: 36px; --section-pb: 16px;">
+  <div class="page-width">
+    <div class="sw-accessibility__inner rte">
+      <h1 class="display-l">{{ page.title | escape }}</h1>
+      {%- case request.locale.iso_code -%}
+        {%- when 'en' -%}
+          <p>SportWear is operated by <bdi>{{ legal_name | escape }}</bdi>{% if settings.business_id != blank %}, company number <bdi>{{ settings.business_id | escape }}</bdi>{% endif %}. We are working to make the site accessible in line with Israeli Standard SI 5568 Part 1, Level AA.</p>
+          <h2>Accessibility features</h2>
+          <ul><li>The site includes a skip link to main content, visible keyboard focus indicators and labelled form fields.</li><li>The menus use text labels as well as images. The featured product video has a text description.</li></ul>
+          <h2>What has not yet been fully tested</h2>
+          <p>We have not completed an end-to-end accessibility check of checkout, external payment services or all browser and assistive technology combinations. If a step does not work for you, please contact us for assistance or information in another format.</p>
+          <h2>Accessibility feedback and assistance</h2>
+          <p>Tell us which page and action caused difficulty and how we can help. Please do not send payment card details.</p>
+          <p>Updated: <time datetime="2026-11-25">25 November 2026</time>.</p>
+        {%- when 'ar' -%}
+          <p>تُشغّل شركة <bdi>{{ legal_name | escape }}</bdi> موقع SportWear{% if settings.business_id != blank %}، رقم الشركة <bdi>{{ settings.business_id | escape }}</bdi>{% endif %}. نعمل على تحسين إتاحة الموقع وفق المعيار الإسرائيلي 5568، الجزء الأول، المستوى AA.</p>
+          <h2>ميزات الإتاحة</h2>
+          <ul><li>يتضمّن الموقع رابطاً للانتقال إلى المحتوى الرئيسي، ومؤشرات تركيز مرئية عند استخدام لوحة المفاتيح، وتسميات لحقول النماذج.</li><li>تحتوي القوائم على تسميات نصية إلى جانب الصور. ويوجد وصف نصي لفيديو عرض المنتجات.</li></ul>
+          <h2>ما لم يُفحص بالكامل بعد</h2>
+          <p>لم نُكمل فحص إتاحة جميع مراحل الشراء وخدمات الدفع الخارجية وجميع تركيبات المتصفحات والتقنيات المساعدة. إذا تعذّر عليكم إتمام خطوة، تواصلوا معنا لطلب المساعدة أو الحصول على المعلومات بصيغة أخرى.</p>
+          <h2>ملاحظات الإتاحة وطلب المساعدة</h2>
+          <p>يرجى ذكر الصفحة والخطوة التي واجهتم صعوبة فيها. لا ترسلوا تفاصيل بطاقة الدفع.</p>
+          <p>آخر تحديث: <time datetime="2026-11-25">25 نوفمبر 2026</time>.</p>
+        {%- else -%}
+          <p>אתר SportWear מופעל על ידי {{ legal_name | escape }}{% if settings.business_id != blank %}, ח״פ <bdi>{{ settings.business_id | escape }}</bdi>{% endif %}. אנו פועלים להנגשת האתר בהתאם לתקן הישראלי ת״י 5568 חלק 1, ברמה AA.</p>
+          <h2>התאמות באתר</h2>
+          <ul><li>באתר יש קישור לדילוג לתוכן הראשי, סימון מיקוד בניווט במקלדת ותוויות לשדות בטפסים.</li><li>בתפריטים מופיעים שמות לצד התמונות. לסרטון הצגת המוצרים יש תיאור טקסטואלי.</li></ul>
+          <h2>מה טרם נבדק במלואו</h2>
+          <p>טרם הושלמה בדיקת נגישות מקצה לקצה של הקופה, שירותי התשלום החיצוניים וכל שילובי הדפדפנים וטכנולוגיות העזר. אם שלב מסוים אינו נגיש עבורכם, פנו אלינו לסיוע בהשלמת הפעולה או לקבלת המידע בפורמט אחר.</p>
+          <h2>פניות בנושא נגישות</h2>
+          <p>כדאי לציין את כתובת העמוד ואת הפעולה שבה נתקלתם בקושי, ולספר לנו איך נוכל לעזור. אין לשלוח פרטי כרטיס אשראי.</p>
+          <p>עודכן: <time datetime="2026-11-25">25 בנובמבר 2026</time>.</p>
+      {%- endcase -%}
+      <ul class="sw-accessibility__contact" role="list">
+        {%- if settings.support_email != blank -%}<li><a dir="ltr" href="mailto:{{ settings.support_email | strip | escape }}">{{ settings.support_email | strip | escape }}</a></li>{%- endif -%}
+        {%- if phone_href != blank -%}<li><a dir="ltr" href="tel:{{ phone_href | escape }}">{{ settings.support_phone | escape }}</a></li>{%- endif -%}
+        {%- if contact_page != blank -%}<li><a href="{{ contact_page.url }}">{{ contact_page.title | escape }}</a></li>{%- endif -%}
+      </ul>
+    </div>
+  </div>
+</div>
+{% stylesheet %}
+  .sw-accessibility__inner { max-inline-size: 760px; margin-inline: auto; overflow-wrap: anywhere; }
+  .sw-accessibility__contact a { display: inline-flex; min-block-size: 44px; align-items: center; }
+{% endstylesheet %}
+{% schema %}
+{ "name": "Accessibility statement", "settings": [] }
+{% endschema %}

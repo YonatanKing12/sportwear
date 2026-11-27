@@ -6,10 +6,13 @@
   @example
   <span data-cart-bubble>{% render 'cart-bubble' %}</span>
 {%- enddoc -%}
-<span class="visually-hidden">{{ 'general.cart.count' | t: count: cart.item_count }}</span>
+{%- capture sw_merchandise_count -%}{%- render 'sw-merchandise-count', cart: cart -%}{%- endcapture -%}
+{%- assign sw_merchandise_count = sw_merchandise_count | plus: 0 -%}
+
+<span class="visually-hidden">{{ 'general.cart.count' | t: count: sw_merchandise_count }}</span>
 {%- if cart.item_count > 0 -%}
   <span class="cart-bubble" aria-hidden="true">
-    {%- if cart.item_count < 100 -%}{{ cart.item_count }}{%- else -%}99+{%- endif -%}
+    {%- if sw_merchandise_count < 100 -%}{{ sw_merchandise_count }}{%- else -%}99+{%- endif -%}
   </span>
 {%- endif -%}
 

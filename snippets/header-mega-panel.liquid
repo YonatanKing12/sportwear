@@ -62,7 +62,11 @@
 -%}
 {%- capture guide_kind -%}{%- render 'guided-collection-key', handle: parent.handle -%}{%- endcapture -%}
 {%- assign guide_kind = guide_kind | strip -%}
-{%- if guide_kind != blank -%}
+{%- if guide_kind == 'kids' -%}
+  <div class="header-mega color-{{ panel_scheme }}">
+    <div class="page-width sw-kids-menu-shell">{%- render 'sw-kids-menu', surface: 'desktop' -%}</div>
+  </div>
+{%- elsif guide_kind != blank -%}
   <div class="header-mega color-{{ panel_scheme }}">
     <div class="header-mega__inner header-mega__inner--no-aside page-width">
       <div class="header-mega__intro">

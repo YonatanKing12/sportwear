@@ -1,0 +1,206 @@
+{%- liquid
+  assign language = request.locale.iso_code | split: '-' | first
+  assign heading = 'החולצות, מקרוב'
+  assign kicker = 'SPORTWEAR IN MOTION'
+  assign intro = 'מהבד והסמל ועד להדפס על הגב.'
+  assign play_label = 'נגן סרטון'
+  assign close_label = 'סגור סרטון'
+  assign back_label = 'לסרטונים הקודמים'
+  assign next_label = 'לסרטונים הבאים'
+  assign shop_label = 'לכל חולצות הכדורגל'
+  assign captions = 'הדגמים מקרוב|איך מדפיסים שם ומספר|ריאל מדריד בבורדו|הבד והסמל של צרפת' | split: '|'
+  if language == 'en'
+    assign heading = 'The shirts, up close'
+    assign intro = 'From fabric and crests to the print on the back.'
+    assign play_label = 'Play video'
+    assign close_label = 'Close video'
+    assign back_label = 'Previous videos'
+    assign next_label = 'Next videos'
+    assign shop_label = 'Shop football shirts'
+    assign captions = 'Shirt details|How names and numbers are printed|Real Madrid in burgundy|France: fabric and crest' | split: '|'
+  elsif language == 'ar'
+    assign heading = 'القمصان عن قرب'
+    assign intro = 'من القماش والشعار إلى الطباعة على الظهر.'
+    assign play_label = 'تشغيل الفيديو'
+    assign close_label = 'إغلاق الفيديو'
+    assign back_label = 'الفيديوهات السابقة'
+    assign next_label = 'الفيديوهات التالية'
+    assign shop_label = 'تسوّق قمصان كرة القدم'
+    assign captions = 'تفاصيل القمصان|كيف يُطبع الاسم والرقم|ريال مدريد باللون العنابي|فرنسا: القماش والشعار' | split: '|'
+  endif
+-%}
+<section class="sw-reels page-width" id="sportwear-films" aria-labelledby="SwReelsTitle-{{ section.id }}" data-sw-reels>
+  <header class="sw-reels__head">
+    <div>
+      <p class="sw-reels__kicker">{{ kicker }}</p>
+      <h2 id="SwReelsTitle-{{ section.id }}">{{ heading }}</h2>
+      <p class="sw-reels__intro">{{ intro }}</p>
+    </div>
+    <div class="sw-reels__actions">
+      {%- if collections.football != blank -%}<a class="sw-reels__shop" href="{{ collections.football.url }}">{{ shop_label }}</a>{%- endif -%}
+      <button type="button" class="sw-reels__arrow" data-sw-prev aria-label="{{ back_label }}" aria-controls="SwReelsTrack-{{ section.id }}">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button type="button" class="sw-reels__arrow" data-sw-next aria-label="{{ next_label }}" aria-controls="SwReelsTrack-{{ section.id }}">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+  <ul id="SwReelsTrack-{{ section.id }}" class="sw-reels__track" role="list">
+    {%- for clip_no in (1..4) -%}
+      {%- liquid
+        assign setting_key = 'video_' | append: clip_no
+        assign film = section.settings[setting_key]
+        assign index = forloop.index0
+        assign caption = captions[index]
+        case clip_no
+          when 1
+            assign fallback_video = 'https://cdn.shopify.com/videos/c/vp/83a3bb3248b3441eb4dc33a6549e1a16/83a3bb3248b3441eb4dc33a6549e1a16.HD-720p-1.6Mbps-103002197.mp4'
+            assign fallback_image = 'https://cdn.shopify.com/s/files/1/0999/6746/7824/files/preview_images/83a3bb3248b3441eb4dc33a6549e1a16.thumbnail.0000000000.jpg?v=1795788659'
+          when 2
+            assign fallback_video = 'https://cdn.shopify.com/videos/c/vp/84e2a811eb9a49f98e393f3897f6d754/84e2a811eb9a49f98e393f3897f6d754.HD-720p-1.6Mbps-103002198.mp4'
+            assign fallback_image = 'https://cdn.shopify.com/s/files/1/0999/6746/7824/files/preview_images/84e2a811eb9a49f98e393f3897f6d754.thumbnail.0000000000.jpg?v=1795788659'
+          when 3
+            assign fallback_video = 'https://cdn.shopify.com/videos/c/vp/d616704e8dd24caf9f4ba9ec2a3e8bf5/d616704e8dd24caf9f4ba9ec2a3e8bf5.HD-720p-1.6Mbps-103002834.mp4'
+            assign fallback_image = 'https://cdn.shopify.com/s/files/1/0999/6746/7824/files/preview_images/d616704e8dd24caf9f4ba9ec2a3e8bf5.thumbnail.0000000000.jpg?v=1795789069'
+          else
+            assign fallback_video = 'https://cdn.shopify.com/videos/c/vp/dac71e44dc3b45dd941d8775e5694f4c/dac71e44dc3b45dd941d8775e5694f4c.HD-720p-1.6Mbps-103002835.mp4'
+            assign fallback_image = 'https://cdn.shopify.com/s/files/1/0999/6746/7824/files/preview_images/dac71e44dc3b45dd941d8775e5694f4c.thumbnail.0000000000.jpg?v=1795789069'
+        endcase
+        if film != blank
+          assign mp4_options = film.sources | where: 'format', 'mp4' | sort: 'height'
+          assign file_source = mp4_options[1] | default: mp4_options.first
+          assign video_src = file_source.url | default: fallback_video
+          assign cover = film.preview_image | image_url: width: 540
+          assign seconds = film.duration | divided_by: 1000.0 | round
+        else
+          assign video_src = fallback_video
+          assign cover = fallback_image
+          assign seconds = 0
+        endif
+      -%}
+      <li class="sw-reels__item">
+        <button type="button" class="sw-reels__clip" data-sw-video="{{ video_src | escape }}" data-sw-poster="{{ cover | escape }}" data-sw-title="{{ caption | escape }}" aria-haspopup="dialog" aria-label="{{ play_label }}: {{ caption | escape }}">
+          <img src="{{ cover }}" loading="lazy" width="540" height="675" alt="">
+          <span class="sw-reels__play" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.8c0-.78.86-1.26 1.52-.85l9.14 5.7a1 1 0 0 1 0 1.7l-9.14 5.7A1 1 0 0 1 8 17.2z"/></svg></span>
+          <span class="sw-reels__caption">
+            <strong>{{ caption }}</strong>
+            {%- if seconds > 0 -%}<span dir="ltr" class="sw-reels__time">0:{% if seconds < 10 %}0{% endif %}{{ seconds }}</span>{%- endif -%}
+          </span>
+        </button>
+      </li>
+    {%- endfor -%}
+  </ul>
+  <dialog class="sw-reels__dialog" aria-labelledby="SwReelsDialogTitle-{{ section.id }}">
+    <div class="sw-reels__dialog-head">
+      <h3 id="SwReelsDialogTitle-{{ section.id }}"></h3>
+      <button class="sw-reels__close" type="button" aria-label="{{ close_label }}" autofocus>×</button>
+    </div>
+    <video class="sw-reels__video" controls playsinline preload="none"></video>
+  </dialog>
+</section>
+<style>
+.sw-reels {--r-gap: 14px; padding-block: clamp(20px,3vw,42px); scroll-margin-block-start:100px}
+.sw-reels__head {display:flex; align-items:end; justify-content:space-between; column-gap:18px; row-gap:11px; margin-block-end:16px; flex-wrap:wrap}
+.sw-reels__head h2,.sw-reels__head p {margin:0}
+.sw-reels__head h2 {font-size:clamp(28px,4vw,48px); font-weight:830; letter-spacing:-.04em; line-height:1.08}
+.sw-reels__kicker {font-size:11px; font-weight:800; letter-spacing:.10em; color:var(--color-text,#151619); margin-block-end:5px!important}
+.sw-reels__intro {margin-block-start:5px!important; font-size:14px}
+.sw-reels__actions {display:flex; align-items:center; gap:7px; flex:none}
+.sw-reels .sw-reels__shop {padding:10px 11px; min-height:44px; display:inline-flex; align-items:center; color:inherit; font-size:13px; font-weight:700; text-underline-offset:3px}
+.sw-reels__arrow {appearance:none; cursor:pointer; display:grid; place-items:center; border:1px solid #a9aa9f; border-radius:50%; width:44px; height:44px; background:transparent; color:#1a1c18; padding:0}
+.sw-reels__arrow:hover:not(:disabled) {background:#eaf5d1}
+.sw-reels__arrow:disabled {opacity:.42;cursor:default}
+[dir=rtl] .sw-reels__arrow svg {transform:scaleX(-1)}
+.sw-reels__track {display:grid; grid-auto-flow:column; grid-auto-columns:58%; gap:var(--r-gap); margin:0; padding:2px 2px 9px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:thin; scrollbar-color:#797e70 transparent; overscroll-behavior-inline:contain; list-style:none}
+.sw-reels__item {min-width:0; margin:0; scroll-snap-align:start; padding:0}
+.sw-reels__clip {isolation:isolate; position:relative; display:block; aspect-ratio:4/5; width:100%; cursor:pointer; appearance:none; padding:0; text-align:start; overflow:hidden; border:1px solid #34382d; border-radius:16px; background:#232721; color:#fff}
+.sw-reels__clip::after {content:''; z-index:0; pointer-events:none; position:absolute; inset:28% 0 0; background:linear-gradient(180deg,transparent 20%,rgba(12,14,11,.86))}
+.sw-reels__clip img {display:block; inline-size:100%; block-size:100%; object-fit:cover; object-position:center 45%}
+.sw-reels__play {position:absolute; inset-block-start:50%; inset-inline-start:50%; translate:-50% -50%; z-index:1; display:grid; place-items:center; inline-size:46px; block-size:46px; background:#d2f87a; color:#151812; border-radius:50%; box-shadow:0 3px 15px #0006}
+[dir=rtl] .sw-reels__play {translate:50% -50%}
+.sw-reels__clip:hover .sw-reels__play {background:#eef9cf}
+.sw-reels__caption {z-index:1; position:absolute; inset-inline:11px; inset-block-end:12px; display:flex; justify-content:space-between; align-items:end; gap:5px; font-size:clamp(14px,1.65vw,20px); line-height:1.2}
+.sw-reels__time {font-size:11px; border:1px solid #fff8; padding:4px; border-radius:5px}
+.sw-reels :is(button,a,video):focus-visible {outline:3px solid #3a531d; outline-offset:2px}
+.sw-reels__dialog {position:fixed; inset:0; margin:auto; box-sizing:border-box; padding:0; inline-size:min(calc(100vw - 28px),50vh,450px); inline-size:min(calc(100vw - 28px),50dvh,450px); block-size:auto; max-inline-size:none; max-block-size:calc(100dvh - 24px); aspect-ratio:9/16; overflow:hidden; border:1px solid rgba(235,242,222,.48); border-radius:20px; color:#fff; background:#0a0e09; box-shadow:0 20px 70px rgba(0,0,0,.4)}
+.sw-reels__dialog::backdrop {background:rgba(4,7,5,.83)}
+.sw-reels__dialog-head h3 {position:absolute; inline-size:1px; block-size:1px; margin:-1px; padding:0; clip-path:inset(50%); overflow:hidden; white-space:nowrap}
+.sw-reels__close {position:absolute; z-index:2; inset-block-start:10px; inset-inline-end:10px; inline-size:44px; block-size:44px; display:grid; place-items:center; appearance:none; color:#fff; background:rgba(10,14,9,.78); cursor:pointer; border:1px solid rgba(255,255,255,.5); border-radius:50%; padding:0; font-size:26px; line-height:1}
+.sw-reels__dialog .sw-reels__close:focus-visible {outline:2px solid #d2f87a; outline-offset:2px}
+.sw-reels__video {position:absolute; z-index:0; inset:0; display:block; inline-size:100%; block-size:100%; max-inline-size:none; max-block-size:none; object-fit:cover; object-position:center; background:#0a0e09}
+.sw-reels__video:focus-visible {outline:2px solid #d2f87a; outline-offset:-3px}
+@media (min-width:580px) {.sw-reels__track {grid-auto-columns:38%}}
+@media (min-width:900px) {.sw-reels__track {grid-auto-columns:27%; --r-gap:17px}}
+@media (prefers-reduced-motion:no-preference) {.sw-reels__clip img {transition:transform .25s ease} .sw-reels__clip:hover img {transform:scale(1.04)}}
+</style>
+<script>
+(() => {
+  function bind(root) {
+    if (!root || root.dataset.swBound) return;
+    root.dataset.swBound = 'true';
+    const track = root.querySelector('.sw-reels__track');
+    const prev = root.querySelector('[data-sw-prev]');
+    const next = root.querySelector('[data-sw-next]');
+    const dialog = root.querySelector('dialog');
+    const video = dialog.querySelector('video');
+    const title = dialog.querySelector('h3');
+    let opener;
+    const rtl = () => getComputedStyle(track).direction === 'rtl';
+    function update() {
+      const max = track.scrollWidth - track.clientWidth;
+      const pos = Math.abs(track.scrollLeft);
+      prev.disabled = pos < 3;
+      next.disabled = pos >= max - 3;
+    }
+    function move(direction) {
+      const first = track.firstElementChild;
+      const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      track.scrollBy({left: (rtl() ? -1 : 1) * direction * (first.getBoundingClientRect().width + gap), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+    }
+    prev.addEventListener('click', () => move(-1));
+    next.addEventListener('click', () => move(1));
+    track.addEventListener('scroll', update, {passive:true});
+    if (window.ResizeObserver) new ResizeObserver(update).observe(track);
+    else window.addEventListener('resize', update);
+    update();
+    root.querySelectorAll('[data-sw-video]').forEach(button => button.addEventListener('click', () => {
+      opener = button;
+      title.textContent = button.dataset.swTitle;
+      video.setAttribute('aria-label', button.dataset.swTitle);
+      video.poster = button.dataset.swPoster;
+      video.src = button.dataset.swVideo;
+      dialog.showModal();
+      video.play().catch(() => {});
+    }));
+    dialog.querySelector('button').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+      if (event.target !== dialog) return;
+      const r = dialog.getBoundingClientRect();
+      if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();
+    });
+    dialog.addEventListener('close', () => {
+      video.pause();
+      video.removeAttribute('src');
+      video.load();
+      opener?.focus({preventScroll:true});
+    });
+  }
+  document.querySelectorAll('[data-sw-reels]').forEach(bind);
+  document.addEventListener('shopify:section:load', event => bind(event.target.querySelector('[data-sw-reels]')));
+})();
+</script>
+{% schema %}
+{
+  "name": "SportWear | שורת סרטונים",
+  "limit": 1,
+  "settings": [
+    {"type":"video","id":"video_1","label":"וידאו 1"},
+    {"type":"video","id":"video_2","label":"וידאו 2"},
+    {"type":"video","id":"video_3","label":"וידאו 3"},
+    {"type":"video","id":"video_4","label":"וידאו 4"}
+  ],
+  "presets":[{"name":"SportWear | שורת סרטונים"}]
+}
+{% endschema %}
+

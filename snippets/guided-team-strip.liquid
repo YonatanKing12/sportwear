@@ -57,12 +57,28 @@
       assign team_color = '#271648'
       assign team_accent = '#c5a258'
   endcase
+  if team_art
+    assign team_wordmark = handle | replace: '-', ' ' | upcase
+    if handle == 'barcelona'
+      assign team_wordmark = 'FC BARCELONA'
+    elsif handle == 'paris-saint-germain'
+      assign team_wordmark = 'PARIS SAINT-GERMAIN'
+    endif
+    assign team_photo = target.metafields.sportwear.banner.value | default: target.image
+    if team_photo == blank
+      assign first_product = target.products.first
+      assign team_photo = first_product.featured_media.preview_image
+    endif
+  endif
 -%}
 <a
-  class="guided-nav__team-card"
+  class="guided-nav__team-card{% if team_art %} guided-nav__team-card--art{% endif %}"
   href="{{ target.url }}"
   style="--team-color: {{ team_color }}; --team-accent: {{ team_accent }};"
 >
+  {%- if team_art and team_photo != blank -%}
+    {%- render 'image', image: team_photo, sizes: '(min-width: 1200px) 290px, (min-width: 680px) 220px, 360px', widths: '240, 360, 540, 720', loading: 'lazy', alt: '', class: 'guided-nav__team-art' -%}
+  {%- endif -%}
   {% if kind == 'players' %}
     <span class="guided-nav__player-mark" aria-hidden="true">NBA</span>
   {% else %}
@@ -76,6 +92,15 @@
       loading="lazy"
     >
   {% endif %}
-  <span class="guided-nav__team-name">{{ target.title | escape }}</span>
+  {%- if team_art -%}
+    <span class="guided-nav__team-caption">
+      <span class="guided-nav__team-wordmark" lang="en" dir="ltr">{{ team_wordmark | escape }}</span>
+      {%- unless request.locale.iso_code == 'en' -%}
+        <span class="guided-nav__team-local-name">{{ target.title | escape }}</span>
+      {%- endunless -%}
+    </span>
+  {%- else -%}
+    <span class="guided-nav__team-name">{{ target.title | escape }}</span>
+  {%- endif -%}
   {% render 'icon', name: 'arrow-forward', size: 18 %}
 </a>

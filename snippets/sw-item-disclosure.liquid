@@ -1,0 +1,26 @@
+{% doc %}
+  Display verified disclosure data only, for the expressly selected variant.
+  @param {variant} variant - Selected product variant.
+{% enddoc %}
+{%- liquid
+  assign method = variant.metafields.sportwear.disclosure_import.value | strip
+  assign condition = variant.metafields.sportwear.disclosure_condition.value | strip
+  assign country = variant.metafields.sportwear.disclosure_country.value | strip
+  assign notes = variant.metafields.sportwear.disclosure_notes.value | strip
+-%}
+{%- if method != blank or condition != blank or country != blank or notes != blank -%}
+  <dl class="sw-disclosure__facts">
+    {%- if method != blank -%}
+      <div><dt>{{ 'purchase_disclosure.import_label' | t }}</dt><dd>{{ method | escape }}</dd></div>
+    {%- endif -%}
+    {%- if condition != blank -%}
+      <div><dt>{{ 'purchase_disclosure.condition_label' | t }}</dt><dd>{{ condition | escape }}</dd></div>
+    {%- endif -%}
+    {%- if country != blank -%}
+      <div><dt>{{ 'purchase_disclosure.country_label' | t }}</dt><dd>{{ country | escape }}</dd></div>
+    {%- endif -%}
+    {%- if notes != blank -%}
+      <div><dt>{{ 'purchase_disclosure.notes_label' | t }}</dt><dd>{{ notes | escape | newline_to_br }}</dd></div>
+    {%- endif -%}
+  </dl>
+{%- endif -%}

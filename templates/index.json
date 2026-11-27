@@ -16,13 +16,33 @@
           }
         }
       },
-      "block_order": ["street"],
+      "block_order": [
+        "street"
+      ],
       "settings": {
         "color_scheme": "scheme-day",
         "autoplay": false,
         "speed": 6,
         "overlay_opacity": 55
       }
+    },
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "color_scheme": "scheme-night",
+        "layout": "image",
+        "season": "26/27",
+        "padding_top": 16,
+        "padding_bottom": 16,
+        "heading_tag": "h1",
+        "image": "shopify://shop_images/sw-v2-hero.jpg",
+        "image_mobile": "shopify://shop_images/sw-v2-hero-mobile.jpg",
+        "mirror_ltr": false,
+        "overlay_opacity": 55,
+        "height": "large",
+        "image_ltr": "shopify://shop_images/sw-v2-hero-ltr.jpg"
+      },
+      "disabled": true
     },
     "our_picks": {
       "type": "featured-collection",
@@ -64,11 +84,15 @@
           }
         }
       },
-      "block_order": ["delivery", "returns", "stock"],
+      "block_order": [
+        "delivery",
+        "returns",
+        "stock"
+      ],
       "settings": {
-        "color_scheme": "scheme-night",
+        "color_scheme": "scheme-soft",
         "padding_top": 8,
-        "padding_bottom": 8
+        "padding_bottom": 0
       }
     },
     "category_tiles": {
@@ -105,14 +129,27 @@
             "collection": "kids",
             "stroke_color": "#ac8bd5"
           }
+        },
+        "nfl": {
+          "type": "tile",
+          "settings": {
+            "collection": "nfl",
+            "stroke_color": "#8da5a2",
+            "image": "shopify://shop_images/kansas-city-chiefs-patrick-mahomes-15-red-jersey-model-ice-studio.png"
+          }
         }
       },
-      "block_order": ["football", "basketball", "kids", "shorts"],
+      "block_order": [
+        "football",
+        "basketball",
+        "kids",
+        "nfl"
+      ],
       "settings": {
         "color_scheme": "scheme-day",
         "show_count": false,
-        "padding_top": 28,
-        "padding_bottom": 28
+        "padding_top": 20,
+        "padding_bottom": 12
       }
     },
     "collection_links": {
@@ -156,7 +193,14 @@
           }
         }
       },
-      "block_order": ["premier_league", "la_liga", "israeli_premier_league", "nba", "euroleague", "serie_a"],
+      "block_order": [
+        "premier_league",
+        "la_liga",
+        "israeli_premier_league",
+        "nba",
+        "euroleague",
+        "serie_a"
+      ],
       "settings": {
         "color_scheme": "scheme-day",
         "padding_top": 36,
@@ -167,47 +211,47 @@
     "featured_collection": {
       "type": "featured-collection",
       "settings": {
-        "color_scheme": "scheme-soft",
-        "collection": "",
+        "color_scheme": "scheme-day",
+        "collection": "selected-football",
         "audience": "all",
         "one_per_team": false,
-        "layout": "carousel",
-        "products_to_show": 10,
+        "layout": "grid",
+        "products_to_show": 8,
         "columns_desktop": 4,
         "columns_mobile": "2",
         "show_view_all": true,
         "show_count": false,
-        "padding_top": 44,
-        "padding_bottom": 44,
+        "padding_top": 20,
+        "padding_bottom": 32,
         "products": [
           "real-madrid-home-jersey-2026-27",
-          "kansas-city-chiefs-patrick-mahomes-15-red-jersey",
           "sw-jerseys-218038482",
-          "sw-shorts-162704069",
+          "real-madrid-home-kit-2026-27-kids",
+          "kansas-city-chiefs-patrick-mahomes-15-red-jersey",
+          "barcelona-home-jersey-2026-27",
+          "sw-jerseys-199492720",
           "barcelona-home-kit-2026-27-kids",
-          "baltimore-ravens-lamar-jackson-8-purple-jersey-kids",
-          "sw-jerseys-244982450",
-          "sw-football-250582309",
-          "sw-shorts-127671587",
           "philadelphia-eagles-jalen-hurts-1-midnight-green-jersey"
-        ]
+        ],
+        "lazy_render": false
       }
     },
     "nba": {
       "type": "featured-collection",
       "settings": {
-        "color_scheme": "scheme-night",
+        "color_scheme": "scheme-day",
         "collection": "selected-basketball",
         "audience": "adult",
         "one_per_team": true,
         "layout": "carousel",
         "products_to_show": 6,
         "columns_desktop": 4,
-        "columns_mobile": "1",
+        "columns_mobile": "2",
         "show_view_all": true,
         "show_count": false,
-        "padding_top": 44,
-        "padding_bottom": 44
+        "padding_top": 24,
+        "padding_bottom": 24,
+        "lazy_render": false
       }
     },
     "kids": {
@@ -220,11 +264,12 @@
         "layout": "carousel",
         "products_to_show": 6,
         "columns_desktop": 4,
-        "columns_mobile": "1",
+        "columns_mobile": "2",
         "show_view_all": true,
         "show_count": false,
-        "padding_top": 28,
-        "padding_bottom": 28
+        "padding_top": 24,
+        "padding_bottom": 24,
+        "lazy_render": false
       }
     },
     "lifestyle": {
@@ -873,7 +918,13 @@
           }
         }
       },
-      "block_order": ["delivery", "returns", "sizing", "payment", "team_orders"],
+      "block_order": [
+        "delivery",
+        "returns",
+        "sizing",
+        "payment",
+        "team_orders"
+      ],
       "settings": {
         "color_scheme": "scheme-day",
         "show_heading": true,
@@ -895,26 +946,27 @@
       }
     },
     "real_video": {
-      "type": "product-story-video",
+      "type": "sw-supplier-film",
       "settings": {
-        "color_scheme": "scheme-night",
-        "padding_top": 32,
-        "padding_bottom": 32,
-        "use_included_film": true
+        "video_1": "shopify://files/videos/SportWear-preview-shirts.mp4",
+        "video_2": "shopify://files/videos/SportWear-preview-personalization.mp4",
+        "video_3": "shopify://files/videos/SportWear-Madrid-Burgundy.mp4",
+        "video_4": "shopify://files/videos/SportWear-France-Fabric.mp4"
       }
     }
   },
   "order": [
     "hero_slideshow",
     "trust_strip",
+    "category_tiles",
     "featured_collection",
     "real_video",
     "nba",
     "kids",
-    "category_tiles",
     "faq",
     "welcome_offer",
     "cta_band",
+    "hero",
     "collection_links",
     "new_arrivals",
     "stars",

@@ -288,7 +288,7 @@
                 {%- endif -%}
               {%- endcapture -%}
               {%- if product.has_only_default_variant == false or inventory_note != blank -%}
-                <div class="product-info__block product-info__block--variant-picker" {{ block.shopify_attributes }}>
+                <div class="product-info__block product-info__block--variant-picker" id="ProductSizes" tabindex="-1" {{ block.shopify_attributes }}>
                   {%- unless product.has_only_default_variant -%}
                     {%- render 'variant-picker',
                       product: product,
@@ -309,6 +309,10 @@
 
             {%- when 'buy_buttons' -%}
               <div class="product-info__block product-info__block--buy-buttons" {{ block.shopify_attributes }}>
+                <div data-product-dynamic="disclosure" class="sw-disclosure">
+                  {%- render 'sw-item-disclosure', variant: current_variant -%}
+                  {%- render 'sw-disclosure-guide' -%}
+                </div>
                 {%- render 'product-buy-buttons',
                   product: product,
                   variant: current_variant,
@@ -367,7 +371,7 @@
                 {%- render 'icon', name: 'truck', size: 18 -%}
                 <span>
                   {%- # The no-break space keeps the dot at the end of a line when the note wraps. -%}
-                  {%- if free_text != blank %}{{ free_text }}&nbsp;· {% endif -%}
+                  {%- if free_text != blank -%}{{ free_text }}{% if delivery_text != blank %}&nbsp;· {% endif %}{%- endif -%}
                   {{- delivery_text -}}
                 </span>
               </p>
@@ -669,46 +673,6 @@
 
   .product-info > .product-info__block--accordion + .product-info__block--accordion {
     margin-block-start: 0;
-  }
-
-  /* Keep the real title and live variant price above the image on phones, without
-     duplicate headings or a second product form. The custom element still owns all state. */
-  @media screen and (max-width: 989px) {
-    .main-product__layout {
-      row-gap: 0;
-    }
-
-    .main-product__info {
-      display: contents;
-    }
-
-    .product-info > .product-info__block--eyebrow {
-      order: -3;
-      margin-block-start: 0;
-    }
-
-    .product-info > .product-info__block--title {
-      order: -2;
-      margin-block-start: var(--space-2);
-    }
-
-    .product-info > .product-info__block--price {
-      order: -1;
-      margin-block-start: var(--space-2);
-    }
-
-    .main-product__media {
-      margin-block-start: var(--space-4);
-    }
-
-    .main-product__media .product-media {
-      aspect-ratio: auto;
-      block-size: clamp(220px, 30svh, 300px);
-    }
-
-    .main-product__layout > .product-info > sw-drawer {
-      display: contents;
-    }
   }
 
   .product-eyebrow {

@@ -38,7 +38,11 @@
     endif
   endfor
 -%}
-<div class="guided-nav{% if mode == 'page' %} guided-nav--page{% endif %}">
+{%- assign team_art = false -%}
+{%- if mode == 'menu' and kind != 'players' -%}
+  {%- assign team_art = true -%}
+{%- endif -%}
+<div class="guided-nav{% if mode == 'page' %} guided-nav--page{% endif %}{% if team_art %} guided-nav--team-menu{% endif %}">
   {%- if team_handles != blank -%}
     <div class="guided-nav__group">
       <p class="guided-nav__label">
@@ -53,7 +57,7 @@
           {%- assign target = collections[handle] -%}
           {%- if target != blank and target.all_products_count > 0 -%}
             <li>
-              {% render 'guided-team-strip', handle: handle, target: target, kind: kind %}
+              {% render 'guided-team-strip', handle: handle, target: target, kind: kind, team_art: team_art %}
             </li>
           {%- endif -%}
         {%- endfor -%}

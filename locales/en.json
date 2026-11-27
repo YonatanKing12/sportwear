@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "cart": {
     "title": "My cart",
@@ -257,8 +266,8 @@
         "text": "Adult and kids' sizes in one order. In football, kids' sets come in sizes 16 to 28 (ages about 2 to 13)."
       },
       "delivery": {
-        "title": "Delivery within 10 business days",
-        "text": "Items in stock are delivered to your door within 10 business days."
+        "title": "Home delivery",
+        "text": "We ship to addresses in Israel. Contact us before ordering to check the estimated delivery time for the item."
       }
     },
     "form": {
@@ -286,13 +295,13 @@
     "presets": {
       "delivery": {
         "question": "How long does delivery take?",
-        "answer_html": "<p>We deliver to your door within 10 business days. The shipping cost is shown in the cart and at checkout, before you pay. We ship to addresses in Israel only.</p>",
-        "answer_free_html": "<p>We deliver to your door within 10 business days, and shipping is free on every order. We ship to addresses in Israel only.</p>",
+        "answer_html": "<p>We ship to addresses in Israel. Contact us before ordering to check the estimated delivery time for the item.</p>",
+        "answer_free_html": "<p>We ship to addresses in Israel. Contact us before ordering to check the estimated delivery time for the item. Free shipping on every order.</p>",
         "link": "Read our shipping policy"
       },
       "returns": {
         "question": "Can I return an item?",
-        "answer_html": "<p>Yes, you can return items within 45 days. The full terms are in our returns policy.</p>",
+        "answer_html": "<p>See our returns policy for details on returns and cancellations.</p>",
         "link": "Read our returns policy"
       },
       "sizing": {
@@ -354,12 +363,6 @@
     "editor": {
       "no_chart": "Tip: choose an adult size chart in this section's settings to show its measurements here. This note is only shown in the theme editor.",
       "no_kids_chart": "Tip: choose a kids size chart in this section's settings to show its measurements here. This note is only shown in the theme editor."
-    },
-    "table": {
-      "size": "Size",
-      "height": "Height",
-      "chest": "Chest",
-      "length": "Length"
     }
   },
   "not_found": {
@@ -443,6 +446,16 @@
     "shop_link": "Start shopping",
     "print": "Print"
   },
+  "product_story": {
+    "heading": "See the product up close",
+    "text": "Real footage of our shirts: a closer look at the fabric, crests and finishing details.",
+    "transcript": "Video description",
+    "editor_empty": "Choose real product footage in this section. It stays hidden on the storefront until a video is selected.",
+    "description": "Silent video: close-ups of Arsenal, Bayern Munich, France and Ajax shirts. A gloved hand moves the fabric and shows the crests, collar and side seam.",
+    "fabric": "Fabric up close",
+    "seams": "Stitching details",
+    "crest": "Club crest"
+  },
   "general": {
     "home": "Home page",
     "close": "Close",
@@ -474,16 +487,16 @@
       "tagged": "Tagged \"{{ tags }}\"",
       "page": "Page {{ page }}",
       "home_title": "{{ shop }} | Football and Basketball Jerseys",
-      "home_description": "Football and basketball jerseys and shorts of your favorite teams, for adults and kids. Free home delivery within 10 business days, returns within 45 days."
+      "home_description": "Football and basketball jerseys and shorts for adults and kids."
     },
     "placeholders": {
       "product_title": "Product name"
     },
     "trust": {
-      "shipping": "Delivery in up to 10 business days",
+      "shipping": "Home delivery",
       "shipping_free": "Free home delivery",
-      "returns": "Returns within 45 days",
-      "stock": "Stock held in Israel",
+      "returns": "Returns policy",
+      "stock": "Customer support",
       "secure_payment": "Secure payment"
     },
     "js": {
@@ -508,16 +521,6 @@
     "youtube": "YouTube",
     "whatsapp": "WhatsApp"
   },
-  "editorial": {
-    "eyebrow": "FROM THE COURT TO THE STREET",
-    "heading": "Love the game.",
-    "highlight": "Wear your style.",
-    "intro": "Football, basketball and everything in between. Find the jersey that speaks your language.",
-    "football": "Shop football",
-    "basketball": "Shop NBA",
-    "football_world": "Football collection",
-    "basketball_world": "Basketball collection"
-  },
   "header": {
     "announcement": {
       "label": "Announcements",
@@ -528,9 +531,9 @@
       "next": "Next announcement",
       "pause": "Pause announcements",
       "play": "Play announcements",
-      "free_shipping": "Free shipping from {{ amount }} · Up to 10 business days",
-      "free_shipping_all": "Free shipping on every order · Up to 10 business days",
-      "delivery": "Delivered within 10 business days"
+      "free_shipping": "Free shipping from {{ amount }}",
+      "free_shipping_all": "Free shipping on every order",
+      "delivery": "Home delivery"
     },
     "menu": {
       "open": "Menu",
@@ -591,7 +594,7 @@
       "eyebrow": "Season 2026/27 is here",
       "heading": "Football and basketball jerseys",
       "heading_highlight": "For adults and kids",
-      "subheading": "In stock in Israel, delivered to your door within 10 business days",
+      "subheading": "Football and basketball apparel for adults and kids",
       "button_label": "Football jerseys",
       "secondary_button_label": "Basketball jerseys"
     },
@@ -600,6 +603,7 @@
       "placeholder_label": "League name"
     },
     "featured_collection": {
+      "picks_heading": "Our picks",
       "heading": "This season's jerseys",
       "view_all": "View all",
       "count": {
@@ -644,8 +648,7 @@
           "eyebrow": "Basketball too",
           "text": "NBA jerseys of the great teams and players"
         }
-      },
-      "picks_heading": "Our picks"
+      }
     },
     "promo_banner": {
       "eyebrow": "Complete the set",
@@ -697,8 +700,8 @@
     },
     "rich_text": {
       "eyebrow": "Why {{ shop }}",
-      "heading": "Stock held in Israel",
-      "text": "Orders ship from our stock in Israel and reach your door within 10 business days. Returns are accepted within 45 days.",
+      "heading": "Sportswear for the teams you love",
+      "text": "See the store policies for shipping and return details.",
       "button_label": "Shop all"
     },
     "category_tiles": {
@@ -780,16 +783,6 @@
       }
     }
   },
-  "product_story": {
-    "heading": "See the product up close",
-    "text": "Real footage of our shirts: a closer look at the fabric, crests and finishing details.",
-    "transcript": "Video description",
-    "editor_empty": "Choose real product footage in this section. It stays hidden on the storefront until a video is selected.",
-    "description": "Silent video: close-ups of Arsenal, Bayern Munich, France and Ajax shirts. A gloved hand moves the fabric and shows the crests, collar and side seam.",
-    "fabric": "Fabric up close",
-    "seams": "Stitching details",
-    "crest": "Club crest"
-  },
   "navigation": {
     "guide": {
       "by_team": "Which team are you looking for?",
@@ -807,18 +800,6 @@
       "hub_cta": "Help me choose",
       "by_player": "Which player are you looking for?"
     }
-  },
-  "welcome_offer": {
-    "eyebrow": "A good place to start",
-    "heading": "15% off your first order",
-    "text": "Join our email updates and get a code for your first purchase.",
-    "terms": "First orders of ₪199 or more. One use per customer. Cannot be combined with other discounts. Standard shipping and return terms apply.",
-    "email": "Email address",
-    "submit": "Get my offer",
-    "consent": "I agree to receive updates and offers by email from SportWear. I can unsubscribe at any time.",
-    "success": "You’re subscribed. Your first-order code is:",
-    "shop": "Find your favourites",
-    "setup": "Set an active discount code before displaying this offer."
   },
   "products": {
     "personalization_combined": {
@@ -893,8 +874,8 @@
       "secure_checkout": "Secure checkout"
     },
     "shipping_note": {
-      "delivery": "Delivered within 10 business days",
-      "delivery_short": "Up to 10 business days",
+      "delivery": "Home delivery",
+      "delivery_short": "",
       "free_from": "Free shipping from {{ amount }}",
       "free_all": "Free shipping on every order"
     },
@@ -915,10 +896,10 @@
     },
     "shipping_returns": {
       "heading": "Shipping & returns",
-      "delivery": "We deliver to your door within 10 business days of your order.",
+      "delivery": "We ship to addresses in Israel. Contact us before ordering to check the estimated delivery time for the item.",
       "free_shipping": "Shipping is free on orders from {{ amount }}.",
       "free_shipping_all": "Shipping is free on every order.",
-      "returns": "You can return items within 45 days.",
+      "returns": "See our returns policy for details on returns and cancellations.",
       "returns_policy": "The full terms are in our returns policy.",
       "details": "Full details:"
     },
@@ -1041,5 +1022,35 @@
         "theirs_note": "Jersey and shorts apart, no set price"
       }
     }
+  },
+  "welcome_offer": {
+    "eyebrow": "A good place to start",
+    "heading": "15% off your first order",
+    "text": "Join our email updates and get a code for your first purchase.",
+    "terms": "First orders of ₪199 or more. One use per customer. Cannot be combined with other discounts. Standard shipping and return terms apply.",
+    "email": "Email address",
+    "submit": "Get my offer",
+    "consent": "I agree to receive updates and offers by email from SportWear. I can unsubscribe at any time.",
+    "success": "You’re subscribed. Your first-order code is:",
+    "shop": "Find your favourites",
+    "setup": "Set an active discount code before displaying this offer."
+  },
+  "purchase_disclosure": {
+    "import_label": "Import method",
+    "condition_label": "Item condition",
+    "country_label": "Country of manufacture",
+    "notes_label": "Item details",
+    "guide_heading": "Parallel imports, item condition and defects",
+    "import_text": "New parallel-import shirts ship directly from the supplier abroad. The dispatch country is not necessarily the country of manufacture.",
+    "secondhand_text": "If a pre-owned item is offered, it will be clearly marked on its product page. Any known flaw will be noted in that item's description.",
+    "minor_label": "Examples of minor cosmetic variation",
+    "minor_text": "A short loose thread or slightly uneven stitching, with the seam closed and intact. These examples do not describe a specific item.",
+    "fault_label": "Defect or item not as described? Contact us",
+    "fault_text": "An open seam, tear, stain, damaged print, or an item, size or label that doesn't match the order. Contact us and we'll offer a replacement for a defect or mismatch, without limiting your legal rights.",
+    "rights_text": "Acknowledging this information does not limit your statutory rights, including your rights if an item is defective or not as described.",
+    "contact": "Email customer support",
+    "review_heading": "Review order details",
+    "review_link": "Review order details",
+    "acknowledgment": "I have read the item details and the information about parallel imports, item condition and defects."
   }
 }

@@ -4,6 +4,9 @@
   checkout button posts the form. With JavaScript, assets/cart.js re-renders [data-cart-content]
   through the Section Rendering API (this section's id), exactly like the cart drawer.
 {%- endcomment -%}
+{%- capture sw_merchandise_count -%}{%- render 'sw-merchandise-count', cart: cart -%}{%- endcapture -%}
+{%- assign sw_merchandise_count = sw_merchandise_count | plus: 0 -%}
+
 {%- liquid
   assign shop_url = routes.all_products_collection_url
   if section.settings.empty_collection != blank
@@ -38,8 +41,8 @@
         <h1 class="main-cart__title display-m" tabindex="-1" data-cart-focus-fallback>
           {{ 'cart.title' | t }}
           {% if cart.item_count > 0 %}
-            <span class="main-cart__count" aria-hidden="true">({{ cart.item_count }})</span>
-            <span class="visually-hidden">{{ 'cart.item_count' | t: count: cart.item_count }}</span>
+            <span class="main-cart__count" aria-hidden="true">({{ sw_merchandise_count }})</span>
+            <span class="visually-hidden">{{ 'cart.item_count' | t: count: sw_merchandise_count }}</span>
           {% endif %}
         </h1>
         {%- unless cart.empty? -%}
@@ -72,7 +75,7 @@
               eager: 3
             -%}
             <div class="main-cart__update no-js-only">
-              <button type="submit" name="update" form="MainCartForm" class="button button--secondary button--small">
+              <button type="submit" name="update" form="MainCartForm" formnovalidate class="button button--secondary button--small">
                 {{- 'cart.update' | t -}}
               </button>
             </div>
@@ -105,20 +108,9 @@
                 <span class="main-cart__bar-label">{{ total_label }}</span>
                 <bdi>{{ total_money }}</bdi>
               </p>
-              <button
-                type="submit"
-                name="checkout"
-                form="MainCartForm"
-                class="button button--primary main-cart__bar-button"
-                data-cart-checkout
-                data-cart-focus="checkout-bar"
-              >
-                <span class="cart-summary__checkout-label">
-                  {%- render 'icon', name: 'lock', size: 18 -%}
-                  {{ 'cart.checkout' | t }}
-                </span>
-                <span class="spinner cart-summary__spinner" aria-hidden="true"></span>
-              </button>
+              <a href="#MainCart-PurchaseReview" class="button button--primary main-cart__bar-button" data-cart-focus="checkout-bar">
+                {{ 'purchase_disclosure.review_link' | t }}
+              </a>
             </div>
           </div>
 
@@ -127,7 +119,6 @@
             id="MainCartForm"
             action="{{ routes.cart_url }}"
             method="post"
-            novalidate
             aria-labelledby="MainCartSummaryTitle"
           >
             <h2 class="main-cart__summary-title title-m" id="MainCartSummaryTitle">
@@ -136,7 +127,7 @@
             {%- if settings.cart_show_note -%}
               {%- render 'cart-note', cart: cart, id_prefix: 'MainCart', form_id: 'MainCartForm' -%}
             {%- endif -%}
-            {%- render 'cart-summary', cart: cart, id_prefix: 'MainCart', express: true -%}
+            {%- render 'cart-summary', cart: cart, id_prefix: 'MainCart' -%}
           </form>
         </div>
       {%- endif -%}
@@ -145,7 +136,7 @@
         {%- if cart.empty? -%}
           {{- 'cart.status.empty' | t -}}
         {%- else -%}
-          {{- 'cart.status.summary' | t: count: cart.item_count, total: total_money -}}
+          {{- 'cart.status.summary' | t: count: sw_merchandise_count, total: total_money -}}
         {%- endif -%}
       </p>
     </div>

@@ -171,27 +171,27 @@
                   {%- if text != blank -%}
                     <p class="hero-slideshow__lead">{{ text }}</p>
                   {%- endif -%}
+                  {%- if button_label != blank or secondary_label != blank -%}
+                    <div class="hero-slideshow__buttons">
+                      {%- if button_label != blank -%}
+                        <a
+                          class="button button--primary hero-slideshow__button"
+                          href="{{ block.settings.button_link | default: routes.all_products_collection_url }}"
+                        >
+                          {{- button_label -}}
+                        </a>
+                      {%- endif -%}
+                      {%- if secondary_label != blank and block.settings.secondary_button_link != blank -%}
+                        <a
+                          class="button button--secondary hero-slideshow__button"
+                          href="{{ block.settings.secondary_button_link }}"
+                        >
+                          {{- secondary_label -}}
+                        </a>
+                      {%- endif -%}
+                    </div>
+                  {%- endif -%}
                 </div>
-                {%- if button_label != blank or secondary_label != blank -%}
-                  <div class="hero-slideshow__buttons">
-                    {%- if button_label != blank -%}
-                      <a
-                        class="button button--primary hero-slideshow__button"
-                        href="{{ block.settings.button_link | default: routes.all_products_collection_url }}"
-                      >
-                        {{- button_label -}}
-                      </a>
-                    {%- endif -%}
-                    {%- if secondary_label != blank and block.settings.secondary_button_link != blank -%}
-                      <a
-                        class="button button--secondary hero-slideshow__button"
-                        href="{{ block.settings.secondary_button_link }}"
-                      >
-                        {{- secondary_label -}}
-                      </a>
-                    {%- endif -%}
-                  </div>
-                {%- endif -%}
               </div>
             </div>
           </div>

@@ -15,8 +15,7 @@
   {%- endif -%}
 {%- endfor -%}
 {%- if section.settings.guided_browse != false
-  and guide_kind != blank
-  and guide_kind != 'football'
+  and guide_kind == 'all'
   and guide_filtered == false
   and current_tags == blank
 -%}

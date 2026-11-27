@@ -122,24 +122,25 @@
     </p>
   {%- endunless -%}
 
-  <button
-    type="submit"
-    name="checkout"
-    class="button button--primary button--large button--full cart-summary__checkout"
-    data-cart-checkout
-    data-cart-focus="checkout"
-  >
-    <span class="cart-summary__checkout-label">
-      {%- render 'icon', name: 'lock', size: 18 -%}
-      {{ 'cart.checkout' | t }}
-    </span>
-    <span class="spinner cart-summary__spinner" aria-hidden="true"></span>
-  </button>
-
-  {%- if express and additional_checkout_buttons -%}
-    <div class="cart-summary__express" data-cart-keep="express">
-      {{- content_for_additional_checkout_buttons -}}
-    </div>
+  {%- if compact -%}
+    <a href="{{ routes.cart_url }}" class="button button--primary button--large button--full cart-summary__checkout" data-cart-focus="checkout">
+      {{ 'purchase_disclosure.review_link' | t }}
+    </a>
+  {%- else -%}
+    {%- render 'sw-cart-disclosure', cart: cart, id_prefix: id_prefix -%}
+    <button
+      type="submit"
+      name="checkout"
+      class="button button--primary button--large button--full cart-summary__checkout"
+      data-cart-checkout
+      data-cart-focus="checkout"
+    >
+      <span class="cart-summary__checkout-label">
+        {%- render 'icon', name: 'lock', size: 18 -%}
+        {{ 'cart.checkout' | t }}
+      </span>
+      <span class="spinner cart-summary__spinner" aria-hidden="true"></span>
+    </button>
   {%- endif -%}
 
   <ul class="cart-trust" role="list">

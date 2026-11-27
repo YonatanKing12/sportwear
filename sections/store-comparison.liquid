@@ -107,6 +107,9 @@
       endcase
 
       assign topic = block.settings.topic
+      if topic == 'quality_check' or topic == 'delivery' or topic == 'returns'
+        continue
+      endif
       assign key = 'products.compare.' | append: topic
       assign icon_name = 'check'
       assign ours = ''

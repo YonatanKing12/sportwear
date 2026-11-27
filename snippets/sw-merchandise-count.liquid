@@ -1,0 +1,15 @@
+{%- doc -%}
+  Returns the shopper-facing merchandise quantity, excluding print service lines
+  attached by Shopify to a parent line. The order subtotal is unchanged.
+
+  @param {object} cart - Shopify cart object.
+{%- enddoc -%}
+{%- liquid
+  assign merchandise_count = cart.item_count
+  for line in cart.items
+    if line.properties._sw_print_addon == 'true' and line.parent_relationship != blank
+      assign merchandise_count = merchandise_count | minus: line.quantity
+    endif
+  endfor
+  echo merchandise_count | at_least: 0
+-%}
