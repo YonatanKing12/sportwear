@@ -2,12 +2,12 @@
  "_note": "Size XXL added to ACTIVE adult shirts and shorts, per the plan in sizes-xxl-2026-11-28-plan.json (owner, 2026-11-28: \"מאשר להוסיף XXL ומידות לפי התוכנית. כנל למכנסיים\"). One productVariantsBulkCreate per product (aliased, up to 50 per request): option מידה value XXL, the XL price, SKU {pattern}-XXL, inventory tracked, DENY, taxable, requires shipping, 5 available at Tlalim. Each entry is read back from the storefront products.json after its batch (variant id, SKU, price, the four older sizes unchanged); quantities are checked in Admin (productVariants title:XXL with inventory_quantity <5 / >5). Nothing else on the products was changed.",
  "shop": "sfgzdp-1m.myshopify.com",
  "location": "gid://shopify/Location/114120163632 (Tlalim)",
- "updated": "2026-11-27T21:20:40Z",
+ "updated": "2026-11-27T21:26:43Z",
  "progress": {
   "planned": 1368,
-  "done": 212,
-  "resume_at_plan_index": 212,
-  "resume_at_product": "gid://shopify/Product/15310274101552",
+  "done": 437,
+  "resume_at_plan_index": 437,
+  "resume_at_product": "gid://shopify/Product/15309485965616",
   "how_to_resume": "Take plan[\"products\"] from resume_at_plan_index on; skip any product whose variants already include XXL (check before creating)."
  },
  "failed_checks": [],
@@ -3403,6 +3403,3606 @@
     "compare_at_ok": true,
     "other_variants_unchanged": true
    }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310274101552",
+   "handle": "feyenoord-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792105264",
+   "sku": "SW-FJ-FEY-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310273741104",
+   "handle": "feyenoord-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792138032",
+   "sku": "SW-FJ-FEY-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310271906096",
+   "handle": "ajax-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792170800",
+   "sku": "SW-FJ-AJA-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310271152432",
+   "handle": "ajax-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792236336",
+   "sku": "SW-FJ-AJA-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310285406512",
+   "handle": "everton-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792269104",
+   "sku": "SW-FJ-EVE-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310284685616",
+   "handle": "everton-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792301872",
+   "sku": "SW-FJ-EVE-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310282948912",
+   "handle": "everton-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792334640",
+   "sku": "SW-FJ-EVE-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310282096944",
+   "handle": "crystal-palace-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792367408",
+   "sku": "SW-FJ-CRY-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310279049520",
+   "handle": "brighton-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792400176",
+   "sku": "SW-FJ-BHA-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310278689072",
+   "handle": "brentford-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792432944",
+   "sku": "SW-FJ-BRE-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310278197552",
+   "handle": "bournemouth-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792498480",
+   "sku": "SW-FJ-BOU-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310277083440",
+   "handle": "bournemouth-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792531248",
+   "sku": "SW-FJ-BOU-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310275871024",
+   "handle": "aston-villa-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792564016",
+   "sku": "SW-FJ-AVL-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310274920752",
+   "handle": "aston-villa-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792596784",
+   "sku": "SW-FJ-AVL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310273544496",
+   "handle": "aston-villa-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792629552",
+   "sku": "SW-FJ-AVL-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310271775024",
+   "handle": "wolverhampton-wanderers-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792662320",
+   "sku": "SW-FJ-WOL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310270759216",
+   "handle": "wolverhampton-wanderers-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792695088",
+   "sku": "SW-FJ-WOL-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310269546800",
+   "handle": "west-ham-united-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792727856",
+   "sku": "SW-FJ-WHU-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310268596528",
+   "handle": "west-ham-united-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792760624",
+   "sku": "SW-FJ-WHU-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310267547952",
+   "handle": "west-ham-united-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792793392",
+   "sku": "SW-FJ-WHU-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310266499376",
+   "handle": "sunderland-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792826160",
+   "sku": "SW-FJ-SUN-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310265680176",
+   "handle": "sunderland-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792858928",
+   "sku": "SW-FJ-SUN-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310264729904",
+   "handle": "sunderland-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792891696",
+   "sku": "SW-FJ-SUN-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310262763824",
+   "handle": "nottingham-forest-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792924464",
+   "sku": "SW-FJ-NFO-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310261911856",
+   "handle": "nottingham-forest-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792957232",
+   "sku": "SW-FJ-NFO-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310260896048",
+   "handle": "nottingham-forest-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568792990000",
+   "sku": "SW-FJ-NFO-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310259519792",
+   "handle": "newcastle-united-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793022768",
+   "sku": "SW-FJ-NEW-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310258700592",
+   "handle": "newcastle-united-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793055536",
+   "sku": "SW-FJ-NEW-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310257783088",
+   "handle": "leeds-united-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793088304",
+   "sku": "SW-FJ-LEE-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310256767280",
+   "handle": "leeds-united-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793121072",
+   "sku": "SW-FJ-LEE-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310254342448",
+   "handle": "leeds-united-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793153840",
+   "sku": "SW-FJ-LEE-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310252376368",
+   "handle": "fulham-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793186608",
+   "sku": "SW-FJ-FUL-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310251163952",
+   "handle": "fulham-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793219376",
+   "sku": "SW-FJ-FUL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310249984304",
+   "handle": "fulham-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793252144",
+   "sku": "SW-FJ-FUL-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310243266864",
+   "handle": "river-plate-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793284912",
+   "sku": "SW-FJ-RIV-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310243004720",
+   "handle": "river-plate-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793317680",
+   "sku": "SW-FJ-RIV-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310242906416",
+   "handle": "palmeiras-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793350448",
+   "sku": "SW-FJ-PAL-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310242775344",
+   "handle": "palmeiras-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793874736",
+   "sku": "SW-FJ-PAL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310242480432",
+   "handle": "palmeiras-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793907504",
+   "sku": "SW-FJ-PAL-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310242119984",
+   "handle": "flamengo-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793940272",
+   "sku": "SW-FJ-FLA-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310241694000",
+   "handle": "flamengo-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568793973040",
+   "sku": "SW-FJ-FLA-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310241530160",
+   "handle": "flamengo-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794005808",
+   "sku": "SW-FJ-FLA-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310241038640",
+   "handle": "corinthians-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794038576",
+   "sku": "SW-FJ-COR-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310240907568",
+   "handle": "corinthians-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794071344",
+   "sku": "SW-FJ-COR-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310240710960",
+   "handle": "corinthians-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794104112",
+   "sku": "SW-FJ-COR-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310240579888",
+   "handle": "boca-juniors-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794136880",
+   "sku": "SW-FJ-BOC-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310240383280",
+   "handle": "boca-juniors-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794169648",
+   "sku": "SW-FJ-BOC-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310241988912",
+   "handle": "werder-bremen-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794202416",
+   "sku": "SW-FJ-SVW-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310241595696",
+   "handle": "werder-bremen-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794235184",
+   "sku": "SW-FJ-SVW-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310241136944",
+   "handle": "werder-bremen-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794267952",
+   "sku": "SW-FJ-SVW-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310241005872",
+   "handle": "vfb-stuttgart-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794300720",
+   "sku": "SW-FJ-VFB-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310240612656",
+   "handle": "vfb-stuttgart-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794333488",
+   "sku": "SW-FJ-VFB-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310240448816",
+   "handle": "vfb-stuttgart-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794366256",
+   "sku": "SW-FJ-VFB-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310240121136",
+   "handle": "rb-leipzig-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794399024",
+   "sku": "SW-FJ-RBL-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310239990064",
+   "handle": "rb-leipzig-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794431792",
+   "sku": "SW-FJ-RBL-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310239564080",
+   "handle": "hamburger-sv-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794464560",
+   "sku": "SW-FJ-HSV-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310238908720",
+   "handle": "eintracht-frankfurt-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794497328",
+   "sku": "SW-FJ-SGE-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310238613808",
+   "handle": "eintracht-frankfurt-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794530096",
+   "sku": "SW-FJ-SGE-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310238548272",
+   "handle": "eintracht-frankfurt-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794562864",
+   "sku": "SW-FJ-SGE-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310238384432",
+   "handle": "borussia-monchengladbach-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794595632",
+   "sku": "SW-FJ-BMG-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310238089520",
+   "handle": "borussia-monchengladbach-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794628400",
+   "sku": "SW-FJ-BMG-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310237892912",
+   "handle": "borussia-monchengladbach-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794661168",
+   "sku": "SW-FJ-BMG-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310237729072",
+   "handle": "bayer-leverkusen-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794693936",
+   "sku": "SW-FJ-LEV-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310237565232",
+   "handle": "bayer-leverkusen-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568794726704",
+   "sku": "SW-FJ-LEV-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310216790320",
+   "handle": "sw-shorts-98995665",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568794759472",
+   "sku": "SW-BS-GSW-S-2021-A-98995665-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310216200496",
+   "handle": "sw-shorts-97018117",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568794792240",
+   "sku": "SW-BS-MEM-S-2021-A-97018117-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310216003888",
+   "handle": "sw-shorts-98995595",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568794825008",
+   "sku": "SW-BS-BKN-S-2020-A-98995595-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310215938352",
+   "handle": "sw-shorts-97018230",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568794857776",
+   "sku": "SW-BS-LAL-A-0000-A-97018230-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310215643440",
+   "handle": "sw-shorts-97018209",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568794890544",
+   "sku": "SW-BS-MIA-S-2021-A-97018209-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310215315760",
+   "handle": "sw-shorts-97018069",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568794923312",
+   "sku": "SW-BS-BKN-S-2021-A-97018069-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310215610672",
+   "handle": "sw-shorts-192208415",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568794956080",
+   "sku": "SW-BS-GSW-S-2025-A-192208415-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310215414064",
+   "handle": "sw-shorts-193588866",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568794988848",
+   "sku": "SW-BS-MEM-S-2025-A-193588866-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310215119152",
+   "handle": "sw-shorts-193401022",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568795021616",
+   "sku": "SW-BS-LAL-S-2025-A-193401022-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310215020848",
+   "handle": "sw-shorts-179568568",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568795054384",
+   "sku": "SW-BS-CHA-H-0000-A-179568568-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310214857008",
+   "handle": "sw-shorts-192208256",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568795087152",
+   "sku": "SW-BS-GSW-S-2025-A-192208256-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310214824240",
+   "handle": "sw-shorts-182185751",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796102960",
+   "sku": "SW-BS-LAC-A-2025-A-182185751-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310214463792",
+   "handle": "sw-shorts-180726943",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796201264",
+   "sku": "SW-BS-CHA-A-0000-A-180726943-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310214431024",
+   "handle": "sw-shorts-169876808",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796234032",
+   "sku": "SW-BS-MIN-A-2023-A-169876808-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310214201648",
+   "handle": "sw-shorts-175460355",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796266800",
+   "sku": "SW-BS-MIN-S-2024-A-175460355-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310214168880",
+   "handle": "sw-shorts-178875560",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796299568",
+   "sku": "SW-BS-MIA-S-0000-A-178875560-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310213873968",
+   "handle": "sw-shorts-174665977",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796332336",
+   "sku": "SW-BS-UTA-S-2024-A-174665977-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310213841200",
+   "handle": "sw-shorts-166290347",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796365104",
+   "sku": "SW-BS-CLE-H-2023-A-166290347-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310213611824",
+   "handle": "sw-shorts-167973046",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796397872",
+   "sku": "SW-BS-CHI-A-2023-A-167973046-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310213546288",
+   "handle": "sw-shorts-167972915",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796430640",
+   "sku": "SW-BS-DEN-A-2023-A-167972915-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310213284144",
+   "handle": "sw-shorts-166561952",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796463408",
+   "sku": "SW-BS-MIN-H-0000-A-166561952-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310213218608",
+   "handle": "sw-shorts-162704188",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796496176",
+   "sku": "SW-BS-CLE-A-2023-A-162704188-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310213087536",
+   "handle": "sw-shorts-166290225",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796528944",
+   "sku": "SW-BS-MIA-A-2023-A-166290225-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310212989232",
+   "handle": "sw-shorts-166289982",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796561712",
+   "sku": "SW-BS-MIN-S-2024-A-166289982-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310212694320",
+   "handle": "sw-shorts-162704294",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796594480",
+   "sku": "SW-BS-CLE-A-2023-A-162704294-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310212628784",
+   "handle": "sw-shorts-159256085",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796627248",
+   "sku": "SW-BS-MIA-S-2024-A-159256085-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310212333872",
+   "handle": "sw-shorts-160277296",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796660016",
+   "sku": "SW-BS-LAC-S-2024-A-160277296-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310211907888",
+   "handle": "sw-shorts-159307083",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796692784",
+   "sku": "SW-BS-IND-S-2024-A-159307083-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310211416368",
+   "handle": "sw-shorts-159307062",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796725552",
+   "sku": "SW-BS-BOS-S-2024-A-159307062-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310211219760",
+   "handle": "sw-shorts-158850914",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796791088",
+   "sku": "SW-BS-DAL-S-2024-A-158850914-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310211121456",
+   "handle": "sw-shorts-154517221",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796823856",
+   "sku": "SW-BS-MIA-H-0000-A-154517221-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310210990384",
+   "handle": "sw-shorts-158850761",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796856624",
+   "sku": "SW-BS-PHX-S-2023-A-158850761-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310210793776",
+   "handle": "sw-shorts-154517406",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796889392",
+   "sku": "SW-BS-CLE-H-2021-A-154517406-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310210662704",
+   "handle": "sw-shorts-154080354",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796922160",
+   "sku": "SW-BS-SAC-A-2024-A-154080354-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310210564400",
+   "handle": "sw-shorts-152903274",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796954928",
+   "sku": "SW-BS-PHX-A-2024-A-152903274-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310210367792",
+   "handle": "sw-shorts-154080335",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568796987696",
+   "sku": "SW-BS-SAC-H-2024-A-154080335-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310210269488",
+   "handle": "sw-shorts-152903289",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797020464",
+   "sku": "SW-BS-ORL-S-2024-A-152903289-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310210040112",
+   "handle": "sw-shorts-152903253",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797053232",
+   "sku": "SW-BS-PHX-H-2024-A-152903253-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310209941808",
+   "handle": "sw-shorts-152164029",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797086000",
+   "sku": "SW-BS-LAL-S-2024-A-152164029-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310209745200",
+   "handle": "sw-shorts-152903221",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797118768",
+   "sku": "SW-BS-PHX-S-2024-A-152903221-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310209679664",
+   "handle": "sw-shorts-148160084",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797151536",
+   "sku": "SW-BS-CLE-A-2021-A-148160084-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310209581360",
+   "handle": "sw-shorts-151346347",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797184304",
+   "sku": "SW-BS-GSW-A-2023-A-151346347-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310209450288",
+   "handle": "sw-shorts-148159927",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797217072",
+   "sku": "SW-BS-CLE-A-2021-A-148159927-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310209351984",
+   "handle": "sw-shorts-150861551",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797249840",
+   "sku": "SW-BS-MIA-S-0000-A-150861551-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310209253680",
+   "handle": "sw-shorts-134004695",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797282608",
+   "sku": "SW-BS-PHX-A-2023-A-134004695-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310209155376",
+   "handle": "sw-shorts-148159925",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797315376",
+   "sku": "SW-BS-MIA-S-2023-A-148159925-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310209024304",
+   "handle": "sw-shorts-132738732",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797348144",
+   "sku": "SW-BS-BOS-S-2023-A-132738732-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310208958768",
+   "handle": "sw-shorts-133346216",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797380912",
+   "sku": "SW-BS-DAL-S-2023-A-133346216-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310208893232",
+   "handle": "sw-shorts-141803097",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797413680",
+   "sku": "SW-BS-MIA-A-0000-A-141803097-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310208762160",
+   "handle": "sw-shorts-131384132",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797446448",
+   "sku": "SW-BS-WAS-S-2023-A-131384132-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310208565552",
+   "handle": "sw-shorts-129375705",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797479216",
+   "sku": "SW-BS-LAL-S-2023-A-129375705-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310208500016",
+   "handle": "sw-shorts-134500605",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797511984",
+   "sku": "SW-BS-PHI-A-0000-A-134500605-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310208467248",
+   "handle": "sw-shorts-130836692",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797544752",
+   "sku": "SW-BS-GSW-S-2023-A-130836692-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310208270640",
+   "handle": "sw-shorts-129375470",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797577520",
+   "sku": "SW-BS-LAL-A-2023-A-129375470-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310208139568",
+   "handle": "sw-shorts-131384069",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797643056",
+   "sku": "SW-BS-LAL-S-2023-A-131384069-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310199226672",
+   "handle": "sw-shorts-152164269",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797675824",
+   "sku": "SW-BS-GSW-S-2024-A-152164269-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310208074032",
+   "handle": "sw-shorts-127381396",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797708592",
+   "sku": "SW-BS-GSW-S-2023-A-127381396-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310207975728",
+   "handle": "sw-shorts-128674489",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797741360",
+   "sku": "SW-BS-BKN-S-2023-A-128674489-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310207844656",
+   "handle": "sw-shorts-121082936",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797774128",
+   "sku": "SW-BS-PHX-A-0000-A-121082936-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310207680816",
+   "handle": "sw-shorts-129375399",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797806896",
+   "sku": "SW-BS-BKN-S-2023-A-129375399-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310207582512",
+   "handle": "sw-shorts-125503564",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797839664",
+   "sku": "SW-BS-BKN-A-0000-A-125503564-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310207549744",
+   "handle": "sw-shorts-121082816",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797872432",
+   "sku": "SW-BS-PHX-A-0000-A-121082816-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310207484208",
+   "handle": "sw-shorts-118832839",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797905200",
+   "sku": "SW-BS-OKC-A-0000-A-118832839-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310207254832",
+   "handle": "sw-shorts-118413055",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797937968",
+   "sku": "SW-BS-MIN-S-0000-A-118413055-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310207222064",
+   "handle": "sw-shorts-121082872",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568797970736",
+   "sku": "SW-BS-PHX-H-0000-A-121082872-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310207123760",
+   "handle": "sw-shorts-118832831",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798003504",
+   "sku": "SW-BS-OKC-H-0000-A-118832831-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310206959920",
+   "handle": "sw-shorts-121082989",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798036272",
+   "sku": "SW-BS-NYK-H-0000-A-121082989-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310206828848",
+   "handle": "sw-shorts-118413059",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798069040",
+   "sku": "SW-BS-GSW-S-0000-A-118413059-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310206730544",
+   "handle": "sw-shorts-117771224",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798101808",
+   "sku": "SW-BS-BOS-A-0000-A-117771224-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310206665008",
+   "handle": "sw-shorts-118413052",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798134576",
+   "sku": "SW-BS-GSW-A-0000-A-118413052-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310206533936",
+   "handle": "sw-shorts-119174403",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798167344",
+   "sku": "SW-BS-GSW-A-2020-A-119174403-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310206206256",
+   "handle": "sw-shorts-117771210",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798200112",
+   "sku": "SW-BS-MEM-A-0000-A-117771210-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310206173488",
+   "handle": "sw-shorts-118413057",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798232880",
+   "sku": "SW-BS-NYK-A-0000-A-118413057-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310206075184",
+   "handle": "sw-shorts-117771220",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798265648",
+   "sku": "SW-BS-DAL-H-0000-A-117771220-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310205976880",
+   "handle": "sw-shorts-118413053",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798298416",
+   "sku": "SW-BS-GSW-S-0000-A-118413053-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310205714736",
+   "handle": "sw-shorts-117771215",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798331184",
+   "sku": "SW-BS-DAL-A-0000-A-117771215-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310205681968",
+   "handle": "sw-shorts-117771209",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798363952",
+   "sku": "SW-BS-MEM-H-0000-A-117771209-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310205616432",
+   "handle": "sw-shorts-116518878",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798396720",
+   "sku": "SW-BS-BOS-A-0000-A-116518878-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310205518128",
+   "handle": "sw-shorts-117771221",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798495024",
+   "sku": "SW-BS-LAL-S-0000-A-117771221-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310205255984",
+   "handle": "sw-shorts-114463161",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798527792",
+   "sku": "SW-BS-CHI-A-0000-A-114463161-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310205223216",
+   "handle": "sw-shorts-117771213",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798560560",
+   "sku": "SW-BS-MEM-S-0000-A-117771213-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310205059376",
+   "handle": "sw-shorts-116518978",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798593328",
+   "sku": "SW-BS-BOS-H-0000-A-116518978-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310204928304",
+   "handle": "sw-shorts-112616724",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798626096",
+   "sku": "SW-BS-CHA-S-2022-A-112616724-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310204895536",
+   "handle": "sw-shorts-114169299",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798658864",
+   "sku": "SW-BS-MIN-S-2022-A-114169299-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310204830000",
+   "handle": "sw-shorts-114463096",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798691632",
+   "sku": "SW-BS-CHI-A-0000-A-114463096-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310204698928",
+   "handle": "sw-shorts-114169258",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568798724400",
+   "sku": "SW-BS-CHI-H-0000-A-114169258-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310204535088",
+   "handle": "sw-shorts-107104761",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803049776",
+   "sku": "SW-BS-GSW-S-2022-A-107104761-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310204436784",
+   "handle": "sw-shorts-112290479",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803082544",
+   "sku": "SW-BS-MEM-A-0000-A-112290479-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310204371248",
+   "handle": "sw-shorts-112616599",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803115312",
+   "sku": "SW-BS-LAC-S-2022-A-112616599-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310204272944",
+   "handle": "sw-shorts-107585192",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803148080",
+   "sku": "SW-BS-GSW-S-0000-A-107585192-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310204076336",
+   "handle": "sw-shorts-111582994",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803180848",
+   "sku": "SW-BS-MIA-S-2022-A-111582994-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310204010800",
+   "handle": "sw-shorts-102715994",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803213616",
+   "sku": "SW-BS-LAL-A-0000-A-102715994-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310203945264",
+   "handle": "sw-shorts-112290476",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803246384",
+   "sku": "SW-BS-MEM-S-2022-A-112290476-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310203748656",
+   "handle": "sw-shorts-106626645",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803279152",
+   "sku": "SW-BS-BKN-S-2022-A-106626645-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310203617584",
+   "handle": "sw-shorts-102038658",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803311920",
+   "sku": "SW-BS-GSW-A-0000-A-102038658-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310203519280",
+   "handle": "sw-shorts-107105006",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803344688",
+   "sku": "SW-BS-BKN-A-0000-A-107105006-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310203388208",
+   "handle": "sw-shorts-103471716",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803377456",
+   "sku": "SW-BS-BKN-H-0000-A-103471716-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310203289904",
+   "handle": "sw-shorts-100267629",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803410224",
+   "sku": "SW-BS-GSW-A-0000-A-100267629-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310203224368",
+   "handle": "sw-shorts-106737579",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803442992",
+   "sku": "SW-BS-LAL-S-2022-A-106737579-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310203126064",
+   "handle": "sw-shorts-103019469",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803475760",
+   "sku": "SW-BS-GSW-A-0000-A-103019469-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310203093296",
+   "handle": "sw-shorts-102248990",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803508528",
+   "sku": "SW-BS-LAC-A-0000-A-102248990-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310202962224",
+   "handle": "sw-shorts-102248997",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803541296",
+   "sku": "SW-BS-LAC-A-0000-A-102248997-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310202863920",
+   "handle": "sw-shorts-102248925",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803574064",
+   "sku": "SW-BS-LAC-H-0000-A-102248925-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310202634544",
+   "handle": "sw-shorts-101891879",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803606832",
+   "sku": "SW-BS-BKN-H-0000-A-101891879-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310202339632",
+   "handle": "sw-shorts-101891876",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803639600",
+   "sku": "SW-BS-LAL-A-2021-A-101891876-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15310202306864",
+   "handle": "sw-shorts-100267711",
+   "type": "Basketball Shorts",
+   "variant_id": "gid://shopify/ProductVariant/68568803672368",
+   "sku": "SW-BS-GSW-H-0000-A-100267711-XXL",
+   "price": "119.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309488947504",
+   "handle": "tottenham-hotspur-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568803705136",
+   "sku": "SW-FJ-TOT-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309488849200",
+   "handle": "tottenham-hotspur-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568803737904",
+   "sku": "SW-FJ-TOT-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309488554288",
+   "handle": "tottenham-hotspur-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568803770672",
+   "sku": "SW-FJ-TOT-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309488062768",
+   "handle": "spain-third-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568803803440",
+   "sku": "SW-FJ-ESP-T-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309487505712",
+   "handle": "spain-home-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568803836208",
+   "sku": "SW-FJ-ESP-H-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309487046960",
+   "handle": "real-madrid-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568803868976",
+   "sku": "SW-FJ-RMA-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309469188400",
+   "handle": "spain-away-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568803901744",
+   "sku": "SW-FJ-ESP-A-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309486620976",
+   "handle": "portugal-home-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568803934512",
+   "sku": "SW-FJ-POR-H-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309468860720",
+   "handle": "real-madrid-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568803967280",
+   "sku": "SW-FJ-RMA-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309468631344",
+   "handle": "paris-saint-germain-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804000048",
+   "sku": "SW-FJ-PSG-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309485900080",
+   "handle": "paris-saint-germain-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804032816",
+   "sku": "SW-FJ-PSG-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309485605168",
+   "handle": "netherlands-home-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804065584",
+   "sku": "SW-FJ-NED-H-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309485244720",
+   "handle": "netherlands-away-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804098352",
+   "sku": "SW-FJ-NED-A-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309485080880",
+   "handle": "napoli-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804131120",
+   "sku": "SW-FJ-NAP-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309484884272",
+   "handle": "napoli-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804163888",
+   "sku": "SW-FJ-NAP-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309484720432",
+   "handle": "morocco-home-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804196656",
+   "sku": "SW-FJ-MAR-H-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309481804080",
+   "handle": "manchester-united-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804229424",
+   "sku": "SW-FJ-MUN-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309468401968",
+   "handle": "manchester-united-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804262192",
+   "sku": "SW-FJ-MUN-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309481214256",
+   "handle": "manchester-united-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804294960",
+   "sku": "SW-FJ-MUN-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309481017648",
+   "handle": "manchester-city-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804360496",
+   "sku": "SW-FJ-MCI-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309480624432",
+   "handle": "manchester-city-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804393264",
+   "sku": "SW-FJ-MCI-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309480493360",
+   "handle": "manchester-city-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804426032",
+   "sku": "SW-FJ-MCI-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309488750896",
+   "handle": "maccabi-haifa-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804458800",
+   "sku": "SW-FJ-MHA-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309468303664",
+   "handle": "maccabi-haifa-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804491568",
+   "sku": "SW-FJ-MHA-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309488488752",
+   "handle": "italy-home-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804524336",
+   "sku": "SW-FJ-ITA-H-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309487898928",
+   "handle": "italy-away-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804589872",
+   "sku": "SW-FJ-ITA-A-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309468172592",
+   "handle": "israel-home-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804622640",
+   "sku": "SW-FJ-ISR-H-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309487571248",
+   "handle": "israel-away-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804688176",
+   "sku": "SW-FJ-ISR-A-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309487407408",
+   "handle": "inter-milan-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804720944",
+   "sku": "SW-FJ-INT-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309487079728",
+   "handle": "inter-milan-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804786480",
+   "sku": "SW-FJ-INT-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309486391600",
+   "handle": "inter-miami-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804852016",
+   "sku": "SW-FJ-MIA-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309486326064",
+   "handle": "hapoel-tel-aviv-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804884784",
+   "sku": "SW-FJ-HTA-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309486129456",
+   "handle": "hapoel-petah-tikva-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804950320",
+   "sku": "SW-FJ-HPT-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309485932848",
+   "handle": "hapoel-petah-tikva-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568804983088",
+   "sku": "SW-FJ-HPT-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309485801776",
+   "handle": "hapoel-petah-tikva-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805015856",
+   "sku": "SW-FJ-HPT-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309485703472",
+   "handle": "germany-third-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805048624",
+   "sku": "SW-FJ-GER-T-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309485375792",
+   "handle": "germany-away-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805081392",
+   "sku": "SW-FJ-GER-A-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309484917040",
+   "handle": "france-away-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805114160",
+   "sku": "SW-FJ-FRA-A-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309483934000",
+   "handle": "england-home-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805146928",
+   "sku": "SW-FJ-ENG-H-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309481902384",
+   "handle": "england-away-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805179696",
+   "sku": "SW-FJ-ENG-A-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309481574704",
+   "handle": "croatia-home-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805212464",
+   "sku": "SW-FJ-CRO-H-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309481443632",
+   "handle": "croatia-away-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805245232",
+   "sku": "SW-FJ-CRO-A-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309481083184",
+   "handle": "chelsea-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805278000",
+   "sku": "SW-FJ-CHE-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309480788272",
+   "handle": "chelsea-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805310768",
+   "sku": "SW-FJ-CHE-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309467746608",
+   "handle": "brazil-home-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805343536",
+   "sku": "SW-FJ-BRA-H-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309480591664",
+   "handle": "brazil-away-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805376304",
+   "sku": "SW-FJ-BRA-A-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309480460592",
+   "handle": "borussia-dortmund-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805409072",
+   "sku": "SW-FJ-BVB-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309488816432",
+   "handle": "borussia-dortmund-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805441840",
+   "sku": "SW-FJ-BVB-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309488685360",
+   "handle": "borussia-dortmund-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805474608",
+   "sku": "SW-FJ-BVB-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309488455984",
+   "handle": "belgium-home-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805507376",
+   "sku": "SW-FJ-BEL-H-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309487964464",
+   "handle": "belgium-away-jersey-2026",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805540144",
+   "sku": "SW-FJ-BEL-A-2026-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309487472944",
+   "handle": "bayern-munich-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805605680",
+   "sku": "SW-FJ-BAY-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309467517232",
+   "handle": "bayern-munich-home-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805638448",
+   "sku": "SW-FJ-BAY-H-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309486883120",
+   "handle": "bayern-munich-away-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805671216",
+   "sku": "SW-FJ-BAY-A-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15309486489904",
+   "handle": "barcelona-third-jersey-2026-27",
+   "type": "Football Jersey",
+   "variant_id": "gid://shopify/ProductVariant/68568805703984",
+   "sku": "SW-FJ-BAR-T-2627-A-XXL",
+   "price": "139.00",
+   "quantity": 5,
+   "position": 5,
+   "checks": {
+    "sku_ok": true,
+    "price_ok": true,
+    "compare_at_ok": true,
+    "other_variants_unchanged": true
+   }
   }
  ],
  "batches": [
@@ -3444,6 +7044,30 @@
     212
    ],
    "recorded": "2026-11-27T21:20:40Z",
+   "missing_on_storefront": []
+  },
+  {
+   "plan_index": [
+    212,
+    287
+   ],
+   "recorded": "2026-11-27T21:22:46Z",
+   "missing_on_storefront": []
+  },
+  {
+   "plan_index": [
+    287,
+    362
+   ],
+   "recorded": "2026-11-27T21:24:48Z",
+   "missing_on_storefront": []
+  },
+  {
+   "plan_index": [
+    362,
+    437
+   ],
+   "recorded": "2026-11-27T21:26:43Z",
    "missing_on_storefront": []
   }
  ]
