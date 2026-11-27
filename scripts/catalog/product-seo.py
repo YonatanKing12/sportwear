@@ -510,12 +510,17 @@ def seo_titles(p, f, OLD):
                 'football': ('חולצת כדורגל', 'Football Shirt', 'قميص كرة قدم')}[f['kind']][{'he': 0, 'en': 1, 'ar': 2}[lang]]
         kids = {'he': 'לילדים', 'en': 'Kids', 'ar': 'للأطفال'}[lang] if f['kids'] else ''
         if lang == 'he':
-            parts = [noun, team, kids, (player + ' ' + n) if player and n else (player or (f'מספר {n}' if n else '')), col, ' '.join(sty[:1])]
+            parts = [noun, team, kids, (player + ' ' + n) if player and n else (player or (f'מספר {n}' if n else '')), col, ' '.join(sty), ' '.join(f['years'])]
         elif lang == 'en':
-            parts = [team, (player + ' #' + n) if player and n else (player or (f'#{n}' if n else '')), kids, noun, '–', col, (sty[0] if sty else '')]
+            parts = [team, (player + ' #' + n) if player and n else (player or (f'#{n}' if n else '')), kids, noun, '–', col, ' '.join(sty), ' '.join(f['years'])]
         else:
-            parts = [noun, team, kids, (player + ' ' + n) if player and n else (player or (f'رقم {n}' if n else '')), col]
+            parts = [noun, team, kids, (player + ' ' + n) if player and n else (player or (f'رقم {n}' if n else '')), col, ' '.join(sty), ' '.join(f['years'])]
         s = re.sub(r'\s+', ' ', ' '.join(x for x in parts if x)).strip(' –')
+        det = f['detail'] if lang == 'he' else detail_tr(p, f, lang, OLD)
+        if f['detail'] and not det:
+            return None  # the ' | detail' that tells look-alikes apart has no translation: keep the product title
+        if det:  # page titles carry the detail as ', detail', so look-alike shirts keep apart
+            s += ('، ' if lang == 'ar' else ', ') + det
         if len(s) > 60 and lang == 'he':
             s = s.replace('גופיית כדורסל', 'גופיית', 1)
         if len(s) > 60 and lang == 'en':
@@ -601,11 +606,17 @@ def build(products_path, plan_path):
         if len(hs) > 1:
             for h in hs:
                 plan[h]['handle'] = nh + '-' + h.rsplit('-', 1)[1]
+    seo_count = {}
+    for x in plan.values():
+        if x.get('seo'):
+            seo_count[x['seo']['he']] = seo_count.get(x['seo']['he'], 0) + 1
     for h, x in plan.items():
         if x.get('handle') and len(x['handle']) > 80:
             x['handle'] = re.sub(r'(-(and|with|in|of|on))+$', '', x['handle'][:80].rsplit('-', 1)[0])  # no dangling 'and'
         if 'body' in x:
             x['digest'] = {'body_html': digest(x['body']['he'])}
+            if x.get('seo') and seo_count[x['seo']['he']] > 1:
+                x['seo'] = None  # two look-alikes would share one SEO title: keep their unique product titles
             if x.get('seo'):
                 x['digest']['meta_title'] = digest(x['seo']['he'])
         x.pop('fields', None) if False else None
