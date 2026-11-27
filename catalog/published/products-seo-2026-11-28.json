@@ -9,10 +9,10 @@
     "b01 (25: the 15 November shorts with no description, then the shortest shorts)",
     "b02 (65: every other product with no description, incl. 31 football shirts of Israeli clubs)"
    ],
-   "remaining": "all other ACTIVE sw-* products: plan order in scripts/catalog/product-seo.py build output, resume with the products whose descriptionHtml is still the old two-line text (title + sizes); 6 skipped by design (SKIP_GEN)"
+   "remaining": "1084 ACTIVE sw-* products still have the old description (title + sizes line, or the shorts template). Rebuild the plan: export the products (fields as in scripts/catalog/product-seo.py), run build, skip the 90 in products, and batch the rest shortest description first (the 106 xingkong shorts first). Docs must stay under 16,384 characters (the batch command splits them)."
   },
-  "job2_seo_titles": "set together with job 1 only (4 products got a colour from the photo alt texts); not started for the rest (548 planned, mostly a player name)",
-  "job3_handles": "set together with job 1 (89 products; 1 home-page handle kept); the rest not started"
+  "job2_seo_titles": "Only the 4 colour SEO titles written with job 1. Not started for the other ~544 planned (mostly the player name for jerseys whose title has only the number); the plan builds them with en/ar, and each needs translationsRegister meta_title in the same step.",
+  "job3_handles": "279 of the 1168 planned products have readable handles with a 301 (89 with job 1, 190 handle-only). Resume at index 190 of catalog/published/products-seo-2026-11-28-handle-plan.json ([old handle, product id, new handle], 889 left), in batches of <=90 aliases; the connector may time out but still apply them, so read the handles back after each batch."
  },
  "skipped": {
   "sw-football-222641859": "skipped: no team",
@@ -119,7 +119,197 @@
   "sw-jerseys-230511445": "cleveland-cavaliers-1-james-harden-city-edition-jersey",
   "sw-jerseys-230511114": "cleveland-cavaliers-1-james-harden-retro-jersey",
   "sw-jerseys-218046699": "new-york-knicks-25-mikal-bridges-jersey",
-  "sw-jerseys-218046483": "new-york-knicks-00-jordan-clarkson-jersey"
+  "sw-jerseys-218046483": "new-york-knicks-00-jordan-clarkson-jersey",
+  "sw-jerseys-244984790": "detroit-pistons-2-blue-jersey-red-side-stripes",
+  "sw-jerseys-244984679": "san-antonio-spurs-1-victor-wembanyama-grey-jersey",
+  "sw-jerseys-244984556": "detroit-pistons-0-black-jersey-turquoise-trim",
+  "sw-jerseys-244984455": "detroit-pistons-0-black-jersey-blue-and-red-horizontal-stripes",
+  "sw-jerseys-244984055": "detroit-pistons-0-black-jersey-script-detroit-lettering",
+  "sw-jerseys-244983951": "detroit-pistons-0-blue-jersey",
+  "sw-jerseys-244983865": "detroit-pistons-0-white-jersey",
+  "sw-jerseys-244982450": "new-york-knicks-11-jalen-brunson-blue-jersey-kids",
+  "sw-jerseys-244982383": "san-antonio-spurs-1-victor-wembanyama-black-jersey-kids",
+  "sw-jerseys-244982294": "san-antonio-spurs-5-multicolor-2026-jersey",
+  "sw-jerseys-244982115": "miami-heat-34-red-jersey",
+  "sw-jerseys-244982056": "miami-heat-34-black-jersey",
+  "sw-jerseys-244982001": "miami-heat-34-white-jersey",
+  "sw-jerseys-244981948": "new-york-knicks-33-patrick-ewing-white-retro-jersey",
+  "sw-jerseys-244981859": "new-york-knicks-32-black-jersey",
+  "sw-jerseys-244981825": "new-york-knicks-32-white-jersey",
+  "sw-jerseys-244981774": "chicago-bulls-23-michael-jordan-pinstripe-jersey",
+  "sw-jerseys-244981712": "all-star-23-blue-retro-jersey",
+  "sw-jerseys-244981516": "memphis-grizzlies-12-ja-morant-black-jersey-green-and-red-side-stripes",
+  "sw-jerseys-244981439": "new-york-knicks-11-jalen-brunson-blue-jersey",
+  "sw-jerseys-244981382": "new-york-knicks-7-blue-retro-jersey",
+  "sw-jerseys-244981217": "san-antonio-spurs-5-black-jersey",
+  "sw-jerseys-244981161": "miami-heat-3-dwyane-wade-red-retro-jersey",
+  "sw-jerseys-244980948": "miami-heat-black-retro-jersey",
+  "sw-jerseys-244980759": "miami-heat-3-dwyane-wade-black-retro-multicolor-jersey",
+  "sw-jerseys-244980526": "new-york-knicks-3-blue-jersey",
+  "sw-jerseys-244980443": "new-york-knicks-3-blue-retro-jersey",
+  "sw-jerseys-244980369": "new-york-knicks-3-white-jersey",
+  "sw-jerseys-244980310": "san-antonio-spurs-2-black-2026-jersey",
+  "sw-jerseys-244980173": "san-antonio-spurs-1-victor-wembanyama-black-jersey-white-side-stripes",
+  "sw-jerseys-244980054": "san-antonio-spurs-1-victor-wembanyama-black-2026-jersey",
+  "sw-jerseys-244979786": "san-antonio-spurs-1-victor-wembanyama-white-jersey-spurs-lettering",
+  "sw-jerseys-225120874": "toronto-raptors-15-vince-carter-black-jersey",
+  "sw-jerseys-225120852": "oklahoma-city-thunder-8-blue-jersey",
+  "sw-jerseys-225120828": "toronto-raptors-4-black-jersey",
+  "sw-jerseys-225120784": "philadelphia-76ers-0-tyrese-maxey-blue-jersey",
+  "sw-jerseys-223293252": "dallas-mavericks-32-black-2026-jersey",
+  "sw-jerseys-223293185": "los-angeles-lakers-24-kobe-bryant-black-jersey-white-sketch-print",
+  "sw-jerseys-223293109": "los-angeles-lakers-24-kobe-bryant-white-jersey-sketch-print",
+  "sw-jerseys-223292920": "los-angeles-lakers-23-lebron-james-print-jersey",
+  "sw-jerseys-223292685": "chicago-bulls-23-michael-jordan-black-jersey-sketched-bull-logo",
+  "sw-jerseys-223292619": "chicago-bulls-23-michael-jordan-white-jersey-sketched-bull-logo",
+  "sw-jerseys-223292323": "philadelphia-76ers-21-joel-embiid-black-2026-jersey",
+  "sw-jerseys-223292272": "memphis-grizzlies-12-ja-morant-2026-jersey",
+  "sw-jerseys-223292169": "dallas-mavericks-11-kyrie-irving-black-2026-jersey",
+  "sw-jerseys-223292106": "orlando-magic-5-white-jersey",
+  "sw-jerseys-223292013": "indiana-pacers-0-white-2026-jersey",
+  "sw-jerseys-221372123": "cleveland-cavaliers-45-dark-blue-jersey",
+  "sw-jerseys-221372016": "cleveland-cavaliers-45-orange-jersey",
+  "sw-jerseys-221371975": "milwaukee-bucks-34-giannis-antetokounmpo-beige-jersey",
+  "sw-jerseys-221371810": "new-york-knicks-32-beige-2026-jersey",
+  "sw-jerseys-221371726": "golden-state-warriors-23-beige-2026-jersey",
+  "sw-jerseys-221371596": "golden-state-warriors-22-black-jersey",
+  "sw-jerseys-221371545": "memphis-grizzlies-12-ja-morant-turquoise-retro-jersey",
+  "sw-jerseys-221371422": "new-york-knicks-11-jalen-brunson-beige-2026-jersey",
+  "sw-jerseys-221371205": "golden-state-warriors-10-beige-jersey",
+  "sw-jerseys-221371120": "cleveland-cavaliers-10-orange-jersey",
+  "sw-jerseys-221371043": "boston-celtics-9-white-jersey-boston-lettering-and-gold-trim",
+  "sw-jerseys-221370910": "boston-celtics-7-jaylen-brown-white-jersey",
+  "sw-jerseys-221370473": "houston-rockets-7-white-2026-jersey",
+  "sw-jerseys-221370381": "minnesota-timberwolves-5-anthony-edwards-purple-jersey",
+  "sw-jerseys-221370297": "orlando-magic-5-pinstripe-jersey",
+  "sw-jerseys-221370196": "oklahoma-city-thunder-2-shai-gilgeous-alexander-dark-blue-jersey",
+  "sw-jerseys-221370086": "detroit-pistons-2-black-2026-jersey",
+  "sw-jerseys-221369462": "charlotte-hornets-1-lamelo-ball-yellow-2026-jersey",
+  "sw-jerseys-221369297": "philadelphia-76ers-0-tyrese-maxey-dark-blue-2025-jersey",
+  "sw-jerseys-218039051": "philadelphia-76ers-77-25-26-jersey",
+  "sw-jerseys-218038874": "philadelphia-76ers-77-blue-25-26-jersey",
+  "sw-jerseys-218038796": "milwaukee-bucks-34-giannis-antetokounmpo-black-jersey-white-deer-logo",
+  "sw-jerseys-218038705": "dallas-mavericks-32-green-jersey",
+  "sw-jerseys-218038545": "golden-state-warriors-30-stephen-curry-beige-jersey",
+  "sw-jerseys-218038482": "los-angeles-lakers-23-lebron-james-purple-jersey-white-trim",
+  "sw-jerseys-218038351": "usa-15-jersey",
+  "sw-jerseys-218038118": "memphis-grizzlies-12-ja-morant-city-edition-jersey",
+  "sw-jerseys-218038029": "new-york-knicks-11-jalen-brunson-2026-jersey",
+  "sw-jerseys-218037687": "usa-6-penny-hardaway-dark-blue-retro-jersey",
+  "sw-jerseys-218037513": "minnesota-timberwolves-5-anthony-edwards-25-26-jersey",
+  "sw-jerseys-218037270": "philadelphia-76ers-3-allen-iverson-25-26-jersey",
+  "sw-jerseys-218037106": "philadelphia-76ers-3-allen-iverson-white-jersey",
+  "sw-jerseys-218036993": "san-antonio-spurs-1-victor-wembanyama-2026-jersey",
+  "sw-jerseys-218036793": "phoenix-suns-1-devin-booker-city-edition-2026-jersey",
+  "sw-jerseys-218036690": "boston-celtics-0-jayson-tatum-jersey-white-with-gold-trim",
+  "sw-jerseys-218036357": "boston-celtics-0-jayson-tatum-white-jersey-script-lettering-and-gold-trim",
+  "sw-jerseys-218036240": "indiana-pacers-0-white-jersey-indiana-pacers-lettering",
+  "sw-jerseys-209200210": "los-angeles-lakers-77-luka-doncic-purple-jersey",
+  "sw-jerseys-209200167": "houston-rockets-35-black-jersey",
+  "sw-jerseys-209200120": "los-angeles-lakers-34-shaquille-oneal-purple-jersey",
+  "sw-jerseys-209200082": "los-angeles-lakers-34-shaquille-oneal-yellow-jersey-v-neck",
+  "sw-jerseys-209200007": "dallas-mavericks-32-light-blue-jersey",
+  "sw-jerseys-209199974": "dallas-mavericks-32-dark-blue-jersey",
+  "sw-jerseys-209199939": "dallas-mavericks-32-white-jersey",
+  "sw-jerseys-209198041": "cleveland-cavaliers-23-lebron-james-yellow-jersey",
+  "sw-jerseys-209197953": "new-york-liberty-20-light-green-jersey",
+  "sw-jerseys-209197840": "new-york-liberty-20-black-jersey",
+  "sw-jerseys-209197090": "indiana-fever-8-dark-blue-jersey",
+  "sw-jerseys-209197059": "indiana-fever-8-red-jersey",
+  "sw-jerseys-209196990": "indiana-fever-8-white-jersey",
+  "sw-jerseys-209196835": "houston-rockets-7-red-jersey-houston-lettering-and-yellow-trim",
+  "sw-jerseys-209196765": "houston-rockets-7-red-jersey-rockets-lettering-and-black-trim",
+  "sw-jerseys-209196709": "houston-rockets-7-black-jersey",
+  "sw-jerseys-209196674": "houston-rockets-7-white-jersey",
+  "sw-jerseys-209196626": "indiana-pacers-0-yellow-jersey-kids",
+  "sw-jerseys-201618289": "dallas-wings-5-paige-bueckers-black-jersey",
+  "sw-jerseys-201618258": "dallas-wings-5-paige-bueckers-white-jersey",
+  "sw-jerseys-201617738": "dallas-wings-5-paige-bueckers-dark-blue-jersey",
+  "sw-jerseys-201617361": "golden-state-warriors-0-white-jersey",
+  "sw-jerseys-199492774": "golden-state-warriors-30-stephen-curry-black-jersey-bridge-logo-and-yellow-side",
+  "sw-jerseys-199492720": "golden-state-warriors-30-stephen-curry-white-jersey",
+  "sw-jerseys-199492574": "san-antonio-spurs-4-black-jersey-spurs-lettering",
+  "sw-jerseys-199492472": "san-antonio-spurs-4-black-jersey-satx-lettering",
+  "sw-jerseys-199492242": "san-antonio-spurs-4-white-jersey",
+  "sw-jerseys-199492136": "philadelphia-76ers-3-allen-iverson-black-retro-jersey",
+  "sw-jerseys-199488254": "los-angeles-lakers-snakeskin-jersey-mamba-lettering",
+  "sw-jerseys-199488108": "los-angeles-lakers-24-kobe-bryant-black-jersey-yellow-and-purple-side-stripes",
+  "sw-jerseys-199488026": "philadelphia-76ers-20-white-jersey",
+  "sw-jerseys-199487913": "los-angeles-lakers-8-kobe-bryant-white-retro-jersey-lakers-lettering-and-purple",
+  "sw-jerseys-199487858": "sacramento-kings-5-blue-jersey",
+  "sw-jerseys-199487824": "oklahoma-city-thunder-2-shai-gilgeous-alexander-white-jersey",
+  "sw-jerseys-199487783": "golden-state-warriors-0-black-jersey",
+  "sw-jerseys-193353588": "memphis-grizzlies-23-white-jersey",
+  "sw-jerseys-193353320": "orlando-magic-22-pinstripe-jersey",
+  "sw-jerseys-193353202": "minnesota-timberwolves-21-kevin-garnett-white-retro-jersey",
+  "sw-jerseys-193353068": "toronto-raptors-15-vince-carter-red-retro-jersey",
+  "sw-jerseys-193351654": "golden-state-warriors-10-dark-blue-jersey",
+  "sw-jerseys-193351496": "orlando-magic-5-jersey",
+  "sw-jerseys-193351369": "sacramento-kings-5-black-jersey",
+  "sw-jerseys-193351183": "dallas-mavericks-3-dark-blue-jersey",
+  "sw-jerseys-193351133": "dallas-mavericks-3-jersey",
+  "sw-jerseys-193350997": "dallas-mavericks-3-white-jersey",
+  "sw-jerseys-193350893": "dallas-mavericks-3-white-2025-jersey",
+  "sw-jerseys-193350770": "duke-2-blue-jersey",
+  "sw-jerseys-193350481": "indiana-pacers-0-white-jersey-indy-lettering",
+  "sw-jerseys-188310986": "los-angeles-lakers-77-luka-doncic-purple-jersey-kids",
+  "sw-jerseys-188308098": "los-angeles-lakers-77-luka-doncic-snakeskin-jersey-kids",
+  "sw-jerseys-188307721": "los-angeles-lakers-77-luka-doncic-yellow-jersey-kids",
+  "sw-jerseys-188307324": "los-angeles-lakers-77-luka-doncic-white-jersey-kids",
+  "sw-jerseys-188306741": "chicago-bulls-23-michael-jordan-red-jersey-kids",
+  "sw-jerseys-188306140": "los-angeles-lakers-77-luka-doncic-purple-2025-jersey",
+  "sw-jerseys-188304855": "los-angeles-lakers-77-luka-doncic-white-jersey-purple-number-and-yellow-trim",
+  "sw-jerseys-188303737": "golden-state-warriors-10-blue-2025-jersey",
+  "sw-jerseys-183134332": "washington-wizards-33-white-city-edition-2025-jersey",
+  "sw-jerseys-183134202": "boston-celtics-9-green-2025-jersey",
+  "sw-jerseys-182546009": "new-york-knicks-32-blue-2025-jersey",
+  "sw-jerseys-182157340": "denver-nuggets-27-white-city-edition-2025-jersey",
+  "sw-jerseys-182156618": "miami-heat-13-red-city-edition-2025-jersey",
+  "sw-jerseys-181429961": "boston-celtics-33-larry-bird-black-jersey",
+  "sw-jerseys-181428339": "new-york-knicks-11-jalen-brunson-pinstripe-jersey",
+  "sw-jerseys-181426858": "boston-celtics-0-jayson-tatum-black-2025-jersey",
+  "sw-jerseys-178550496": "toronto-raptors-15-vince-carter-white-jersey",
+  "sw-jerseys-171731715": "los-angeles-lakers-black-snakeskin-jersey-kids",
+  "sw-jerseys-170956991": "los-angeles-lakers-23-lebron-james-black-jersey-solid-gold-lettering",
+  "sw-jerseys-170956360": "usa-4-white-2024-jersey",
+  "sw-jerseys-169736789": "usa-7-white-jersey",
+  "sw-jerseys-188305667": "los-angeles-lakers-77-luka-doncic-snakeskin-2025-jersey",
+  "sw-jerseys-188304731": "los-angeles-lakers-77-luka-doncic-white-jersey-turquoise-number-and-yellow-trim",
+  "sw-jerseys-188303645": "golden-state-warriors-10-black-jersey",
+  "sw-jerseys-183134311": "new-york-knicks-32-2025-jersey",
+  "sw-jerseys-183134195": "los-angeles-lakers-9-city-edition-2025-jersey",
+  "sw-jerseys-182545944": "philadelphia-76ers-20-blue-jersey",
+  "sw-jerseys-182157284": "north-carolina-23-retro-multicolor-jersey",
+  "sw-jerseys-182156398": "minnesota-timberwolves-5-anthony-edwards-city-edition-gradient-jersey",
+  "sw-jerseys-181434162": "minnesota-timberwolves-3-white-jersey",
+  "sw-jerseys-181429794": "los-angeles-lakers-23-lebron-james-jersey-kids",
+  "sw-jerseys-181428257": "dallas-mavericks-11-kyrie-irving-white-2025-jersey",
+  "sw-jerseys-178552466": "seattle-supersonics-34-ray-allen-white-jersey",
+  "sw-jerseys-174168641": "los-angeles-lakers-24-kobe-bryant-black-jersey-yellow-trim",
+  "sw-jerseys-171731467": "usa-10-dark-blue-jersey",
+  "sw-jerseys-170956896": "usa-11-white-2024-jersey",
+  "sw-jerseys-170956283": "charlotte-hornets-1-lamelo-ball-black-2024-jersey",
+  "sw-jerseys-169735593": "usa-11-dark-blue-jersey",
+  "sw-jerseys-169088843": "dallas-mavericks-11-kyrie-irving-green-jersey",
+  "sw-jerseys-168712275": "dallas-mavericks-77-luka-doncic-blue-jersey-kids",
+  "sw-jerseys-188304969": "los-angeles-lakers-77-luka-doncic-blue-jersey",
+  "sw-jerseys-188303907": "all-star-23-white-retro-jersey",
+  "sw-jerseys-183135816": "milwaukee-bucks-0-city-edition-2025-jersey",
+  "sw-jerseys-183134209": "los-angeles-clippers-13-paul-george-city-edition-2025-jersey",
+  "sw-jerseys-182546072": "milwaukee-bucks-34-giannis-antetokounmpo-blue-city-edition-2025-jersey",
+  "sw-jerseys-182545759": "philadelphia-76ers-0-tyrese-maxey-white-city-edition-jersey",
+  "sw-jerseys-182156676": "miami-heat-14-tyler-herro-red-city-edition-2025-jersey",
+  "sw-jerseys-181434382": "chicago-bulls-33-scottie-pippen-white-retro-jersey",
+  "sw-jerseys-181430067": "dallas-mavericks-white-city-edition-2025-jersey",
+  "sw-jerseys-181429340": "memphis-grizzlies-12-ja-morant-red-city-edition-2025-jersey",
+  "sw-jerseys-181427157": "san-antonio-spurs-1-victor-wembanyama-white-jersey-gold-trim",
+  "sw-jerseys-178550688": "golden-state-warriors-30-stephen-curry-white-2025-jersey",
+  "sw-jerseys-174168159": "los-angeles-lakers-8-kobe-bryant-purple-jersey",
+  "sw-jerseys-170957091": "los-angeles-lakers-23-lebron-james-yellow-jersey-graffiti-print",
+  "sw-jerseys-170956437": "los-angeles-lakers-4-yellow-jersey",
+  "sw-jerseys-169736910": "usa-7-dark-blue-jersey-red-number-and-red-side-stripes",
+  "sw-jerseys-188305232": "los-angeles-lakers-77-luka-doncic-yellow-2025-jersey",
+  "sw-jerseys-188304310": "los-angeles-lakers-24-kobe-bryant-white-jersey-v-neck-and-yellow-side-stripes"
  },
  "products": {
   "sw-shorts-137207738": {
@@ -2207,5 +2397,965 @@
     "body_html": "c7dd3403fbade780762e91d8213230bb30218b34123dfcb1fbac9851e582d93b"
    }
   }
- }
+ },
+ "handle_only": {
+  "_note": "Job 3, handle only (descriptionHtml untouched): productUpdate {handle, redirectNewHandle: true} in aliased batches of ~95. Both batches returned an upstream timeout from the connector but were applied; checked by reading the handles back (all 190 changed) and by a 301 from the old URL.",
+  "done": {
+   "sw-jerseys-244984790": {
+    "id": "gid://shopify/Product/15308551094576",
+    "before": "sw-jerseys-244984790",
+    "after": "detroit-pistons-2-blue-jersey-red-side-stripes"
+   },
+   "sw-jerseys-244984679": {
+    "id": "gid://shopify/Product/15308551127344",
+    "before": "sw-jerseys-244984679",
+    "after": "san-antonio-spurs-1-victor-wembanyama-grey-jersey"
+   },
+   "sw-jerseys-244984556": {
+    "id": "gid://shopify/Product/15308551160112",
+    "before": "sw-jerseys-244984556",
+    "after": "detroit-pistons-0-black-jersey-turquoise-trim"
+   },
+   "sw-jerseys-244984455": {
+    "id": "gid://shopify/Product/15308551192880",
+    "before": "sw-jerseys-244984455",
+    "after": "detroit-pistons-0-black-jersey-blue-and-red-horizontal-stripes"
+   },
+   "sw-jerseys-244984055": {
+    "id": "gid://shopify/Product/15308551258416",
+    "before": "sw-jerseys-244984055",
+    "after": "detroit-pistons-0-black-jersey-script-detroit-lettering"
+   },
+   "sw-jerseys-244983951": {
+    "id": "gid://shopify/Product/15308551291184",
+    "before": "sw-jerseys-244983951",
+    "after": "detroit-pistons-0-blue-jersey"
+   },
+   "sw-jerseys-244983865": {
+    "id": "gid://shopify/Product/15308551356720",
+    "before": "sw-jerseys-244983865",
+    "after": "detroit-pistons-0-white-jersey"
+   },
+   "sw-jerseys-244982450": {
+    "id": "gid://shopify/Product/15308551422256",
+    "before": "sw-jerseys-244982450",
+    "after": "new-york-knicks-11-jalen-brunson-blue-jersey-kids"
+   },
+   "sw-jerseys-244982383": {
+    "id": "gid://shopify/Product/15308551455024",
+    "before": "sw-jerseys-244982383",
+    "after": "san-antonio-spurs-1-victor-wembanyama-black-jersey-kids"
+   },
+   "sw-jerseys-244982294": {
+    "id": "gid://shopify/Product/15308551487792",
+    "before": "sw-jerseys-244982294",
+    "after": "san-antonio-spurs-5-multicolor-2026-jersey"
+   },
+   "sw-jerseys-244982115": {
+    "id": "gid://shopify/Product/15308551553328",
+    "before": "sw-jerseys-244982115",
+    "after": "miami-heat-34-red-jersey"
+   },
+   "sw-jerseys-244982056": {
+    "id": "gid://shopify/Product/15308551586096",
+    "before": "sw-jerseys-244982056",
+    "after": "miami-heat-34-black-jersey"
+   },
+   "sw-jerseys-244982001": {
+    "id": "gid://shopify/Product/15308551618864",
+    "before": "sw-jerseys-244982001",
+    "after": "miami-heat-34-white-jersey"
+   },
+   "sw-jerseys-244981948": {
+    "id": "gid://shopify/Product/15308551684400",
+    "before": "sw-jerseys-244981948",
+    "after": "new-york-knicks-33-patrick-ewing-white-retro-jersey"
+   },
+   "sw-jerseys-244981859": {
+    "id": "gid://shopify/Product/15308551717168",
+    "before": "sw-jerseys-244981859",
+    "after": "new-york-knicks-32-black-jersey"
+   },
+   "sw-jerseys-244981825": {
+    "id": "gid://shopify/Product/15308551782704",
+    "before": "sw-jerseys-244981825",
+    "after": "new-york-knicks-32-white-jersey"
+   },
+   "sw-jerseys-244981774": {
+    "id": "gid://shopify/Product/15308551815472",
+    "before": "sw-jerseys-244981774",
+    "after": "chicago-bulls-23-michael-jordan-pinstripe-jersey"
+   },
+   "sw-jerseys-244981712": {
+    "id": "gid://shopify/Product/15308551913776",
+    "before": "sw-jerseys-244981712",
+    "after": "all-star-23-blue-retro-jersey"
+   },
+   "sw-jerseys-244981516": {
+    "id": "gid://shopify/Product/15308551946544",
+    "before": "sw-jerseys-244981516",
+    "after": "memphis-grizzlies-12-ja-morant-black-jersey-green-and-red-side-stripes"
+   },
+   "sw-jerseys-244981439": {
+    "id": "gid://shopify/Product/15308552012080",
+    "before": "sw-jerseys-244981439",
+    "after": "new-york-knicks-11-jalen-brunson-blue-jersey"
+   },
+   "sw-jerseys-244981382": {
+    "id": "gid://shopify/Product/15308553453872",
+    "before": "sw-jerseys-244981382",
+    "after": "new-york-knicks-7-blue-retro-jersey"
+   },
+   "sw-jerseys-244981217": {
+    "id": "gid://shopify/Product/15308553519408",
+    "before": "sw-jerseys-244981217",
+    "after": "san-antonio-spurs-5-black-jersey"
+   },
+   "sw-jerseys-244981161": {
+    "id": "gid://shopify/Product/15308553552176",
+    "before": "sw-jerseys-244981161",
+    "after": "miami-heat-3-dwyane-wade-red-retro-jersey"
+   },
+   "sw-jerseys-244980948": {
+    "id": "gid://shopify/Product/15308553617712",
+    "before": "sw-jerseys-244980948",
+    "after": "miami-heat-black-retro-jersey"
+   },
+   "sw-jerseys-244980759": {
+    "id": "gid://shopify/Product/15308553650480",
+    "before": "sw-jerseys-244980759",
+    "after": "miami-heat-3-dwyane-wade-black-retro-multicolor-jersey"
+   },
+   "sw-jerseys-244980526": {
+    "id": "gid://shopify/Product/15308553716016",
+    "before": "sw-jerseys-244980526",
+    "after": "new-york-knicks-3-blue-jersey"
+   },
+   "sw-jerseys-244980443": {
+    "id": "gid://shopify/Product/15308553748784",
+    "before": "sw-jerseys-244980443",
+    "after": "new-york-knicks-3-blue-retro-jersey"
+   },
+   "sw-jerseys-244980369": {
+    "id": "gid://shopify/Product/15308553781552",
+    "before": "sw-jerseys-244980369",
+    "after": "new-york-knicks-3-white-jersey"
+   },
+   "sw-jerseys-244980310": {
+    "id": "gid://shopify/Product/15308553814320",
+    "before": "sw-jerseys-244980310",
+    "after": "san-antonio-spurs-2-black-2026-jersey"
+   },
+   "sw-jerseys-244980173": {
+    "id": "gid://shopify/Product/15308553847088",
+    "before": "sw-jerseys-244980173",
+    "after": "san-antonio-spurs-1-victor-wembanyama-black-jersey-white-side-stripes"
+   },
+   "sw-jerseys-244980054": {
+    "id": "gid://shopify/Product/15308553879856",
+    "before": "sw-jerseys-244980054",
+    "after": "san-antonio-spurs-1-victor-wembanyama-black-2026-jersey"
+   },
+   "sw-jerseys-244979786": {
+    "id": "gid://shopify/Product/15308553912624",
+    "before": "sw-jerseys-244979786",
+    "after": "san-antonio-spurs-1-victor-wembanyama-white-jersey-spurs-lettering"
+   },
+   "sw-jerseys-225120874": {
+    "id": "gid://shopify/Product/15308553945392",
+    "before": "sw-jerseys-225120874",
+    "after": "toronto-raptors-15-vince-carter-black-jersey"
+   },
+   "sw-jerseys-225120852": {
+    "id": "gid://shopify/Product/15308553978160",
+    "before": "sw-jerseys-225120852",
+    "after": "oklahoma-city-thunder-8-blue-jersey"
+   },
+   "sw-jerseys-225120828": {
+    "id": "gid://shopify/Product/15308554076464",
+    "before": "sw-jerseys-225120828",
+    "after": "toronto-raptors-4-black-jersey"
+   },
+   "sw-jerseys-225120784": {
+    "id": "gid://shopify/Product/15308554109232",
+    "before": "sw-jerseys-225120784",
+    "after": "philadelphia-76ers-0-tyrese-maxey-blue-jersey"
+   },
+   "sw-jerseys-223293252": {
+    "id": "gid://shopify/Product/15308554273072",
+    "before": "sw-jerseys-223293252",
+    "after": "dallas-mavericks-32-black-2026-jersey"
+   },
+   "sw-jerseys-223293185": {
+    "id": "gid://shopify/Product/15308554338608",
+    "before": "sw-jerseys-223293185",
+    "after": "los-angeles-lakers-24-kobe-bryant-black-jersey-white-sketch-print"
+   },
+   "sw-jerseys-223293109": {
+    "id": "gid://shopify/Product/15308554731824",
+    "before": "sw-jerseys-223293109",
+    "after": "los-angeles-lakers-24-kobe-bryant-white-jersey-sketch-print"
+   },
+   "sw-jerseys-223292920": {
+    "id": "gid://shopify/Product/15308554797360",
+    "before": "sw-jerseys-223292920",
+    "after": "los-angeles-lakers-23-lebron-james-print-jersey"
+   },
+   "sw-jerseys-223292685": {
+    "id": "gid://shopify/Product/15308554862896",
+    "before": "sw-jerseys-223292685",
+    "after": "chicago-bulls-23-michael-jordan-black-jersey-sketched-bull-logo"
+   },
+   "sw-jerseys-223292619": {
+    "id": "gid://shopify/Product/15308554895664",
+    "before": "sw-jerseys-223292619",
+    "after": "chicago-bulls-23-michael-jordan-white-jersey-sketched-bull-logo"
+   },
+   "sw-jerseys-223292323": {
+    "id": "gid://shopify/Product/15308554961200",
+    "before": "sw-jerseys-223292323",
+    "after": "philadelphia-76ers-21-joel-embiid-black-2026-jersey"
+   },
+   "sw-jerseys-223292272": {
+    "id": "gid://shopify/Product/15308554993968",
+    "before": "sw-jerseys-223292272",
+    "after": "memphis-grizzlies-12-ja-morant-2026-jersey"
+   },
+   "sw-jerseys-223292169": {
+    "id": "gid://shopify/Product/15308555059504",
+    "before": "sw-jerseys-223292169",
+    "after": "dallas-mavericks-11-kyrie-irving-black-2026-jersey"
+   },
+   "sw-jerseys-223292106": {
+    "id": "gid://shopify/Product/15308555125040",
+    "before": "sw-jerseys-223292106",
+    "after": "orlando-magic-5-white-jersey"
+   },
+   "sw-jerseys-223292013": {
+    "id": "gid://shopify/Product/15308555190576",
+    "before": "sw-jerseys-223292013",
+    "after": "indiana-pacers-0-white-2026-jersey"
+   },
+   "sw-jerseys-221372123": {
+    "id": "gid://shopify/Product/15308555256112",
+    "before": "sw-jerseys-221372123",
+    "after": "cleveland-cavaliers-45-dark-blue-jersey"
+   },
+   "sw-jerseys-221372016": {
+    "id": "gid://shopify/Product/15308555288880",
+    "before": "sw-jerseys-221372016",
+    "after": "cleveland-cavaliers-45-orange-jersey"
+   },
+   "sw-jerseys-221371975": {
+    "id": "gid://shopify/Product/15308555354416",
+    "before": "sw-jerseys-221371975",
+    "after": "milwaukee-bucks-34-giannis-antetokounmpo-beige-jersey"
+   },
+   "sw-jerseys-221371810": {
+    "id": "gid://shopify/Product/15308555387184",
+    "before": "sw-jerseys-221371810",
+    "after": "new-york-knicks-32-beige-2026-jersey"
+   },
+   "sw-jerseys-221371726": {
+    "id": "gid://shopify/Product/15308555452720",
+    "before": "sw-jerseys-221371726",
+    "after": "golden-state-warriors-23-beige-2026-jersey"
+   },
+   "sw-jerseys-221371596": {
+    "id": "gid://shopify/Product/15308555518256",
+    "before": "sw-jerseys-221371596",
+    "after": "golden-state-warriors-22-black-jersey"
+   },
+   "sw-jerseys-221371545": {
+    "id": "gid://shopify/Product/15308555551024",
+    "before": "sw-jerseys-221371545",
+    "after": "memphis-grizzlies-12-ja-morant-turquoise-retro-jersey"
+   },
+   "sw-jerseys-221371422": {
+    "id": "gid://shopify/Product/15308555616560",
+    "before": "sw-jerseys-221371422",
+    "after": "new-york-knicks-11-jalen-brunson-beige-2026-jersey"
+   },
+   "sw-jerseys-221371205": {
+    "id": "gid://shopify/Product/15308555649328",
+    "before": "sw-jerseys-221371205",
+    "after": "golden-state-warriors-10-beige-jersey"
+   },
+   "sw-jerseys-221371120": {
+    "id": "gid://shopify/Product/15308555714864",
+    "before": "sw-jerseys-221371120",
+    "after": "cleveland-cavaliers-10-orange-jersey"
+   },
+   "sw-jerseys-221371043": {
+    "id": "gid://shopify/Product/15308555780400",
+    "before": "sw-jerseys-221371043",
+    "after": "boston-celtics-9-white-jersey-boston-lettering-and-gold-trim"
+   },
+   "sw-jerseys-221370910": {
+    "id": "gid://shopify/Product/15308556108080",
+    "before": "sw-jerseys-221370910",
+    "after": "boston-celtics-7-jaylen-brown-white-jersey"
+   },
+   "sw-jerseys-221370473": {
+    "id": "gid://shopify/Product/15308556173616",
+    "before": "sw-jerseys-221370473",
+    "after": "houston-rockets-7-white-2026-jersey"
+   },
+   "sw-jerseys-221370381": {
+    "id": "gid://shopify/Product/15308556239152",
+    "before": "sw-jerseys-221370381",
+    "after": "minnesota-timberwolves-5-anthony-edwards-purple-jersey"
+   },
+   "sw-jerseys-221370297": {
+    "id": "gid://shopify/Product/15308556271920",
+    "before": "sw-jerseys-221370297",
+    "after": "orlando-magic-5-pinstripe-jersey"
+   },
+   "sw-jerseys-221370196": {
+    "id": "gid://shopify/Product/15308556337456",
+    "before": "sw-jerseys-221370196",
+    "after": "oklahoma-city-thunder-2-shai-gilgeous-alexander-dark-blue-jersey"
+   },
+   "sw-jerseys-221370086": {
+    "id": "gid://shopify/Product/15308556402992",
+    "before": "sw-jerseys-221370086",
+    "after": "detroit-pistons-2-black-2026-jersey"
+   },
+   "sw-jerseys-221369462": {
+    "id": "gid://shopify/Product/15308556435760",
+    "before": "sw-jerseys-221369462",
+    "after": "charlotte-hornets-1-lamelo-ball-yellow-2026-jersey"
+   },
+   "sw-jerseys-221369297": {
+    "id": "gid://shopify/Product/15308556501296",
+    "before": "sw-jerseys-221369297",
+    "after": "philadelphia-76ers-0-tyrese-maxey-dark-blue-2025-jersey"
+   },
+   "sw-jerseys-218039051": {
+    "id": "gid://shopify/Product/15308556566832",
+    "before": "sw-jerseys-218039051",
+    "after": "philadelphia-76ers-77-25-26-jersey"
+   },
+   "sw-jerseys-218038874": {
+    "id": "gid://shopify/Product/15308556599600",
+    "before": "sw-jerseys-218038874",
+    "after": "philadelphia-76ers-77-blue-25-26-jersey"
+   },
+   "sw-jerseys-218038796": {
+    "id": "gid://shopify/Product/15308556697904",
+    "before": "sw-jerseys-218038796",
+    "after": "milwaukee-bucks-34-giannis-antetokounmpo-black-jersey-white-deer-logo"
+   },
+   "sw-jerseys-218038705": {
+    "id": "gid://shopify/Product/15308556730672",
+    "before": "sw-jerseys-218038705",
+    "after": "dallas-mavericks-32-green-jersey"
+   },
+   "sw-jerseys-218038545": {
+    "id": "gid://shopify/Product/15308556796208",
+    "before": "sw-jerseys-218038545",
+    "after": "golden-state-warriors-30-stephen-curry-beige-jersey"
+   },
+   "sw-jerseys-218038482": {
+    "id": "gid://shopify/Product/15308556861744",
+    "before": "sw-jerseys-218038482",
+    "after": "los-angeles-lakers-23-lebron-james-purple-jersey-white-trim"
+   },
+   "sw-jerseys-218038351": {
+    "id": "gid://shopify/Product/15308556894512",
+    "before": "sw-jerseys-218038351",
+    "after": "usa-15-jersey"
+   },
+   "sw-jerseys-218038118": {
+    "id": "gid://shopify/Product/15308556960048",
+    "before": "sw-jerseys-218038118",
+    "after": "memphis-grizzlies-12-ja-morant-city-edition-jersey"
+   },
+   "sw-jerseys-218038029": {
+    "id": "gid://shopify/Product/15308557025584",
+    "before": "sw-jerseys-218038029",
+    "after": "new-york-knicks-11-jalen-brunson-2026-jersey"
+   },
+   "sw-jerseys-218037687": {
+    "id": "gid://shopify/Product/15308557058352",
+    "before": "sw-jerseys-218037687",
+    "after": "usa-6-penny-hardaway-dark-blue-retro-jersey"
+   },
+   "sw-jerseys-218037513": {
+    "id": "gid://shopify/Product/15308557123888",
+    "before": "sw-jerseys-218037513",
+    "after": "minnesota-timberwolves-5-anthony-edwards-25-26-jersey"
+   },
+   "sw-jerseys-218037270": {
+    "id": "gid://shopify/Product/15308557156656",
+    "before": "sw-jerseys-218037270",
+    "after": "philadelphia-76ers-3-allen-iverson-25-26-jersey"
+   },
+   "sw-jerseys-218037106": {
+    "id": "gid://shopify/Product/15308557582640",
+    "before": "sw-jerseys-218037106",
+    "after": "philadelphia-76ers-3-allen-iverson-white-jersey"
+   },
+   "sw-jerseys-218036993": {
+    "id": "gid://shopify/Product/15308557648176",
+    "before": "sw-jerseys-218036993",
+    "after": "san-antonio-spurs-1-victor-wembanyama-2026-jersey"
+   },
+   "sw-jerseys-218036793": {
+    "id": "gid://shopify/Product/15308557713712",
+    "before": "sw-jerseys-218036793",
+    "after": "phoenix-suns-1-devin-booker-city-edition-2026-jersey"
+   },
+   "sw-jerseys-218036690": {
+    "id": "gid://shopify/Product/15308557779248",
+    "before": "sw-jerseys-218036690",
+    "after": "boston-celtics-0-jayson-tatum-jersey-white-with-gold-trim"
+   },
+   "sw-jerseys-218036357": {
+    "id": "gid://shopify/Product/15308557812016",
+    "before": "sw-jerseys-218036357",
+    "after": "boston-celtics-0-jayson-tatum-white-jersey-script-lettering-and-gold-trim"
+   },
+   "sw-jerseys-218036240": {
+    "id": "gid://shopify/Product/15308557910320",
+    "before": "sw-jerseys-218036240",
+    "after": "indiana-pacers-0-white-jersey-indiana-pacers-lettering"
+   },
+   "sw-jerseys-209200210": {
+    "id": "gid://shopify/Product/15308557975856",
+    "before": "sw-jerseys-209200210",
+    "after": "los-angeles-lakers-77-luka-doncic-purple-jersey"
+   },
+   "sw-jerseys-209200167": {
+    "id": "gid://shopify/Product/15308558008624",
+    "before": "sw-jerseys-209200167",
+    "after": "houston-rockets-35-black-jersey"
+   },
+   "sw-jerseys-209200120": {
+    "id": "gid://shopify/Product/15308558106928",
+    "before": "sw-jerseys-209200120",
+    "after": "los-angeles-lakers-34-shaquille-oneal-purple-jersey"
+   },
+   "sw-jerseys-209200082": {
+    "id": "gid://shopify/Product/15308558172464",
+    "before": "sw-jerseys-209200082",
+    "after": "los-angeles-lakers-34-shaquille-oneal-yellow-jersey-v-neck"
+   },
+   "sw-jerseys-209200007": {
+    "id": "gid://shopify/Product/15308558205232",
+    "before": "sw-jerseys-209200007",
+    "after": "dallas-mavericks-32-light-blue-jersey"
+   },
+   "sw-jerseys-209199974": {
+    "id": "gid://shopify/Product/15308558270768",
+    "before": "sw-jerseys-209199974",
+    "after": "dallas-mavericks-32-dark-blue-jersey"
+   },
+   "sw-jerseys-209199939": {
+    "id": "gid://shopify/Product/15308558336304",
+    "before": "sw-jerseys-209199939",
+    "after": "dallas-mavericks-32-white-jersey"
+   },
+   "sw-jerseys-209198041": {
+    "id": "gid://shopify/Product/15308558369072",
+    "before": "sw-jerseys-209198041",
+    "after": "cleveland-cavaliers-23-lebron-james-yellow-jersey"
+   },
+   "sw-jerseys-209197953": {
+    "id": "gid://shopify/Product/15308558434608",
+    "before": "sw-jerseys-209197953",
+    "after": "new-york-liberty-20-light-green-jersey"
+   },
+   "sw-jerseys-209197840": {
+    "id": "gid://shopify/Product/15308558500144",
+    "before": "sw-jerseys-209197840",
+    "after": "new-york-liberty-20-black-jersey"
+   },
+   "sw-jerseys-209197090": {
+    "id": "gid://shopify/Product/15308558565680",
+    "before": "sw-jerseys-209197090",
+    "after": "indiana-fever-8-dark-blue-jersey"
+   },
+   "sw-jerseys-209197059": {
+    "id": "gid://shopify/Product/15308558598448",
+    "before": "sw-jerseys-209197059",
+    "after": "indiana-fever-8-red-jersey"
+   },
+   "sw-jerseys-209196990": {
+    "id": "gid://shopify/Product/15308558696752",
+    "before": "sw-jerseys-209196990",
+    "after": "indiana-fever-8-white-jersey"
+   },
+   "sw-jerseys-209196835": {
+    "id": "gid://shopify/Product/15308558762288",
+    "before": "sw-jerseys-209196835",
+    "after": "houston-rockets-7-red-jersey-houston-lettering-and-yellow-trim"
+   },
+   "sw-jerseys-209196765": {
+    "id": "gid://shopify/Product/15308558958896",
+    "before": "sw-jerseys-209196765",
+    "after": "houston-rockets-7-red-jersey-rockets-lettering-and-black-trim"
+   },
+   "sw-jerseys-209196709": {
+    "id": "gid://shopify/Product/15308559024432",
+    "before": "sw-jerseys-209196709",
+    "after": "houston-rockets-7-black-jersey"
+   },
+   "sw-jerseys-209196674": {
+    "id": "gid://shopify/Product/15308559057200",
+    "before": "sw-jerseys-209196674",
+    "after": "houston-rockets-7-white-jersey"
+   },
+   "sw-jerseys-209196626": {
+    "id": "gid://shopify/Product/15308559122736",
+    "before": "sw-jerseys-209196626",
+    "after": "indiana-pacers-0-yellow-jersey-kids"
+   },
+   "sw-jerseys-201618289": {
+    "id": "gid://shopify/Product/15308559155504",
+    "before": "sw-jerseys-201618289",
+    "after": "dallas-wings-5-paige-bueckers-black-jersey"
+   },
+   "sw-jerseys-201618258": {
+    "id": "gid://shopify/Product/15308559253808",
+    "before": "sw-jerseys-201618258",
+    "after": "dallas-wings-5-paige-bueckers-white-jersey"
+   },
+   "sw-jerseys-201617738": {
+    "id": "gid://shopify/Product/15308559286576",
+    "before": "sw-jerseys-201617738",
+    "after": "dallas-wings-5-paige-bueckers-dark-blue-jersey"
+   },
+   "sw-jerseys-201617361": {
+    "id": "gid://shopify/Product/15308559352112",
+    "before": "sw-jerseys-201617361",
+    "after": "golden-state-warriors-0-white-jersey"
+   },
+   "sw-jerseys-199492774": {
+    "id": "gid://shopify/Product/15308559384880",
+    "before": "sw-jerseys-199492774",
+    "after": "golden-state-warriors-30-stephen-curry-black-jersey-bridge-logo-and-yellow-side"
+   },
+   "sw-jerseys-199492720": {
+    "id": "gid://shopify/Product/15308559450416",
+    "before": "sw-jerseys-199492720",
+    "after": "golden-state-warriors-30-stephen-curry-white-jersey"
+   },
+   "sw-jerseys-199492574": {
+    "id": "gid://shopify/Product/15308559483184",
+    "before": "sw-jerseys-199492574",
+    "after": "san-antonio-spurs-4-black-jersey-spurs-lettering"
+   },
+   "sw-jerseys-199492472": {
+    "id": "gid://shopify/Product/15308559548720",
+    "before": "sw-jerseys-199492472",
+    "after": "san-antonio-spurs-4-black-jersey-satx-lettering"
+   },
+   "sw-jerseys-199492242": {
+    "id": "gid://shopify/Product/15308559614256",
+    "before": "sw-jerseys-199492242",
+    "after": "san-antonio-spurs-4-white-jersey"
+   },
+   "sw-jerseys-199492136": {
+    "id": "gid://shopify/Product/15308559647024",
+    "before": "sw-jerseys-199492136",
+    "after": "philadelphia-76ers-3-allen-iverson-black-retro-jersey"
+   },
+   "sw-jerseys-199488254": {
+    "id": "gid://shopify/Product/15308559712560",
+    "before": "sw-jerseys-199488254",
+    "after": "los-angeles-lakers-snakeskin-jersey-mamba-lettering"
+   },
+   "sw-jerseys-199488108": {
+    "id": "gid://shopify/Product/15308559745328",
+    "before": "sw-jerseys-199488108",
+    "after": "los-angeles-lakers-24-kobe-bryant-black-jersey-yellow-and-purple-side-stripes"
+   },
+   "sw-jerseys-199488026": {
+    "id": "gid://shopify/Product/15308559810864",
+    "before": "sw-jerseys-199488026",
+    "after": "philadelphia-76ers-20-white-jersey"
+   },
+   "sw-jerseys-199487913": {
+    "id": "gid://shopify/Product/15308559843632",
+    "before": "sw-jerseys-199487913",
+    "after": "los-angeles-lakers-8-kobe-bryant-white-retro-jersey-lakers-lettering-and-purple"
+   },
+   "sw-jerseys-199487858": {
+    "id": "gid://shopify/Product/15308559941936",
+    "before": "sw-jerseys-199487858",
+    "after": "sacramento-kings-5-blue-jersey"
+   },
+   "sw-jerseys-199487824": {
+    "id": "gid://shopify/Product/15308559974704",
+    "before": "sw-jerseys-199487824",
+    "after": "oklahoma-city-thunder-2-shai-gilgeous-alexander-white-jersey"
+   },
+   "sw-jerseys-199487783": {
+    "id": "gid://shopify/Product/15308560269616",
+    "before": "sw-jerseys-199487783",
+    "after": "golden-state-warriors-0-black-jersey"
+   },
+   "sw-jerseys-193353588": {
+    "id": "gid://shopify/Product/15308560335152",
+    "before": "sw-jerseys-193353588",
+    "after": "memphis-grizzlies-23-white-jersey"
+   },
+   "sw-jerseys-193353320": {
+    "id": "gid://shopify/Product/15308560367920",
+    "before": "sw-jerseys-193353320",
+    "after": "orlando-magic-22-pinstripe-jersey"
+   },
+   "sw-jerseys-193353202": {
+    "id": "gid://shopify/Product/15308560433456",
+    "before": "sw-jerseys-193353202",
+    "after": "minnesota-timberwolves-21-kevin-garnett-white-retro-jersey"
+   },
+   "sw-jerseys-193353068": {
+    "id": "gid://shopify/Product/15308560466224",
+    "before": "sw-jerseys-193353068",
+    "after": "toronto-raptors-15-vince-carter-red-retro-jersey"
+   },
+   "sw-jerseys-193351654": {
+    "id": "gid://shopify/Product/15308560531760",
+    "before": "sw-jerseys-193351654",
+    "after": "golden-state-warriors-10-dark-blue-jersey"
+   },
+   "sw-jerseys-193351496": {
+    "id": "gid://shopify/Product/15308560597296",
+    "before": "sw-jerseys-193351496",
+    "after": "orlando-magic-5-jersey"
+   },
+   "sw-jerseys-193351369": {
+    "id": "gid://shopify/Product/15308560630064",
+    "before": "sw-jerseys-193351369",
+    "after": "sacramento-kings-5-black-jersey"
+   },
+   "sw-jerseys-193351183": {
+    "id": "gid://shopify/Product/15308560728368",
+    "before": "sw-jerseys-193351183",
+    "after": "dallas-mavericks-3-dark-blue-jersey"
+   },
+   "sw-jerseys-193351133": {
+    "id": "gid://shopify/Product/15308560826672",
+    "before": "sw-jerseys-193351133",
+    "after": "dallas-mavericks-3-jersey"
+   },
+   "sw-jerseys-193350997": {
+    "id": "gid://shopify/Product/15308560892208",
+    "before": "sw-jerseys-193350997",
+    "after": "dallas-mavericks-3-white-jersey"
+   },
+   "sw-jerseys-193350893": {
+    "id": "gid://shopify/Product/15308561023280",
+    "before": "sw-jerseys-193350893",
+    "after": "dallas-mavericks-3-white-2025-jersey"
+   },
+   "sw-jerseys-193350770": {
+    "id": "gid://shopify/Product/15308561056048",
+    "before": "sw-jerseys-193350770",
+    "after": "duke-2-blue-jersey"
+   },
+   "sw-jerseys-193350481": {
+    "id": "gid://shopify/Product/15308561154352",
+    "before": "sw-jerseys-193350481",
+    "after": "indiana-pacers-0-white-jersey-indy-lettering"
+   },
+   "sw-jerseys-188310986": {
+    "id": "gid://shopify/Product/15308561219888",
+    "before": "sw-jerseys-188310986",
+    "after": "los-angeles-lakers-77-luka-doncic-purple-jersey-kids"
+   },
+   "sw-jerseys-188308098": {
+    "id": "gid://shopify/Product/15308561285424",
+    "before": "sw-jerseys-188308098",
+    "after": "los-angeles-lakers-77-luka-doncic-snakeskin-jersey-kids"
+   },
+   "sw-jerseys-188307721": {
+    "id": "gid://shopify/Product/15308561318192",
+    "before": "sw-jerseys-188307721",
+    "after": "los-angeles-lakers-77-luka-doncic-yellow-jersey-kids"
+   },
+   "sw-jerseys-188307324": {
+    "id": "gid://shopify/Product/15308561383728",
+    "before": "sw-jerseys-188307324",
+    "after": "los-angeles-lakers-77-luka-doncic-white-jersey-kids"
+   },
+   "sw-jerseys-188306741": {
+    "id": "gid://shopify/Product/15308561416496",
+    "before": "sw-jerseys-188306741",
+    "after": "chicago-bulls-23-michael-jordan-red-jersey-kids"
+   },
+   "sw-jerseys-188306140": {
+    "id": "gid://shopify/Product/15308561514800",
+    "before": "sw-jerseys-188306140",
+    "after": "los-angeles-lakers-77-luka-doncic-purple-2025-jersey"
+   },
+   "sw-jerseys-188304855": {
+    "id": "gid://shopify/Product/15308592152880",
+    "before": "sw-jerseys-188304855",
+    "after": "los-angeles-lakers-77-luka-doncic-white-jersey-purple-number-and-yellow-trim"
+   },
+   "sw-jerseys-188303737": {
+    "id": "gid://shopify/Product/15308592185648",
+    "before": "sw-jerseys-188303737",
+    "after": "golden-state-warriors-10-blue-2025-jersey"
+   },
+   "sw-jerseys-183134332": {
+    "id": "gid://shopify/Product/15308592251184",
+    "before": "sw-jerseys-183134332",
+    "after": "washington-wizards-33-white-city-edition-2025-jersey"
+   },
+   "sw-jerseys-183134202": {
+    "id": "gid://shopify/Product/15308592316720",
+    "before": "sw-jerseys-183134202",
+    "after": "boston-celtics-9-green-2025-jersey"
+   },
+   "sw-jerseys-182546009": {
+    "id": "gid://shopify/Product/15308592349488",
+    "before": "sw-jerseys-182546009",
+    "after": "new-york-knicks-32-blue-2025-jersey"
+   },
+   "sw-jerseys-182157340": {
+    "id": "gid://shopify/Product/15308592415024",
+    "before": "sw-jerseys-182157340",
+    "after": "denver-nuggets-27-white-city-edition-2025-jersey"
+   },
+   "sw-jerseys-182156618": {
+    "id": "gid://shopify/Product/15308592447792",
+    "before": "sw-jerseys-182156618",
+    "after": "miami-heat-13-red-city-edition-2025-jersey"
+   },
+   "sw-jerseys-181429961": {
+    "id": "gid://shopify/Product/15308592578864",
+    "before": "sw-jerseys-181429961",
+    "after": "boston-celtics-33-larry-bird-black-jersey"
+   },
+   "sw-jerseys-181428339": {
+    "id": "gid://shopify/Product/15308592611632",
+    "before": "sw-jerseys-181428339",
+    "after": "new-york-knicks-11-jalen-brunson-pinstripe-jersey"
+   },
+   "sw-jerseys-181426858": {
+    "id": "gid://shopify/Product/15308592644400",
+    "before": "sw-jerseys-181426858",
+    "after": "boston-celtics-0-jayson-tatum-black-2025-jersey"
+   },
+   "sw-jerseys-178550496": {
+    "id": "gid://shopify/Product/15308592709936",
+    "before": "sw-jerseys-178550496",
+    "after": "toronto-raptors-15-vince-carter-white-jersey"
+   },
+   "sw-jerseys-171731715": {
+    "id": "gid://shopify/Product/15308592775472",
+    "before": "sw-jerseys-171731715",
+    "after": "los-angeles-lakers-black-snakeskin-jersey-kids"
+   },
+   "sw-jerseys-170956991": {
+    "id": "gid://shopify/Product/15308592808240",
+    "before": "sw-jerseys-170956991",
+    "after": "los-angeles-lakers-23-lebron-james-black-jersey-solid-gold-lettering"
+   },
+   "sw-jerseys-170956360": {
+    "id": "gid://shopify/Product/15308592873776",
+    "before": "sw-jerseys-170956360",
+    "after": "usa-4-white-2024-jersey"
+   },
+   "sw-jerseys-169736789": {
+    "id": "gid://shopify/Product/15308592939312",
+    "before": "sw-jerseys-169736789",
+    "after": "usa-7-white-jersey"
+   },
+   "sw-jerseys-188305667": {
+    "id": "gid://shopify/Product/15308593430832",
+    "before": "sw-jerseys-188305667",
+    "after": "los-angeles-lakers-77-luka-doncic-snakeskin-2025-jersey"
+   },
+   "sw-jerseys-188304731": {
+    "id": "gid://shopify/Product/15308593463600",
+    "before": "sw-jerseys-188304731",
+    "after": "los-angeles-lakers-77-luka-doncic-white-jersey-turquoise-number-and-yellow-trim"
+   },
+   "sw-jerseys-188303645": {
+    "id": "gid://shopify/Product/15308593529136",
+    "before": "sw-jerseys-188303645",
+    "after": "golden-state-warriors-10-black-jersey"
+   },
+   "sw-jerseys-183134311": {
+    "id": "gid://shopify/Product/15308593561904",
+    "before": "sw-jerseys-183134311",
+    "after": "new-york-knicks-32-2025-jersey"
+   },
+   "sw-jerseys-183134195": {
+    "id": "gid://shopify/Product/15308593627440",
+    "before": "sw-jerseys-183134195",
+    "after": "los-angeles-lakers-9-city-edition-2025-jersey"
+   },
+   "sw-jerseys-182545944": {
+    "id": "gid://shopify/Product/15308593660208",
+    "before": "sw-jerseys-182545944",
+    "after": "philadelphia-76ers-20-blue-jersey"
+   },
+   "sw-jerseys-182157284": {
+    "id": "gid://shopify/Product/15308593725744",
+    "before": "sw-jerseys-182157284",
+    "after": "north-carolina-23-retro-multicolor-jersey"
+   },
+   "sw-jerseys-182156398": {
+    "id": "gid://shopify/Product/15308593791280",
+    "before": "sw-jerseys-182156398",
+    "after": "minnesota-timberwolves-5-anthony-edwards-city-edition-gradient-jersey"
+   },
+   "sw-jerseys-181434162": {
+    "id": "gid://shopify/Product/15308593824048",
+    "before": "sw-jerseys-181434162",
+    "after": "minnesota-timberwolves-3-white-jersey"
+   },
+   "sw-jerseys-181429794": {
+    "id": "gid://shopify/Product/15308593889584",
+    "before": "sw-jerseys-181429794",
+    "after": "los-angeles-lakers-23-lebron-james-jersey-kids"
+   },
+   "sw-jerseys-181428257": {
+    "id": "gid://shopify/Product/15308593922352",
+    "before": "sw-jerseys-181428257",
+    "after": "dallas-mavericks-11-kyrie-irving-white-2025-jersey"
+   },
+   "sw-jerseys-178552466": {
+    "id": "gid://shopify/Product/15308593987888",
+    "before": "sw-jerseys-178552466",
+    "after": "seattle-supersonics-34-ray-allen-white-jersey"
+   },
+   "sw-jerseys-174168641": {
+    "id": "gid://shopify/Product/15308594053424",
+    "before": "sw-jerseys-174168641",
+    "after": "los-angeles-lakers-24-kobe-bryant-black-jersey-yellow-trim"
+   },
+   "sw-jerseys-171731467": {
+    "id": "gid://shopify/Product/15308594118960",
+    "before": "sw-jerseys-171731467",
+    "after": "usa-10-dark-blue-jersey"
+   },
+   "sw-jerseys-170956896": {
+    "id": "gid://shopify/Product/15308594184496",
+    "before": "sw-jerseys-170956896",
+    "after": "usa-11-white-2024-jersey"
+   },
+   "sw-jerseys-170956283": {
+    "id": "gid://shopify/Product/15308594217264",
+    "before": "sw-jerseys-170956283",
+    "after": "charlotte-hornets-1-lamelo-ball-black-2024-jersey"
+   },
+   "sw-jerseys-169735593": {
+    "id": "gid://shopify/Product/15308594315568",
+    "before": "sw-jerseys-169735593",
+    "after": "usa-11-dark-blue-jersey"
+   },
+   "sw-jerseys-169088843": {
+    "id": "gid://shopify/Product/15308594348336",
+    "before": "sw-jerseys-169088843",
+    "after": "dallas-mavericks-11-kyrie-irving-green-jersey"
+   },
+   "sw-jerseys-168712275": {
+    "id": "gid://shopify/Product/15308594413872",
+    "before": "sw-jerseys-168712275",
+    "after": "dallas-mavericks-77-luka-doncic-blue-jersey-kids"
+   },
+   "sw-jerseys-188304969": {
+    "id": "gid://shopify/Product/15308595462448",
+    "before": "sw-jerseys-188304969",
+    "after": "los-angeles-lakers-77-luka-doncic-blue-jersey"
+   },
+   "sw-jerseys-188303907": {
+    "id": "gid://shopify/Product/15308595495216",
+    "before": "sw-jerseys-188303907",
+    "after": "all-star-23-white-retro-jersey"
+   },
+   "sw-jerseys-183135816": {
+    "id": "gid://shopify/Product/15308595560752",
+    "before": "sw-jerseys-183135816",
+    "after": "milwaukee-bucks-0-city-edition-2025-jersey"
+   },
+   "sw-jerseys-183134209": {
+    "id": "gid://shopify/Product/15308595593520",
+    "before": "sw-jerseys-183134209",
+    "after": "los-angeles-clippers-13-paul-george-city-edition-2025-jersey"
+   },
+   "sw-jerseys-182546072": {
+    "id": "gid://shopify/Product/15308595659056",
+    "before": "sw-jerseys-182546072",
+    "after": "milwaukee-bucks-34-giannis-antetokounmpo-blue-city-edition-2025-jersey"
+   },
+   "sw-jerseys-182545759": {
+    "id": "gid://shopify/Product/15308595691824",
+    "before": "sw-jerseys-182545759",
+    "after": "philadelphia-76ers-0-tyrese-maxey-white-city-edition-jersey"
+   },
+   "sw-jerseys-182156676": {
+    "id": "gid://shopify/Product/15308595757360",
+    "before": "sw-jerseys-182156676",
+    "after": "miami-heat-14-tyler-herro-red-city-edition-2025-jersey"
+   },
+   "sw-jerseys-181434382": {
+    "id": "gid://shopify/Product/15308595822896",
+    "before": "sw-jerseys-181434382",
+    "after": "chicago-bulls-33-scottie-pippen-white-retro-jersey"
+   },
+   "sw-jerseys-181430067": {
+    "id": "gid://shopify/Product/15308595855664",
+    "before": "sw-jerseys-181430067",
+    "after": "dallas-mavericks-white-city-edition-2025-jersey"
+   },
+   "sw-jerseys-181429340": {
+    "id": "gid://shopify/Product/15308595921200",
+    "before": "sw-jerseys-181429340",
+    "after": "memphis-grizzlies-12-ja-morant-red-city-edition-2025-jersey"
+   },
+   "sw-jerseys-181427157": {
+    "id": "gid://shopify/Product/15308595953968",
+    "before": "sw-jerseys-181427157",
+    "after": "san-antonio-spurs-1-victor-wembanyama-white-jersey-gold-trim"
+   },
+   "sw-jerseys-178550688": {
+    "id": "gid://shopify/Product/15308596019504",
+    "before": "sw-jerseys-178550688",
+    "after": "golden-state-warriors-30-stephen-curry-white-2025-jersey"
+   },
+   "sw-jerseys-174168159": {
+    "id": "gid://shopify/Product/15308596085040",
+    "before": "sw-jerseys-174168159",
+    "after": "los-angeles-lakers-8-kobe-bryant-purple-jersey"
+   },
+   "sw-jerseys-170957091": {
+    "id": "gid://shopify/Product/15308596117808",
+    "before": "sw-jerseys-170957091",
+    "after": "los-angeles-lakers-23-lebron-james-yellow-jersey-graffiti-print"
+   },
+   "sw-jerseys-170956437": {
+    "id": "gid://shopify/Product/15308596183344",
+    "before": "sw-jerseys-170956437",
+    "after": "los-angeles-lakers-4-yellow-jersey"
+   },
+   "sw-jerseys-169736910": {
+    "id": "gid://shopify/Product/15308596216112",
+    "before": "sw-jerseys-169736910",
+    "after": "usa-7-dark-blue-jersey-red-number-and-red-side-stripes"
+   },
+   "sw-jerseys-188305232": {
+    "id": "gid://shopify/Product/15308596937008",
+    "before": "sw-jerseys-188305232",
+    "after": "los-angeles-lakers-77-luka-doncic-yellow-2025-jersey"
+   },
+   "sw-jerseys-188304310": {
+    "id": "gid://shopify/Product/15308596969776",
+    "before": "sw-jerseys-188304310",
+    "after": "los-angeles-lakers-24-kobe-bryant-white-jersey-v-neck-and-yellow-side-stripes"
+   }
+  }
+ },
+ "problems_found": [
+  "The 85 products imported in November (suppliers xingkong, mingfei, jerseyfactory37-don, lingshang88) have a single Default Title variant, no size option, no en/ar title translations (so /en and /ar show the Hebrew title), and no sportwear metafields.",
+  "sw-jerseys-250037084 is titled and tagged Philadelphia 76ers | Jaylen Brown #7: Jaylen Brown plays for Boston; check the photo and fix the title or the player tag.",
+  "Kept as they are: 6 products the plan cannot describe safely (2 Maria-print shirts with no team, Gianna Bryant, Space Jam 1/3, Bulls/Wizards 23, the Barcelona kids set with product type in Hebrew)."
+ ]
 }
