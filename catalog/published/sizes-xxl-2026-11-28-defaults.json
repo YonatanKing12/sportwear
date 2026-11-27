@@ -7283,8 +7283,8 @@
     }
   ],
   "storefront_filters": {
-    "what": "On all 67 products of the list (58 adults + 9 kids): metafields sportwear.audience, team_handle, league_handle (all 67), styles (37), player (8: deni-avdija x2, jaylen-brown, james-harden x2, mikal-bridges, jordan-clarkson... from existing player: tags only), kit (football shirts whose Hebrew title names the kit: 16). 249 metafields, all from existing tags or the title, as scripts/catalog/filter-data.mjs derives them. Before: no sportwear.* metafield on any of the 67.",
-    "tags_added": "kit:home / kit:away on the 16 football shirts above (they had style:home / style:away, left in place, see flags); style:city-edition on 19 and style:retro on 9 products whose Hebrew title says 'מהדורת עיר' / 'רטרו' (the classification rule in catalog/classification.json, styles.match), so they also join the city-edition / retro collections like the comparable products; team:north-carolina on the UNC shorts (replacing team:north-carolina-tar-heels, which matched no collection or filter name; the store's slug is north-carolina).",
+    "what": "On all 67 products of the list (58 adults + 9 kids): 249 metafields. sportwear.audience, team_handle, league_handle on all 67; styles on 30; player on 7 (deni-avdija x2, jaylen-brown, james-harden x2, mikal-bridges, jordan-clarkson, all from existing player: tags); kit on 11 football shirts whose Hebrew title names the kit (בית/חוץ). All from existing tags or the title, as scripts/catalog/filter-data.mjs derives them. Before: no sportwear.* metafield on any of the 67.",
+    "tags_added": "kit:home / kit:away on the 11 football shirts above (they keep their style:home / style:away tags); style:city-edition on 18 and style:retro on 7 products whose Hebrew title says 'מהדורת עיר' / 'רטרו' (classification.json styles.match), so they also join the city-edition / retro collections like comparable products; team:north-carolina on the UNC shorts, replacing team:north-carolina-tar-heels (matched no collection or filter name; the store's slug is north-carolina).",
     "styles_rule": "styles metafield = style: tags limited to retro | city-edition | special (style:home / style:away are not styles).",
     "reindex": "Each product got the temporary tag sw-reindex and lost it again; productsCount(tag:sw-reindex) read back 0 for these products.",
     "not_derived": {
@@ -7386,6 +7386,85 @@
       "live_theme": "Saved on the live theme gid://shopify/OnlineStoreTheme/190791844144 ('SportWear — Navigation & Card Polish QA 2026-11-27') with theme_commit 00a33564cf9f0ead2e37ac80f846d54cbe5eb5b6, awaiting publish. Not published.",
       "left_as_is": "The kids texts that say S to XL (size_guide.kids_note and faq sizing answer, kids basketball jerseys and hoodies) are kids sizes and stay. The live theme had no other adult S-XL text (grep of all .json/.liquid).",
       "warning": "npm run i18n must not be run as is: i18n/ parts are older than locales/ (locales came from the live theme sync of 27.11: delivery wording, schema), so a rebuild would revert live texts. Only the one string was edited in both places."
+    },
+    "collections_done": {
+      "when": "2026-11-27 ~21:45-21:55 UTC",
+      "how": "collectionUpdate descriptionHtml (he), then translationsRegister body_html en/ar against the new digest. Only the adult size range changed: he 'S עד XL' -> 'S עד XXL', en 'S to XL' -> 'S to XXL', ar 'S إلى XL' -> 'S إلى XXL'. Before = after with XXL put back to XL (nothing else in the texts changed). Read back: every en/ar translation of the 11 not outdated.",
+      "collections": {
+        "football": {
+          "id": "gid://shopify/Collection/512840302896",
+          "old_body_digest": "334f655e7882594340e55e2d319783bacc8cea904135363cd6d2696616810763",
+          "new_body_digest": "b60c3d555c79469fb39b4190ac9c9a54a6e5d8dc27586b6c84a7e6b9ab314213"
+        },
+        "basketball-jerseys": {
+          "id": "gid://shopify/Collection/512840368432",
+          "old_body_digest": "1eda1c0d369e42a638ca39955f3b39247c65b27b0b3f830890ecee3b9d9b1279",
+          "new_body_digest": "899d8b91747160581deb2d27f1b754db899774eed8311a4f513503e7f3bbb8bf",
+          "also_meta_description": {
+            "before_he": "גופיות כדורסל של קבוצות ושחקני NBA, רטרו ומהדורות עיר, במידות S עד XL וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+            "before_en": "NBA team and player jerseys, retro and City Edition, sizes S to XL and kids' too. Free delivery in Israel, 10 business days, 45-day returns.",
+            "before_ar": "قمصان لفرق ولاعبي NBA، ريترو وإصدارات المدينة، بمقاسات S إلى XL وللأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+            "after": "the same with XXL; SEO title re-sent unchanged",
+            "old_digest": "8c753b2f6fc9a2d2d94449773a96d50b64011af9f1ad232073eeb13a9d1724c8",
+            "new_digest": "fcbc1199e1326a80854255f1e638221a9f3a31abb1a3b0908b85d7c178b26db8"
+          }
+        },
+        "premier-league": {
+          "id": "gid://shopify/Collection/512840597808",
+          "old_body_digest": "6300d6b6c04a2f1d121d211c4d36161a32f5af4fd63066c4c4349abbecc0117d",
+          "new_body_digest": "eb611d4c67046ac3bf1b7a02547a4dbf652dcc042cb2c45ab3f5c1bd62685d68"
+        },
+        "la-liga": {
+          "id": "gid://shopify/Collection/512840630576",
+          "old_body_digest": "dffa1716a98eb7064de17c0c5c9369b52d1a693ee0d273d312af19aceab000d9",
+          "new_body_digest": "f7357364df7cbb57af84506749a3270e8832fc70b5aec8198f1de56644c6afdf"
+        },
+        "serie-a": {
+          "id": "gid://shopify/Collection/512840663344",
+          "old_body_digest": "2b5d8d5e467018dff8ed0ed914bc51d784cc0d64b2405b8bb03fdb5685efd86f",
+          "new_body_digest": "4e750df9627a39111a8d1ae80d93260c617fa254ee7b204bb34b8d452a5fb030"
+        },
+        "bundesliga": {
+          "id": "gid://shopify/Collection/512840696112",
+          "old_body_digest": "97e6bd0bc00b818fe56ed59e967d54346692c8b33a0ccd121b32c65df7093608",
+          "new_body_digest": "281f6dcedf6351dd1a50fe5257788a338edf37c4b8e9bbac020da5c9d578a8a3"
+        },
+        "ligue-1": {
+          "id": "gid://shopify/Collection/512840728880",
+          "old_body_digest": "36b0f236a1f1172da3ca348e7cfe70dfbcd3787c404b6f0169113ff827751f04",
+          "new_body_digest": "a299d3cbd6fb1a858d36edd2acd721613267eb0cb52078f21335fc0bb7fa204a"
+        },
+        "israeli-premier-league": {
+          "id": "gid://shopify/Collection/512840761648",
+          "old_body_digest": "6452535e82c2208f2a58af9cb526d2aa95d3bf550da484c2209ca512b3372bf0",
+          "new_body_digest": "4c11af8fc5bb226fa92b232a0d9119406467b8d76014b4ab2326a110e9d0d993",
+          "special": {
+            "before_he": "חולצות המבוגרים מגיעות במידות S עד XL (של בית״ר ומכבי תל אביב עד XXL), ויש גם",
+            "after_he": "חולצות המבוגרים מגיעות במידות S עד XXL, ויש גם",
+            "before_en": "Adult shirts come in sizes S to XL (Beitar and Maccabi Tel Aviv up to XXL), and there are",
+            "after_en": "Adult shirts come in sizes S to XXL, and there are",
+            "before_ar": "قمصان الكبار متوفرة بالمقاسات من S إلى XL (ولبيتار ومكابي تل أبيب حتى XXL)، وهناك",
+            "after_ar": "قمصان الكبار متوفرة بالمقاسات من S إلى XXL، وهناك",
+            "note": "the Beitar/Maccabi-only parenthetical is gone: per the owner's plan every adult shirt now goes to XXL (the other Israeli clubs' sized shirts are another agent's part)"
+          }
+        },
+        "national-teams": {
+          "id": "gid://shopify/Collection/512840794416",
+          "old_body_digest": "9825a19ba7a9d22e29fc00a7d2aa2cee49903bb4563059c82fc57f1f3097df2e",
+          "new_body_digest": "280b65874f40789fdea0a4ff41bbee7a728b13cf566ba4b816cd1dbcc7848881"
+        },
+        "nba": {
+          "id": "gid://shopify/Collection/512840827184",
+          "old_body_digest": "0881a5843a93fc4612f32f98da9eb28f411d38746224c713f96c91d1f5ccb944",
+          "new_body_digest": "c59505db51305324cff1097e6b98ba5887d2392a49fed421aa6a06c11bce2dc8",
+          "sentence": "he 'במידות S עד XL' / en 'in sizes S to XL' / ar 'بالمقاسات من S إلى XL'"
+        },
+        "real-madrid": {
+          "id": "gid://shopify/Collection/512860193072",
+          "old_body_digest": "9dac22089ae5322baaa8950efb8ef95f81090d4bae3f41340bb3ab66323d837a",
+          "new_body_digest": "d186ecd1c0bad2bdf74543194d4b6d0994cde282bc8ee61d0c67b9d0dd319b8c"
+        }
+      }
     }
   },
   "size_chart_finding": {
@@ -7393,5 +7472,5 @@
     "products_with_a_chart": "The live charts (metaobjects jerseyxie-football-adult-fan 282968949040, xingkong-nba-shorts-fan 283181383984) have rows S, M, L, XL only. snippets/size-chart-table.liquid renders the chart's own rows, not the product's sizes, so a product with XXL shows the S-XL table and no XXL row: nothing breaks and no empty row appears, but a buyer looking at XXL finds no measurements for it. The variant picker only reads ages from charts (kids), so adult XXL shows no note.",
     "note_on_jerseyxie_json": "catalog/size-charts/jerseyxie.json does have the supplier's own 2XL rows (football-adult-fan S-4XL, football-adult-player, basketball-adult-jersey, basketball-shorts and basketball-kids-jersey S-2XL); they were left out of the store's metaobject because the owner first chose S-XL. If the products' XXL is the supplier's 2XL, the 2XL row could be added to the metaobject as size XXL from the supplier's own data (not invented). 968-nba.json has no adult chart at all. Not changed here."
   },
-  "resume_point": "DONE: sizes (58), types (2), filters (67), theme text. PENDING: store texts that say S to XL for adults: collection descriptions (21 found by search 'XL': football, basketball-jerseys, premier-league, la-liga, serie-a, bundesliga, ligue-1, israeli-premier-league, national-teams, nba, real-madrid, barcelona, manchester-city, los-angeles-lakers, chicago-bulls, golden-state-warriors, boston-celtics, manchester-united, hapoel-petah-tikva, rangers, flamengo; nfl-jerseys-kids is kids and stays) plus basketball-jerseys meta_description (he/en/ar), the 4 articles of blog news, and the size-guide page; each with en/ar translations re-registered."
+  "resume_point": "DONE: sizes (58), types (2), filters (67), theme text (live theme commit 00a3356, not published), 11 collection texts in he/en/ar (site_texts.collections_done). PENDING, in this order: (1) 10 more collection descriptions with the adult 'S עד XL' sentence, same method (collectionUpdate, then translationsRegister en/ar body_html with the new digest): barcelona 512860225840, manchester-city 512860324144, los-angeles-lakers 512860520752, chicago-bulls 512860553520, golden-state-warriors 512860586288, boston-celtics 512860619056, manchester-united 512869138736, hapoel-petah-tikva 512869499184 ('במידות מבוגרים S עד XL'), rangers 512900727088, flamengo 512900956464. Check their meta_description too. nfl-jerseys-kids is kids and stays. (2) The 4 articles of blog news (gid://shopify/Blog/122944586032): size-guide-football-basketball-jerseys 625982832944, kits-2026-27-home-away-third 625982865712, gift-for-young-sports-fan 625982898480 (kids, check which sentences are adult), nfl-jerseys-guide 625982931248 (NFL adult jerseys get XXL; hoodies and kids stay S-XL): body, summary and SEO, with en/ar. (3) The size-guide page gid://shopify/Page/162272117040 (body and en/ar). Collections search used: collections(query:\"XL\") returned 22. Product descriptions that say S to XL belong to the agent editing product descriptions."
 }
