@@ -9,9 +9,9 @@
     "b01 (25: the 15 November shorts with no description, then the shortest shorts)",
     "b02 (65: every other product with no description, incl. 31 football shirts of Israeli clubs)"
    ],
-   "remaining": "1084 ACTIVE sw-* products still have the old description (title + sizes line, or the shorts template). Rebuild the plan: export the products (fields as in scripts/catalog/product-seo.py), run build, skip the 90 in products, and batch the rest shortest description first (the 106 xingkong shorts first). Docs must stay under 16,384 characters (the batch command splits them)."
+   "remaining": "1084 ACTIVE sw-* products still have the old description (title + sizes line, or the shorts template). Rebuild the plan: export the products (fields as in scripts/catalog/product-seo.py), run build, skip the 90 in products, and batch the rest shortest description first (the 106 xingkong shorts first). Docs must stay under 16,384 characters (the batch command splits them). Not touched on 2026-11-28 (second agent): the handles, SEO titles and November title translations went first."
   },
-  "job2_seo_titles": "71 of 545 planned SEO titles written with en/ar meta_title (plus the 4 colour titles of job 1). 474 left: rebuild the plan (product-seo.py build on a fresh export), skip the handles in seo_titles.done and products, and write the rest seo-title-only (productUpdate seo + translationsRegister meta_title, digest = sha256 of the Hebrew seo title).",
+  "job2_seo_titles": "94 of 545 planned SEO titles written with en/ar meta_title (plus the 4 colour titles of job 1), in id order up to gid 15308597494064. 451 left. Resume: export the ACTIVE sw-*/source:yupoo and source:xingkong-sports products with the fields product-seo.py reads (a products query whose result is too big comes back as a file), run 'python3 scripts/catalog/product-seo.py build <products.json> <plan.json>', take the products whose plan has seo and whose old handle is in neither seo_titles.done nor products, sort by product id, and write ~24 per document: productUpdate {id, seo:{title: he}} then translationsRegister meta_title en and ar with digest = sha256 of the Hebrew seo title, every alias unique in the document. The export must be keyed by the old sw-* handle (handle_map maps old -> new), or match by product id.",
   "job3_handles": "1168 of the 1168 planned products have readable handles with a 301 (89 with job 1, 1079 handle-only). Done: every planned product has its readable handle. The 6 home-page handles and the 6 skipped products keep their sw-* handles. Handles cut at 80 characters no longer end in a dangling '-and' (8 in the plan fixed before writing, 2026-11-28). Doubled words removed before writing (brazil-special-special-edition -> brazil-special-edition, real-madrid-special-special-edition, real-madrid-training-training; the Bulls 23 red/black retro print shirt sw-jerseys-125238768 took its album number, since the de-doubled handle was taken).",
   "job4_title_translations": "83 of 83 November imports have en/ar title translations (the 84th, the 76ers 'Jaylen Brown' shirt, is held back)."
  },
@@ -9499,6 +9499,236 @@
      "ar": "قميص كرة سلة دالاس مافريكس كايري إيرفينغ 11 أبيض 2025"
     },
     "digest": "679bd49a41cd103d082a89876b2539079fcd5b1d25afd79f98e5bb50af5252a5"
+   },
+   "sw-jerseys-178552466": {
+    "id": "gid://shopify/Product/15308593987888",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל סיאטל סופרסוניקס ריי אלן 34 לבן",
+     "en": "Seattle SuperSonics Ray Allen #34 Basketball Jersey – White",
+     "ar": "قميص كرة سلة سياتل سوبرسونيكس راي آلن 34 أبيض"
+    },
+    "digest": "bc02fa0a79768c246fe25990626c2faa719f4205f067d064b9bb777eea4b4e0b"
+   },
+   "sw-jerseys-174168641": {
+    "id": "gid://shopify/Product/15308594053424",
+    "before": null,
+    "after": {
+     "he": "גופיית לוס אנג׳לס לייקרס קובי בראיינט 24 שחור, עיטור צהוב",
+     "en": "Los Angeles Lakers Kobe Bryant #24 Jersey – Black, Yellow Trim",
+     "ar": "قميص لوس أنجلوس ليكرز كوبي براينت 24 أسود، حواف صفراء"
+    },
+    "digest": "a190c26a18c46f7b7ac250f9a5a8863e3c4e5c4941f68c3f8dfe68775a49f68d"
+   },
+   "sw-jerseys-170956283": {
+    "id": "gid://shopify/Product/15308594217264",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל שארלוט הורנטס למלו בול 1 שחור 2024",
+     "en": "Charlotte Hornets LaMelo Ball #1 Jersey – Black 2024",
+     "ar": "قميص كرة سلة شارلوت هورنتس لاميلو بول 1 أسود 2024"
+    },
+    "digest": "d600aae2f3d38078ef849390cff5a069dad200ca7aeb58e9a0a370452571257f"
+   },
+   "sw-jerseys-169088843": {
+    "id": "gid://shopify/Product/15308594348336",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל דאלאס מאבריקס קיירי אירווינג 11 ירוק",
+     "en": "Dallas Mavericks Kyrie Irving #11 Basketball Jersey – Green",
+     "ar": "قميص كرة سلة دالاس مافريكس كايري إيرفينغ 11 أخضر"
+    },
+    "digest": "a391fbbfafa17230fbf179d1e098078ca0e6a70bd46ba375b0a26d9b12ecf59e"
+   },
+   "sw-jerseys-168712275": {
+    "id": "gid://shopify/Product/15308594413872",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל דאלאס מאבריקס לילדים לוקה דונצ׳יץ׳ 77 כחול",
+     "en": "Dallas Mavericks Luka Dončić #77 Kids Jersey – Blue",
+     "ar": "قميص كرة سلة دالاس مافريكس للأطفال لوكا دونتشيتش 77 أزرق"
+    },
+    "digest": "22a25e9be32d8842cb0cb10e766d89eeb1effab807c454fb2306aba2e4ad2b11"
+   },
+   "sw-jerseys-188304969": {
+    "id": "gid://shopify/Product/15308595462448",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל לוס אנג׳לס לייקרס לוקה דונצ׳יץ׳ 77 כחול",
+     "en": "Los Angeles Lakers Luka Dončić #77 Basketball Jersey – Blue",
+     "ar": "قميص كرة سلة لوس أنجلوس ليكرز لوكا دونتشيتش 77 أزرق"
+    },
+    "digest": "ad38f8f207146f9a84d1a32c4812dbefedf97194a3767b513c374768246c82e5"
+   },
+   "sw-jerseys-183134209": {
+    "id": "gid://shopify/Product/15308595593520",
+    "before": null,
+    "after": {
+     "he": "גופיית לוס אנג׳לס קליפרס פול ג׳ורג׳ 13 מהדורת עיר 2025",
+     "en": "Los Angeles Clippers Paul George #13 Jersey – City Edition 2025",
+     "ar": "قميص لوس أنجلوس كليبرز بول جورج 13 إصدار المدينة 2025"
+    },
+    "digest": "4af1a13aee6cbfd45585d2c21239680f2966f7c7d4ab89dd69dfe0ce311c7218"
+   },
+   "sw-jerseys-182546072": {
+    "id": "gid://shopify/Product/15308595659056",
+    "before": null,
+    "after": {
+     "he": "גופיית מילווקי באקס יאניס אנטטוקומפו 34 כחול מהדורת עיר 2025",
+     "en": "Milwaukee Bucks Giannis Antetokounmpo #34 Jersey – Blue City Edition 2025",
+     "ar": "قميص ميلووكي باكس يانيس أنتيتوكونمبو 34 أزرق إصدار المدينة 2025"
+    },
+    "digest": "9ddaeb11abdbb23ecf1a71ee52e13c855d131c1c199a61da5ea9271ebc136148"
+   },
+   "sw-jerseys-182545759": {
+    "id": "gid://shopify/Product/15308595691824",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל פילדלפיה 76׳ טייריס מקסי 0 לבן מהדורת עיר",
+     "en": "Philadelphia 76ers Tyrese Maxey #0 Jersey – White City Edition",
+     "ar": "قميص فيلادلفيا سفنتي سيكسرز تايريس ماكسي 0 أبيض إصدار المدينة"
+    },
+    "digest": "e7179102a294ec2920fa89bb4c20ee8b11b1ad6d21dc9a4feac6fe52157b6e3f"
+   },
+   "sw-jerseys-182156676": {
+    "id": "gid://shopify/Product/15308595757360",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל מיאמי היט טיילר הירו 14 אדום מהדורת עיר 2025",
+     "en": "Miami Heat Tyler Herro #14 Jersey – Red City Edition 2025",
+     "ar": "قميص كرة سلة ميامي هيت تايلر هيرو 14 أحمر إصدار المدينة 2025"
+    },
+    "digest": "4ae579e61f0962f4b7131a4ec7a0ae4e3763f887eff44befb6bd71aa2f860800"
+   },
+   "sw-jerseys-181434382": {
+    "id": "gid://shopify/Product/15308595822896",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל שיקגו בולס סקוטי פיפן 33 לבן רטרו",
+     "en": "Chicago Bulls Scottie Pippen #33 Jersey – White Retro",
+     "ar": "قميص كرة سلة شيكاغو بولز سكوتي بيبن 33 أبيض ريترو"
+    },
+    "digest": "6d847f65d8a808c30b16eb07bb0e7b59dd7808735906cb1f97d947e0c05622ac"
+   },
+   "sw-jerseys-181429340": {
+    "id": "gid://shopify/Product/15308595921200",
+    "before": null,
+    "after": {
+     "he": "גופיית ממפיס גריזליס ג׳ה מוראנט 12 אדום מהדורת עיר 2025",
+     "en": "Memphis Grizzlies Ja Morant #12 Jersey – Red City Edition 2025",
+     "ar": "قميص ممفيس غريزليز جا مورانت 12 أحمر إصدار المدينة 2025"
+    },
+    "digest": "587c9ba9b0c8b9d84abfa7372c53f18e76c2827de9b507f4fb2407e8c77b5c2f"
+   },
+   "sw-jerseys-181427157": {
+    "id": "gid://shopify/Product/15308595953968",
+    "before": null,
+    "after": {
+     "he": "גופיית סן אנטוניו ספרס ויקטור וומבניאמה 1 לבן, עיטור זהוב",
+     "en": "San Antonio Spurs Victor Wembanyama #1 Jersey – White, Gold Trim",
+     "ar": "قميص سان أنطونيو سبيرز فيكتور ويمبانياما 1 أبيض، حواف ذهبية"
+    },
+    "digest": "458904b09c5f38cc82da13d1df5a177ad57ceecc7d2106899970eb75686cbb7d"
+   },
+   "sw-jerseys-178550688": {
+    "id": "gid://shopify/Product/15308596019504",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל גולדן סטייט ווריורס סטפן קרי 30 לבן 2025",
+     "en": "Golden State Warriors Stephen Curry #30 Jersey – White 2025",
+     "ar": "قميص كرة سلة غولدن ستايت ووريرز ستيفن كاري 30 أبيض 2025"
+    },
+    "digest": "7fa670bb2363893baf7c2d25993b71762e05ac15607c2b840ce75e0eddd9750b"
+   },
+   "sw-jerseys-174168159": {
+    "id": "gid://shopify/Product/15308596085040",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל לוס אנג׳לס לייקרס קובי בראיינט 8 סגול",
+     "en": "Los Angeles Lakers Kobe Bryant #8 Basketball Jersey – Purple",
+     "ar": "قميص كرة سلة لوس أنجلوس ليكرز كوبي براينت 8 بنفسجي"
+    },
+    "digest": "2900a7d1dad97236dc28537dc39675a4e386f56081f3b5d4f8d23ac359b57db6"
+   },
+   "sw-jerseys-170957091": {
+    "id": "gid://shopify/Product/15308596117808",
+    "before": null,
+    "after": {
+     "he": "גופיית לוס אנג׳לס לייקרס לברון ג׳יימס 23 צהוב, הדפס גרפיטי",
+     "en": "Los Angeles Lakers LeBron James #23 Jersey – Yellow, Graffiti Print",
+     "ar": "قميص لوس أنجلوس ليكرز ليبرون جيمس 23 أصفر، طبعة غرافيتي"
+    },
+    "digest": "bd00c5a4ffcdcfd35af643c71b22adf942f62c85cca4732f05db5882984a8468"
+   },
+   "sw-jerseys-188305232": {
+    "id": "gid://shopify/Product/15308596937008",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל לוס אנג׳לס לייקרס לוקה דונצ׳יץ׳ 77 צהוב 2025",
+     "en": "Los Angeles Lakers Luka Dončić #77 Jersey – Yellow 2025",
+     "ar": "قميص كرة سلة لوس أنجلوس ليكرز لوكا دونتشيتش 77 أصفر 2025"
+    },
+    "digest": "641edcb7f94afeb0b9536dac783999fecc3724faeb28d19dfba018204dded14b"
+   },
+   "sw-jerseys-188304310": {
+    "id": "gid://shopify/Product/15308596969776",
+    "before": null,
+    "after": {
+     "he": "גופיית לוס אנג׳לס לייקרס קובי בראיינט 24 לבן, צווארון V ופסי צד צהובים",
+     "en": "Los Angeles Lakers Kobe Bryant #24 Jersey – White, V-Neck and Yellow Side Stripes",
+     "ar": "قميص لوس أنجلوس ليكرز كوبي براينت 24 أبيض، ياقة V وخطوط جانبية صفراء"
+    },
+    "digest": "7e00589725235ae2a3358a13eacbcaf56c36087e40a5059b53d9d0206536cb2c"
+   },
+   "sw-jerseys-183134257": {
+    "id": "gid://shopify/Product/15308597068080",
+    "before": null,
+    "after": {
+     "he": "גופיית פילדלפיה 76׳ ג׳ואל אמביד 21 לבן מהדורת עיר 2025",
+     "en": "Philadelphia 76ers Joel Embiid #21 Jersey – White City Edition 2025",
+     "ar": "قميص فيلادلفيا سفنتي سيكسرز جويل إمبيد 21 أبيض إصدار المدينة 2025"
+    },
+    "digest": "1b99d031b7c334d9b9c55c3bc48799cc847cf869c0e76e6916c042f96c998a4a"
+   },
+   "sw-jerseys-182156993": {
+    "id": "gid://shopify/Product/15308597231920",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל מיאמי היט ג׳ימי באטלר 22 אדום מהדורת עיר 2025",
+     "en": "Miami Heat Jimmy Butler #22 Jersey – Red City Edition 2025",
+     "ar": "قميص كرة سلة ميامي هيت جيمي باتلر 22 أحمر إصدار المدينة 2025"
+    },
+    "digest": "f2bdae939bdcbdfab141314bba0b7601ec23bf574b2c32d7d59d7dbdc6fb5494"
+   },
+   "sw-jerseys-181430900": {
+    "id": "gid://shopify/Product/15308597330224",
+    "before": null,
+    "after": {
+     "he": "גופיית כדורסל פיניקס סאנס דווין בוקר 1 סגול מהדורת עיר 2025",
+     "en": "Phoenix Suns Devin Booker #1 Jersey – Purple City Edition 2025",
+     "ar": "قميص فينيكس صنز ديفين بوكر 1 بنفسجي إصدار المدينة 2025"
+    },
+    "digest": "e931935f6287aeee2d31d7270b7253f36fcb0f33f297ccca0df91cfc02dbc653"
+   },
+   "sw-jerseys-181429598": {
+    "id": "gid://shopify/Product/15308597362992",
+    "before": null,
+    "after": {
+     "he": "גופיית לוס אנג׳לס לייקרס קובי בראיינט 24 מהדורת עיר צבע מדורג 2025",
+     "en": "Los Angeles Lakers Kobe Bryant #24 Jersey – City Edition Gradient 2025",
+     "ar": "قميص لوس أنجلوس ليكرز كوبي براينت 24 إصدار المدينة بلون متدرج 2025"
+    },
+    "digest": "55d272924fa22aa1194c2fbc17e85884569d4de3e8c9e36ae62643f47f522441"
+   },
+   "sw-jerseys-174168469": {
+    "id": "gid://shopify/Product/15308597494064",
+    "before": null,
+    "after": {
+     "he": "גופיית שיקגו בולס מייקל ג׳ורדן 23 שחור רטרו, כיתוב ומספר בקווי מתאר לבנים",
+     "en": "Chicago Bulls Michael Jordan #23 Jersey – Black Retro, White Outlined Lettering and Number",
+     "ar": "قميص شيكاغو بولز مايكل جوردان 23 أسود ريترو، كتابة ورقم بخطوط خارجية بيضاء"
+    },
+    "digest": "3f24c30203ff9f1b8e87520b556f0d82de863fa3b851126ed9e118abde61f62b"
    }
   },
   "documents": [
@@ -9514,6 +9744,11 @@
    },
    {
     "doc": 2,
+    "count": 23,
+    "userErrors": "none"
+   },
+   {
+    "doc": 3,
     "count": 23,
     "userErrors": "none"
    }
