@@ -11,7 +11,10 @@ const TEXT_TYPES = new Set(['text', 'textarea', 'inline_richtext', 'richtext', '
 function translator(root) {
   const localesDir = path.join(root, 'locales');
   const file = existsSync(localesDir) && readdirSync(localesDir).find((name) => name.endsWith('.default.schema.json'));
-  const strings = file ? JSON.parse(readFileSync(path.join(localesDir, file), 'utf8')) : {};
+  // Shopify's export puts a /* ... */ notice at the top of locale files: not JSON, so it goes first.
+  const strings = file
+    ? JSON.parse(readFileSync(path.join(localesDir, file), 'utf8').replace(/^\s*\/\*[\s\S]*?\*\//, ''))
+    : {};
   return (value) => {
     if (typeof value !== 'string' || !value.startsWith('t:')) return value;
     return value
