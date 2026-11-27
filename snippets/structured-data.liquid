@@ -1,6 +1,12 @@
 {%- doc -%}
   Site-level JSON-LD: Organization and WebSite (with the search action). Rendered on the home page
   only. Product and breadcrumb data are output by the product and collection sections.
+
+  The Organization carries the business details from Theme settings > Business details, the same
+  values the footer, the contact page and the about page show: legal name, business ID, address,
+  phone and email. Google Merchant Center compares them with Business info, so they must stay the
+  same everywhere. The address setting is one line ("street, locality postal code"); it is split
+  here into a PostalAddress. Phone numbers are given in international form (+972...).
 {%- enddoc -%}
 {%- if request.page_type == 'index' -%}
   {%- liquid
@@ -20,6 +26,36 @@
     # The logo: the theme's logo image if one is set, else the SW mark (the favicon setting, a
     # 512px square in Content > Files: design/logo/sw-favicon.png).
     assign logo_image = settings.logo | default: settings.favicon | default: images['sw-favicon.png']
+
+    # Phone in international form: 0547842680 -> +972547842680.
+    assign phone_intl = settings.support_phone | remove: ' ' | remove: '-' | remove: '(' | remove: ')'
+    assign phone_first = phone_intl | slice: 0
+    if phone_first == '0'
+      assign phone_intl = phone_intl | slice: 1, 30 | prepend: '+972'
+    endif
+    assign support_email = settings.support_email | strip
+
+    # Address: "טללים 1, קיבוץ טללים 8554500" -> street "טללים 1", locality "קיבוץ טללים",
+    # postal code "8554500". Without a comma the whole line is the street address.
+    assign address_text = settings.business_address | strip
+    assign street_address = address_text
+    assign address_locality = ''
+    assign postal_code = ''
+    if address_text contains ','
+      assign address_parts = address_text | split: ','
+      assign street_address = address_parts.first | strip
+      assign address_rest = address_parts.last | strip
+      assign rest_words = address_rest | split: ' '
+      assign last_word = rest_words.last
+      assign last_number = last_word | plus: 0 | append: ''
+      if rest_words.size > 1 and last_number == last_word
+        assign postal_code = last_word
+        assign address_locality = address_rest | remove_last: last_word | strip
+      else
+        assign address_locality = address_rest
+      endif
+    endif
+    assign address_country = shop.address.country_code | default: 'IL'
   -%}
   <script type="application/ld+json">
     {
@@ -27,20 +63,41 @@
       "@type": "Organization",
       "name": {{ shop.name | json }},
       "url": {{ site_url | json }}
+      {%- if settings.business_name != blank -%}
+        ,"legalName": {{ settings.business_name | json }}
+      {%- endif -%}
+      {%- if settings.business_id != blank -%}
+        ,"taxID": {{ settings.business_id | json }}
+      {%- endif -%}
+      {%- if address_text != blank -%}
+        ,"address": {
+          "@type": "PostalAddress",
+          "streetAddress": {{ street_address | json }}
+          {%- if address_locality != blank -%},"addressLocality": {{ address_locality | json }}{%- endif -%}
+          {%- if postal_code != blank -%},"postalCode": {{ postal_code | json }}{%- endif -%}
+          ,"addressCountry": {{ address_country | json }}
+        }
+      {%- endif -%}
+      {%- if settings.support_phone != blank -%}
+        ,"telephone": {{ phone_intl | json }}
+      {%- endif -%}
+      {%- if support_email != blank -%}
+        ,"email": {{ support_email | json }}
+      {%- endif -%}
       {%- if logo_image != blank -%}
         ,"logo": {{ logo_image | image_url: width: 512 | prepend: 'https:' | json }}
       {%- endif -%}
       {%- if same_as.size > 0 -%}
         ,"sameAs": {{ same_as | json }}
       {%- endif -%}
-      {%- if settings.support_phone != blank or settings.support_email != blank -%}
+      {%- if settings.support_phone != blank or support_email != blank -%}
         ,"contactPoint": {
           "@type": "ContactPoint",
           "contactType": "customer service",
           "areaServed": "IL",
           "availableLanguage": ["he", "en", "ar"]
-          {%- if settings.support_phone != blank -%},"telephone": {{ settings.support_phone | json }}{%- endif -%}
-          {%- if settings.support_email != blank -%},"email": {{ settings.support_email | json }}{%- endif -%}
+          {%- if settings.support_phone != blank -%},"telephone": {{ phone_intl | json }}{%- endif -%}
+          {%- if support_email != blank -%},"email": {{ support_email | json }}{%- endif -%}
         }
       {%- endif %}
     }
