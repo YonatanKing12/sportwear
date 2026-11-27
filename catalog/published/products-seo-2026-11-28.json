@@ -12,7 +12,8 @@
    "remaining": "1084 ACTIVE sw-* products still have the old description (title + sizes line, or the shorts template). Rebuild the plan: export the products (fields as in scripts/catalog/product-seo.py), run build, skip the 90 in products, and batch the rest shortest description first (the 106 xingkong shorts first). Docs must stay under 16,384 characters (the batch command splits them)."
   },
   "job2_seo_titles": "71 of 545 planned SEO titles written with en/ar meta_title (plus the 4 colour titles of job 1). 474 left: rebuild the plan (product-seo.py build on a fresh export), skip the handles in seo_titles.done and products, and write the rest seo-title-only (productUpdate seo + translationsRegister meta_title, digest = sha256 of the Hebrew seo title).",
-  "job3_handles": "1168 of the 1168 planned products have readable handles with a 301 (89 with job 1, 1079 handle-only). Done: every planned product has its readable handle. The 6 home-page handles and the 6 skipped products keep their sw-* handles. Handles cut at 80 characters no longer end in a dangling '-and' (8 in the plan fixed before writing, 2026-11-28). Doubled words removed before writing (brazil-special-special-edition -> brazil-special-edition, real-madrid-special-special-edition, real-madrid-training-training; the Bulls 23 red/black retro print shirt sw-jerseys-125238768 took its album number, since the de-doubled handle was taken)."
+  "job3_handles": "1168 of the 1168 planned products have readable handles with a 301 (89 with job 1, 1079 handle-only). Done: every planned product has its readable handle. The 6 home-page handles and the 6 skipped products keep their sw-* handles. Handles cut at 80 characters no longer end in a dangling '-and' (8 in the plan fixed before writing, 2026-11-28). Doubled words removed before writing (brazil-special-special-edition -> brazil-special-edition, real-madrid-special-special-edition, real-madrid-training-training; the Bulls 23 red/black retro print shirt sw-jerseys-125238768 took its album number, since the de-doubled handle was taken).",
+  "job4_title_translations": "83 of 83 November imports have en/ar title translations (the 84th, the 76ers 'Jaylen Brown' shirt, is held back)."
  },
  "skipped": {
   "sw-football-222641859": "skipped: no team",
@@ -8781,9 +8782,10 @@
  },
  "problems_found": [
   "The 85 products imported in November (suppliers xingkong, mingfei, jerseyfactory37-don, lingshang88) have a single Default Title variant, no size option, no en/ar title translations (so /en and /ar show the Hebrew title), and no sportwear metafields.",
-  "sw-jerseys-250037084 is titled and tagged Philadelphia 76ers | Jaylen Brown #7: Jaylen Brown plays for Boston; check the photo and fix the title or the player tag.",
   "Kept as they are: 6 products the plan cannot describe safely (2 Maria-print shirts with no team, Gianna Bryant, Space Jam 1/3, Bulls/Wizards 23, the Barcelona kids set with product type in Hebrew).",
-  "templates/index.json (home page, 'selected-football' row) also picks sw-jerseys-218038482 and sw-jerseys-199492720 by handle. They were not on the keep list and got readable handles in the first pass (now los-angeles-lakers-23-lebron-james-purple-jersey-white-trim and golden-state-warriors-30-stephen-curry-white-jersey). Shopify does not follow the 301 inside a theme product list, so the live home page row lost those two picks until the settings get the new handles on an unpublished theme that the owner then publishes."
+  "templates/index.json (home page, 'selected-football' row) also picks sw-jerseys-218038482 and sw-jerseys-199492720 by handle. They were not on the keep list and got readable handles in the first pass (now los-angeles-lakers-23-lebron-james-purple-jersey-white-trim and golden-state-warriors-30-stephen-curry-white-jersey). Shopify does not follow the 301 inside a theme product list, so the live home page row lost those two picks until the settings get the new handles on an unpublished theme that the owner then publishes.",
+  "Job 5, left as it is: sw-jerseys-250037084 (now philadelphia-76ers-7-jaylen-brown-black-retro-jersey, gid 15456439894320) is titled 'גופיית כדורסל פילדלפיה 76׳ | ג׳יילן בראון #7 | רטרו שחור', with player:jaylen-brown, sportwear.player [\"jaylen-brown\"], and the name in its handle, description, alt texts and AI model photo. The store shows only a front photo (Sixers Classic Edition, black, #7). The supplier album (xingkong-sports.x.yupoo.com/albums/250037084, title '26赛季 76人 复古黑色 7号 布朗') shows the back: 'BROWN 7', no first name. So the shirt is a 76ers black Classic Edition #7 'BROWN'; which Brown is not shown, and Jaylen Brown plays for Boston. Owner's call: rename to 'בראון #7' (and remove the player tag, metafield and the name from handle, description and alt texts) or confirm with the supplier. Its en/ar title translations were held back for the same reason.",
+  "Worth a check like the one above: two November shirts are titled 'קליבלנד קאבלירס | ג׳יימס הארדן #1' (City Edition and Retro). Not verified here; the en/ar titles follow the Hebrew."
  ],
  "seo_titles": {
   "_note": "Job 2: productUpdate seo.title (Hebrew) and translationsRegister meta_title en/ar in the same aliased document, ~24 products per document. Built by scripts/catalog/product-seo.py (seo_titles): the player the title lacks, the colour, every style word and year, and the title's ' | detail' as ', detail', so look-alike shirts keep apart; a title two products would share is left out (they keep their unique product titles). Before value: seo.title as exported on 2026-11-27 (all empty: the theme built the page title from the product title).",
@@ -9516,5 +9518,591 @@
     "userErrors": "none"
    }
   ]
+ },
+ "title_translations": {
+  "_note": "Job 4: en/ar title translations (translationsRegister key title) for the products imported in November, which had none, so /en and /ar showed the Hebrew title. Built from the Hebrew title with scripts/catalog/translate-titles.py's dictionary (the pattern of catalog/translations/older-products.json: '<Team> [Player] [#N] [Kids'] [Kit] <Noun> [season] – details'), the ' | detail' words from DETAIL_TR in product-seo.py, and 4 written by hand (Juventus pink, the Barcelona kids set, the two Deni Avdija shirts). Before: no en/ar title. Left out: philadelphia-76ers-7-jaylen-brown-black-retro-jersey (its player is in question, see problems_found).",
+  "done": {
+   "juventus-pink-black-trim-jersey": {
+    "id": "gid://shopify/Product/15456245678384",
+    "he": "חולצת כדורגל יובנטוס ורודה עם עיטורים שחורים",
+    "en": "Juventus Jersey – Pink with Black Trim",
+    "ar": "قميص يوفنتوس وردي مع زخارف سوداء",
+    "digest": "7a4d611d9501b6e704d333f34ce99daaf56c5997a7ca1a25df6c3872aba08e30"
+   },
+   "sw-football-256580331": {
+    "id": "gid://shopify/Product/15456252068144",
+    "he": "סט כדורגל ברצלונה בצבע שמנת עם צלב בורדו | ילדים",
+    "en": "Barcelona Kids' Football Kit – Cream with a Burgundy Cross",
+    "ar": "طقم كرة قدم برشلونة للأطفال كريمي مع صليب عنابي",
+    "digest": "6f5944a1c2203d73c42d3342d753b9f2ab50b4443c49b3d9828b29d4dbc385a5"
+   },
+   "portland-trail-blazers-8-deni-avdija-white-jersey": {
+    "id": "gid://shopify/Product/15456365773104",
+    "he": "גופיית כדורסל דני אבדיה #8 פורטלנד טרייל בלייזרס | לבן",
+    "en": "Portland Trail Blazers Deni Avdija #8 Basketball Jersey – White",
+    "ar": "قميص كرة سلة بورتلاند ترايل بليزرز ديني أفدييا رقم 8 أبيض",
+    "digest": "ca05909b20aaa11c5595e9d81a28a83de7a02bfd54b9a725b95132611d8ef681"
+   },
+   "portland-trail-blazers-8-deni-avdija-black-jersey": {
+    "id": "gid://shopify/Product/15456365805872",
+    "he": "גופיית כדורסל דני אבדיה #8 פורטלנד טרייל בלייזרס | שחור",
+    "en": "Portland Trail Blazers Deni Avdija #8 Basketball Jersey – Black",
+    "ar": "قميص كرة سلة بورتلاند ترايل بليزرز ديني أفدييا رقم 8 أسود",
+    "digest": "b6e4054307514dbb6db383673746117e386aedbfc91b21391ab98f119d3835cc"
+   },
+   "maccabi-tel-aviv-special-edition-jersey": {
+    "id": "gid://shopify/Product/15456370229552",
+    "he": "חולצת כדורגל מכבי תל אביב | מהדורה מיוחדת",
+    "en": "Maccabi Tel Aviv Jersey – Special Edition",
+    "ar": "قميص مكابي تل أبيب إصدار خاص",
+    "digest": "3d03b4924b199386c350e1ab669abed67157de5c2d4214818bde345a5e8be81d"
+   },
+   "beitar-jerusalem-home-jersey-kids": {
+    "id": "gid://shopify/Product/15456370295088",
+    "he": "חולצת בית בית״ר ירושלים | ילדים",
+    "en": "Beitar Jerusalem Kids' Home Jersey",
+    "ar": "قميص بيتار القدس الأساسي للأطفال",
+    "digest": "f59712cd5e96758b4becc9a9bfc6ee622741163c375fc78cfd2c5fc37342e25d"
+   },
+   "maccabi-netanya-away-jersey": {
+    "id": "gid://shopify/Product/15456370327856",
+    "he": "חולצת חוץ מכבי נתניה",
+    "en": "Maccabi Netanya Away Jersey",
+    "ar": "قميص مكابي نتانيا الاحتياطي",
+    "digest": "259f9b80d84e63fe8ce32e20a20ae0172b4210c086a85b561a77f54e0ed5afaf"
+   },
+   "maccabi-tel-aviv-home-jersey-kids": {
+    "id": "gid://shopify/Product/15456370360624",
+    "he": "חולצת בית מכבי תל אביב | ילדים",
+    "en": "Maccabi Tel Aviv Kids' Home Jersey",
+    "ar": "قميص مكابي تل أبيب الأساسي للأطفال",
+    "digest": "d7924975c35154e018917c59b56274bb0056ca25a107528c47c95394beaa8ade"
+   },
+   "maccabi-tel-aviv-retro-jersey-2015-16": {
+    "id": "gid://shopify/Product/15456370426160",
+    "he": "חולצת רטרו מכבי תל אביב 2015/16",
+    "en": "Maccabi Tel Aviv Retro Jersey 2015/16",
+    "ar": "قميص مكابي تل أبيب ريترو 2015/16",
+    "digest": "522d56602b7052146d83e46f301d276526c90e1559a0c4458e477c8e1481a330"
+   },
+   "hapoel-beer-sheva-retro-jersey-1984-85": {
+    "id": "gid://shopify/Product/15456370458928",
+    "he": "חולצת רטרו הפועל באר שבע 1984/85",
+    "en": "Hapoel Be'er Sheva Retro Jersey 1984/85",
+    "ar": "قميص هبوعيل بئر السبع ريترو 1984/85",
+    "digest": "83208a13028a3d3ee318e6c3c1c4df9c74e5922304427b427361b77ca108e72a"
+   },
+   "beitar-jerusalem-retro-jersey-1991-92": {
+    "id": "gid://shopify/Product/15456370491696",
+    "he": "חולצת רטרו בית״ר ירושלים 1991/92",
+    "en": "Beitar Jerusalem Retro Jersey 1991/92",
+    "ar": "قميص بيتار القدس ريترو 1991/92",
+    "digest": "ba80812acbcd7bb2b3dc140bf6d43bf4ddbc662fe375ad107996e9ad52d62e0e"
+   },
+   "hapoel-beer-sheva-home-jersey": {
+    "id": "gid://shopify/Product/15456370524464",
+    "he": "חולצת בית הפועל באר שבע",
+    "en": "Hapoel Be'er Sheva Home Jersey",
+    "ar": "قميص هبوعيل بئر السبع الأساسي",
+    "digest": "45276fea2604aeeeb7f18a3cdca54f195d57dd76ef50d4ac75f8c5161730afe6"
+   },
+   "toronto-raptors-purple-retro-shorts": {
+    "id": "gid://shopify/Product/15456370590000",
+    "he": "מכנסי כדורסל טורונטו ראפטורס | רטרו סגול",
+    "en": "Toronto Raptors Basketball Shorts – Retro, Purple",
+    "ar": "شورت كرة سلة تورونتو رابتورز ريترو بنفسجي",
+    "digest": "97fcb4888497f8bba25c15abffe62b5623f8f062ed8da9df9ba0cd21b28f17b8"
+   },
+   "utah-jazz-00-purple-jersey": {
+    "id": "gid://shopify/Product/15456370622768",
+    "he": "גופיית כדורסל יוטה ג׳אז מספר 00 | סגול",
+    "en": "Utah Jazz #00 Basketball Jersey – Purple",
+    "ar": "قميص كرة سلة يوتا جاز رقم 00 بنفسجي",
+    "digest": "9e77d9cb1e57e95298608a94219f086ce57d5cdf4f226fb10a51f92e71717ba3"
+   },
+   "utah-jazz-00-white-jersey": {
+    "id": "gid://shopify/Product/15456370655536",
+    "he": "גופיית כדורסל יוטה ג׳אז מספר 00 | לבן",
+    "en": "Utah Jazz #00 Basketball Jersey – White",
+    "ar": "قميص كرة سلة يوتا جاز رقم 00 أبيض",
+    "digest": "7d96a75a4ddedb74b140cd063a4981137d07b4bcaf9c8194e4cbff2552f3cd62"
+   },
+   "charlotte-hornets-7-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456370688304",
+    "he": "גופיית כדורסל שארלוט הורנטס מספר 7 | מהדורת עיר",
+    "en": "Charlotte Hornets #7 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة شارلوت هورنتس رقم 7 إصدار المدينة",
+    "digest": "1bede2277ce7f0400103dc3b06148e3aee6c857b1c04903872370d15ada9cd51"
+   },
+   "boston-celtics-88-white-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456372719920",
+    "he": "גופיית כדורסל בוסטון סלטיקס מספר 88 | מהדורת עיר",
+    "en": "Boston Celtics #88 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة بوسطن سيلتيكس رقم 88 إصدار المدينة",
+    "digest": "b7b987d6330481b1610f6dceef3f440dcdf577d4c35ed9b9581c64912bd0775b"
+   },
+   "toronto-raptors-3-black-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456372752688",
+    "he": "גופיית כדורסל טורונטו ראפטורס מספר 3 | מהדורת עיר",
+    "en": "Toronto Raptors #3 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة تورونتو رابتورز رقم 3 إصدار المدينة",
+    "digest": "246e5b8b77d02fe10f79eb4cfe3e02c3e1ae64349d233099a324c3023c542266"
+   },
+   "toronto-raptors-9-black-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456372785456",
+    "he": "גופיית כדורסל טורונטו ראפטורס מספר 9 | מהדורת עיר",
+    "en": "Toronto Raptors #9 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة تورونتو رابتورز رقم 9 إصدار المدينة",
+    "digest": "12914a5bd704cdbfa98e2e984949b42a24cd6f076ee727ddf63206fb3c29fa71"
+   },
+   "utah-jazz-19-white-jersey": {
+    "id": "gid://shopify/Product/15456372850992",
+    "he": "גופיית כדורסל יוטה ג׳אז מספר 19 | לבן",
+    "en": "Utah Jazz #19 Basketball Jersey – White",
+    "ar": "قميص كرة سلة يوتا جاز رقم 19 أبيض",
+    "digest": "657f66d1299c452dacca4afa6370e166b8f02e83723bec259db5e71e31003d8f"
+   },
+   "utah-jazz-23-white-jersey": {
+    "id": "gid://shopify/Product/15456372883760",
+    "he": "גופיית כדורסל יוטה ג׳אז מספר 23 | לבן",
+    "en": "Utah Jazz #23 Basketball Jersey – White",
+    "ar": "قميص كرة سلة يوتا جاز رقم 23 أبيض",
+    "digest": "e6e6200e2117d96974479f54022d2b98c5f18ace7f40816251cdae2e98a15371"
+   },
+   "utah-jazz-19-purple-jersey": {
+    "id": "gid://shopify/Product/15456372916528",
+    "he": "גופיית כדורסל יוטה ג׳אז מספר 19 | סגול",
+    "en": "Utah Jazz #19 Basketball Jersey – Purple",
+    "ar": "قميص كرة سلة يوتا جاز رقم 19 بنفسجي",
+    "digest": "d6e3def9f61e9c337987288ab0f9b936def863769d120df70dcdbcfe42fb6cd1"
+   },
+   "utah-jazz-23-purple-jersey": {
+    "id": "gid://shopify/Product/15456372949296",
+    "he": "גופיית כדורסל יוטה ג׳אז מספר 23 | סגול",
+    "en": "Utah Jazz #23 Basketball Jersey – Purple",
+    "ar": "قميص كرة سلة يوتا جاز رقم 23 بنفسجي",
+    "digest": "2dd811cf24f4acfee48652dc16bf69c959af2d72c370631ab3effe8f05183cb0"
+   },
+   "denver-nuggets-32-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456372982064",
+    "he": "גופיית כדורסל דנבר נאגטס מספר 32 | מהדורת עיר",
+    "en": "Denver Nuggets #32 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة دنفر ناغتس رقم 32 إصدار المدينة",
+    "digest": "4065af6f6d8f6d97d194afab6a93a3b29543aaf172ed0853d29e176db1ecbfa1"
+   },
+   "chicago-bulls-3-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456373047600",
+    "he": "גופיית כדורסל שיקגו בולס מספר 3 | מהדורת עיר",
+    "en": "Chicago Bulls #3 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة شيكاغو بولز رقم 3 إصدار المدينة",
+    "digest": "efd688bc227b21efdd47cfccf676d32202df024f824afeb66eecc9e85ce991bc"
+   },
+   "chicago-bulls-14-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456373080368",
+    "he": "גופיית כדורסל שיקגו בולס מספר 14 | מהדורת עיר",
+    "en": "Chicago Bulls #14 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة شيكاغو بولز رقم 14 إصدار المدينة",
+    "digest": "ed38c1ca4bbf4a930fd8fc2452dbc02fbc3976710ac7341dec130b63034bff75"
+   },
+   "chicago-bulls-0-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456373113136",
+    "he": "גופיית כדורסל שיקגו בולס מספר 0 | מהדורת עיר",
+    "en": "Chicago Bulls #0 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة شيكاغو بولز رقم 0 إصدار المدينة",
+    "digest": "9f416dce5e402da5c3f667e5b04031abd93f3519db5bb04a71554af4bdb08d35"
+   },
+   "new-orleans-pelicans-3-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456373145904",
+    "he": "גופיית כדורסל ניו אורלינס פליקנס מספר 3 | מהדורת עיר",
+    "en": "New Orleans Pelicans #3 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة نيو أورلينز بيليكانز رقم 3 إصدار المدينة",
+    "digest": "ae16d318389c565b442f21bd915aca18bc8e5e2d730042045ceec625925db2c4"
+   },
+   "dallas-mavericks-31-green-retro-jersey": {
+    "id": "gid://shopify/Product/15456373211440",
+    "he": "גופיית כדורסל דאלאס מאבריקס מספר 31 | ירוק | רטרו",
+    "en": "Dallas Mavericks #31 Basketball Jersey – Green, Retro",
+    "ar": "قميص كرة سلة دالاس مافريكس رقم 31 أخضر ريترو",
+    "digest": "84ceeaba1ec26144b16abc9dc3f839c8fe61cedf832adfd304f9db1599dd7db9"
+   },
+   "dallas-mavericks-5-green-retro-jersey": {
+    "id": "gid://shopify/Product/15456373276976",
+    "he": "גופיית כדורסל דאלאס מאבריקס מספר 5 | ירוק | רטרו",
+    "en": "Dallas Mavericks #5 Basketball Jersey – Green, Retro",
+    "ar": "قميص كرة سلة دالاس مافريكس رقم 5 أخضر ريترو",
+    "digest": "e39181571b8f81f6ace93c8b4af4d4ef14d6e7a928909ae6b02a809cbd40832a"
+   },
+   "portland-trail-blazers-16-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456373440816",
+    "he": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 16 | מהדורת עיר",
+    "en": "Portland Trail Blazers #16 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة بورتلاند ترايل بليزرز رقم 16 إصدار المدينة",
+    "digest": "78e89fa5fa34aa6c05251d9904e69c5b7acb566cadd3f6e7ccfa9e79200b50da"
+   },
+   "portland-trail-blazers-16-white-jersey": {
+    "id": "gid://shopify/Product/15456373473584",
+    "he": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 16 | לבן",
+    "en": "Portland Trail Blazers #16 Basketball Jersey – White",
+    "ar": "قميص كرة سلة بورتلاند ترايل بليزرز رقم 16 أبيض",
+    "digest": "102776b2595cecf8535bece3212bb373ef6d730fe8c1d50a3efdf6d2907f0fcc"
+   },
+   "minnesota-timberwolves-25-retro-jersey": {
+    "id": "gid://shopify/Product/15456373539120",
+    "he": "גופיית כדורסל מינסוטה טימברוולבס מספר 25 | רטרו",
+    "en": "Minnesota Timberwolves #25 Basketball Jersey – Retro",
+    "ar": "قميص كرة سلة مينيسوتا تمبروولفز رقم 25 ريترو",
+    "digest": "d295ed465da529bdeedec52b5ddc7ae6e3a6bc4ec4527e81ed62ae01bb4ec748"
+   },
+   "new-orleans-pelicans-14-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456373571888",
+    "he": "גופיית כדורסל ניו אורלינס פליקנס מספר 14 | מהדורת עיר",
+    "en": "New Orleans Pelicans #14 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة نيو أورلينز بيليكانز رقم 14 إصدار المدينة",
+    "digest": "1dadd88718fbf78eb020e306a95c0494b6a671118d7f720e0f53d4120cd6cec1"
+   },
+   "houston-rockets-28-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456373637424",
+    "he": "גופיית כדורסל יוסטון רוקטס מספר 28 | מהדורת עיר",
+    "en": "Houston Rockets #28 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة هيوستن روكتس رقم 28 إصدار المدينة",
+    "digest": "ef859a35d3d0e21c3c837f479f69e6dcab893bd86d38a3ff7ecbe5d67b1e64c0"
+   },
+   "beitar-jerusalem-away-white-jersey-24-25": {
+    "id": "gid://shopify/Product/15456373670192",
+    "he": "חולצת חוץ בית״ר ירושלים 24/25 | לבן עם פסים אלכסוניים",
+    "en": "Beitar Jerusalem Away Jersey 24/25 – White with diagonal stripes",
+    "ar": "قميص بيتار القدس الاحتياطي 24/25 أبيض بخطوط مائلة",
+    "digest": "8fb8e174f0c463e3bff0f0d01774d34c2b62dcbab49d120f6f8622155cc6587d"
+   },
+   "beitar-jerusalem-away-black-yellow-jersey-25-26": {
+    "id": "gid://shopify/Product/15456373702960",
+    "he": "חולצת חוץ בית״ר ירושלים 25/26 | שחור וצהוב",
+    "en": "Beitar Jerusalem Away Jersey 25/26 – Black and Yellow",
+    "ar": "قميص بيتار القدس الاحتياطي أسود وأصفر 25/26",
+    "digest": "62359ade688c21796be93aebbf74247e04679be9c9df798c34ae7b34e4f2b13e"
+   },
+   "beitar-jerusalem-away-black-white-jersey-25-26": {
+    "id": "gid://shopify/Product/15456373735728",
+    "he": "חולצת חוץ בית״ר ירושלים 25/26 | שחור ולבן",
+    "en": "Beitar Jerusalem Away Jersey 25/26 – Black and White",
+    "ar": "قميص بيتار القدس الاحتياطي أسود وأبيض 25/26",
+    "digest": "51a2c6e468110335da5b8cd6fd917f0b40c90c00785c5e0ce886f336e734e0e4"
+   },
+   "beitar-jerusalem-away-dark-grey-yellow-jersey-26-27": {
+    "id": "gid://shopify/Product/15456373768496",
+    "he": "חולצת חוץ בית״ר ירושלים 26/27 | אפור כהה וצהוב",
+    "en": "Beitar Jerusalem Away Jersey 26/27 – Dark Grey and Yellow",
+    "ar": "قميص بيتار القدس الاحتياطي رمادي داكن وأصفر 26/27",
+    "digest": "6d147f16a42b22bc00d8e176b31d2ffaa49e6878bb00eb602e8a8e5cc8e7d6de"
+   },
+   "hapoel-haifa-away-dark-blue-red-jersey-26-27": {
+    "id": "gid://shopify/Product/15456373834032",
+    "he": "חולצת חוץ הפועל חיפה 26/27 | כחול כהה ואדום",
+    "en": "Hapoel Haifa Away Jersey 26/27 – Dark Blue and Red",
+    "ar": "قميص هبوعيل حيفا الاحتياطي أزرق داكن وأحمر 26/27",
+    "digest": "ec54975a2e35c7f9da7009d2ad8971491ede1dd456f3c0d7df279048b2c8eebd"
+   },
+   "hapoel-haifa-away-white-red-jersey-26-27": {
+    "id": "gid://shopify/Product/15456373866800",
+    "he": "חולצת חוץ הפועל חיפה 26/27 | לבן ואדום",
+    "en": "Hapoel Haifa Away Jersey 26/27 – White and Red",
+    "ar": "قميص هبوعيل حيفا الاحتياطي أبيض وأحمر 26/27",
+    "digest": "25b961188a87d38ef9e091aac58ce63aa9ee00be314dec399c1eb3a469901217"
+   },
+   "maccabi-netanya-home-yellow-jersey-26-27": {
+    "id": "gid://shopify/Product/15456373899568",
+    "he": "חולצת בית מכבי נתניה 26/27 | צהוב",
+    "en": "Maccabi Netanya Home Jersey 26/27 – Yellow",
+    "ar": "قميص مكابي نتانيا الأساسي أصفر 26/27",
+    "digest": "8336ceb2b326eb8fb3d628c87e7c04244009ee57b561b86e5429065d5b31e8c3"
+   },
+   "beitar-jerusalem-home-yellow-black-jersey-25-26": {
+    "id": "gid://shopify/Product/15456373932336",
+    "he": "חולצת בית בית״ר ירושלים 25/26 | צהוב ושחור",
+    "en": "Beitar Jerusalem Home Jersey 25/26 – Yellow and Black",
+    "ar": "قميص بيتار القدس الأساسي أصفر وأسود 25/26",
+    "digest": "7c7f5ba9ccad78750537d76f8da585acc6e1b983747a15e993d07f6a14ece0d4"
+   },
+   "beitar-jerusalem-away-light-blue-jersey-25-26": {
+    "id": "gid://shopify/Product/15456373997872",
+    "he": "חולצת חוץ בית״ר ירושלים 25/26 | תכלת",
+    "en": "Beitar Jerusalem Away Jersey 25/26 – Light Blue",
+    "ar": "قميص بيتار القدس الاحتياطي سماوي 25/26",
+    "digest": "205812a6eaa9a6e5f68f36a9b7f8e867302dd234e80caef49c346bdf27a00878"
+   },
+   "beitar-jerusalem-retro-yellow-wide-black-stripes-jersey-95-96": {
+    "id": "gid://shopify/Product/15456374128944",
+    "he": "חולצת רטרו בית״ר ירושלים 95/96 | צהוב עם פסים שחורים רחבים",
+    "en": "Beitar Jerusalem Retro Jersey 95/96 – Yellow with wide black stripes",
+    "ar": "قميص بيتار القدس ريترو 95/96 أصفر بخطوط سوداء عريضة",
+    "digest": "ae86a175d44dc56e5f3fbf8d9772b5f6981ae3bae4f2632120120796a283bdf3"
+   },
+   "beitar-jerusalem-retro-black-yellow-jersey-96-97": {
+    "id": "gid://shopify/Product/15456374161712",
+    "he": "חולצת רטרו בית״ר ירושלים 96/97 | שחור וצהוב",
+    "en": "Beitar Jerusalem Retro Jersey 96/97 – Black and Yellow",
+    "ar": "قميص بيتار القدس ريترو أسود وأصفر 96/97",
+    "digest": "d303e49731a09d93f18ed64d71cde578cfa059d8b343354d80a5138eea5cf19b"
+   },
+   "beitar-jerusalem-retro-yellow-jersey-06-07": {
+    "id": "gid://shopify/Product/15456374194480",
+    "he": "חולצת רטרו בית״ר ירושלים 06/07 | פסים צהובים ושחורים",
+    "en": "Beitar Jerusalem Retro Jersey 06/07 – Yellow and black stripes",
+    "ar": "قميص بيتار القدس ريترو 06/07 خطوط صفراء وسوداء",
+    "digest": "f2c7b893360a3c37b167a70ba8d0e3835bfd35ab61ed991618f500b07d464052"
+   },
+   "beitar-jerusalem-away-white-jersey-26-27": {
+    "id": "gid://shopify/Product/15456374260016",
+    "he": "חולצת חוץ בית״ר ירושלים 26/27 | לבן עם עיטור שחור",
+    "en": "Beitar Jerusalem Away Jersey 26/27 – White with black trim",
+    "ar": "قميص بيتار القدس الاحتياطي 26/27 أبيض بزخرفة سوداء",
+    "digest": "1e7dd278446d21703b4e133ff44266e6a101e28f13bd0a009984cade71a30079"
+   },
+   "beitar-jerusalem-away-yellow-black-stripe-jersey-26-27": {
+    "id": "gid://shopify/Product/15456374292784",
+    "he": "חולצת חוץ בית״ר ירושלים 26/27 | צהוב עם פס שחור",
+    "en": "Beitar Jerusalem Away Jersey 26/27 – Yellow with a black stripe",
+    "ar": "قميص بيتار القدس الاحتياطي 26/27 أصفر بخط أسود",
+    "digest": "9dc91b59939a49270e03bc5dc143fd2a1880465f8af25943aea2cb053c7891ac"
+   },
+   "beitar-jerusalem-home-yellow-black-jersey-26-27": {
+    "id": "gid://shopify/Product/15456374325552",
+    "he": "חולצת בית בית״ר ירושלים 26/27 | צהוב ושחור",
+    "en": "Beitar Jerusalem Home Jersey 26/27 – Yellow and Black",
+    "ar": "قميص بيتار القدس الأساسي أصفر وأسود 26/27",
+    "digest": "6c489de97a915a78c108ab2b48dd6fe16a33e87de0dc82dcbe142e7334169014"
+   },
+   "maccabi-tel-aviv-away-blue-fine-stripes-jersey-26-27": {
+    "id": "gid://shopify/Product/15456374391088",
+    "he": "חולצת חוץ מכבי תל אביב 26/27 | כחול עם פסים עדינים",
+    "en": "Maccabi Tel Aviv Away Jersey 26/27 – Blue with fine stripes",
+    "ar": "قميص مكابي تل أبيب الاحتياطي 26/27 أزرق بخطوط ناعمة",
+    "digest": "ef643373b516eaae90acdd5817e04369f7e16da49263e5f6646b471b460ee8fd"
+   },
+   "maccabi-tel-aviv-home-yellow-jersey-26-27": {
+    "id": "gid://shopify/Product/15456374423856",
+    "he": "חולצת בית מכבי תל אביב 26/27 | צהוב",
+    "en": "Maccabi Tel Aviv Home Jersey 26/27 – Yellow",
+    "ar": "قميص مكابي تل أبيب الأساسي أصفر 26/27",
+    "digest": "b98a6ebd7b7e6f0ed469054475e5eb5d351485836cb2bf7fa8fca2ca0196467c"
+   },
+   "hapoel-tel-aviv-away-pink-jersey-25-26": {
+    "id": "gid://shopify/Product/15456374456624",
+    "he": "חולצת חוץ הפועל תל אביב 25/26 | ורוד",
+    "en": "Hapoel Tel Aviv Away Jersey 25/26 – Pink",
+    "ar": "قميص هبوعيل تل أبيب الاحتياطي وردي 25/26",
+    "digest": "7f128adbc795f47c151d75971fa3009da23680063c7a5248d3002350f32960e4"
+   },
+   "hapoel-tel-aviv-away-black-jersey-25-26": {
+    "id": "gid://shopify/Product/15456374522160",
+    "he": "חולצת חוץ הפועל תל אביב 25/26 | שחור",
+    "en": "Hapoel Tel Aviv Away Jersey 25/26 – Black",
+    "ar": "قميص هبوعيل تل أبيب الاحتياطي أسود 25/26",
+    "digest": "4621cfc08a2c50056c755a60a8607e31e40c2ec6c03d6d66d5b249d11ff10d34"
+   },
+   "hapoel-tel-aviv-home-red-pattern-jersey-25-26": {
+    "id": "gid://shopify/Product/15456374587696",
+    "he": "חולצת בית הפועל תל אביב 25/26 | אדום עם דוגמה",
+    "en": "Hapoel Tel Aviv Home Jersey 25/26 – Red with a pattern",
+    "ar": "قميص هبوعيل تل أبيب الأساسي 25/26 أحمر بنقشة",
+    "digest": "95a6302166a89b2428a35fcaba390249df8a7f26cc32c274d0276a27a5963760"
+   },
+   "hapoel-tel-aviv-retro-red-white-stripes-jersey-10-11": {
+    "id": "gid://shopify/Product/15456374620464",
+    "he": "חולצת רטרו הפועל תל אביב 10/11 | אדום עם פסים לבנים",
+    "en": "Hapoel Tel Aviv Retro Jersey 10/11 – Red with white stripes",
+    "ar": "قميص هبوعيل تل أبيب ريترو 10/11 أحمر بخطوط بيضاء",
+    "digest": "75d6532d760632debac160d71a1d4280675eb5833d63c61f235bc8b180069c62"
+   },
+   "hapoel-tel-aviv-retro-red-white-shoulders-jersey-1998": {
+    "id": "gid://shopify/Product/15456374653232",
+    "he": "חולצת רטרו הפועל תל אביב 1998 | אדום וכתפיים לבנות",
+    "en": "Hapoel Tel Aviv Retro Jersey 1998 – Red with white shoulders",
+    "ar": "قميص هبوعيل تل أبيب ريترو 1998 أحمر بكتفين بيضاوين",
+    "digest": "b3d70f1d5a557100ecfa5816a7ad09973b54bf6c7db526e056298b961c4be714"
+   },
+   "hapoel-tel-aviv-home-red-jersey-26-27": {
+    "id": "gid://shopify/Product/15456374686000",
+    "he": "חולצת בית הפועל תל אביב 26/27 | אדום",
+    "en": "Hapoel Tel Aviv Home Jersey 26/27 – Red",
+    "ar": "قميص هبوعيل تل أبيب الأساسي أحمر 26/27",
+    "digest": "3d63c71d46b8d63e510a5c7335860d2391a40aa4ee0e71efb8527d13214829fc"
+   },
+   "chicago-bulls-black-shorts-kids": {
+    "id": "gid://shopify/Product/15456374882608",
+    "he": "מכנסי כדורסל שיקגו בולס | שחור | ילדים",
+    "en": "Chicago Bulls Kids' Basketball Shorts – Black",
+    "ar": "شورت كرة سلة شيكاغو بولز للأطفال أسود",
+    "digest": "35b851b7ba9e79e3f1faa00f8ba634402325524786377c666a8fffab1e543a7e"
+   },
+   "miami-heat-black-city-edition-shorts-kids": {
+    "id": "gid://shopify/Product/15456374915376",
+    "he": "מכנסי כדורסל מיאמי היט | שחור מהדורת עיר | ילדים",
+    "en": "Miami Heat Kids' Basketball Shorts – Black, City Edition",
+    "ar": "شورت كرة سلة ميامي هيت للأطفال أسود إصدار المدينة",
+    "digest": "e688b678320de3e0a3cca837d550559c07da8bf7a892fe370a3ae8cc8bcded2f"
+   },
+   "san-antonio-spurs-black-shorts-kids": {
+    "id": "gid://shopify/Product/15456374980912",
+    "he": "מכנסי כדורסל סן אנטוניו ספרס | שחור | ילדים",
+    "en": "San Antonio Spurs Kids' Basketball Shorts – Black",
+    "ar": "شورت كرة سلة سان أنطونيو سبيرز للأطفال أسود",
+    "digest": "fd188a4a61b9ed46cae7b6f1be802ac117e2c427d1c2fbe6e77ecfb1e0737e42"
+   },
+   "memphis-grizzlies-light-blue-shorts-kids": {
+    "id": "gid://shopify/Product/15456375013680",
+    "he": "מכנסי כדורסל ממפיס גריזליס | תכלת | ילדים",
+    "en": "Memphis Grizzlies Kids' Basketball Shorts – Light Blue",
+    "ar": "شورت كرة سلة ممفيس غريزليز للأطفال سماوي",
+    "digest": "796fd13fbec85485919c1cafe423a22abe7652c1469af32d9cbd3b41b568ce32"
+   },
+   "boston-celtics-green-shorts-kids": {
+    "id": "gid://shopify/Product/15456375046448",
+    "he": "מכנסי כדורסל בוסטון סלטיקס | ירוק | ילדים",
+    "en": "Boston Celtics Kids' Basketball Shorts – Green",
+    "ar": "شورت كرة سلة بوسطن سيلتيكس للأطفال أخضر",
+    "digest": "bf0219f1f04d3ffbcbecfb1c7ce6e1158b9adabd7c6c778789ba97e6a19d4311"
+   },
+   "los-angeles-lakers-yellow-shorts-kids": {
+    "id": "gid://shopify/Product/15456375111984",
+    "he": "מכנסי כדורסל לוס אנג׳לס לייקרס | צהוב | ילדים",
+    "en": "Los Angeles Lakers Kids' Basketball Shorts – Yellow",
+    "ar": "شورت كرة سلة لوس أنجلوس ليكرز للأطفال أصفر",
+    "digest": "df9082f207ba8a02171cca7ce15b7b3f234e8a07a88afed3c4e22d249610287f"
+   },
+   "north-carolina-tar-heels-black-shorts": {
+    "id": "gid://shopify/Product/15456375144752",
+    "he": "מכנסי כדורסל צפון קרוליינה טאר הילס | שחור",
+    "en": "North Carolina Tar Heels Basketball Shorts – Black",
+    "ar": "شورت كرة سلة نورث كارولينا تار هيلز أسود",
+    "digest": "c0fdc4870672b5e674ea121c0914ba1373050b10fb070ec8f55678b7f879bef5"
+   },
+   "toronto-raptors-black-purple-shorts": {
+    "id": "gid://shopify/Product/15456375177520",
+    "he": "מכנסי כדורסל טורונטו ראפטורס | שחור וסגול",
+    "en": "Toronto Raptors Basketball Shorts – Black and Purple",
+    "ar": "شورت كرة سلة تورونتو رابتورز أسود وبنفسجي",
+    "digest": "03c4bb0c16951317e52a8b77d9f5cc3fef14fe21b9360cd15b47435d13a969e9"
+   },
+   "toronto-raptors-black-city-edition-shorts": {
+    "id": "gid://shopify/Product/15456375243056",
+    "he": "מכנסי כדורסל טורונטו ראפטורס | שחור מהדורת עיר",
+    "en": "Toronto Raptors Basketball Shorts – Black, City Edition",
+    "ar": "شورت كرة سلة تورونتو رابتورز أسود إصدار المدينة",
+    "digest": "cc2c36af81583283fecc5a47839a1bb8f203661fad3d131e32092955970d7587"
+   },
+   "milwaukee-bucks-black-shorts": {
+    "id": "gid://shopify/Product/15456375275824",
+    "he": "מכנסי כדורסל מילווקי באקס | שחור עם כיסים",
+    "en": "Milwaukee Bucks Basketball Shorts – Black, with pockets",
+    "ar": "شورت كرة سلة ميلووكي باكس أسود، بجيوب",
+    "digest": "1590d1dab4408a8e3c61776714ebad7c2c1617c5dc04ca19821d57463b0f7f7e"
+   },
+   "milwaukee-bucks-grey-city-edition-shorts": {
+    "id": "gid://shopify/Product/15456375308592",
+    "he": "מכנסי כדורסל מילווקי באקס | אפור מהדורת עיר",
+    "en": "Milwaukee Bucks Basketball Shorts – Grey, City Edition",
+    "ar": "شورت كرة سلة ميلووكي باكس رمادي إصدار المدينة",
+    "digest": "ea03b1bf1e57547c1e2b6189d6ad9093fb82147fff2dff65d996aa6e6d9cd218"
+   },
+   "san-antonio-spurs-royal-blue-city-edition-shorts": {
+    "id": "gid://shopify/Product/15456375374128",
+    "he": "מכנסי כדורסל סן אנטוניו ספרס | כחול רויאל מהדורת עיר",
+    "en": "San Antonio Spurs Basketball Shorts – Royal blue, City Edition",
+    "ar": "شورت كرة سلة سان أنطونيو سبيرز أزرق ملكي، إصدار المدينة",
+    "digest": "d5fcba737643d6f34204ba4009489d72461d828bf2f489763fd167db0e6d082c"
+   },
+   "san-antonio-spurs-green-pockets-shorts": {
+    "id": "gid://shopify/Product/15456375439664",
+    "he": "מכנסי כדורסל סן אנטוניו ספרס | ירוק עם כיסים",
+    "en": "San Antonio Spurs Basketball Shorts – Green, with pockets",
+    "ar": "شورت كرة سلة سان أنطونيو سبيرز أخضر، بجيوب",
+    "digest": "1a369982f1342e0146ca95658f14f696a12252b6d2d7898338979764b651e7e4"
+   },
+   "san-antonio-spurs-white-pockets-shorts": {
+    "id": "gid://shopify/Product/15456375472432",
+    "he": "מכנסי כדורסל סן אנטוניו ספרס | לבן עם כיסים",
+    "en": "San Antonio Spurs Basketball Shorts – White, with pockets",
+    "ar": "شورت كرة سلة سان أنطونيو سبيرز أبيض، بجيوب",
+    "digest": "bbe049fb943d8ae7bb74d50c7d4da0ab8f20d9f2516b0b6ad3bf2646989ba6ef"
+   },
+   "portland-trail-blazers-1-black-jersey": {
+    "id": "gid://shopify/Product/15456378716464",
+    "he": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 1 | שחור",
+    "en": "Portland Trail Blazers #1 Basketball Jersey – Black",
+    "ar": "قميص كرة سلة بورتلاند ترايل بليزرز رقم 1 أسود",
+    "digest": "6ce353ac4c1f41961d4db790443ba4f6d4d3913dad1dd7fc8bfa06e9a15e7de7"
+   },
+   "portland-trail-blazers-1-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456378782000",
+    "he": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 1 | מהדורת עיר",
+    "en": "Portland Trail Blazers #1 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة بورتلاند ترايل بليزرز رقم 1 إصدار المدينة",
+    "digest": "758ae12fd866409975094351593230adea83419eddc2081af7d189ef375bae59"
+   },
+   "portland-trail-blazers-1-white-jersey": {
+    "id": "gid://shopify/Product/15456378814768",
+    "he": "גופיית כדורסל פורטלנד טרייל בלייזרס מספר 1 | לבן",
+    "en": "Portland Trail Blazers #1 Basketball Jersey – White",
+    "ar": "قميص كرة سلة بورتلاند ترايل بليزرز رقم 1 أبيض",
+    "digest": "e6cc49d5fed1e9fb9e7b5734a967edb4e5aa05f58b9a5d34c20628f41cf74fdb"
+   },
+   "boston-celtics-13-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456378847536",
+    "he": "גופיית כדורסל בוסטון סלטיקס מספר 13 | מהדורת עיר",
+    "en": "Boston Celtics #13 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة بوسطن سيلتيكس رقم 13 إصدار المدينة",
+    "digest": "5dc7bb8dd533f46f3d15e2e56490de9c0b44460822063e9bcacb430646a8f1d8"
+   },
+   "philadelphia-76ers-23-black-retro-jersey": {
+    "id": "gid://shopify/Product/15456378913072",
+    "he": "גופיית כדורסל פילדלפיה 76׳ מספר 23 | רטרו שחור",
+    "en": "Philadelphia 76ers #23 Basketball Jersey – Retro, Black",
+    "ar": "قميص كرة سلة فيلادلفيا سفنتي سيكسرز رقم 23 ريترو أسود",
+    "digest": "d3116b58bff1c5c303d83da52b1a5d1e7e837d4b66dbaf6f5cd789ffc3c74f60"
+   },
+   "philadelphia-76ers-23-white-retro-jersey": {
+    "id": "gid://shopify/Product/15456378945840",
+    "he": "גופיית כדורסל פילדלפיה 76׳ מספר 23 | רטרו לבן",
+    "en": "Philadelphia 76ers #23 Basketball Jersey – Retro, White",
+    "ar": "قميص كرة سلة فيلادلفيا سفنتي سيكسرز رقم 23 ريترو أبيض",
+    "digest": "fe38b337c6b07501f577ee439f6493c3b21d5a4a34c2c00dbd21ee7c3975d40b"
+   },
+   "real-madrid-dark-teal-green-jersey": {
+    "id": "gid://shopify/Product/15456439173424",
+    "he": "חולצת כדורגל ריאל מדריד | ירוק־טורקיז כהה",
+    "en": "Real Madrid Jersey – Dark teal green",
+    "ar": "قميص ريال مدريد أخضر فيروزي داكن",
+    "digest": "6910cc7c40b081b618236c6aaf816eb2c31702b17eeffe553b7e4ae1cad94b95"
+   },
+   "cleveland-cavaliers-1-james-harden-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456439927088",
+    "he": "גופיית כדורסל קליבלנד קאבלירס | ג׳יימס הארדן #1 | מהדורת עיר",
+    "en": "Cleveland Cavaliers James Harden #1 Basketball Jersey – City Edition",
+    "ar": "قميص كرة سلة كليفلاند كافالييرز جيمس هاردن رقم 1 إصدار المدينة",
+    "digest": "714c29f1ff57723271ad2694fe56918252def0157893576e448d902ec92708a4"
+   },
+   "cleveland-cavaliers-1-james-harden-retro-jersey": {
+    "id": "gid://shopify/Product/15456439959856",
+    "he": "גופיית כדורסל קליבלנד קאבלירס | ג׳יימס הארדן #1 | רטרו",
+    "en": "Cleveland Cavaliers James Harden #1 Basketball Jersey – Retro",
+    "ar": "قميص كرة سلة كليفلاند كافالييرز جيمس هاردن رقم 1 ريترو",
+    "digest": "f856b2a120d26fa8400fcf9b6a02e502cf164e5b1b13fae2bb1f45b48f27956e"
+   },
+   "new-york-knicks-25-mikal-bridges-jersey": {
+    "id": "gid://shopify/Product/15456439992624",
+    "he": "גופיית כדורסל ניו יורק ניקס | מיקאל ברידג׳ס #25",
+    "en": "New York Knicks Mikal Bridges #25 Basketball Jersey",
+    "ar": "قميص كرة سلة نيويورك نيكس ميكال بريدجز رقم 25",
+    "digest": "63929111e6b7e7b6ea96bb343c475fa54c2a9f5674f63f661a6957a4d22579be"
+   },
+   "new-york-knicks-00-jordan-clarkson-jersey": {
+    "id": "gid://shopify/Product/15456440025392",
+    "he": "גופיית כדורסל ניו יורק ניקס | ג׳ורדן קלארקסון #00",
+    "en": "New York Knicks Jordan Clarkson #00 Basketball Jersey",
+    "ar": "قميص كرة سلة نيويورك نيكس جوردان كلاركسون رقم 00",
+    "digest": "b1666eb456b299506333f6454fc927d633b934c720d4f4ea4d5a40c435a30ea0"
+   }
+  }
  }
 }
