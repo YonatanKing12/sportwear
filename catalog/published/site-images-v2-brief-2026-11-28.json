@@ -1,0 +1,153 @@
+{
+  "_note": "Brief for the v2 site image pack (2026-11-28), after the owner's feedback on the live hero images: no authenticity, 'too good' (polished, AI look), nothing Israeli and none of the stars people talk about (Deni Avdija, Messi, Ronaldo, Mbappé). Read-only on the store; nothing in Shopify was changed. Pack: /home/user/deliverables/sportwear/site-images-v2/ (prompts.csv with BOM, prompts.jsonl, README.md in Hebrew, refs/ with front and back store photos at 1536 px, refs/sheets/ with backs on top and fronts below, refs/print/ empty, waiting for the printed-back photos).",
+  "hard_limit": "Never depict a real athlete or any real person: no face, no likeness, no recognisable body or hairstyle styled after him (privacy and publicity rights in Israel; Google misrepresentation risk). Stars appear only as a name and number printed on the back of a store shirt worn by a fictional fan, seen from behind or in a back three-quarter or side view.",
+  "art_direction": "Real, not too good: a friend's phone snapshot (on-camera flash at night, harsh midday sun, golden hour or just after sunset), motion blur, tilted and imperfect framing, grain, real skin and ordinary bodies, everyday clothes, clutter. Unnamed Israeli places. The v1 lime accent is dropped (it read as staged). Every prompt carries a negative list against the AI look.",
+  "store_check": {
+    "shop": "sfgzdp-1m.myshopify.com",
+    "products_scanned": 1948,
+    "criteria": "ACTIVE, on the Online Store, all variants available, a back photo in the store that shows the name and number"
+  },
+  "found": {
+    "deni_avdija": {
+      "handle": "portland-trail-blazers-8-deni-avdija-black-jersey",
+      "back": "AVDIJA 8",
+      "used": true
+    },
+    "deni_avdija_white": {
+      "handle": "portland-trail-blazers-8-deni-avdija-white-jersey",
+      "used": false,
+      "why": "no back photo in the store"
+    },
+    "boston_celtics": {
+      "handle": "boston-celtics-0-jayson-tatum-jersey-white-with-gold-trim",
+      "back": "TATUM 0"
+    },
+    "maccabi": {
+      "handle": "maccabi-tel-aviv-home-yellow-jersey-26-27"
+    },
+    "hapoel": {
+      "handle": "hapoel-tel-aviv-home-red-jersey-26-27"
+    },
+    "beitar": {
+      "handle": "beitar-jerusalem-away-yellow-black-stripe-jersey-26-27",
+      "why_not_home": "beitar-jerusalem-home-yellow-black-jersey-26-27 has no back photo"
+    },
+    "israel": {
+      "handle": "israel-home-jersey-2026"
+    }
+  },
+  "missing": {
+    "summary": "No football shirt in the store carries a player name or number: every football back photo is blank (football products have no player: tags). Names come only from the store's name-and-number printing service (₪35).",
+    "messi_10": {
+      "base": [
+        "argentina-home-jersey-2026",
+        "argentina-home-kit-2026-kids"
+      ],
+      "alternative": "inter-miami-away-jersey-2026-27",
+      "needs": [
+        "refs/print/argentina-home-jersey-2026__messi-10.jpg",
+        "refs/print/argentina-home-kit-2026-kids__messi-10.jpg"
+      ]
+    },
+    "ronaldo_7": {
+      "base": [
+        "portugal-home-jersey-2026"
+      ],
+      "alternative": "al-nassr-home-jersey-2026-27",
+      "needs": [
+        "refs/print/portugal-home-jersey-2026__ronaldo-7.jpg"
+      ]
+    },
+    "mbappe_10": {
+      "base": [
+        "real-madrid-home-jersey-2026-27"
+      ],
+      "needs": [
+        "refs/print/real-madrid-home-jersey-2026-27__mbappe-10.jpg"
+      ]
+    },
+    "blocked_on": "the owner: four real photos of the printed backs (from the supplier, or shirts ordered and photographed); without them the generated lettering would not match what a customer receives"
+  },
+  "hero_concepts": [
+    {
+      "id": "A",
+      "slug": "avdija",
+      "status": "READY",
+      "line": "Father and teenage son in AVDIJA 8 jerseys high-five after a basket at a school-yard hoop in the evening, phone flash, seen from behind."
+    },
+    {
+      "id": "B",
+      "slug": "couch",
+      "status": "WAITING (print photos)",
+      "line": "Three friends on the living-room couch on match night in MESSI 10, RONALDO 7 and MBAPPÉ 10 shirts, one jumping up, backs to camera, TV a blur."
+    },
+    {
+      "id": "C",
+      "slug": "derby",
+      "status": "READY",
+      "line": "Derby night: a Maccabi Tel Aviv fan and a Hapoel Tel Aviv fan, friends, walk to the floodlights through a crowded street, seen from behind."
+    }
+  ],
+  "real_moments": [
+    {
+      "row": "P2-PROMO-KIDS-MESSI",
+      "file": "sw-real-promo-kids-messi-1.jpg",
+      "size": "2000x1500",
+      "status": "WAITING"
+    },
+    {
+      "row": "P2-LOOK-3X3-AVDIJA-TATUM",
+      "file": "sw-real-look-3x3-avdija-tatum-1.jpg",
+      "size": "1080x1350",
+      "status": "READY"
+    },
+    {
+      "row": "P2-PROMO-PRINTING-RONALDO",
+      "file": "sw-real-promo-printing-ronaldo-1.jpg",
+      "size": "2000x1500",
+      "status": "WAITING"
+    },
+    {
+      "row": "P2-LOOK-BALCONY-ISRAEL",
+      "file": "sw-real-look-balcony-israel-1.jpg",
+      "size": "1080x1350",
+      "status": "READY"
+    },
+    {
+      "row": "P2-LOOK-PROMENADE-MBAPPE",
+      "file": "sw-real-look-promenade-mbappe-1.jpg",
+      "size": "1080x1350",
+      "status": "WAITING"
+    },
+    {
+      "row": "P2-LOOK-STAIRWELL-BEITAR",
+      "file": "sw-real-look-stairwell-beitar-1.jpg",
+      "size": "1080x1350",
+      "status": "READY"
+    }
+  ],
+  "rows": 15,
+  "files": [
+    "sw-real-hero-avdija-rtl-1.jpg",
+    "sw-real-hero-avdija-ltr-1.jpg",
+    "sw-real-hero-avdija-mobile-1.jpg",
+    "sw-real-hero-couch-rtl-1.jpg",
+    "sw-real-hero-couch-ltr-1.jpg",
+    "sw-real-hero-couch-mobile-1.jpg",
+    "sw-real-hero-derby-rtl-1.jpg",
+    "sw-real-hero-derby-ltr-1.jpg",
+    "sw-real-hero-derby-mobile-1.jpg",
+    "sw-real-promo-kids-messi-1.jpg",
+    "sw-real-look-3x3-avdija-tatum-1.jpg",
+    "sw-real-promo-printing-ronaldo-1.jpg",
+    "sw-real-look-balcony-israel-1.jpg",
+    "sw-real-look-promenade-mbappe-1.jpg",
+    "sw-real-look-stairwell-beitar-1.jpg"
+  ],
+  "file_prefix": "sw-real- (sw-v4- and sw-v5- already exist in Content > Files)",
+  "owner_requests": [
+    "Send the four printed-back photos (or choose the Inter Miami / Al Nassr alternatives).",
+    "Collect real phone photos from the influencers on the barter platform (collection collabs, 250 products), with written permission to use them on the site and social media; parental consent for any child; consent of everyone in the photo.",
+    "Ask the lawyer about printing famous players' names in the printing service, together with the existing question about club crests."
+  ]
+}
