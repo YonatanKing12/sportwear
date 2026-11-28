@@ -12,7 +12,7 @@
    "remaining": "1084 ACTIVE sw-* products still have the old description (title + sizes line, or the shorts template). Rebuild the plan: export the products (fields as in scripts/catalog/product-seo.py), run build, skip the 90 in products, and batch the rest shortest description first (the 106 xingkong shorts first). Docs must stay under 16,384 characters (the batch command splits them). Not touched on 2026-11-28 (second agent): the handles, SEO titles and November title translations went first.",
    "plan_2": "catalog/published/products-seo-2026-11-28-desc-plan.json: 1094 products to write (106 xingkong shorts, 913 adult with the old size range, 75 others). Progress is in descriptions_2 (done per old handle, documents); resume with the first handle of plan order not in descriptions_2.done.",
    "second_run": "34 of 1094 written (descriptions_2). Resume at plan order position 34: sw-shorts-180726943 (gid://shopify/Product/15310214463792).",
-   "meta_descriptions_xxl": "19 of 106 xingkong-shorts meta descriptions changed to S עד XXL (meta_descriptions_xxl). Resume at gid://shopify/Product/15310204436784 (position 19 of meta_descriptions_xxl.order); write the rest from meta_descriptions_xxl.plan (seo title passed unchanged)."
+   "meta_descriptions_xxl": "57 of 106 xingkong-shorts meta descriptions changed to S עד XXL (meta_descriptions_xxl). Resume at gid://shopify/Product/15310208893232 (position 57 of meta_descriptions_xxl.order)."
   },
   "job2_seo_titles": "544 of 544 planned SEO titles written with en/ar meta_title (plus the 4 colour titles of job 1), in id order up to gid 15308725027120. 0 left. Resume (2026-11-28, second run): the plan is rebuilt from a fresh export (build maps the readable handles back with handle_map); take the products whose plan has seo and whose old handle is in neither seo_titles.done nor products, skip sw-jerseys-250037084 (its title is being fixed) and the 6 skipped, sort by id, and run 'product-seo.py batch <plan> <handles> <dir> seo' (productUpdate seo.title + translationsRegister meta_title per product, one document each ~23 products under the 16,384-character limit). Every translationsRegister came back without userErrors, so each digest (sha256 of the planned Hebrew title) matched the title just written.",
   "job3_handles": "1168 of the 1168 planned products have readable handles with a 301 (89 with job 1, 1079 handle-only). Done: every planned product has its readable handle. The 6 home-page handles and the 6 skipped products keep their sw-* handles. Handles cut at 80 characters no longer end in a dangling '-and' (8 in the plan fixed before writing, 2026-11-28). Doubled words removed before writing (brazil-special-special-edition -> brazil-special-edition, real-madrid-special-special-edition, real-madrid-training-training; the Bulls 23 red/black retro print shirt sw-jerseys-125238768 took its album number, since the de-doubled handle was taken).",
@@ -17064,11 +17064,59 @@
    "gid://shopify/Product/15310204010800": "los-angeles-lakers-yellow-shorts",
    "gid://shopify/Product/15310204076336": "miami-heat-black-city-edition-2022-shorts",
    "gid://shopify/Product/15310204272944": "golden-state-warriors-blue-retro-shorts",
-   "gid://shopify/Product/15310204371248": "los-angeles-clippers-light-blue-city-edition-2022-shorts"
+   "gid://shopify/Product/15310204371248": "los-angeles-clippers-light-blue-city-edition-2022-shorts",
+   "gid://shopify/Product/15310204436784": "memphis-grizzlies-light-blue-shorts",
+   "gid://shopify/Product/15310204535088": "golden-state-warriors-black-city-edition-2022-shorts",
+   "gid://shopify/Product/15310204698928": "chicago-bulls-white-shorts",
+   "gid://shopify/Product/15310204830000": "chicago-bulls-red-shorts",
+   "gid://shopify/Product/15310204895536": "minnesota-timberwolves-blue-city-edition-2022-shorts",
+   "gid://shopify/Product/15310204928304": "charlotte-hornets-gradient-city-edition-2022-shorts",
+   "gid://shopify/Product/15310205059376": "boston-celtics-white-shorts",
+   "gid://shopify/Product/15310205223216": "memphis-grizzlies-turquoise-retro-shorts",
+   "gid://shopify/Product/15310205255984": "chicago-bulls-black-shorts",
+   "gid://shopify/Product/15310205518128": "los-angeles-lakers-blue-retro-shorts",
+   "gid://shopify/Product/15310205616432": "boston-celtics-green-shorts",
+   "gid://shopify/Product/15310205681968": "memphis-grizzlies-white-shorts",
+   "gid://shopify/Product/15310205714736": "dallas-mavericks-dark-blue-shorts",
+   "gid://shopify/Product/15310205976880": "golden-state-warriors-white-retro-shorts",
+   "gid://shopify/Product/15310206075184": "dallas-mavericks-white-shorts",
+   "gid://shopify/Product/15310206173488": "new-york-knicks-blue-shorts",
+   "gid://shopify/Product/15310206206256": "memphis-grizzlies-dark-blue-shorts",
+   "gid://shopify/Product/15310206533936": "golden-state-warriors-black-2020-shorts",
+   "gid://shopify/Product/15310206665008": "golden-state-warriors-yellow-shorts",
+   "gid://shopify/Product/15310206730544": "boston-celtics-black-shorts",
+   "gid://shopify/Product/15310206828848": "golden-state-warriors-white-city-edition-shorts",
+   "gid://shopify/Product/15310206959920": "new-york-knicks-white-shorts",
+   "gid://shopify/Product/15310207123760": "oklahoma-city-thunder-white-shorts",
+   "gid://shopify/Product/15310207222064": "phoenix-suns-white-shorts",
+   "gid://shopify/Product/15310207254832": "minnesota-timberwolves-black-retro-shorts",
+   "gid://shopify/Product/15310207484208": "oklahoma-city-thunder-blue-shorts",
+   "gid://shopify/Product/15310207549744": "phoenix-suns-purple-shorts",
+   "gid://shopify/Product/15310207582512": "brooklyn-nets-grey-shorts",
+   "gid://shopify/Product/15310207680816": "brooklyn-nets-white-retro-2023-shorts",
+   "gid://shopify/Product/15310207844656": "phoenix-suns-orange-shorts",
+   "gid://shopify/Product/15310207975728": "brooklyn-nets-white-city-edition-2023-shorts",
+   "gid://shopify/Product/15310208074032": "golden-state-warriors-black-city-edition-2023-shorts",
+   "gid://shopify/Product/15310208139568": "los-angeles-lakers-white-city-edition-2023-shorts",
+   "gid://shopify/Product/15310208270640": "los-angeles-lakers-purple-2023-shorts",
+   "gid://shopify/Product/15310208467248": "golden-state-warriors-blue-retro-2023-shorts",
+   "gid://shopify/Product/15310208500016": "philadelphia-76ers-blue-shorts",
+   "gid://shopify/Product/15310208565552": "los-angeles-lakers-white-retro-2023-shorts",
+   "gid://shopify/Product/15310208762160": "washington-wizards-white-retro-2023-shorts"
   },
   "documents": [
    {
     "doc": "m01",
+    "count": 19,
+    "userErrors": "none"
+   },
+   {
+    "doc": "m02",
+    "count": 19,
+    "userErrors": "none"
+   },
+   {
+    "doc": "m03",
     "count": 19,
     "userErrors": "none"
    }
