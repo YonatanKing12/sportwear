@@ -922,5 +922,47 @@
   "pages": "{home,premier-league,kids,article,about,team-orders,cart-empty}-{he,en,ar}-{mobile,desktop}.jpg (full page)",
   "menus": "after-menu-{football,basketball,nfl,kids}-{he,en,ar}-desktop.png (before-menu-* for the old panels are in the scratchpad)",
   "footer": "footer-{he-mobile,en-desktop,ar-mobile}.jpg"
+ },
+ "follow_up_fixes": {
+  "asked": "coordinator, after the report: fix the three things spotted (About printing text, FAQ printing preset, kids menu tile photo)",
+  "about_page": {
+   "page": "gid://shopify/Page/164605985072",
+   "what": "the 'name printing' section now says name and/or number on the back, ₪35 per shirt, football shirts and football kits only, not basketball jerseys, shorts or NFL jerseys (CLAUDE.md, 2026-11-06 rule). pageUpdate body (he), then translationsRegister body_html en and ar against the new digest (both outdated false).",
+   "before": {
+    "he": "<h2>הדפסת שם על הגב</h2>\n<p>בחולצות שמופיעה בהן האפשרות אפשר להוסיף הדפסה של שם אישי על הגב, ב-₪35 לפריט. בוחרים אותה בעמוד המוצר.</p>",
+    "en": "<h2>Name printing on the back</h2>\n<p>On shirts that show the option, you can add a personal name printed on the back for ₪35 per item. You choose it on the product page.</p>",
+    "ar": "<h2>طباعة الاسم على الظهر</h2>\n<p>في القمصان التي يظهر فيها هذا الخيار يمكن إضافة طباعة اسم شخصي على الظهر، مقابل ₪35 للقطعة. تختارونها في صفحة المنتج.</p>",
+    "digest_before": "515d031950c4b80c075b1a4de321ab0e1442ecec18ec5225042d64fa41c1274d"
+   },
+   "after": {
+    "he": "<h2>הדפסת שם ומספר על הגב</h2>\n<p>בחולצות כדורגל ובערכות כדורגל אפשר להוסיף על הגב שם, מספר או את שניהם, ב-₪35 לחולצה. בוחרים את ההדפסה בעמוד המוצר. על גופיות כדורסל, מכנסיים וחולצות NFL אין הדפסה.</p>",
+    "en": "<h2>Name and number printing on the back</h2>\n<p>On football shirts and football kits you can add a name, a number or both on the back, for ₪35 per shirt. You choose the printing on the product page. Basketball jerseys, shorts and NFL jerseys are not printed.</p>",
+    "ar": "<h2>طباعة الاسم والرقم على الظهر</h2>\n<p>في قمصان كرة القدم وأطقم كرة القدم يمكن إضافة اسم أو رقم أو كليهما على الظهر، مقابل ₪35 للقميص. تختارون الطباعة في صفحة المنتج. لا تتوفر الطباعة على قمصان كرة السلة والشورتات وقمصان NFL.</p>"
+   },
+   "full_bodies_before": "scratchpad about_before.json (he/en/ar); only this section changed"
+  },
+  "faq_printing_preset": {
+   "keys": "faq.presets.printing.answer_html in locales/{he.default,en,ar}.json and i18n/content.{he,en,ar}.json (npm run i18n not run)",
+   "before": {
+    "he": "<p>כרגע לא. החולצות נמכרות בלי הדפסה של שם, מספר או פאצ׳ים.</p>",
+    "en": "<p>Not at the moment. Our shirts are sold without name, number or patch printing.</p>",
+    "ar": "<p>ليس في الوقت الحالي. تُباع قمصاننا دون طباعة اسم أو رقم أو شارات.</p>"
+   },
+   "after": "yes: name, number or both on the back, ₪35 per shirt, football shirts and kits only, chosen on the product page; basketball jerseys, shorts and NFL jerseys not printed; no patches",
+   "template": "the preset was used on no live template, so templates/page.faq.json now shows it on /pages/faq (block 'printing' after sizing; that page outputs FAQ JSON-LD)",
+   "live": "Admin themeFilesUpsert after a fresh read (live = repo HEAD before); checksums now: he.default 015b8c69c85a7fde89f5857702e792d8, en 52d18600bc730131b931dc3f067ca177, ar d5559b7aba0c8b9ebfa6f72dc3fc077b, page.faq.json 97e95970b58459c047b077473edafc9e = repo"
+  },
+  "kids_menu_tile": {
+   "what": "the kids panel (desktop) and drawer (phone) tile 'Kids' Football' uses the kids-football collection image, else its first product photo; it had no image, so it showed beitar-jerusalem-home-jersey-kids's main photo, an adult model (sw-wear-ai-264347142.png). collectionUpdate set the image of kids-football (gid://shopify/Collection/512864780592) to the Real Madrid home kit 26/27 kids model photo (product real-madrid-home-kit-2026-27-kids, the first football kit of /collections/kids), alt 'ילד בערכת הבית של ריאל מדריד 26/27 לילדים'. Link unchanged.",
+   "before": null,
+   "after": "https://cdn.shopify.com/s/files/1/0999/6746/7824/collections/real-madrid-home-kit-2026-27-kids-model-ice-studio.jpg",
+   "side_effect": "the collection's own image also becomes its link-preview image (og:image) and its image anywhere a theme shows collection.image",
+   "not_fixed": "the Beitar kids jersey product itself still has an adult model as its main photo (and Maccabi TA kids has no featured image); product photos are outside this job"
+  },
+  "screenshots": [
+   "fix-about-printing-he-mobile.jpg",
+   "fix-faq-printing-he-mobile.jpg",
+   "fix-kids-menu-he-mobile.jpg"
+  ]
  }
 }

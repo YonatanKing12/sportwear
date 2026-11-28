@@ -32,6 +32,12 @@
             "preset": "sizing"
           }
         },
+        "printing": {
+          "type": "question",
+          "settings": {
+            "preset": "printing"
+          }
+        },
         "payment": {
           "type": "question",
           "settings": {
@@ -45,7 +51,7 @@
           }
         }
       },
-      "block_order": ["delivery", "returns", "sizing", "payment", "team_orders"],
+      "block_order": ["delivery", "returns", "sizing", "printing", "payment", "team_orders"],
       "settings": {
         "color_scheme": "scheme-day",
         "show_heading": false,
