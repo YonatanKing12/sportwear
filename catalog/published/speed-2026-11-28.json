@@ -1,0 +1,209 @@
+{
+  "_note": "Lighthouse mobile speed pass on the live theme, 2026-11-28. Owner instruction (28.11): changes may be saved and published on the live theme because the site is not launched yet. Store checked before writing: sfgzdp-1m.myshopify.com.",
+  "theme": "gid://shopify/OnlineStoreTheme/190791844144 (MAIN, 'SportWear — Navigation & Card Polish QA 2026-11-27')",
+  "method": "Lighthouse 13 (npm, scratch install), headless Chromium 1243, --form-factor=mobile with Lighthouse's default simulated throttling, categories performance + accessibility. Medians per page; lab numbers swing by about ±8 points between runs on this network (the HTTPS proxy adds variable document download time). The 'after_3_runs_right_after_publish' set ran minutes after publishing, with cold server caches: home-1 had a ~1 s time to first byte. The 5-run warm set is the after figure.",
+  "previous_agent_before_todays_publish": {
+    "pdp": "83-88, LCP 3.1-3.2 s",
+    "home": "81, LCP 3.9 s",
+    "collection": "74, LCP 4.6 s"
+  },
+  "pages": {
+    "home": {
+      "url": "https://sportwear.co.il/",
+      "before_3_runs": {
+        "median": {
+          "perf": 92,
+          "a11y": 100,
+          "lcp": 2.4,
+          "fcp": 1.55,
+          "cls": 0,
+          "tbt": 235,
+          "si": 2.77
+        },
+        "perf_runs": [93, 92, 91],
+        "lcp_runs": [2.36, 2.4, 2.71]
+      },
+      "after_5_runs_warm": {
+        "median": {
+          "perf": 92,
+          "a11y": 100,
+          "lcp": 1.89,
+          "fcp": 1.47,
+          "cls": 0,
+          "tbt": 273,
+          "si": 2.72
+        },
+        "perf_runs": [90, 96, 92, 87, 94],
+        "lcp_runs": [2.53, 1.89, 1.87, 1.72, 2.34]
+      },
+      "after_3_runs_right_after_publish": {
+        "median": {
+          "perf": 81,
+          "a11y": 100,
+          "lcp": 3.17,
+          "fcp": 2.27,
+          "cls": 0,
+          "tbt": 372,
+          "si": 3.43
+        },
+        "perf_runs": [74, 87, 81],
+        "lcp_runs": [4.03, 1.9, 3.17]
+      }
+    },
+    "pdp": {
+      "url": "https://sportwear.co.il/products/golden-state-warriors-30-stephen-curry-white-jersey",
+      "before_3_runs": {
+        "median": {
+          "perf": 85,
+          "a11y": 100,
+          "lcp": 2.33,
+          "fcp": 1.49,
+          "cls": 0,
+          "tbt": 490,
+          "si": 2.88
+        },
+        "perf_runs": [85, 90, 81],
+        "lcp_runs": [2.35, 2.3, 2.33]
+      },
+      "after_5_runs_warm": {
+        "median": {
+          "perf": 91,
+          "a11y": 100,
+          "lcp": 2.14,
+          "fcp": 1.45,
+          "cls": 0,
+          "tbt": 300,
+          "si": 2.31
+        },
+        "perf_runs": [96, 85, 90, 94, 91],
+        "lcp_runs": [1.86, 2.71, 2.02, 2.14, 2.42]
+      },
+      "after_3_runs_right_after_publish": {
+        "median": {
+          "perf": 94,
+          "a11y": 100,
+          "lcp": 2.43,
+          "fcp": 1.48,
+          "cls": 0,
+          "tbt": 200,
+          "si": 3.03
+        },
+        "perf_runs": [94, 83, 94],
+        "lcp_runs": [2.43, 3.07, 2.39]
+      }
+    },
+    "col": {
+      "url": "https://sportwear.co.il/collections/football",
+      "before_3_runs": {
+        "median": {
+          "perf": 77,
+          "a11y": 100,
+          "lcp": 3.5,
+          "fcp": 1.5,
+          "cls": 0,
+          "tbt": 579,
+          "si": 2.87
+        },
+        "perf_runs": [77, 80, 75],
+        "lcp_runs": [3.05, 4.03, 3.5]
+      },
+      "after_5_runs_warm": {
+        "median": {
+          "perf": 90,
+          "a11y": 100,
+          "lcp": 2.23,
+          "fcp": 1.48,
+          "cls": 0,
+          "tbt": 363,
+          "si": 2.25
+        },
+        "perf_runs": [91, 91, 90, 87, 90],
+        "lcp_runs": [2.23, 1.75, 2.45, 2.71, 1.95]
+      },
+      "after_3_runs_right_after_publish": {
+        "median": {
+          "perf": 89,
+          "a11y": 100,
+          "lcp": 2.76,
+          "fcp": 1.46,
+          "cls": 0,
+          "tbt": 309,
+          "si": 2.73
+        },
+        "perf_runs": [90, 82, 89],
+        "lcp_runs": [2.54, 3.34, 2.76]
+      }
+    }
+  },
+  "summary": {
+    "home": {
+      "before": "perf 92, LCP 2.40 s, CLS 0, TBT 235 ms, a11y 100",
+      "after": "perf 92, LCP 1.89 s, CLS 0, TBT 273 ms, a11y 100"
+    },
+    "pdp": {
+      "before": "perf 85, LCP 2.33 s, CLS 0, TBT 490 ms, a11y 100",
+      "after": "perf 91, LCP 2.14 s, CLS 0, TBT 300 ms, a11y 100"
+    },
+    "collection": {
+      "before": "perf 77, LCP 3.50 s, CLS 0, TBT 579 ms, a11y 100",
+      "after": "perf 90, LCP 2.23 s, CLS 0, TBT 363 ms, a11y 100"
+    }
+  },
+  "render_blocking_stylesheets": {
+    "before": "home/pdp 6, collection 7 (incl. cart.css, predictive-search.css)",
+    "after": "home/pdp 4, collection 5 (base.css, Shopify's compiled styles.css, soft-storefront.css, Shopify's accelerated-checkout CSS, plus collection.css)"
+  },
+  "bytes_first_run": {
+    "collection": "1408 KB -> 1249 KB total, images 446 KB -> 283 KB (crests)",
+    "home": "1412 KB -> 1411 KB",
+    "pdp": "1079 KB -> 1118 KB (recommendation rows vary)",
+    "heebo_latin_ext": "downloaded on every Hebrew page before (15 KB, VeryHigh priority); not after"
+  },
+  "changes": [
+    {
+      "file": "layout/theme.liquid",
+      "what": "cart.css (every template but cart) and predictive-search.css load with media=print swapped to all on load, plus <noscript><link rel=stylesheet></noscript>. Plain <link> tags on purpose: Shopify adds every stylesheet_tag to the preload Link response header, which kept fetching them at high priority (checked: the header no longer lists them). The cart drawer is a closed <dialog> and the suggestions are fetched on typing, so nothing visible depends on them at load; on /cart, cart.css stays blocking."
+    },
+    {
+      "file": "snippets/fonts.liquid",
+      "what": "U+20AA (₪) taken out of the Anton and Heebo latin-ext unicode-ranges. Both Heebo files carry the glyph (checked with fontTools), Anton latin-ext does not; each price made Hebrew pages download Heebo latin-ext."
+    },
+    {
+      "file": "sections/main-collection.liquid, snippets/product-card.liquid",
+      "what": "New product-card param fetchpriority; the collection's first phone row (columns_mobile cards on page 1) gets fetchpriority=high: Lighthouse flagged the LCP card image as missing it."
+    },
+    {
+      "file": "snippets/guided-team-strip.liquid",
+      "what": "Team crests (500px PNG assets, 22-47 KB each, shown at 29-56px; six of them above the fold on football collections) now load through the CDN width param: src 144px, srcset 72/144/168 for 1x/2x/3x (4-8 KB each). The separator is ? or & depending on whether asset_url has a query (the theme preview's URL has none; a first try with a fixed & showed broken crests in theme_screenshot and was fixed before saving)."
+    },
+    {
+      "file": "sections/sw-supplier-film.liquid",
+      "what": "srcset and sizes on the fallback reel covers (used only when no video is picked in the section). The live home page uses picked videos, which already go through image_tag, so this changes no bytes today."
+    }
+  ],
+  "not_changed_and_why": [
+    "TBT is mostly Shopify's own scripts from content_for_header (web pixels manager wpm ~90 KB, perf-kit, shop-js): not controllable from the theme.",
+    "The home hero and the category tiles already have correct sizes for Lighthouse's 1.75 DPR phone; Shopify's Link header already preloads the hero.",
+    "The collection page's DOM is ~1450 elements of filter UI (145 inputs) before the grid; deferring the filter drawer would be a larger change. Next candidate if the collection's TBT matters.",
+    "The header holds ~780 elements (desktop mega menu + phone drawer) on every page; same, a larger refactor.",
+    "Prettier flags snippets/guided-team-strip.liquid and sections/sw-supplier-film.liquid; both were already unformatted before this change, left as they are to keep the diff small."
+  ],
+  "checks": {
+    "gates": "npm run theme:validate on every changed file: pass. npm run theme:check: the same 7 pre-existing errors (featured-collection, content-size-table, sw-cart-disclosure), none in changed files. Prettier: theme.liquid, fonts.liquid, product-card.liquid, main-collection.liquid pass.",
+    "md5": "Every changed file on the live theme matches the repo after saving: theme.liquid 07bf64a36a4e43c175071db0bf70c3f4, fonts.liquid 26102bcc87d941c6f95e3edb53bfe748, guided-team-strip.liquid 2962dfb73918542b22be6c8054a7eaf0, product-card.liquid 56ca264f09f4dc982197ccc3de624cd1, main-collection.liquid 8bbbc55d6e706201a632d05c87a85153, sw-supplier-film.liquid c08a4f4124dd2342d35815861f60894b. Before editing, the live copies matched the repo's HEAD.",
+    "screenshots": "theme_screenshot before saving: home he mobile, /ar/collections/football mobile (crests), /en product desktop, /cart he mobile. After publishing, Playwright on the live site: cart drawer opened with an item in he (390px), en (1440px), ar (390px), and search suggestions typed in each language; cart.css and predictive-search.css were media=all, .cart-item and .predictive-search had their grid styles, no unstyled content.",
+    "accessibility": "Lighthouse accessibility 100 on all three pages before and after."
+  },
+  "theme_commits": [
+    {
+      "id": "835098d87ea2918c87dabc8202e490aae96276e1",
+      "what": "six files above (noscript fallback still used stylesheet_tag)",
+      "published": true
+    },
+    {
+      "id": "95f5c1dd06b18d91844f2da03a4c447e93fd6e1e",
+      "what": "layout/theme.liquid: plain <noscript> links so the Link header stops preloading cart/search CSS",
+      "published": true
+    }
+  ]
+}
