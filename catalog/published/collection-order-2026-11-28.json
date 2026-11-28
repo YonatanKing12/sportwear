@@ -605,5 +605,85 @@
    "before": ["utah-jazz-30-black-jersey", "utah-jazz-00-dark-blue-jersey", "utah-jazz-12-john-stockton-white-retro-jersey", "utah-jazz-27-city-edition-2021-jersey", "utah-jazz-00-yellow-jersey", "utah-jazz-10-gradient-2021-jersey", "utah-jazz-purple-city-edition-2024-shorts", "utah-jazz-00-purple-jersey", "utah-jazz-00-white-jersey", "utah-jazz-19-purple-jersey", "utah-jazz-19-white-jersey", "utah-jazz-23-purple-jersey", "utah-jazz-23-white-jersey"],
    "after": ["utah-jazz-30-black-jersey", "utah-jazz-00-dark-blue-jersey", "utah-jazz-12-john-stockton-white-retro-jersey", "utah-jazz-27-city-edition-2021-jersey", "utah-jazz-00-yellow-jersey", "utah-jazz-10-gradient-2021-jersey", "utah-jazz-00-purple-jersey", "utah-jazz-00-white-jersey", "utah-jazz-19-purple-jersey", "utah-jazz-19-white-jersey", "utah-jazz-23-purple-jersey", "utah-jazz-23-white-jersey", "utah-jazz-purple-city-edition-2024-shorts"]
   }
+ },
+ "featured_first": {
+  "_note": "Coordinator follow-up (28.11): the owner said Deni Avdija is the hottest name in Israeli sports talk. Rule featured_first in collection-order.json: his two Portland jerseys (black, then white) open nba, basketball-jerseys and portland-trail-blazers. No Avdija kids jersey exists (searched admin: only these two, both adult), so the kids page is unchanged. Two passes: the second placed the knock-on moves (Portland's turn order in nba and basketball changed once the Avdija jerseys led the nba page). check afterwards: 182 of 182 in order.",
+  "products": {
+   "portland-trail-blazers-8-deni-avdija-black-jersey": "gid://shopify/Product/15456365805872",
+   "portland-trail-blazers-8-deni-avdija-white-jersey": "gid://shopify/Product/15456365773104"
+  },
+  "pass_1": {
+   "nba": {
+    "id": "gid://shopify/Collection/512840827184",
+    "moves": 1026,
+    "jobs": [
+     "gid://shopify/Job/ea74d2df-ab92-4d4e-a92a-cf4e327fb9ad",
+     "gid://shopify/Job/b878b123-7a09-47bf-988e-023eac6e46cb",
+     "gid://shopify/Job/127e6ee7-e6b5-4776-91e3-e833a1d3d197",
+     "gid://shopify/Job/7c2016cd-57a3-4f0c-a2c7-afa622c1e2db",
+     "gid://shopify/Job/3bbf2867-78fb-4604-b181-4c150ee39498"
+    ]
+   },
+   "basketball-jerseys": {
+    "id": "gid://shopify/Collection/512840368432",
+    "moves": 96,
+    "jobs": [
+     "gid://shopify/Job/020a8daa-27ca-4775-a281-5fb6a96f792d"
+    ]
+   },
+   "portland-trail-blazers": {
+    "id": "gid://shopify/Collection/512861471024",
+    "moves": 13,
+    "jobs": [
+     "gid://shopify/Job/bf9f64a9-ca3c-4b43-b39c-607bef45f915"
+    ]
+   }
+  },
+  "pass_2": {
+   "nba": {
+    "id": "gid://shopify/Collection/512840827184",
+    "moves": 941,
+    "jobs": [
+     "gid://shopify/Job/57f6a38a-c5f2-4dfa-86fb-66f33e95b25d",
+     "gid://shopify/Job/6176df63-b1bf-40b4-bbcd-2405ea48e0c7",
+     "gid://shopify/Job/1da9f74d-36eb-4b6d-9841-bf96be4f8b7f",
+     "gid://shopify/Job/b9902ec7-58fc-4f6e-9aa6-b34266ba0bb7"
+    ]
+   },
+   "basketball": {
+    "id": "gid://shopify/Collection/512840335664",
+    "moves": 13,
+    "jobs": [
+     "gid://shopify/Job/9c5ebe7f-cdca-461f-baac-bc619ad3c92f"
+    ]
+   },
+   "basketball-jerseys": {
+    "id": "gid://shopify/Collection/512840368432",
+    "moves": 11,
+    "jobs": [
+     "gid://shopify/Job/3a232228-d45c-4dda-a939-57bf673ce598"
+    ]
+   }
+  },
+  "storefront_nba_he_mobile": [
+   "portland-trail-blazers-8-deni-avdija-black-jersey",
+   "portland-trail-blazers-8-deni-avdija-white-jersey",
+   "los-angeles-lakers-8-kobe-bryant-purple-retro-jersey",
+   "chicago-bulls-23-michael-jordan-red-retro-jersey",
+   "golden-state-warriors-30-stephen-curry-dark-blue-2023-jersey",
+   "boston-celtics-0-jayson-tatum-green-jersey-boston-lettering",
+   "miami-heat-6-lebron-james-burgundy-jersey",
+   "new-york-knicks-11-jalen-brunson-blue-2023-jersey"
+  ]
+ },
+ "media_reorder": {
+  "_note": "Coordinator follow-up (28.11): the card showed the back. productReorderMedia moved the front studio photo first; nothing deleted or edited. Read back: featuredMedia is the front. The Israeli page card (he mobile) shows the front.",
+  "product": {
+   "handle": "hapoel-tel-aviv-home-red-jersey-26-27",
+   "id": "gid://shopify/Product/15456374686000"
+  },
+  "job": "gid://shopify/Job/93205bc0-8edc-45f2-ac18-cb3f7704f927",
+  "before": ["gid://shopify/MediaImage/46525264003376 sw-ai-wearing-back-257730550.png", "gid://shopify/MediaImage/46534047236400 sw-studio-hapoel-tel-aviv-home-red-jersey-26-27-front.png", "gid://shopify/MediaImage/46525264068912 sw-studio-back-257730550.png"],
+  "after": ["gid://shopify/MediaImage/46534047236400 sw-studio-hapoel-tel-aviv-home-red-jersey-26-27-front.png", "gid://shopify/MediaImage/46525264003376 sw-ai-wearing-back-257730550.png", "gid://shopify/MediaImage/46525264068912 sw-studio-back-257730550.png"]
  }
 }

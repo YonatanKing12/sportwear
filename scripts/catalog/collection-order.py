@@ -220,6 +220,15 @@ def order(handle, products, nba_index, nfl_rank, cfg, spec=None):
     return mixed + rest
 
 
+def featured(planned, handle, cfg):
+    """The products the owner wants first on a page (featured_first in the config), in the listed order; a handle not in
+    the collection is skipped."""
+    first = [h for h in cfg.get('featured_first', {}).get(handle, []) if not h.startswith('_')]
+    by_handle = {f['p']['handle']: f for f in planned}
+    top = [by_handle[h] for h in first if h in by_handle]
+    return top + [f for f in planned if f not in top]
+
+
 def head_and_tail(planned, spec):
     to_end = set(spec['to_end'])
     head = [f for f in planned if not f['demote'] and f['group'] not in to_end]
@@ -278,7 +287,7 @@ def main():
     plans = {}
     for handle in handles:
         spec = specs[handle]
-        planned = order(handle, cols[handle], nba_index, nfl_rank, cfg, spec)
+        planned = featured(order(handle, cols[handle], nba_index, nfl_rank, cfg, spec), handle, cfg)
         head, tail = head_and_tail(planned, spec)
         current = [p['id'] for p in cols[handle]]
         ok = in_order(current, head, tail)
