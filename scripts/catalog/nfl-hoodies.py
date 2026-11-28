@@ -129,8 +129,10 @@ def texts(team, aud):
     who_he = {'adult': 'לגברים', 'women': 'לנשים', 'kids': 'לילדים'}[aud]
     who_en = {'adult': 'men', 'women': 'women', 'kids': 'kids'}[aud]
     who_ar = {'adult': 'للرجال', 'women': 'للنساء', 'kids': 'للأطفال'}[aud]
+    # Sizes follow the supplier's albums (28.11, sizes-supplier.py): men's S-4XL, women's S-XXL, kids S-XL.
+    top = {'adult': '4XL', 'women': 'XXL', 'kids': 'XL'}[aud]
     sizes_he, sizes_en, sizes_ar = (('מידות ילדים S עד XL', 'Kids sizes S to XL', 'مقاسات الأطفال من S إلى XL') if kids
-                                    else ('מידות S עד XL', 'Sizes S to XL', 'المقاسات من S إلى XL'))
+                                    else (f'מידות S עד {top}', f'Sizes S to {top}', f'المقاسات من S إلى {top}'))
     he = (f"<p>קפוצ׳ון של {team['he']} {who_he} בצבע ירוק זית, דגם 2025, עם סמל הקבוצה על החזה.</p>"
           f"<ul><li>ברדס עם שרוכים וכיס קדמי</li><li>שרוול ארוך</li><li>{sizes_he}</li></ul>")
     en = (f"<p>{team['en']} hoodie for {who_en} in olive green, 2025 model, with the team logo on the chest.</p>"
