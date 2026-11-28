@@ -96,6 +96,9 @@
 | קבוצה | `sportwear.team_handle` | הכתובת של דף הקבוצה (`los-angeles-lakers`…) |
 | ליגה | `sportwear.league_handle` | `nba`, `premier-league`… |
 | סוג חולצה | `sportwear.kit` | `home`, `away`, `third`, `fourth`, `special`, `training` (כדורגל) |
+| צבע | שדה הקטגוריה `shopify.color-pattern` (Color) | רשומות הצבע (`shopify--color-pattern`): לבן, שחור, כחול כהה… |
+| עונה | `sportwear.season` | `26/27`, `2026`, `25/26`, `2025`, `24/25`, `2024`, `older`, `retro` |
+| זמינות | מובנה ב-Shopify | במלאי, אזל מהמלאי |
 
 - **הערכים באנגלית, והאתר מציג אותם בשפת הגולש:** השמות בעברית, באנגלית ובערבית נמצאים במילון
   `sportwear.filter_names` בחנות. הסקריפט `scripts/lib/filter-names.mjs` בונה אותו מ-`taxonomy.json`.
@@ -108,7 +111,10 @@
 - **צעד אחרון: `reindex/`.** המסננים באתר לא רואים ערך שנכתב רק ב-`metafieldsSet`. הם מתעדכנים כשהמוצר עצמו
   משתנה. לכן מריצים את הזוגות `reindex/add-NN.graphql` ו-`reindex/remove-NN.graphql` לפי הסדר: כל מוצר מקבל
   תגית זמנית (`sw-reindex`) ומאבד אותה מיד. בסוף `productsCount(query: "tag:sw-reindex")` צריך להחזיר 0.
-- **היומן:** `published/filters-2026-09-27.json`.
+- **צבע ועונה:** `scripts/catalog/colour-season.py` (`fetch`, `plan`, `apply`, `reindex`) קורא אותם רק מהטקסט: הכותרת
+  בעברית, "בצבע…" בתיאור, או סעיף הצבע בכותרת האנגלית. לא מהתמונות. השמות והסדר (העונה החדשה קודם, רטרו בסוף; הצבעים
+  לפי משפחה, עם עיגול צבע) נמצאים ב-`filter-values.json` ונכנסים למילון. צבע נשמר רק במוצר שיש לו קטגוריה.
+- **היומנים:** `published/filters-2026-09-27.json`, `published/filters-2026-11-28.json`.
 
 ## השלימו את הסט
 
