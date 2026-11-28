@@ -5,6 +5,9 @@ Usage (repo root; SW_ADMIN_DIR = directory holding token.json, never committed, 
   SW_ADMIN_DIR=... python3 scripts/catalog/seo-send.py meta           # rest of meta_descriptions_xxl (shorts)
   SW_ADMIN_DIR=... python3 scripts/catalog/seo-send.py meta2-build    # find other adult products with S XL in the meta description
   SW_ADMIN_DIR=... python3 scripts/catalog/seo-send.py meta2          # send meta_descriptions_xxl_2
+  SW_ADMIN_DIR=... python3 scripts/catalog/seo-send.py bodies-build  # adult bodies still saying S XL (descriptions_xxl_bodies plan)
+  SW_ADMIN_DIR=... python3 scripts/catalog/seo-send.py bodies         # send descriptions_xxl_bodies
+  SW_ADMIN_DIR=... python3 scripts/catalog/seo-send.py fix-outdated KEY   # re-register outdated en/ar translations of KEY (body_html|meta_description) against the store's digest
   SW_ADMIN_DIR=... python3 scripts/catalog/seo-send.py desc [N]       # job 1 descriptions from the first plan position not done (max N docs)
 Stops on the first error or userError. Each translationsRegister without userErrors proves the digest
 (sha256 of the Hebrew just written) matched. Touches only descriptionHtml / seo.description and their translations.
@@ -158,9 +161,99 @@ def run_desc(maxdocs=10**6, per=30):
         print('desc doc', n, len(D['done']), 'done; next', left[0] if left else None, len(doc), flush=True)
 
 
+SUBS = {'he': (re.compile(r'S עד XL(?!X)'), 'S עד XXL'), 'en': (re.compile(r'S to XL(?!X)'), 'S to XXL'), 'ar': (re.compile(r'S إلى XL(?!X)'), 'S إلى XXL')}
+
+
+def bodies_build():
+    r = load()
+    skip = set(r['skipped']) | {'sw-jerseys-250037084'}
+    found, cur = {}, None
+    while True:
+        res = gql('query($c:String){products(first:50,after:$c,query:"status:active"){pageInfo{hasNextPage endCursor} nodes{id handle tags descriptionHtml '
+                  'en:translations(locale:"en"){key value} ar:translations(locale:"ar"){key value}}}}', {'c': cur})
+        check(res, 'bodies query')
+        d = res['data']['products']
+        for p in d['nodes']:
+            if 'audience:adult' not in p['tags'] or p['handle'] in skip or not SUBS['he'][0].search(p['descriptionHtml']):
+                continue
+            before = {'he': p['descriptionHtml']}
+            for l in ('en', 'ar'):
+                before[l] = next((t['value'] for t in p[l] if t['key'] == 'body_html'), None)
+            if not before['en'] or not before['ar']:
+                raise SystemExit('missing translation ' + p['handle'])
+            after = {l: SUBS[l][0].sub(SUBS[l][1], before[l]) for l in before}
+            assert all(after[l] != before[l] for l in after), p['handle']
+            assert all(before[l].replace('XL', 'XXL') == after[l] for l in before), p['handle']
+            found[p['id']] = {'handle': p['handle'], 'before': before, 'after': after, 'digest': digest(after['he'])}
+        if not d['pageInfo']['hasNextPage']: break
+        cur = d['pageInfo']['endCursor']
+    ids = sorted(found, key=lambda g: int(g.rsplit('/', 1)[1]))
+    r['descriptions_xxl_bodies'] = {
+        '_note': "2026-11-28: active adult products (tag audience:adult, source:jerseyxie and source:nfl-cyq888) whose description body still said 'מידות S עד XL' / 'Sizes S to XL' / 'المقاسات من S إلى XL'. Only that size phrase changes to XXL in descriptionHtml and the en/ar body_html translations (checked: after == before with XL replaced by XXL, nothing else). productUpdate descriptionHtml + translationsRegister body_html en/ar with digest = sha256 of the new Hebrew, in the same document. 'before' = values read from the store just before.",
+        'plan': {g: found[g] for g in ids}, 'order': ids, 'done': {}, 'documents': []}
+    save(r)
+    print(len(ids), 'to fix')
+
+
+def run_bodies(per=30):
+    r = load(); m = r['descriptions_xxl_bodies']
+    n = 0
+    while True:
+        todo = [g for g in m['order'] if g not in m['done']][:per]
+        if not todo: print('bodies: all done'); return
+        parts = []
+        for k, g in enumerate(todo):
+            x = m['plan'][g]
+            parts.append(f'u{k}:productUpdate(product:{{id:"{g}",descriptionHtml:{q(x["after"]["he"])}}}){{userErrors{{field message}}}}')
+            t = ','.join(f'{{locale:"{l}",key:"body_html",value:{q(x["after"][l])},translatableContentDigest:"{x["digest"]}"}}' for l in ('en', 'ar'))
+            parts.append(f't{k}:translationsRegister(resourceId:"{g}",translations:[{t}]){{userErrors{{field message}}}}')
+        res = gql('mutation{' + ''.join(parts) + '}'); check(res, f'bodies doc {len(m["documents"]) + 1}')
+        r = load(); m = r['descriptions_xxl_bodies']
+        for g in todo: m['done'][g] = m['plan'][g]['handle']
+        m['documents'].append({'doc': f'x{len(m["documents"]) + 1:02d}', 'count': len(todo), 'userErrors': 'none'})
+        left = [g for g in m['order'] if g not in m['done']]
+        r['status']['job1_descriptions']['descriptions_xxl_bodies'] = f'{len(m["done"])} of {len(m["order"])} done' + (f'. Resume at {left[0]}.' if left else '. All done.')
+        save(r); n += 1
+        print('bodies doc', n, len(m['done']), flush=True)
+
+
+def fix_outdated(key):
+    """Re-register outdated en/ar translations of KEY for every product the record wrote, against the store's digest,
+    after checking the stored Hebrew equals the planned Hebrew."""
+    r = load()
+    exp = {}
+    if key == 'body_html':
+        for x in r['descriptions_2']['done'].values(): exp[x['id']] = x['after']
+        for g, x in r['descriptions_xxl_bodies']['plan'].items(): exp[g] = x['after']
+    else:
+        for k in ('meta_descriptions_xxl', 'meta_descriptions_xxl_2'):
+            for g, x in r[k]['plan'].items(): exp[g] = x['after']
+    ids, bad = list(exp), []
+    for i in range(0, len(ids), 50):
+        res = gql('query($i:[ID!]!){nodes(ids:$i){... on Product{id handle en:translations(locale:"en"){key outdated} ar:translations(locale:"ar"){key outdated}}}}', {'i': ids[i:i + 50]})
+        check(res, 'outdated scan')
+        for n in res['data']['nodes']:
+            for l in ('en', 'ar'):
+                t = next((x for x in n[l] if x['key'] == key), None)
+                if not t or t['outdated']: bad.append((n['id'], n['handle'], l))
+    print(len(bad), 'outdated or missing')
+    for i in range(0, len(bad), 20):
+        parts = []
+        for k, (gid, h, l) in enumerate(bad[i:i + 20]):
+            res = gql('query($i:ID!){translatableResource(resourceId:$i){translatableContent{key value digest}}}', {'i': gid})['data']['translatableResource']['translatableContent']
+            c = next(x for x in res if x['key'] == key)
+            if c['value'].strip() != exp[gid]['he'].strip(): raise SystemExit('Hebrew differs from plan: ' + h)
+            parts.append(f't{k}:translationsRegister(resourceId:"{gid}",translations:[{{locale:"{l}",key:"{key}",value:{q(exp[gid][l])},translatableContentDigest:"{c["digest"]}"}}]){{userErrors{{field message}}}}')
+        check(gql('mutation{' + ''.join(parts) + '}'), 'fix')
+    return len(bad)
+
+
 if __name__ == '__main__':
     c = sys.argv[1]
     if c == 'meta': run_meta('meta_descriptions_xxl', 'm')
     elif c == 'meta2-build': meta2_build()
     elif c == 'meta2': run_meta('meta_descriptions_xxl_2', 'n')
+    elif c == 'bodies-build': bodies_build()
+    elif c == 'bodies': run_bodies()
+    elif c == 'fix-outdated': fix_outdated(sys.argv[2])
     elif c == 'desc': run_desc(int(sys.argv[2]) if len(sys.argv) > 2 else 10**6)
