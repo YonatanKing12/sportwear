@@ -104,6 +104,10 @@ def nfl_ranks():
         render = (d.get('review') or {}).get('render') if isinstance(d, dict) else None
         if render in order:
             ranks[d['handle']] = order[render]
+    # The jerseys created on 2026-11-28 have no per-product file: status.json names their render and handle
+    for s in json.load(open(os.path.join(os.path.dirname(NFL_PICKS), 'status.json'), encoding='utf-8'))['picks']:
+        if s.get('render') in order and s['handle'] not in ranks:
+            ranks[s['handle']] = order[s['render']]
     return ranks
 
 

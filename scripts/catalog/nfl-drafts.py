@@ -18,6 +18,9 @@ Usage: python3 scripts/catalog/nfl-drafts.py <command> <work_dir> [args]
          en/ar meta_title translations removed, as on the live jerseys, so the page title follows the title.
          Updates plan.json (so check compares with the new values) and writes <work>/names.json.
   check  Fetches the drafts again into <work>/after/ and compares them with the plan; prints the differences.
+  activate <excluded rows, comma-separated>  On the owner's go-ahead: status ACTIVE and published to the Online Store and
+         Google & YouTube (where the 191 live jerseys are; not Point of Sale), product by product, skipping the
+         excluded rows (they stay DRAFT and unpublished). Writes <work>/activated.json with before and after.
   live-links  ONLY at activation: writes the counterpart on the live side of each new pair (the live product ->
          the new one). Not run while the new products are drafts, so no live page links to a draft.
 
@@ -508,6 +511,36 @@ def cmd_names(work):
     print(len(log), 'titles with the player')
 
 
+PUBLICATIONS = {'Online Store': 'gid://shopify/Publication/309753676080', 'Google & YouTube': 'gid://shopify/Publication/309904376112'}
+
+
+def cmd_activate(work, excluded):
+    plan = json.load(open(P(work, 'plan.json')))['products']
+    path = P(work, 'activated.json')
+    log = json.load(open(path)) if os.path.exists(path) else {}
+    for rid, x in sorted(plan.items()):
+        if rid in excluded or x['handle'] in log:
+            continue
+        cur = gql(FULL, {'id': x['id']})['product']
+        before = {'status': cur['status'], 'published_on': [n['publication']['name'] for n in cur['resourcePublicationsV2']['nodes'] if n['isPublished']]}
+        assert cur['title'] == x['product']['title'] and cur['handle'] == x['handle'], (rid, 'changed since the plan')
+        r = gql('''mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { status } userErrors { field message } } }''',
+                {'p': {'id': x['id'], 'status': 'ACTIVE'}})['productUpdate']
+        if errs(r):
+            raise RuntimeError(json.dumps(errs(r)))
+        r = gql('''mutation($id: ID!, $i: [PublicationInput!]!) { publishablePublish(id: $id, input: $i) { userErrors { field message } } }''',
+                {'id': x['id'], 'i': [{'publicationId': v} for v in PUBLICATIONS.values()]})['publishablePublish']
+        if errs(r):
+            raise RuntimeError(json.dumps(errs(r)))
+        cur = gql(FULL, {'id': x['id']})['product']
+        after = {'status': cur['status'], 'published_on': sorted(n['publication']['name'] for n in cur['resourcePublicationsV2']['nodes'] if n['isPublished'])}
+        assert after['status'] == 'ACTIVE' and after['published_on'] == sorted(PUBLICATIONS), (rid, after)
+        log[x['handle']] = {'row': rid, 'id': x['id'], 'before': before, 'after': after}
+        json.dump(log, open(path, 'w'), ensure_ascii=False, indent=1)
+        print(rid, x['handle'], after, file=sys.stderr)
+    print(len(log), 'active')
+
+
 def cmd_live_links(work):
     links = json.load(open(P(work, 'plan.json')))['live_links']
     log = []
@@ -533,7 +566,8 @@ def main():
     cmd, work = sys.argv[1], os.path.abspath(sys.argv[2])
     os.makedirs(work, exist_ok=True)
     {'map': lambda: cmd_map(work, sys.argv[3], sys.argv[4]), 'fetch': lambda: cmd_fetch(work), 'plan': lambda: cmd_plan(work),
-     'apply': lambda: cmd_apply(work), 'names': lambda: cmd_names(work), 'check': lambda: cmd_check(work), 'live-links': lambda: cmd_live_links(work)}.get(
+     'apply': lambda: cmd_apply(work), 'names': lambda: cmd_names(work),
+     'activate': lambda: cmd_activate(work, set(sys.argv[3].split(',')) if len(sys.argv) > 3 else set()), 'check': lambda: cmd_check(work), 'live-links': lambda: cmd_live_links(work)}.get(
         cmd, lambda: sys.exit(__doc__))()
 
 
