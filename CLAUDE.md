@@ -124,6 +124,10 @@ Answer in Hebrew and address them in the plural (אתם) unless they say otherwi
   Real Madrid team card, the share images and the football hero slide were remade from the real shirt and replaced in
   place, and `sportwear.source_url` points at album 221456533 (`catalog/published/real-madrid-home-fix-2026-09-30.json`).
   A check of all 424 football products found no other button-front shirt.
+- **NFL hoodies (2026-11-28):** 93 olive 2025 hoodies (31 teams, no Ravens; men's, women's, kids'), ACTIVE on the Online
+  Store and Google & YouTube (owner: "להפעיל את כל 93 הקפוצ'ונים, מחיר ילדים 199"). Men's and women's ₪249, kids ₪199. Sizes
+  S–XL (the supplier lists men's to 4XL, women's to 2XL), men's ↔ kids counterparts, `nfl-hoodies`(-men/-women/-kids) MANUAL.
+  Record: `catalog/published/nfl-hoodies-2026-11-28.json`.
 - **Collaborations collection** (the owner, 2026-09-30): `collabs` ("שיתופי פעולה"), 250 adult products for the
   influencer barter platform the owner works with (up to 250 products; each influencer picks one or two): 97 football
   shirts, 103 basketball jerseys and 50 shorts, the most popular teams and players first, in a mixed order, each pair of
