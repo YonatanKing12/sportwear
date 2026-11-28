@@ -1,0 +1,137 @@
+{
+  "_note": "Cancellation page and link (Consumer Protection Law s. 14ט(ב): a dedicated link on the home page for sending a cancellation notice). Store: sfgzdp-1m.myshopify.com, checked before every write. Page, translations and menu are store data, so they are live at once; the theme files are saved on the live theme as an unpublished version and reach visitors only when the owner publishes it. Until then /pages/cancel renders with the default page template: title, the paragraph with a working mailto link and the link to the terms, no form.",
+  "date": "2026-11-28",
+  "page": {
+    "id": "gid://shopify/Page/164621975856",
+    "action": "created",
+    "before": null,
+    "handle": "cancel",
+    "urls": {
+      "he": "https://sportwear.co.il/pages/cancel",
+      "en": "https://sportwear.co.il/en/pages/cancel",
+      "ar": "https://sportwear.co.il/ar/pages/cancel"
+    },
+    "isPublished": true,
+    "templateSuffix": "cancel",
+    "title": { "he": "ביטול עסקה", "en": "Cancel an order", "ar": "إلغاء صفقة" },
+    "seo_title": {
+      "he": "ביטול עסקה: טופס הודעת ביטול",
+      "en": "Cancel an order: cancellation notice form",
+      "ar": "إلغاء صفقة: نموذج إشعار الإلغاء"
+    },
+    "seo_description": {
+      "he": "רוצים לבטל עסקה ב-SportWear? מלאו את טופס הביטול או שלחו לנו אימייל עם השם, מספר ההזמנה והפריטים. תנאי הביטול וההחזרה בעמוד משלוחים והחזרות.",
+      "en": "Want to cancel a SportWear order? Fill in the cancellation form or email us your name, order number and the items to cancel. The terms are on our Shipping & Returns page.",
+      "ar": "تريدون إلغاء طلب من SportWear؟ املؤوا نموذج الإلغاء أو راسلونا بالبريد الإلكتروني مع الاسم ورقم الطلب والقطع المراد إلغاؤها. الشروط في صفحة الشحن والإرجاع."
+    },
+    "seo_hidden": "not set",
+    "body_html": {
+      "he": "<p>אפשר לבטל עסקה בטופס הביטול או באימייל לכתובת <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. כתבו את השם המלא, מספר ההזמנה ואילו פריטים אתם מבטלים, ונאשר באימייל שקיבלנו את הודעת הביטול. תנאי הביטול וההחזרה מפורטים בעמוד <a href=\"/pages/shipping-returns\">משלוחים והחזרות</a>.</p>",
+      "en": "<p>You can cancel a purchase with the cancellation form or by email to <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. Include your full name, your order number and the items you're cancelling, and we'll confirm by email that we've received your cancellation notice. The cancellation and return terms are on the <a href=\"/en/pages/shipping-returns\">Shipping &amp; Returns</a> page.</p>",
+      "ar": "<p>يمكنكم إلغاء الصفقة عبر نموذج الإلغاء أو بالبريد الإلكتروني إلى <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. اذكروا اسمكم الكامل ورقم الطلب والقطع التي تلغونها، وسنؤكد لكم بالبريد الإلكتروني استلام إشعار الإلغاء. تجدون شروط الإلغاء والإرجاع في صفحة <a href=\"/ar/pages/shipping-returns\">الشحن والإرجاع</a>.</p>"
+    },
+    "email_source": "Theme settings > support_email on the live theme (Yonatan@SimpleRefueling.com); change the page text if that address changes",
+    "translations": "en and ar registered with translationsRegister: title, body_html, meta_title, meta_description (handle not translated, like the other pages)"
+  },
+  "menu": {
+    "id": "gid://shopify/Menu/316216443184",
+    "handle": "footer",
+    "title": "שירות לקוחות",
+    "action": "menuUpdate: one item added after צור קשר; every other item sent back with its own id, so ids and translations are unchanged (checked after the update)",
+    "added": {
+      "id": "gid://shopify/MenuItem/873739354416",
+      "type": "PAGE",
+      "resourceId": "gid://shopify/Page/164621975856",
+      "title": { "he": "ביטול עסקה", "en": "Cancel an Order", "ar": "إلغاء صفقة" },
+      "translations_resource": "gid://shopify/Link/873739354416"
+    },
+    "before_items": [
+      {
+        "id": "gid://shopify/MenuItem/805104189744",
+        "title": "מדריך מידות",
+        "type": "PAGE",
+        "resourceId": "gid://shopify/Page/162272117040",
+        "en": "Size Guide",
+        "ar": "دليل المقاسات"
+      },
+      {
+        "id": "gid://shopify/MenuItem/805104222512",
+        "title": "משלוחים והחזרות",
+        "type": "PAGE",
+        "resourceId": "gid://shopify/Page/162272149808",
+        "en": "Shipping & Returns",
+        "ar": "الشحن والإرجاع"
+      },
+      {
+        "id": "gid://shopify/MenuItem/805104255280",
+        "title": "שאלות נפוצות",
+        "type": "PAGE",
+        "resourceId": "gid://shopify/Page/162272084272",
+        "en": "FAQ",
+        "ar": "الأسئلة الشائعة"
+      },
+      {
+        "id": "gid://shopify/MenuItem/873669951792",
+        "title": "מדריכים",
+        "type": "BLOG",
+        "resourceId": "gid://shopify/Blog/122944586032",
+        "en": "Guides",
+        "ar": "أدلة"
+      },
+      {
+        "id": "gid://shopify/MenuItem/805104288048",
+        "title": "הזמנות לקבוצות",
+        "type": "PAGE",
+        "resourceId": "gid://shopify/Page/162272051504",
+        "en": "Team Orders",
+        "ar": "طلبات الفرق"
+      },
+      {
+        "id": "gid://shopify/MenuItem/873673228592",
+        "title": "אודות",
+        "type": "PAGE",
+        "resourceId": "gid://shopify/Page/164605985072",
+        "en": "About Us",
+        "ar": "من نحن"
+      },
+      {
+        "id": "gid://shopify/MenuItem/805104320816",
+        "title": "צור קשר",
+        "type": "PAGE",
+        "resourceId": "gid://shopify/Page/162268021040",
+        "en": "Contact Us",
+        "ar": "تواصل معنا"
+      },
+      {
+        "id": "gid://shopify/MenuItem/805104353584",
+        "title": "הצהרת נגישות",
+        "type": "PAGE",
+        "resourceId": "gid://shopify/Page/162272182576",
+        "en": "Accessibility Statement",
+        "ar": "بيان الإتاحة"
+      },
+      {
+        "id": "gid://shopify/MenuItem/805104386352",
+        "title": "חיפוש",
+        "type": "SEARCH",
+        "url": "/search",
+        "en": "Search",
+        "ar": "بحث"
+      }
+    ],
+    "verified": "Home page footer in he/en/ar (sportwear.co.il, live theme) lists /pages/cancel ביטול עסקה, /en/pages/cancel Cancel an Order, /ar/pages/cancel إلغاء صفقة, 2026-11-28"
+  },
+  "theme": {
+    "id": "gid://shopify/OnlineStoreTheme/190791844144",
+    "role": "MAIN (live); saved with theme_commit, NOT published",
+    "theme_commit": "220ce1aa490b28a839cad1006b07df28256100c3",
+    "files": {
+      "sections/cancellation-form.liquid": "new",
+      "templates/page.cancel.json": "new",
+      "assets/content-form.js": "changed: a control's own data-error-required message wins (the confirmation checkbox)",
+      "locales/he.default.json, en.json, ar.json": "added the cancellation.* namespace only (jq on the theme's own copy; its other keys, e.g. home.*, which differ from the repo, untouched)",
+      "locales/en.default.schema.json, he.schema.json": "added sections.cancellation_form.name only"
+    },
+    "before": "the two new files did not exist; assets/content-form.js md5 560c9176006a6c262d8573d289419e89 (same as repo HEAD 2eb0885)"
+  }
+}
