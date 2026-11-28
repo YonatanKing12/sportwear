@@ -1,0 +1,40 @@
+{
+ "_note": "A prompt file for the owner to make studio photos in ChatGPT (image generation with a reference photo), one row per image. Built 2026-11-28, read-only: nothing was written to Shopify. Every row carries the supplier's own photo of that exact item; the prompt is studio.py's PROMPT verbatim (scripts/images/studio.py, the store's studio line: square, #F4F4F4, garment flat and centred at ~95% height), plus the per-render note from scripts/catalog/nfl-photos.py (which of the two jerseys in an NFL photo to draw) and, for the 17 held NFL picks, status.json's render_note. Deliverable: /home/user/deliverables/sportwear/image-prompts/ (prompts.csv, prompts.jsonl, README.md in Hebrew, refs/ with 143 reference photos resized to 1536 px).",
+ "date": "2026-11-28",
+ "shop": "sfgzdp-1m.myshopify.com (checked with shop { myshopifyDomain } before querying)",
+ "counts": {
+  "rows": 252,
+  "new_product_render": 236,
+  "new_product_render_products": 118,
+  "nfl_not_rendered_yet": 101,
+  "nfl_held": 17,
+  "add_front": 10,
+  "replace_main": 6,
+  "do_not_render": [
+   "seattle-supersonics-35-kevin-durant-white-retro-jersey",
+   "minnesota-timberwolves-5-anthony-edwards-city-edition-gradient-2024-jersey"
+  ],
+  "to_run": 250
+ },
+ "how_cases_were_found": {
+  "nfl": "catalog/sources/nfl-cyq888/status.json: status 'not rendered yet' (101) and 'held' (17); none is in Shopify (productsCount tag:'source:nfl-cyq888' = 191, all ACTIVE, the 'created' ones). All 118 marked create_draft_after_review; titles and alt texts from scripts/catalog/nfl-build.py build() (handles match status.json).",
+  "nfl_photo_numbers": "The supplier has added (and in one album removed) photos since 2026-10-04, so picks.json's photo numbers no longer point at the same photos in 22 of the 37 albums (71 picks). Every pending pick was matched by eye on numbered contact sheets of the current albums (team, number, colour, name, version, front/back side) and the reference URL is the current data-origin-src.",
+  "store_products": "Storefront https://sportwear.co.il/products.json (all 1,728 ACTIVE products, 7 pages of 250) for image files, and /products/<handle>.js for each product's alt texts. A product needs a front when it has no image or when every non-model image is a back view (alt ' (גב)', ' – גב', 'מבט אחורי' after removing the title, or 'back' in the file name). Admin GraphQL (read-only): products(query:\"created_at:>=2026-11-01\") { legacyResourceId handle status metafield(sportwear.source_url) } and product media alts for the flagged handles.",
+  "november_imports": "84 ACTIVE products created 2026-11-27 (tag source:yupoo; suppliers jerseyfactory37-don, xingkong-sports, lingshang88). Each non-model image measured for size and corner colour; replace_main only where there is no studio photo (Real Madrid dark teal: AI model photo + raw supplier photo) or the background is clearly blue (#B0..#EA blue-grey/light blue). The rest are studio renders on #E0-#F2 grey (ghost-mannequin style), left out: normalize.py can fix the background without a new render.",
+  "supplier_albums": "album:<id> tag; host found by fetching https://<host>.x.yupoo.com/albums/<id>?uid=1 on the known accounts and checking that the photo URLs belong to that account."
+ },
+ "not_in_file": {
+  "maccabi-tel-aviv-home-yellow-jersey-26-27": "album:257736848 tag points at a xingkong-sports Dallas Mavericks 31 album: no supplier photo of this shirt found",
+  "hapoel-tel-aviv-away-black-jersey-25-26": "album 257736046 has no photos now",
+  "atlanta-hawks-15-yellow-jersey": "front is fine; the supplier back reads 'ANTHIOY' (misprint), back kept off the site; ask supplier",
+  "beitar-jerusalem-home-yellow-black-jersey-25-26": "front fine; only its back render has a blue background",
+  "ai_model_photos": "1,675 ACTIVE products start with an AI 'wearing' photo (alt '… המחשת לבישה על דוגמן שנוצרה ב־AI', files *-model-ice-studio.png / sw-wear-ai-* since 2026-10-22); no prompt for them is recorded in the repo, so none were written"
+ },
+ "flags_for_owner": [
+  "seattle-supersonics-35-kevin-durant-white-retro-jersey: only a back online; the album has no full front photo (02 is a tight crop): DO NOT RENDER, ask supplier",
+  "minnesota-timberwolves-5-anthony-edwards-city-edition-gradient-2024-jersey: only a back online; supplier front reads 'MINNESTOA': DO NOT RENDER, ask supplier",
+  "maccabi-tel-aviv-home-jersey-kids: supplier album shows a kids set (shirt + shorts), product type is Football Jersey: decide before uploading",
+  "juventus-pink-black-trim-jersey and sw-football-256580331: the raw supplier photo is the second gallery image on the site",
+  "The 17 held NFL product files in catalog/ready point at file:// renders in a scratchpad that no longer exists: rebuild them with nfl-build.py from the new renders"
+ ]
+}
