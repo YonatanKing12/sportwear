@@ -27,5 +27,69 @@
     "batch_2": "scratchpad home-hero/upsert-hero-2.vars.json (after batch 1: the template uses the new block type): templates/index.json c3743c261248ce3bf92691f392204785",
     "backups": "scratchpad home-hero/live-backup/ (the live copies read before the change)",
     "rollback": "upsert the backups; or in the editor turn the trust strip section back on and remove the hero's trust blocks"
+  },
+  "phone_compact": {
+    "request": "owner 28.11: \"אולי קצת לצמצם את האורך של ההירו, הוא סתם ארוך מידי... יש מרווח גדול שם ברצפה\" (the phone card was 534 px, 100+ px of empty asphalt between the players' feet and the headline)",
+    "cause": "slide 2's buttons stacked into two rows in every language with longer labels (en, ar, and he slide 2), and every slide takes the tallest slide's height, so slide 1's text sat at the bottom",
+    "changes": [
+      "phones (card mode): the two buttons share one row (flex 1 1 0, 48 px tall, 14 px text; a long label wraps inside its button)",
+      "content padding 16 px on top, the lead 8 px under the headline, the buttons 16 px under it, the dots' room 38 px over the trust bar, the scrim starts 20 px above the text (was 32) so the feet stay clear",
+      "templates/index.json: 'Text start on phones' 55% to 52% on both slides (the people's feet are at 47-48% of the phone photos); the setting's step goes from 5 to 1 so 52 is a valid value",
+      "desktop unchanged (no dead space: the copy is centred in a 3:1 band)"
+    ],
+    "result_390": {
+      "home-he-slide1": {
+        "card_px": 438,
+        "feet_to_headline_px": 16,
+        "buttons_one_row": true,
+        "tiles_top_px": 599
+      },
+      "home-he-slide2": {
+        "card_px": 438,
+        "feet_to_headline_px": 12,
+        "buttons_one_row": true,
+        "tiles_top_px": 599
+      },
+      "home-en-slide1": {
+        "card_px": 456,
+        "feet_to_headline_px": 38,
+        "buttons_one_row": true,
+        "tiles_top_px": 617
+      },
+      "home-en-slide2": {
+        "card_px": 456,
+        "feet_to_headline_px": 10,
+        "buttons_one_row": true,
+        "tiles_top_px": 617
+      },
+      "home-ar-slide1": {
+        "card_px": 438,
+        "feet_to_headline_px": 14,
+        "buttons_one_row": true,
+        "tiles_top_px": 599
+      },
+      "home-ar-slide2": {
+        "card_px": 438,
+        "feet_to_headline_px": 10,
+        "buttons_one_row": true,
+        "tiles_top_px": 599
+      }
+    },
+    "before_390": "card 534 px (he/ar), 555 px (en); slide 1 feet-to-headline 99-123 px; categories at 695-716 px",
+    "contrast_headline_lead": [
+      "home-he-slide1  headline and lead (white) 15.0:1",
+      "home-he-slide2  headline and lead (white) 17.7:1",
+      "home-en-slide1  headline and lead (white) 15.5:1",
+      "home-en-slide2  headline and lead (white) 17.5:1",
+      "home-ar-slide1  headline and lead (white) 15.8:1",
+      "home-ar-slide2  headline and lead (white) 17.7:1",
+      "worst 15.0:1 PASS"
+    ],
+    "lcp": "unchanged: the photo, its sizes and the head preload are the same; only the copy and buttons moved",
+    "upsert": {
+      "batch_1": "scratchpad home-hero-2/upsert-hero2-1.vars.json: sections/hero-slideshow.liquid 1464fbe2bdc92a177f28db1c381b1adf",
+      "batch_2": "scratchpad home-hero-2/upsert-hero2-2.vars.json (after batch 1: 52 needs the step-1 schema): templates/index.json 0349afd745bbff27a5b4a80c9705581d",
+      "backups": "scratchpad home-hero-2/live-backup/ (live copies read before the change, equal to bdd73fc)"
+    }
   }
 }

@@ -1052,10 +1052,39 @@
       inset-block-end: calc(var(--hero-trust-height) + var(--space-1));
     }
 
+    /* Phones: a compact card (owner 28.11: the floor under the players was empty space). The headline starts
+       just under the people's feet ("Text start on phones", 52% on the home slides), the copy sits close,
+       the buttons share one row in every language (they stacked in English and Arabic, which made every
+       slide as tall as the stacked one), and the scrim starts closer to the text, so the feet stay clear. */
     @media screen and (max-width: 749px) {
       & .hero-slideshow__content {
         padding-inline: var(--space-4);
-        padding-block-end: calc(var(--hero-trust-height) + 40px);
+        padding-block: var(--space-4) calc(var(--hero-trust-height) + 38px);
+
+        &::before {
+          inset-block-start: -20px;
+        }
+      }
+
+      & .hero-slideshow__lead {
+        margin-block-start: var(--space-2);
+      }
+
+      & .hero-slideshow__buttons {
+        flex-wrap: nowrap;
+        gap: var(--space-2);
+        margin-block-start: var(--space-4);
+      }
+
+      & .hero-slideshow__button {
+        flex: 1 1 0;
+        min-inline-size: 0;
+        min-block-size: 48px;
+        padding: var(--space-1) var(--space-3);
+        font-size: 14px;
+        line-height: 1.15;
+        /* a long label (Arabic "تسوّقوا قمصان كرة القدم") takes two lines inside its button, never a second row */
+        text-wrap: balance;
       }
 
       /* the phone photo follows the card's width, not the screen's */
@@ -1241,7 +1270,7 @@
           "info": "t:sections.hero_slideshow.blocks.slide.settings.mobile_text_start.info",
           "min": 40,
           "max": 80,
-          "step": 5,
+          "step": 1,
           "unit": "%",
           "default": 70
         },
