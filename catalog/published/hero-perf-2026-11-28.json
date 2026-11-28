@@ -1,0 +1,211 @@
+{
+  "_note": "Home hero speed pass after the night hero went live (2026-11-28), plus two owner additions the same day: the product cards' button and the colour filter's names. Done on the live theme on the owner's word (28.11: \"אין בעיה לשנות הכל בגרסה שמפורסמת כעת כך שהכל יתעדכן מיידית, האתר עדיין לא בלייב\"). Every theme file was written in the repo first, then on the live theme with theme_bash, saved with theme_commit and published with theme_publish; after each publish the live checksums (Admin API checksumMd5) equalled the repo. Store: sfgzdp-1m.myshopify.com.",
+  "live_theme": "gid://shopify/OnlineStoreTheme/190791844144 (MAIN)",
+  "theme_versions": [
+    {
+      "commit": "951fc8aebecc2acc5e4e48aa6b779377309c2505",
+      "what": "hero speed: quality 70, phone widths 540/750/900, media-query preloads from <head>, 1b photos in templates/index.json, phone text below the feet, tiles and collection banner at quality 70, phone banner crop leaning away from the title",
+      "published": true
+    },
+    {
+      "commit": "c8d6d9e3ef3d9e8f840f3f82ac2860b105c51a95",
+      "what": "hero: per-slide 'Text start on phones' setting (slide A 70%, slide C 55%) and its schema labels",
+      "published": true
+    },
+    {
+      "commit": "a18774ce0463d2b82b33619b053f419d487c7a19",
+      "what": "product cards: lime 'View product' pill instead of 'Choose size'",
+      "published": true
+    },
+    {
+      "commit": "57427a4a4e4d9dae5f530c8da59bcfbfbc217357",
+      "what": "colour filter names in he/en/ar; card pill without its arrow on cards under 165px",
+      "published": true
+    }
+  ],
+  "diagnosis": {
+    "format": "Shopify's CDN already negotiates the format: the hero photos came back as WebP (AVIF only where it is smaller, e.g. the 360px tiles). No format parameter needed; image_url has no WebP/AVIF option anyway (only jpg/pjpg).",
+    "weight": "The AI renders are grainy, and the CDN's automatic quality kept the grain: the phone photo was 141 KB at 750px and 167 KB at 900px (WebP). Re-exporting the master at JPEG q78 alone changed the CDN output by about 5%. image_url's quality parameter (10-90, documented) is what moves it: 750px at quality 70 = 73 KB from the old master, 69 KB from the 1b master. Checked at 100% on the night sky and the turf: no banding (the grain stays), slightly softer turf, which sits under the text scrim on phones.",
+    "srcset": "Phone srcset was 600/720/900/1200 at sizes 100vw: Lighthouse's 412px x 1.75 phone needs 721px and took 900; 390px x 3 phones took 1200. Now 540/750/900 (Lighthouse takes 750, 2x phones 750-900, 3x phones 900).",
+    "preload": "image_tag preload sent a Link header for the phone photo with no media query (Shopify's header has none): computers downloaded the 1200px phone photo (202 KB) on top of the desktop one, and on phones the header preload was low priority until the parser reached the <img>. Now the section writes one <link rel=preload> per screen size (media max-width 749px / min-width 750px, imagesrcset copied from the <img>'s own markup) inside an HTML comment, and snippets/lcp-preload.liquid copies it into <head>. Measured: phones request only the phone photo, computers only the desktop photo; the hero request now starts before the document finishes downloading (PRELOAD, High).",
+    "slide_c": "Already lazy before this pass: its picture waits in <template data-slide-media> until window load (or the first swipe or dot), loading=lazy, fetchpriority auto. Only slide A is eager / high."
+  },
+  "lighthouse": {
+    "method": "Lighthouse 13 (npm), headless Chromium 1243, default simulated throttling; mobile = --form-factor=mobile, desktop = --preset=desktop; medians. Run from this sandbox through the HTTPS proxy: observed TTFB swings 0.4-1.0 s, so single runs vary by +-10 points. Reports: /home/user/deliverables/sportwear/site-images/lighthouse-2026-11-28-hero/ (hp-before, hp-after, hp-after2).",
+    "reference_from_coordinator": "home mobile 72, LCP 5.2 s (one run right after the night hero went live); 92 / 1.9 s before the night hero",
+    "home_mobile": {
+      "before_5_runs": {
+        "perf": 75,
+        "lcp": 3.46,
+        "fcp": 2.26,
+        "tbt": 651,
+        "cls": 0,
+        "a11y": 100,
+        "perf_runs": [62, 70, 75, 78, 85],
+        "lcp_runs": [4.45, 3.46, 2.86, 3.67, 1.97]
+      },
+      "after_5_runs": {
+        "perf": 87,
+        "lcp": 2.58,
+        "fcp": 1.49,
+        "tbt": 298,
+        "cls": 0,
+        "a11y": 100,
+        "perf_runs": [91, 75, 81, 87, 90],
+        "lcp_runs": [2.52, 3.53, 3.36, 2.28, 2.58]
+      },
+      "after_second_5_runs": {
+        "perf": 86,
+        "lcp": 2.66,
+        "fcp": 1.53,
+        "tbt": 416,
+        "cls": 0,
+        "a11y": 100,
+        "perf_runs": [86, 76, 88, 86, 83],
+        "lcp_runs": [2.66, 3.45, 2.51, 2.38, 3.19]
+      },
+      "after_all_10_runs_median": { "perf": 86, "lcp": 2.62 },
+      "lcp_note": "Performance is back above 85. LCP is at the 2.5 s line, not clearly under it: runs whose FCP is normal (about 1.5 s) give LCP 2.28-2.58 s; the slow runs are slow from the first paint on (FCP 2.5 s, slow document from the proxy), not from the photo. The hero photo is now 68 KB (was 164 KB), preloaded from <head> and requested before the document finishes; what is left of LCP is time to first byte and render (Shopify's render-blocking styles and scripts). Quality 60 would save another 10 KB (58.6 KB), about 50 ms of simulated load: not done, to keep the photo's quality."
+    },
+    "home_desktop": {
+      "before_3_runs": { "perf": 96, "lcp": 1.25, "fcp": 0.75, "tbt": 2, "cls": 0 },
+      "after_3_runs": { "perf": 97, "lcp": 1.09, "fcp": 0.69, "tbt": 15, "cls": 0.012 },
+      "note": "Desktop no longer downloads the 202 KB phone photo; the desktop photo is 35 KB at 1500px (was 64 KB). CLS 0.012 (html.js, under 0.1)."
+    },
+    "other_pages_after": {
+      "collection_football_mobile": {
+        "first_3": { "perf": 84, "lcp": 2.56 },
+        "second_3": { "perf": 91, "lcp": 2.3 },
+        "previous_record": "90 / 2.23 s (speed-2026-11-28.json, warm 5 runs)"
+      },
+      "collection_football_desktop": { "perf": 98, "lcp": 1.07, "cls": 0.027 },
+      "pdp_mobile": {
+        "first_3": { "perf": 81, "lcp": 2.74 },
+        "second_3": { "perf": 87, "lcp": 2.44 },
+        "previous_record": "91 / 2.14 s (speed-2026-11-28.json)"
+      },
+      "pdp_desktop": { "perf": 98, "lcp": 1.03 },
+      "nba_mobile": { "perf": 87, "lcp": 2.76 },
+      "note": "No regression from these changes: the product page's LCP path (gallery image, preload from snippets/lcp-preload.liquid's product branch) did not change, and its preload still starts before the document ends; the spread between the two sets is this sandbox's network (home before measured 75 today against 92 this morning on the old hero). Accessibility 100 on every page and run."
+    }
+  },
+  "bytes": {
+    "home_mobile_lcp_photo": "sw-v3-hero-a-mobile 900w WebP 167 KB -> 750w WebP quality 70, 1b master: 69 KB",
+    "home_desktop_lcp_photo": "sw-v3-hero-a-rtl 1500w 64 KB + phone photo 1200w 202 KB (double download) -> 1500w 35 KB only",
+    "slide_c_after_load": "phone 83 KB -> 36 KB (750w)",
+    "tiles": "360w 25-29 KB -> about 15.6 KB each; 540w 58 KB -> 29 KB",
+    "nba_banner": "720w 22 KB -> 10.8 KB; 1600w about 39 KB"
+  },
+  "theme_changes": {
+    "sections/hero-slideshow.liquid": [
+      "Photos through image_url quality 70 (image_quality), desktop srcset 750-2880 (built once, reused by the <source> and the preload), phone srcset 540/750/900 from image_url width 900.",
+      "First slide only: preload links with media queries written into an HTML comment <!--sw-lcp-preload ... sw-lcp-preload--> for <head>; image_tag preload removed.",
+      "Without a phone photo the <img> is written directly with the same srcset.",
+      "Phones (outside the day scheme, slide with a phone photo; class hero-slideshow__slide--phone-photo): the photo keeps its own shape at the top (min(4:5 height, 80svh)) and fades out at its foot; the copy starts no higher than the slide's new setting 'Text start on phones' (mobile_text_start, 40-80%, default 70) of the photo, so it sits on the ground below the feet. Slide A 70%, slide C 55%. Cost: the phone hero is about 45-55px taller (533-544px at 390px wide, was 487)."
+    ],
+    "snippets/lcp-preload.liquid + layout/theme.liquid": "The snippet gets content_for_layout (page_html) and, on pages other than the product page, copies the first <!--sw-lcp-preload--> comment's links into <head>.",
+    "snippets/image.liquid": "Optional quality param (passed to image_url; image_tag keeps it on every srcset width, checked on the live HTML). The three branches now share one capture; the deferred branch also prints fetchpriority=auto (harmless).",
+    "sections/category-tiles.liquid": "Tiles at quality 70.",
+    "sections/main-collection.liquid": "Banner at quality 70 (image path). Phones: object-position now follows --object-position on the image path too; without a focal point the crop leans away from the title (80% 50% in he/ar, 20% 50% in en); team banners keep the centre; a focal point set in admin still wins (image_tag writes it inline).",
+    "templates/index.json": "Hero slides and the four tiles point at the 1b files; mobile_text_start 70 (street / slide A) and 55 (family / slide C).",
+    "locales/en.default.schema.json, locales/he.schema.json, i18n/home.schema.{en,he}.json": "Labels for mobile_text_start."
+  },
+  "nba_phone_banner": {
+    "decision": "No sportwear.banner_mobile. A focal point cannot be set through the Admin API (FileUpdateInput has no focal point; only admin's Files editor), and a 12:5 crop of the same file can only shift the picture by up to 10% of its width: the group stands in the middle 40%, so any fixed crop that moves the people away from the Hebrew title (right) moves them toward the English title (left). The crop now leans by direction instead (CSS, see main-collection above): in he/ar the hoop pole is about 50px from the title (was about 27px), in en the nearest player is about 45px from the count line. Checked on /collections/nba he/en/ar at 390px, and on premier-league, la-liga and nfl (scenery banners, unaffected in substance).",
+    "metafield": "gid://shopify/Metafield/189599114133808 (collection nba, sportwear.banner): before gid://shopify/MediaImage/46537380757808 (sw-v3-banner-nba-1.jpg), after gid://shopify/MediaImage/46537521070384 (sw-v3-banner-nba-1b.jpg)"
+  },
+  "files": {
+    "_how": "Re-exported from /home/user/deliverables/sportwear/site-images/final/ (same pixels; desktop and banner resized to 2880 wide, phone photos kept at 1080; JPEG q78, progressive, optimized, 4:2:0, no ICC profile = sRGB) into /home/user/deliverables/sportwear/site-images/final-1b/, uploaded with stagedUploadsCreate + fileCreate under the names below with the same alt texts as the -1 files. All READY.",
+    "new": {
+      "sw-v3-hero-a-rtl-1b.jpg": {
+        "id": "gid://shopify/MediaImage/46537521168688",
+        "size": "2880x960, 177 KB",
+        "replaces": "gid://shopify/MediaImage/46537380856112 (3840x1280, 549 KB)"
+      },
+      "sw-v3-hero-a-ltr-1b.jpg": {
+        "id": "gid://shopify/MediaImage/46537521103152",
+        "size": "2880x960, 209 KB",
+        "replaces": "gid://shopify/MediaImage/46537380790576 (628 KB)"
+      },
+      "sw-v3-hero-a-mobile-1b.jpg": {
+        "id": "gid://shopify/MediaImage/46537521135920",
+        "size": "1080x1350, 201 KB",
+        "replaces": "gid://shopify/MediaImage/46537380823344 (381 KB)"
+      },
+      "sw-v3-hero-c-rtl-1b.jpg": {
+        "id": "gid://shopify/MediaImage/46537521266992",
+        "size": "2880x960, 191 KB",
+        "replaces": "gid://shopify/MediaImage/46537380954416 (627 KB)"
+      },
+      "sw-v3-hero-c-ltr-1b.jpg": {
+        "id": "gid://shopify/MediaImage/46537521201456",
+        "size": "2880x960, 211 KB",
+        "replaces": "gid://shopify/MediaImage/46537380888880 (688 KB)"
+      },
+      "sw-v3-hero-c-mobile-1b.jpg": {
+        "id": "gid://shopify/MediaImage/46537521234224",
+        "size": "1080x1350, 122 KB",
+        "replaces": "gid://shopify/MediaImage/46537380921648 (267 KB)"
+      },
+      "sw-v3-banner-nba-1b.jpg": {
+        "id": "gid://shopify/MediaImage/46537521070384",
+        "size": "2880x960, 198 KB",
+        "replaces": "gid://shopify/MediaImage/46537380757808 (3072x1024, 428 KB)"
+      },
+      "sw-v3-tile-football-1b.jpg": {
+        "id": "gid://shopify/MediaImage/46537521332528",
+        "size": "1760x1210, 231 KB",
+        "replaces": "gid://shopify/MediaImage/46537391472944 (438 KB)"
+      },
+      "sw-v3-tile-basketball-1b.jpg": {
+        "id": "gid://shopify/MediaImage/46537521299760",
+        "size": "1760x1210, 243 KB",
+        "replaces": "gid://shopify/MediaImage/46537391505712 (482 KB)"
+      },
+      "sw-v3-tile-kids-1b.jpg": {
+        "id": "gid://shopify/MediaImage/46537521365296",
+        "size": "1760x1210, 279 KB",
+        "replaces": "gid://shopify/MediaImage/46537391571248 (556 KB)"
+      },
+      "sw-v3-tile-nfl-1b.jpg": {
+        "id": "gid://shopify/MediaImage/46537521398064",
+        "size": "1760x1210, 213 KB",
+        "replaces": "gid://shopify/MediaImage/46537391538480 (424 KB)"
+      }
+    },
+    "old_files_kept": "The eleven -1 files stay in Files (no longer referenced by the home template or the nba banner); nothing was deleted."
+  },
+  "cards": {
+    "owner": "28.11: \"במקום בחר מידה תעשה לצפיה במוצר או משהו דומה וכפתור יותר סקסי\"",
+    "before": "A grey 'בחירת מידה' (products.buy.select_size) link to the product's #ProductSizes, shown only on available products with a size option. It was only a link (no quick add), so it was replaced, and the size-option lookup in the card removed.",
+    "after": "snippets/product-card.liquid: a pill link to the product page. Available: 'לצפייה במוצר' / 'View product' / 'عرض المنتج' (products.card.view) plus the title for screen readers, and an arrow (icon arrow-forward, flips in RTL). Sold out: a muted pill 'אזל מהמלאי' (products.buy.sold_out), still a link. The whole card stays clickable (checked: tapping the photo opens the product, mobile and desktop).",
+    "look": "assets/soft-storefront.css: fill var(--color-brand-accent) = the theme's accent setting (#C6FF3D, new token in snippets/css-variables.liquid because the soft storefront overrides --color-accent with its own lime), text #0D0E11 (16:1), weight 800, 999px radius, arrow nudges 3px in the reading direction and the pill lifts 1px with a shadow on hover and focus, 2px ink focus ring, 38px tall on computers and 44px on phones and touch screens, no motion under prefers-reduced-motion, logical properties only. Container query on the card: under 230px the short label ('לצפייה' / 'View' / 'عرض', products.card.view_short; the long label stays for screen readers), under 165px (home rows on phones) no arrow.",
+    "checked_live": "home and /collections/football in he 390px, en 1440px, ar 390px: background rgb(198,255,61), text rgb(13,14,17), 44px on phones / 38px on desktop, the pill on the price's line on every card (0 wraps after the 165px rule; 12 wrapped in he home rows before it), no old buttons left. No product is sold out in the store today, so the sold-out pill was not seen rendered.",
+    "locales": "products.card.view and view_short added to locales/{he.default,en,ar}.json and mirrored in i18n/product.{he,en,ar}.json."
+  },
+  "colour_filter": {
+    "what": "The colour filter the owner added in Search & Discovery is filter.v.t.shopify.color-pattern (Shopify taxonomy values, e.g. gid://shopify/TaxonomyValue/1 'Black'), labelled in English in every language. snippets/facet-label.liquid now prints facets.colors.<colour> for it, keyed on the label's handle (black, white, red, blue, navy, light_blue, turquoise, green, yellow, orange, purple, pink, gray/grey, brown, beige, burgundy/maroon, gold, silver, bronze, rose_gold, clear, multicolor), else Shopify's label; the group name is facets.groups.color. Swatches unchanged.",
+    "checked_live": "/collections/football: he 'צבע' with בז׳, שחור, כחול, חום, אפור, ירוק, ורוד, סגול, אדום, לבן, צהוב; en 'Colour' with Beige ... Grey ... Yellow; ar 'اللون' with بيج، أسود، أزرق ... أصفر; every value keeps its swatch colour.",
+    "locales": "facets.colors.* in locales/{he.default,en,ar}.json and i18n/collection.{he,en,ar}.json.",
+    "availability": "Left as is (facets-form hides it while every product is in stock)."
+  },
+  "checks": {
+    "theme_validate": "every changed Liquid file valid; the hero's three 'prefer image_tag preload' warnings are the intended media-query preloads",
+    "theme_check": "7 errors, 4 warnings: the same pre-existing ones (featured-collection, content-size-table, sw-cart-disclosure, cart-summary, product-buy-buttons), none in changed files",
+    "prettier": "changed Liquid and locale/i18n JSON files pass; assets/soft-storefront.css was already outside prettier's style (one-line rules) and the new rules follow the file's own style",
+    "i18n_check": "unchanged: the five locale files report the same pre-existing drift from the parts as before these changes; the new keys are in both the locale files and the parts",
+    "workspace": "Before writing, the connector's workspace copies of every file touched equalled the repo HEAD (md5); its JSON templates other than index.json carry Shopify's comment header and differ in md5 from Admin's checksum, but publish was not refused. Each publish: live checksumMd5 = repo md5 for every file written.",
+    "live_preloads": "Phone (412x823 @1.75): head has the two media-query preloads, the hero <img> picks sw-v3-hero-a-mobile-1b.jpg?quality=70&width=750, only it and the four tiles load before slide C; no hero image in the Link header. Desktop (1440): only sw-v3-hero-a-rtl-1b.jpg?quality=70&width=1500.",
+    "repo_vs_live_editor_drift": "sections/footer-group.json and templates/page.contact.json differ between the repo and the live theme (editor changes on the live theme not in the repo); untouched."
+  },
+  "screenshots": {
+    "folder": "/home/user/deliverables/sportwear/site-images/screenshots-2026-11-28/",
+    "hero": [
+      "hp-slideA-{he,en,ar}-{mobile,desktop}.png",
+      "hp-slideC-{he,en,ar}-{mobile,desktop}.png (slide C reached with the second dot; its image loaded, slide not inert, dot aria-current)"
+    ],
+    "nba_banner": "hp-nba-banner-{he,en,ar}-mobile.png",
+    "cards": "cards-home-{he-mobile,en-desktop,ar-mobile}.png, cards-collection-{he-mobile,en-desktop,ar-mobile}.png, cards-focus-en-desktop.png",
+    "colour_filter": "filters-color-{he,en,ar}-desktop.png"
+  }
+}
