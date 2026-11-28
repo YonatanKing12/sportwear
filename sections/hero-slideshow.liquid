@@ -11,7 +11,8 @@
   set (football, basketball, national teams, street style) unless the merchant types them.
 
   "Height on computers" gives the band a fixed shape from 750px (3:1, 21:9 or 16:9, never taller
-  than most of the screen); Automatic keeps each scheme's own shape. Phones keep their own height.
+  than most of the screen); Automatic keeps each scheme's own shape. On phones a slide with a phone
+  photo is at least as tall as that photo (outside the day scheme), else the height is unchanged.
   A focal point set on a photo in admin (Content > Files) moves its crop: the desktop photo's from
   750px, the phone photo's below.
 {%- endcomment -%}
@@ -125,6 +126,13 @@
               endif
             endif
 
+            # Phones, outside the day scheme: the slide is at least as tall as the phone photo's own shape
+            # (a 4:5 photo keeps its people above the text), capped by the stylesheet.
+            assign mobile_height = blank
+            if mobile_image != blank and scheme.id != 'scheme-day'
+              assign mobile_height = 100 | divided_by: mobile_image.aspect_ratio | round: 2 | append: 'vw'
+            endif
+
             assign image_loading = 'lazy'
             assign image_priority = 'auto'
             assign image_preload = false
@@ -145,6 +153,9 @@
             aria-roledescription="{{ 'home.hero_slideshow.slide' | t }}"
             aria-label="{{ 'home.hero_slideshow.slide_label' | t: index: forloop.index, count: slide_count }}"
             data-slide
+            {% if mobile_height != blank %}
+              style="--hero-mobile-height: {{ mobile_height }};"
+            {% endif %}
             {% unless forloop.first %}
               inert
             {% endunless %}
@@ -355,7 +366,7 @@
     flex: 0 0 100%;
     align-items: flex-end;
     min-inline-size: 0;
-    min-block-size: clamp(360px, 108vw, 460px);
+    min-block-size: max(clamp(360px, 108vw, 460px), min(var(--hero-mobile-height, 0px), 80svh));
     scroll-snap-align: start;
     scroll-snap-stop: always;
 

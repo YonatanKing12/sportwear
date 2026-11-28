@@ -6,24 +6,38 @@
         "street": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/sw-hero-airy-wide-20261024.png",
-            "image_ltr": "",
-            "image_mobile": "shopify://shop_images/sw-hero-rectangle-mobile-20261024.png",
+            "image": "shopify://shop_images/sw-v3-hero-a-rtl-1.jpg",
+            "image_ltr": "shopify://shop_images/sw-v3-hero-a-ltr-1.jpg",
+            "image_mobile": "shopify://shop_images/sw-v3-hero-a-mobile-1.jpg",
             "copy": "street",
             "button_link": "shopify://collections/football",
             "secondary_button_link": "shopify://collections/basketball",
-            "text_side": "right"
+            "text_side": "auto"
+          }
+        },
+        "family": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/sw-v3-hero-c-rtl-1.jpg",
+            "image_ltr": "shopify://shop_images/sw-v3-hero-c-ltr-1.jpg",
+            "image_mobile": "shopify://shop_images/sw-v3-hero-c-mobile-1.jpg",
+            "copy": "football",
+            "button_link": "shopify://collections/football",
+            "secondary_button_link": "shopify://collections/basketball",
+            "text_side": "auto"
           }
         }
       },
       "block_order": [
-        "street"
+        "street",
+        "family"
       ],
       "settings": {
-        "color_scheme": "scheme-day",
+        "color_scheme": "scheme-night",
         "autoplay": false,
         "speed": 6,
-        "overlay_opacity": 55
+        "overlay_opacity": 55,
+        "desktop_height": "3x1"
       }
     },
     "hero": {
@@ -101,7 +115,7 @@
         "football": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/sw-worlds-football-20261023.png",
+            "image": "shopify://shop_images/sw-v3-tile-football-1.jpg",
             "collection": "football",
             "stroke_color": "#72ad8b"
           }
@@ -109,7 +123,7 @@
         "basketball": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/sw-worlds-basketball-20261023.png",
+            "image": "shopify://shop_images/sw-v3-tile-basketball-1.jpg",
             "collection": "basketball-jerseys",
             "stroke_color": "#e8a05c"
           }
@@ -125,7 +139,7 @@
         "kids": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/sw-worlds-kids-20261023.png",
+            "image": "shopify://shop_images/sw-v3-tile-kids-1.jpg",
             "collection": "kids",
             "stroke_color": "#ac8bd5"
           }
@@ -135,7 +149,7 @@
           "settings": {
             "collection": "nfl",
             "stroke_color": "#8da5a2",
-            "image": "shopify://shop_images/kansas-city-chiefs-patrick-mahomes-15-red-jersey-model-ice-studio.png"
+            "image": "shopify://shop_images/sw-v3-tile-nfl-1.jpg"
           }
         }
       },

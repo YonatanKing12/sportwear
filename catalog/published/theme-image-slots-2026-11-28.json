@@ -1,0 +1,194 @@
+{
+  "_note": "Theme image slots and the first site images of the 2026-11-28 pack, done on the live theme on the owner's word (28.11: \"אין בעיה לשנות הכל בגרסה שמפורסמת כעת כך שהכל יתעדכן מיידית, האתר עדיין לא בלייב\"). Every theme file below was written on the live theme with theme_bash, saved with theme_commit and published with theme_publish; the live checksums (Admin API checksumMd5) equal the repo.",
+  "live_theme": "gid://shopify/OnlineStoreTheme/190791844144 (SportWear — Navigation & Card Polish QA 2026-11-27, MAIN)",
+  "theme_versions": [
+    {
+      "commit": "d53539c391c1679dc84a5574ac7d84aab3928104",
+      "what": "image slots: code, settings and schema labels"
+    },
+    {
+      "commit": "0cf6295ec7a0a53bbe59c6e3c68f6cb49a4a31c4",
+      "what": "hero text side: [dir] selectors instead of :dir()"
+    },
+    {
+      "commit": "69aefba698eddd6e7aac175059ffd75b03187098",
+      "what": "no change on Shopify: the connector's workspace still held the pre-filter copies of assets/collection.css, snippets/facet-label.liquid, snippets/facets-form.liquid and locales/{en,he.default,ar}.json (publish was refused with changed_on_shopify); they were brought to the live versions (repo 02e564c, same checksums) before publishing"
+    },
+    {
+      "commit": "86ff686478f2a343bb5c1389544c5e65f25a23ec",
+      "what": "home hero: night scheme, 3:1, slides A and C; phone slide height follows the phone photo"
+    },
+    {
+      "commit": "b72654c282f73be7ffd078b5f5e3159dd2a8fb8c",
+      "what": "home category tiles: four new photos"
+    }
+  ],
+  "theme_changes": {
+    "sections/hero-slideshow.liquid": [
+      "Bug fix: 'Text side' (right / left) now also places the copy in the day (light) scheme on computers, in both directions; before, the soft storefront put it at the start, so the English headline covered the people. Automatic keeps the start side. he/ar unchanged (checked).",
+      "New section setting 'Height on computers' (desktop_height: auto / 3x1 / 21x9 / 16x9, default auto = the look before). Night scheme: min-height max(clamp(280px, 22vw, 420px), min(ratio height, 85svh)), still growing with the copy. Day scheme: the card's aspect-ratio.",
+      "Focal points: each photo's image.presentation.focal_point (x/y != 50) becomes --hero-focal-desktop / --hero-focal-mobile on .hero-slideshow__media; the img gets style 'object-position: var(--hero-object-position)' so image_tag's own inline focal point (the phone photo's, at every width) is replaced by the stylesheet's per-width value. Fallbacks are the old crops (50% 10% / focus-x 15%, day 50% 0%).",
+      "Phones, outside the day scheme: a slide with a phone photo is at least as tall as that photo (100vw / aspect ratio, capped at 80svh), so a 4:5 photo keeps its people above the text. Day scheme and slides without a phone photo unchanged."
+    ],
+    "sections/main-collection.liquid": "Optional phone banner: collection metafield sportwear.banner_mobile, taken from the same collection as the banner (a team page that borrows its league's banner borrows the league's phone banner). With one, the banner renders through snippets/picture-art-direction.liquid (<picture>: banner from 750px, phone banner below, each focal point at its widths via --focal-desktop/--focal-mobile). Without one, unchanged (render 'image'; image_tag applies the banner's focal point itself).",
+    "snippets/picture-art-direction.liquid": "New: <picture> with a desktop source and a phone img, focal points as CSS variables.",
+    "snippets/cart-empty.liquid + config/settings_schema.json": "Theme settings > Cart > 'Picture for left-to-right languages (English)' (cart_empty_image_ltr), used in LTR when set, else cart_empty_image. Empty for now, so the cart looks as before.",
+    "sections/welcome-offer.liquid": "Optional background picture (background_image) under a flat rgb(13 14 17) overlay (overlay_opacity 60-90%, default 75). With a picture the band uses scheme-night and the small print turns white. Contrast: white text over a pure-white picture is 4.65:1 at 60% (sRGB composite), so the setting's minimum is 60. Empty for now.",
+    "category tiles, empty-cart picture, collection banner without a phone banner": "Focal point already applied: they render through image_tag, which writes object-position from the image's focal point when one is set (Shopify docs, image_tag), overriding the theme's default crop. No code change needed.",
+    "schema labels": "locales/en.default.schema.json, locales/he.schema.json (edited directly, not npm run i18n) and the parts i18n/home.schema.*, core.schema.*, live-sync.schema.*, collection.schema.* (show_image info mentions the phone banner and focal points). No storefront strings were added."
+  },
+  "checks": {
+    "theme_check": "7 errors, 4 warnings, all pre-existing (none in the changed files)",
+    "theme_validate": "hero-slideshow, main-collection, welcome-offer, cart-empty, picture-art-direction: valid",
+    "prettier": "changed Liquid/JSON files pass; locales/*.schema.json and templates/index.json were already outside prettier's style (unchanged)",
+    "i18n": "schema locales differ from the i18n build exactly as before (pre-existing drift), so the new keys match the parts",
+    "live_md5": {
+      "sections/hero-slideshow.liquid": "511f1c1439a84dcc673fd13a7197f2ae",
+      "sections/main-collection.liquid": "cd1af8eef5eb49b0120d1fae4c6259f9",
+      "sections/welcome-offer.liquid": "e5b3ac8e35718b641d85012703ec6d4a",
+      "snippets/cart-empty.liquid": "1f73713d3241e8f84164fa1e9fa96879",
+      "snippets/picture-art-direction.liquid": "1c981e24cfa646bf5b358f6e7f0103b0",
+      "config/settings_schema.json": "522be8ed73a47f12a7afcfaebf90080f",
+      "locales/en.default.schema.json": "6a65ffdd365f6053568ce761fc208226",
+      "locales/he.schema.json": "060555d5007d6a21903fce2201f7b9c5",
+      "templates/index.json": "5330123b61fb213f59843addad2b1fde"
+    },
+    "live_storefront": "he / en / ar home: 200, no Liquid errors, hero img carries the object-position override; /collections/real-madrid 200",
+    "contrast": "99.5th-percentile pixel under the hero text, white text: desktop 16.2-17.3:1 (A/C, rtl/ltr, under the 76% scrim), phone 13.0:1 (A) and 16.5:1 (C) under the 72% scrim; NBA title zone 13.2:1",
+    "lighthouse_mobile_home": {
+      "performance": 72,
+      "accessibility": 100,
+      "LCP": "5.2 s (simulated throttling, from this sandbox)",
+      "CLS": 0,
+      "TBT": "150 ms",
+      "lcp_element": "hero phone photo sw-v3-hero-a-mobile-1.jpg, eager, fetchpriority high, preloaded by a Link header with imagesrcset 600-1200w and sizes 100vw; requested right after the document",
+      "note": "Lighthouse estimates 132 KiB of compression savings on that photo (168 KB at 900w): a lighter re-export (JPEG q~75) would cut LCP load time",
+      "report": "/home/user/deliverables/sportwear/site-images/screenshots-2026-11-28/lighthouse-home-mobile.json"
+    }
+  },
+  "store_changes": {
+    "metafield_definition": {
+      "id": "gid://shopify/MetafieldDefinition/546388574512",
+      "owner": "COLLECTION",
+      "namespace": "sportwear",
+      "key": "banner_mobile",
+      "name": "באנר לטלפון",
+      "type": "file_reference (Image)",
+      "storefront": "PUBLIC_READ",
+      "pinned": 5
+    },
+    "files": {
+      "sw-v3-hero-a-rtl-1.jpg": "gid://shopify/MediaImage/46537380856112",
+      "sw-v3-hero-a-ltr-1.jpg": "gid://shopify/MediaImage/46537380790576",
+      "sw-v3-hero-a-mobile-1.jpg": "gid://shopify/MediaImage/46537380823344",
+      "sw-v3-hero-c-rtl-1.jpg": "gid://shopify/MediaImage/46537380954416",
+      "sw-v3-hero-c-ltr-1.jpg": "gid://shopify/MediaImage/46537380888880",
+      "sw-v3-hero-c-mobile-1.jpg": "gid://shopify/MediaImage/46537380921648",
+      "sw-v3-banner-nba-1.jpg": "gid://shopify/MediaImage/46537380757808",
+      "sw-v3-tile-football-1.jpg": "gid://shopify/MediaImage/46537391472944",
+      "sw-v3-tile-basketball-1.jpg": "gid://shopify/MediaImage/46537391505712",
+      "sw-v3-tile-nfl-1.jpg": "gid://shopify/MediaImage/46537391538480",
+      "sw-v3-tile-kids-1.jpg": "gid://shopify/MediaImage/46537391571248",
+      "_alt": "Hebrew alt texts from the coordinator; all READY under the exact file names"
+    },
+    "nba_banner": {
+      "collection": "gid://shopify/Collection/512840827184 (nba)",
+      "metafield": "gid://shopify/Metafield/189599114133808 sportwear.banner",
+      "before": "gid://shopify/MediaImage/45306712424752 (sw-col-nba.jpg)",
+      "after": "gid://shopify/MediaImage/46537380757808 (sw-v3-banner-nba-1.jpg)",
+      "not_changed": "basketball-jerseys keeps its own banner sw-col-basketball.jpg (gid://shopify/MediaImage/45306712064304), not the NBA one. all-star and players still have sw-col-nba.jpg; NBA team pages without a banner of their own now borrow the new nba banner."
+    }
+  },
+  "template_settings": {
+    "templates/index.json > hero_slideshow": {
+      "before": {
+        "color_scheme": "scheme-day",
+        "desktop_height": "(none = auto)",
+        "blocks": {
+          "street": {
+            "image": "shopify://shop_images/sw-hero-airy-wide-20261024.png",
+            "image_ltr": "",
+            "image_mobile": "shopify://shop_images/sw-hero-rectangle-mobile-20261024.png",
+            "copy": "street",
+            "text_side": "right"
+          }
+        },
+        "block_order": ["street"]
+      },
+      "after": {
+        "color_scheme": "scheme-night",
+        "desktop_height": "3x1",
+        "blocks": {
+          "street (A)": {
+            "image": "sw-v3-hero-a-rtl-1.jpg",
+            "image_ltr": "sw-v3-hero-a-ltr-1.jpg",
+            "image_mobile": "sw-v3-hero-a-mobile-1.jpg",
+            "copy": "street (unchanged heading and buttons: football / basketball)",
+            "text_side": "auto"
+          },
+          "family (C)": {
+            "image": "sw-v3-hero-c-rtl-1.jpg",
+            "image_ltr": "sw-v3-hero-c-ltr-1.jpg",
+            "image_mobile": "sw-v3-hero-c-mobile-1.jpg",
+            "copy": "football (translated set: Football jerseys / Real Madrid, Barcelona, ...)",
+            "button_link": "football",
+            "secondary_button_link": "basketball",
+            "text_side": "auto"
+          }
+        },
+        "block_order": ["street", "family"],
+        "autoplay": "false (unchanged)"
+      },
+      "why_text_side_auto": "rtl photos have the people on the left and the text starts on the right; the ltr photos have them on the right and English text starts on the left"
+    },
+    "templates/index.json > category_tiles": {
+      "before": {
+        "football": "sw-worlds-football-20261023.png",
+        "basketball": "sw-worlds-basketball-20261023.png",
+        "kids": "sw-worlds-kids-20261023.png",
+        "nfl": "kansas-city-chiefs-patrick-mahomes-15-red-jersey-model-ice-studio.png"
+      },
+      "after": {
+        "football": "sw-v3-tile-football-1.jpg",
+        "basketball": "sw-v3-tile-basketball-1.jpg",
+        "kids": "sw-v3-tile-kids-1.jpg",
+        "nfl": "sw-v3-tile-nfl-1.jpg"
+      },
+      "note": "The section shows 4 tiles (block_order football, basketball, kids, nfl). A fifth block 'shorts' (sw-worlds-shorts-20261023.png, basketball-shorts) exists in the JSON but is not in block_order, so it is not shown; left as is. No focal point needed: 16:11 on computers is the files' own shape, the 5:4 phone crop trims only the sides."
+    }
+  },
+  "screenshots": {
+    "folder": "/home/user/deliverables/sportwear/site-images/screenshots-2026-11-28/",
+    "before": [
+      "before-home-en-desktop",
+      "before-home-ar-desktop",
+      "before-home-he-mobile",
+      "before-team-real-madrid-he-mobile",
+      "before-cart-empty-en-desktop"
+    ],
+    "after_code": [
+      "after1-home-en-desktop (headline now on the right, clear of the people)",
+      "after1-home-ar-desktop (same as before)",
+      "after1-home-he-mobile (same)",
+      "after1-team-real-madrid-he-mobile (same)",
+      "after1-cart-empty-en-desktop (same; no LTR picture set yet)"
+    ],
+    "after_images": [
+      "after2-home-he-desktop-hero",
+      "after2-home-en-desktop",
+      "after2-home-en-mobile",
+      "after2-home-ar-mobile",
+      "after2-nba-he-desktop",
+      "after2-nba-he-mobile",
+      "after3-home-he-desktop-tiles",
+      "after3-home-he-mobile-tiles",
+      "after3-home-ar-mobile-tiles"
+    ]
+  },
+  "open": [
+    "Slide C was not seen rendered: the screenshot tool shows the first slide only (autoplay off). Its photos follow the same layout as A (checked on the files).",
+    "On phones the NBA title sits close to the dunking player on the 12:5 crop; a phone banner (sportwear.banner_mobile) or a focal point on the file would give it more room.",
+    "The phone hero text overlaps the lower legs of the people in A (shirts and faces clear).",
+    "Still to wire when the files exist: promos, about and team-orders images, menu promo cards, the welcome-offer background and the LTR empty-cart picture (settings ready)."
+  ]
+}
