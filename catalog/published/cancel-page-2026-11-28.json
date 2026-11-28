@@ -13,22 +13,26 @@
     },
     "isPublished": true,
     "templateSuffix": "cancel",
-    "title": { "he": "ביטול עסקה", "en": "Cancel an order", "ar": "إلغاء صفقة" },
+    "title": {
+      "he": "ביטול עסקה",
+      "en": "Cancel an order",
+      "ar": "إلغاء صفقة"
+    },
     "seo_title": {
       "he": "ביטול עסקה: טופס הודעת ביטול",
       "en": "Cancel an order: cancellation notice form",
       "ar": "إلغاء صفقة: نموذج إشعار الإلغاء"
     },
     "seo_description": {
-      "he": "רוצים לבטל עסקה ב-SportWear? מלאו את טופס הביטול או שלחו לנו אימייל עם השם, מספר ההזמנה והפריטים. תנאי הביטול וההחזרה בעמוד משלוחים והחזרות.",
-      "en": "Want to cancel a SportWear order? Fill in the cancellation form or email us your name, order number and the items to cancel. The terms are on our Shipping & Returns page.",
-      "ar": "تريدون إلغاء طلب من SportWear؟ املؤوا نموذج الإلغاء أو راسلونا بالبريد الإلكتروني مع الاسم ورقم الطلب والقطع المراد إلغاؤها. الشروط في صفحة الشحن والإرجاع."
+      "he": "רוצים לבטל עסקה ב-SportWear? מלאו את טופס הביטול או שלחו לנו אימייל עם השם המלא ומספר תעודת הזהות. תנאי הביטול וההחזרה בעמוד משלוחים והחזרות.",
+      "en": "Want to cancel a SportWear order? Fill in the cancellation form or email us your full name and ID number. The terms are on our Shipping & Returns page.",
+      "ar": "تريدون إلغاء طلب من SportWear؟ املؤوا نموذج الإلغاء أو راسلونا بالبريد الإلكتروني مع اسمكم الكامل ورقم هويتكم. الشروط في صفحة الشحن والإرجاع."
     },
     "seo_hidden": "not set",
     "body_html": {
-      "he": "<p>אפשר לבטל עסקה בטופס הביטול או באימייל לכתובת <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. כתבו את השם המלא, מספר ההזמנה ואילו פריטים אתם מבטלים, ונאשר באימייל שקיבלנו את הודעת הביטול. תנאי הביטול וההחזרה מפורטים בעמוד <a href=\"/pages/shipping-returns\">משלוחים והחזרות</a>.</p>",
-      "en": "<p>You can cancel a purchase with the cancellation form or by email to <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. Include your full name, your order number and the items you're cancelling, and we'll confirm by email that we've received your cancellation notice. The cancellation and return terms are on the <a href=\"/en/pages/shipping-returns\">Shipping &amp; Returns</a> page.</p>",
-      "ar": "<p>يمكنكم إلغاء الصفقة عبر نموذج الإلغاء أو بالبريد الإلكتروني إلى <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. اذكروا اسمكم الكامل ورقم الطلب والقطع التي تلغونها، وسنؤكد لكم بالبريد الإلكتروني استلام إشعار الإلغاء. تجدون شروط الإلغاء والإرجاع في صفحة <a href=\"/ar/pages/shipping-returns\">الشحن والإرجاع</a>.</p>"
+      "he": "<p>אפשר לבטל עסקה בטופס הביטול או באימייל לכתובת <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. בהודעת הביטול צריך לכתוב רק את השם המלא ואת מספר תעודת הזהות. מספר ההזמנה והפריטים שאתם מבטלים לא חובה, אבל הם עוזרים לנו לטפל בביטול מהר יותר. נאשר באימייל שקיבלנו את הודעת הביטול. תנאי הביטול וההחזרה מפורטים בעמוד <a href=\"/pages/shipping-returns\">משלוחים והחזרות</a>.</p>",
+      "en": "<p>You can cancel a purchase with the cancellation form or by email to <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. A cancellation notice only needs your full name and ID number. Your order number and the items you're cancelling are optional, but they help us handle the cancellation faster. We'll confirm by email that we've received your cancellation notice. The cancellation and return terms are on the <a href=\"/en/pages/shipping-returns\">Shipping &amp; Returns</a> page.</p>",
+      "ar": "<p>يمكنكم إلغاء الصفقة عبر نموذج الإلغاء أو بالبريد الإلكتروني إلى <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. يكفي أن يتضمن إشعار الإلغاء اسمكم الكامل ورقم هويتكم. رقم الطلب والقطع التي تلغونها اختيارية، لكنها تساعدنا على معالجة الإلغاء بسرعة أكبر. سنؤكد لكم بالبريد الإلكتروني استلام إشعار الإلغاء. تجدون شروط الإلغاء والإرجاع في صفحة <a href=\"/ar/pages/shipping-returns\">الشحن والإرجاع</a>.</p>"
     },
     "email_source": "Theme settings > support_email on the live theme (Yonatan@SimpleRefueling.com); change the page text if that address changes",
     "translations": "en and ar registered with translationsRegister: title, body_html, meta_title, meta_description (handle not translated, like the other pages)"
@@ -42,7 +46,11 @@
       "id": "gid://shopify/MenuItem/873739354416",
       "type": "PAGE",
       "resourceId": "gid://shopify/Page/164621975856",
-      "title": { "he": "ביטול עסקה", "en": "Cancel an Order", "ar": "إلغاء صفقة" },
+      "title": {
+        "he": "ביטול עסקה",
+        "en": "Cancel an Order",
+        "ar": "إلغاء صفقة"
+      },
       "translations_resource": "gid://shopify/Link/873739354416"
     },
     "before_items": [
@@ -130,8 +138,54 @@
       "templates/page.cancel.json": "new",
       "assets/content-form.js": "changed: a control's own data-error-required message wins (the confirmation checkbox)",
       "locales/he.default.json, en.json, ar.json": "added the cancellation.* namespace only (jq on the theme's own copy; its other keys, e.g. home.*, which differ from the repo, untouched)",
-      "locales/en.default.schema.json, he.schema.json": "added sections.cancellation_form.name only"
+      "locales/en.default.schema.json, he.schema.json": "added sections.cancellation_form.name only",
+      "assets/cancellation-form.css": "new (second round)"
     },
-    "before": "the two new files did not exist; assets/content-form.js md5 560c9176006a6c262d8573d289419e89 (same as repo HEAD 2eb0885)"
+    "before": "the two new files did not exist; assets/content-form.js md5 560c9176006a6c262d8573d289419e89 (same as repo HEAD 2eb0885)",
+    "latest_theme_commit": "7d681ab79fcfea8ba561ad0f43e8635d79590427"
+  },
+  "law": {
+    "source": "https://he.wikisource.org/wiki/חוק_הגנת_הצרכן (raw wikitext fetched 2026-11-28), section 14ט \"דרכי ביטול עסקה וחובת גילוי\" (תיקון: תשע״ז־4)",
+    "14ט(ב)": "לעניין עסקה שניתן להתקשר לגביה עם צרכן באינטרנט, ייצור עוסק בדף הראשי של אתר האינטרנט שלו קישור ייעודי שבאמצעותו ניתן לשלוח הודעת ביטול בהתאם להוראות סעיף קטן (א)(5), שימוקם באופן מובלט וברור.",
+    "14ט(ג)": "בהודעת ביטול יפרט הצרכן את שמו ומספר הזהות שלו, ואם נמסרה הודעת הביטול בעל פה כאמור בסעיף קטן (א)(1) – פרט מזהה נוסף אם הוסכם עליו עם הצרכן בעת ההתקשרות; השר, באישור ועדת הכלכלה של הכנסת, רשאי לקבוע הוראות לעניין פרטים נוספים שעל צרכן למסור בהודעת הביטול.",
+    "14ט(ה)(2)": "אם יש לעוסק אתר אינטרנט – בדף הראשי של האתר, ואם ניתן להתקשר בעסקה באינטרנט כאמור בסעיף קטן (ב) – בסמוך לקישור הייעודי כאמור באותו סעיף קטן.",
+    "note": "14ט(ה)(2) asks for the information of 14ט(ד) (the ways to send a cancellation notice, their contact details and the details to include) on the home page next to the dedicated link. Today the footer shows the link next to the phone and email chips, but not the details to include (name and ID number). Not changed here; for the owner or the lawyer."
+  },
+  "changes_2026_11_28_second_round": {
+    "why": "Coordinator, after 14ט(ג): a business may ask only for the name and ID number in a cancellation notice.",
+    "form": "Required: full name, ID number (new field contact[id_number], 9 digits, inputmode numeric, pattern [0-9]{9}), and email only because Shopify's contact form needs it to send (hint: \"כדי שנוכל לאשר לכם את הביטול\"). Optional: phone, order number, items, reason. The confirmation checkbox was removed. CSS moved from {% stylesheet %} to assets/cancellation-form.css, loaded by the section.",
+    "theme_commits": ["b80673bafa60bf6c58bd6f5f5ad256f957b8a065", "7d681ab79fcfea8ba561ad0f43e8635d79590427"],
+    "theme_files": {
+      "sections/cancellation-form.liquid": "rewritten (before: md5 8130d37368f51f9a0a0696520d26d233, theme commit 220ce1aa)",
+      "assets/cancellation-form.css": "new",
+      "assets/content-form.js": "a control's own data-error-invalid message wins too (before: md5 173dd02f266fba9a6259d952c1dc71ac)",
+      "locales/he.default.json, en.json, ar.json": "cancellation.form only: added id_number, id_number_hint, id_number_error, email_hint; reason no longer says optional; removed confirm, confirm_value, confirm_error"
+    },
+    "page_before": {
+      "body_html": {
+        "he": "<p>אפשר לבטל עסקה בטופס הביטול או באימייל לכתובת <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. כתבו את השם המלא, מספר ההזמנה ואילו פריטים אתם מבטלים, ונאשר באימייל שקיבלנו את הודעת הביטול. תנאי הביטול וההחזרה מפורטים בעמוד <a href=\"/pages/shipping-returns\">משלוחים והחזרות</a>.</p>",
+        "en": "<p>You can cancel a purchase with the cancellation form or by email to <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. Include your full name, your order number and the items you're cancelling, and we'll confirm by email that we've received your cancellation notice. The cancellation and return terms are on the <a href=\"/en/pages/shipping-returns\">Shipping &amp; Returns</a> page.</p>",
+        "ar": "<p>يمكنكم إلغاء الصفقة عبر نموذج الإلغاء أو بالبريد الإلكتروني إلى <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. اذكروا اسمكم الكامل ورقم الطلب والقطع التي تلغونها، وسنؤكد لكم بالبريد الإلكتروني استلام إشعار الإلغاء. تجدون شروط الإلغاء والإرجاع في صفحة <a href=\"/ar/pages/shipping-returns\">الشحن والإرجاع</a>.</p>"
+      },
+      "seo_description": {
+        "he": "רוצים לבטל עסקה ב-SportWear? מלאו את טופס הביטול או שלחו לנו אימייל עם השם, מספר ההזמנה והפריטים. תנאי הביטול וההחזרה בעמוד משלוחים והחזרות.",
+        "en": "Want to cancel a SportWear order? Fill in the cancellation form or email us your name, order number and the items to cancel. The terms are on our Shipping & Returns page.",
+        "ar": "تريدون إلغاء طلب من SportWear؟ املؤوا نموذج الإلغاء أو راسلونا بالبريد الإلكتروني مع الاسم ورقم الطلب والقطع المراد إلغاؤها. الشروط في صفحة الشحن والإرجاع."
+      }
+    },
+    "page_after": {
+      "body_html": {
+        "he": "<p>אפשר לבטל עסקה בטופס הביטול או באימייל לכתובת <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. בהודעת הביטול צריך לכתוב רק את השם המלא ואת מספר תעודת הזהות. מספר ההזמנה והפריטים שאתם מבטלים לא חובה, אבל הם עוזרים לנו לטפל בביטול מהר יותר. נאשר באימייל שקיבלנו את הודעת הביטול. תנאי הביטול וההחזרה מפורטים בעמוד <a href=\"/pages/shipping-returns\">משלוחים והחזרות</a>.</p>",
+        "en": "<p>You can cancel a purchase with the cancellation form or by email to <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. A cancellation notice only needs your full name and ID number. Your order number and the items you're cancelling are optional, but they help us handle the cancellation faster. We'll confirm by email that we've received your cancellation notice. The cancellation and return terms are on the <a href=\"/en/pages/shipping-returns\">Shipping &amp; Returns</a> page.</p>",
+        "ar": "<p>يمكنكم إلغاء الصفقة عبر نموذج الإلغاء أو بالبريد الإلكتروني إلى <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>. يكفي أن يتضمن إشعار الإلغاء اسمكم الكامل ورقم هويتكم. رقم الطلب والقطع التي تلغونها اختيارية، لكنها تساعدنا على معالجة الإلغاء بسرعة أكبر. سنؤكد لكم بالبريد الإلكتروني استلام إشعار الإلغاء. تجدون شروط الإلغاء والإرجاع في صفحة <a href=\"/ar/pages/shipping-returns\">الشحن والإرجاع</a>.</p>"
+      },
+      "seo_description": {
+        "he": "רוצים לבטל עסקה ב-SportWear? מלאו את טופס הביטול או שלחו לנו אימייל עם השם המלא ומספר תעודת הזהות. תנאי הביטול וההחזרה בעמוד משלוחים והחזרות.",
+        "en": "Want to cancel a SportWear order? Fill in the cancellation form or email us your full name and ID number. The terms are on our Shipping & Returns page.",
+        "ar": "تريدون إلغاء طلب من SportWear؟ املؤوا نموذج الإلغاء أو راسلونا بالبريد الإلكتروني مع اسمكم الكامل ورقم هويتكم. الشروط في صفحة الشحن والإرجاع."
+      },
+      "how": "pageUpdate (he body and global.description_tag), then translationsRegister en/ar for body_html and meta_description with the new digests"
+    },
+    "screenshots": "theme_screenshot of the saved live theme: he mobile, en desktop, he desktop: the asset CSS applies (760px column, two columns from 750px, inputs 48px tall, button 52px); no checkbox any more"
   }
 }
