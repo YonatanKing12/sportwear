@@ -14,8 +14,9 @@ Answer in Hebrew and address them in the plural (אתם) unless they say otherwi
     2026-09-29 (bca8d7c): an UNLISTED product "הדפסת שם אישי בגב" and the theme setting
     `personalization_variant_id`. This was originally name-only. On 2026-11-06 the owner approved
     name and number together for the same ₪35 per shirt, restricted to exact `sport:football` products
-    of type `Football Jersey` or `Football Kit` (shirt only). NBA/NFL/shorts do not qualify. This update
-    is implemented in unpublished preview 189466116400, not the live theme. See
+    of type `Football Jersey` or `Football Kit` (shirt only). NBA/NFL/shorts do not qualify. Live on the
+    published theme (checked 2026-11-28: cart pairs the ₪35 line with its shirt). The printing product is
+    "הדפסת שם ומספר בגב" (15316377993520, variant 67877546656048, renamed 28.11 with en/ar). See
     `design/personalization-2026-11-06.md`; no patch printing.
 - **Audience:** sports fans. Kids 6–12 (bought by parents), 12–18, 18–26 and 26+ (owner's
   estimate), plus amateur teams ordering in bulk.
