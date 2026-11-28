@@ -111,7 +111,24 @@
                 assign has_channels = true
               endif
             -%}
-            {%- if has_channels or block.settings.text != blank or request.design_mode -%}
+            {%- liquid
+              # Consumer Protection Law 14ט(ה)(2): the ways to cancel and the details to give, next to the
+              # dedicated cancellation link (section setting cancellation_page). Ways follow the channels shown.
+              assign cancellation_page = section.settings.cancellation_page
+              assign cancellation_line = ''
+              if cancellation_page != blank
+                if settings.support_email != blank and settings.support_phone != blank
+                  assign cancellation_line = 'footer.cancellation.form_email_phone_html' | t: url: cancellation_page.url
+                elsif settings.support_email != blank
+                  assign cancellation_line = 'footer.cancellation.form_email_html' | t: url: cancellation_page.url
+                elsif settings.support_phone != blank
+                  assign cancellation_line = 'footer.cancellation.form_phone_html' | t: url: cancellation_page.url
+                else
+                  assign cancellation_line = 'footer.cancellation.form_html' | t: url: cancellation_page.url
+                endif
+              endif
+            -%}
+            {%- if has_channels or block.settings.text != blank or cancellation_line != blank or request.design_mode -%}
               <div class="footer__contact-block" {{ block.shopify_attributes }}>
                 <h2 class="visually-hidden">{{ contact_heading }}</h2>
                 {%- if has_channels -%}
@@ -154,6 +171,9 @@
                 {%- endif -%}
                 {%- if block.settings.text != blank -%}
                   <div class="footer__text footer__hours">{{ block.settings.text }}</div>
+                {%- endif -%}
+                {%- if cancellation_line != blank -%}
+                  <p class="footer__text footer__hours">{{ cancellation_line }}</p>
                 {%- endif -%}
               </div>
             {%- endif -%}
@@ -725,6 +745,12 @@
       "id": "accessibility_page",
       "label": "t:sections.footer.settings.accessibility_page.label",
       "info": "t:sections.footer.settings.accessibility_page.info"
+    },
+    {
+      "type": "page",
+      "id": "cancellation_page",
+      "label": "t:sections.footer.settings.cancellation_page.label",
+      "info": "t:sections.footer.settings.cancellation_page.info"
     },
     {
       "type": "paragraph",

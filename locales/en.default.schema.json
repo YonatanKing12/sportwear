@@ -263,6 +263,10 @@
         },
         "business_info": {
           "content": "The business name, business ID and address at the bottom come from Theme settings > Business details."
+        },
+        "cancellation_page": {
+          "label": "Cancellation page",
+          "info": "Linked from a short line under the contact details that says how to cancel a purchase and which details to give (Consumer Protection Law, section 14ט). Leave empty to hide the line."
         }
       },
       "blocks": {

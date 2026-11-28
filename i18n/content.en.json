@@ -23,6 +23,12 @@
       "no_contact": "To show contact details here, add a phone number, email or WhatsApp number in Theme settings > Business details.",
       "accessibility_page": "Choose your accessibility statement page in the footer settings, so it's linked from every page as Israeli law requires. This note is only shown in the theme editor.",
       "business_details": "Add the business name, business ID and address in Theme settings > Business details. The law requires showing them on the site. This note only shows in the theme editor."
+    },
+    "cancellation": {
+      "form_email_phone_html": "To cancel a purchase: use the <a href=\"{{ url }}\">form on our site</a>, or the email or phone above. Include your full name and ID number.",
+      "form_email_html": "To cancel a purchase: use the <a href=\"{{ url }}\">form on our site</a> or the email above. Include your full name and ID number.",
+      "form_phone_html": "To cancel a purchase: use the <a href=\"{{ url }}\">form on our site</a> or the phone above. Include your full name and ID number.",
+      "form_html": "To cancel a purchase: use the <a href=\"{{ url }}\">form on our site</a>. Include your full name and ID number."
     }
   },
   "pages": {
