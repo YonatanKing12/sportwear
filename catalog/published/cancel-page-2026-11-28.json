@@ -142,14 +142,14 @@
       "assets/cancellation-form.css": "new (second round)"
     },
     "before": "the two new files did not exist; assets/content-form.js md5 560c9176006a6c262d8573d289419e89 (same as repo HEAD 2eb0885)",
-    "latest_theme_commit": "7d681ab79fcfea8ba561ad0f43e8635d79590427"
+    "latest_theme_commit": "b30fca0bc5c6054e4a166df489ed4f7299b846e5"
   },
   "law": {
     "source": "https://he.wikisource.org/wiki/חוק_הגנת_הצרכן (raw wikitext fetched 2026-11-28), section 14ט \"דרכי ביטול עסקה וחובת גילוי\" (תיקון: תשע״ז־4)",
     "14ט(ב)": "לעניין עסקה שניתן להתקשר לגביה עם צרכן באינטרנט, ייצור עוסק בדף הראשי של אתר האינטרנט שלו קישור ייעודי שבאמצעותו ניתן לשלוח הודעת ביטול בהתאם להוראות סעיף קטן (א)(5), שימוקם באופן מובלט וברור.",
     "14ט(ג)": "בהודעת ביטול יפרט הצרכן את שמו ומספר הזהות שלו, ואם נמסרה הודעת הביטול בעל פה כאמור בסעיף קטן (א)(1) – פרט מזהה נוסף אם הוסכם עליו עם הצרכן בעת ההתקשרות; השר, באישור ועדת הכלכלה של הכנסת, רשאי לקבוע הוראות לעניין פרטים נוספים שעל צרכן למסור בהודעת הביטול.",
     "14ט(ה)(2)": "אם יש לעוסק אתר אינטרנט – בדף הראשי של האתר, ואם ניתן להתקשר בעסקה באינטרנט כאמור בסעיף קטן (ב) – בסמוך לקישור הייעודי כאמור באותו סעיף קטן.",
-    "note": "14ט(ה)(2) asks for the information of 14ט(ד) (the ways to send a cancellation notice, their contact details and the details to include) on the home page next to the dedicated link. Today the footer shows the link next to the phone and email chips, but not the details to include (name and ID number). Not changed here; for the owner or the lawyer."
+    "note": "14ט(ה)(2): the ways to cancel, their contact details and the details to give appear on the home page next to the dedicated link. Done in round 3: a line in the footer's contact block, under the phone and email (see changes_2026_11_28_third_round)."
   },
   "changes_2026_11_28_second_round": {
     "why": "Coordinator, after 14ט(ג): a business may ask only for the name and ID number in a cancellation notice.",
@@ -187,5 +187,19 @@
       "how": "pageUpdate (he body and global.description_tag), then translationsRegister en/ar for body_html and meta_description with the new digests"
     },
     "screenshots": "theme_screenshot of the saved live theme: he mobile, en desktop, he desktop: the asset CSS applies (760px column, two columns from 750px, inputs 48px tall, button 52px); no checkbox any more"
+  },
+  "changes_2026_11_28_third_round": {
+    "why": "Coordinator: 14ט(ה)(2), the information of 14ט(ד) on the home page next to the dedicated link.",
+    "footer": "sections/footer.liquid: new section setting cancellation_page (page picker, like accessibility_page); when set, the contact block ends with a quiet line (existing classes footer__text footer__hours: muted, 12px) naming the ways the footer shows (the form on the site, linked to the page's localized URL, plus the email and/or phone when those theme settings are filled) and the details to give (full name and ID number). Contrast of the muted text on the footer background: 6.2:1 (#505951 on #eeede7).",
+    "footer_group": "sections/footer-group.json: cancellation_page = \"cancel\" (added; nothing else changed)",
+    "locale_keys": "footer.cancellation.form_email_phone_html / form_email_html / form_phone_html / form_html (he/en/ar), sections.footer.settings.cancellation_page.label/info (en/he schema), added by jq on the theme's own files, re-read in the same script",
+    "text": {
+      "he": "ביטול עסקה: <a>בטופס באתר</a>, במייל או בטלפון שלמעלה. יש לציין שם מלא ומספר תעודת זהות.",
+      "en": "To cancel a purchase: use the <a>form on our site</a>, or the email or phone above. Include your full name and ID number.",
+      "ar": "لإلغاء الصفقة: عبر <a>النموذج في الموقع</a> أو البريد الإلكتروني أو الهاتف أعلاه. يجب ذكر الاسم الكامل ورقم الهوية."
+    },
+    "before": "sections/footer.liquid md5 859a0c763623c09ac9a3dff3383bc2d2 (same as repo HEAD); footer-group.json had no cancellation_page",
+    "theme_commit": "b30fca0bc5c6054e4a166df489ed4f7299b846e5",
+    "screenshots": "saved live theme: /pages/about he mobile and / he mobile (the line under the phone and email chips, link underlined), /en/pages/cancel en desktop (the line under the chips at the end of the footer row; layout unchanged)"
   }
 }
