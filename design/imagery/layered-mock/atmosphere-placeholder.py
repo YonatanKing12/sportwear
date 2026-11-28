@@ -35,6 +35,11 @@ def blur(a, r):
     return np.asarray(img.filter(ImageFilter.GaussianBlur(r)), dtype=np.float32) / 255.0
 
 
+def blur_rgb(a, r):
+    img = Image.fromarray((np.clip(a, 0, 1) * 255).astype('uint8'))
+    return np.asarray(img.filter(ImageFilter.GaussianBlur(r)), dtype=np.float32) / 255.0
+
+
 def fbm(w, h, seed, octaves=5, base=6):
     """Soft fractal noise in 0-1: layered upscaled random grids."""
     rng = np.random.default_rng(seed)
@@ -94,6 +99,15 @@ def floor(w, h, size, kind, seed):
         arc = (np.abs(r - 1.55) < px * 1.6 * h / 600) & (z > 2.2)
         base = np.abs(z - 7.5) < z * 0.012
         lines = np.where(below, (key | arc | base).astype(np.float32), 0)
+    elif kind == 'yards':
+        stripes = (np.floor(z * 1.2) % 2).astype(np.float32)
+        near = np.clip(1 - (z - 1) / 4, 0, 1)
+        shade = np.where(below, 0.84 + 0.16 * (stripes * near + 0.5 * (1 - near)), 1)
+        yard = (np.abs((z * 1.2) % 1) < 0.05 / np.maximum(z, 1) * 3) & (z < 5)   # yard lines across the field
+        side = np.abs(np.abs(xw) - 2.2) < px * 1.3 * h / 600                       # the sidelines, coming at us
+        lines = np.where(below, (yard | side).astype(np.float32), 0)
+    elif kind in ('confetti', 'rays'):
+        shade = np.where(below, 0.9, 1)                                             # a plain glossy floor
     # fade the floor into the haze towards the horizon
     fade = np.clip((yy - hz) / (h * 0.25), 0, 1)
     return shade, blur(lines * fade, max(0.6, h / 900)), fade * below
@@ -109,7 +123,7 @@ def atmosphere(name, size, seed=21):
     # a deep base: the palette's darkest stop at the edges, its warmest in the middle band
     mid = stops[2] if len(stops) > 2 else stops[-1]
     base = stops[0][None, None] + (mid - stops[0])[None, None] * (np.exp(-((u - 0.5) / 0.38) ** 2) * np.exp(-((v - 0.45) / 0.5) ** 2))[..., None] * 0.55
-    kind = 'court' if pal.get('pattern') == 'court' else 'pitch'
+    kind = pal.get('pattern') if pal.get('pattern') in ('court', 'yards', 'confetti', 'rays') else 'pitch'
     shade, lines, floor_mask = floor(w, h, size, kind, seed)
     img = base * shade[..., None]
     # the floor takes the palette's second stop, lit from the middle
@@ -144,6 +158,26 @@ def atmosphere(name, size, seed=21):
     dust[ys, xs] = rng.random(n)
     dust = blur(dust, max(0.8, h / 700)) * 6 * b
     img += dust[..., None] * 0.5
+    if kind == 'confetti':
+        # soft out-of-focus confetti in the accent and glow colours
+        bok = np.zeros((h, w, 3), np.float32)
+        for k in range(int(w * h / 9000)):
+            cx, cy = rng.uniform(0, w), rng.uniform(0, h * 0.85)
+            r = rng.uniform(h * 0.008, h * 0.03)
+            col = accent if rng.random() < 0.5 else glow
+            x0, x1 = int(max(0, cx - r)), int(min(w, cx + r + 1))
+            y0, y1 = int(max(0, cy - r)), int(min(h, cy + r + 1))
+            sub_y, sub_x = np.mgrid[y0:y1, x0:x1]
+            disc = np.clip(1 - np.hypot(sub_x - cx, sub_y - cy) / r, 0, 1) ** 0.6
+            bok[y0:y1, x0:x1] += disc[..., None] * col * rng.uniform(0.15, 0.45)
+        img = 1 - (1 - img) * (1 - np.clip(blur_rgb(bok, h / 300), 0, 1))
+    if kind == 'rays':
+        fan = beams(w, h, [(0.5, -0.4, 90 + a, 3, 0.8) for a in (-40, -26, -13, 0, 13, 26, 40)], seed)
+        img = 1 - (1 - img) * (1 - accent[None, None] * fan[..., None] * 0.35)
+    if pal.get('tone') == 'sepia':
+        lum = img @ np.array([0.299, 0.587, 0.114], np.float32)
+        sep = np.stack([lum * 1.07 + 0.04, lum * 0.88 + 0.02, lum * 0.66], axis=-1)
+        img = img * 0.3 + sep * 0.7
     # vignette and grain
     vig = ((u - 0.5) * 2) ** 2 * 0.45 + ((v - 0.5) * 2) ** 2 * 0.3
     img *= (1 - np.clip(vig, 0, 1) * 0.6)[..., None]
@@ -154,7 +188,7 @@ def atmosphere(name, size, seed=21):
 def main():
     out = Path(sys.argv[1])
     out.mkdir(parents=True, exist_ok=True)
-    names = sys.argv[2:] or ['la-liga', 'premier-league', 'nba']
+    names = sys.argv[2:] or [b.get('palette', b['name']) for b in CFG['banners']]
     for name in names:
         for size in SIZES:
             atmosphere(name, size).save(out / f'{name}-atmo-{size}.jpg', quality=84, optimize=True, progressive=True)

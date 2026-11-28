@@ -1,0 +1,453 @@
+{
+  "definitions": {
+    "banner_layer": {
+      "id": "gid://shopify/MetafieldDefinition/546513846576",
+      "created": false
+    },
+    "banner_layer_mobile": {
+      "id": "gid://shopify/MetafieldDefinition/546513879344",
+      "created": false
+    }
+  },
+  "files": {
+    "la-liga": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541498679600",
+        "file": "la-liga-atmo-desktop.jpg",
+        "filename": "sw-layered-la-liga-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541498712368",
+        "file": "la-liga-atmo-mobile.jpg",
+        "filename": "sw-layered-la-liga-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541498745136",
+        "file": "la-liga-shirts-desktop.png",
+        "filename": "sw-layered-la-liga-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541971783984",
+        "file": "la-liga-shirts-mobile.png",
+        "filename": "sw-layered-la-liga-shirts-mobile.png"
+      }
+    },
+    "premier-league": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541498810672",
+        "file": "premier-league-atmo-desktop.jpg",
+        "filename": "sw-layered-premier-league-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541498843440",
+        "file": "premier-league-atmo-mobile.jpg",
+        "filename": "sw-layered-premier-league-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541498876208",
+        "file": "premier-league-shirts-desktop.png",
+        "filename": "sw-layered-premier-league-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541971816752",
+        "file": "premier-league-shirts-mobile.png",
+        "filename": "sw-layered-premier-league-shirts-mobile.png"
+      }
+    },
+    "serie-a": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541498941744",
+        "file": "serie-a-atmo-desktop.jpg",
+        "filename": "sw-layered-serie-a-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541498974512",
+        "file": "serie-a-atmo-mobile.jpg",
+        "filename": "sw-layered-serie-a-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541499007280",
+        "file": "serie-a-shirts-desktop.png",
+        "filename": "sw-layered-serie-a-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541971849520",
+        "file": "serie-a-shirts-mobile.png",
+        "filename": "sw-layered-serie-a-shirts-mobile.png"
+      }
+    },
+    "bundesliga": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541499072816",
+        "file": "bundesliga-atmo-desktop.jpg",
+        "filename": "sw-layered-bundesliga-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541499105584",
+        "file": "bundesliga-atmo-mobile.jpg",
+        "filename": "sw-layered-bundesliga-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541499138352",
+        "file": "bundesliga-shirts-desktop.png",
+        "filename": "sw-layered-bundesliga-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541971882288",
+        "file": "bundesliga-shirts-mobile.png",
+        "filename": "sw-layered-bundesliga-shirts-mobile.png"
+      }
+    },
+    "ligue-1": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541499203888",
+        "file": "ligue-1-atmo-desktop.jpg",
+        "filename": "sw-layered-ligue-1-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541499236656",
+        "file": "ligue-1-atmo-mobile.jpg",
+        "filename": "sw-layered-ligue-1-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541499269424",
+        "file": "ligue-1-shirts-desktop.png",
+        "filename": "sw-layered-ligue-1-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541971915056",
+        "file": "ligue-1-shirts-mobile.png",
+        "filename": "sw-layered-ligue-1-shirts-mobile.png"
+      }
+    },
+    "primeira-liga": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541500121392",
+        "file": "primeira-liga-atmo-desktop.jpg",
+        "filename": "sw-layered-primeira-liga-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541500154160",
+        "file": "primeira-liga-atmo-mobile.jpg",
+        "filename": "sw-layered-primeira-liga-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541500186928",
+        "file": "primeira-liga-shirts-desktop.png",
+        "filename": "sw-layered-primeira-liga-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541971947824",
+        "file": "primeira-liga-shirts-mobile.png",
+        "filename": "sw-layered-primeira-liga-shirts-mobile.png"
+      }
+    },
+    "israeli-premier-league": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541500252464",
+        "file": "israeli-premier-league-atmo-desktop.jpg",
+        "filename": "sw-layered-israeli-premier-league-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541500285232",
+        "file": "israeli-premier-league-atmo-mobile.jpg",
+        "filename": "sw-layered-israeli-premier-league-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541500318000",
+        "file": "israeli-premier-league-shirts-desktop.png",
+        "filename": "sw-layered-israeli-premier-league-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541971980592",
+        "file": "israeli-premier-league-shirts-mobile.png",
+        "filename": "sw-layered-israeli-premier-league-shirts-mobile.png"
+      }
+    },
+    "other-leagues": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541500383536",
+        "file": "other-leagues-atmo-desktop.jpg",
+        "filename": "sw-layered-other-leagues-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541500416304",
+        "file": "other-leagues-atmo-mobile.jpg",
+        "filename": "sw-layered-other-leagues-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541500449072",
+        "file": "other-leagues-shirts-desktop.png",
+        "filename": "sw-layered-other-leagues-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541972013360",
+        "file": "other-leagues-shirts-mobile.png",
+        "filename": "sw-layered-other-leagues-shirts-mobile.png"
+      }
+    },
+    "national-teams": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541500514608",
+        "file": "national-teams-atmo-desktop.jpg",
+        "filename": "sw-layered-national-teams-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541500547376",
+        "file": "national-teams-atmo-mobile.jpg",
+        "filename": "sw-layered-national-teams-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541500580144",
+        "file": "national-teams-shirts-desktop.png",
+        "filename": "sw-layered-national-teams-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541972046128",
+        "file": "national-teams-shirts-mobile.png",
+        "filename": "sw-layered-national-teams-shirts-mobile.png"
+      }
+    },
+    "football": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541500645680",
+        "file": "football-atmo-desktop.jpg",
+        "filename": "sw-layered-football-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541500678448",
+        "file": "football-atmo-mobile.jpg",
+        "filename": "sw-layered-football-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541500711216",
+        "file": "football-shirts-desktop.png",
+        "filename": "sw-layered-football-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541972078896",
+        "file": "football-shirts-mobile.png",
+        "filename": "sw-layered-football-shirts-mobile.png"
+      }
+    },
+    "basketball": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541501268272",
+        "file": "basketball-atmo-desktop.jpg",
+        "filename": "sw-layered-basketball-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541501301040",
+        "file": "basketball-atmo-mobile.jpg",
+        "filename": "sw-layered-basketball-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541501333808",
+        "file": "basketball-shirts-desktop.png",
+        "filename": "sw-layered-basketball-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541972111664",
+        "file": "basketball-shirts-mobile.png",
+        "filename": "sw-layered-basketball-shirts-mobile.png"
+      }
+    },
+    "nba": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541501399344",
+        "file": "nba-atmo-desktop.jpg",
+        "filename": "sw-layered-nba-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541501432112",
+        "file": "nba-atmo-mobile.jpg",
+        "filename": "sw-layered-nba-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541501464880",
+        "file": "nba-shirts-desktop.png",
+        "filename": "sw-layered-nba-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541972144432",
+        "file": "nba-shirts-mobile.png",
+        "filename": "sw-layered-nba-shirts-mobile.png"
+      }
+    },
+    "nfl": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541501530416",
+        "file": "nfl-atmo-desktop.jpg",
+        "filename": "sw-layered-nfl-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541501563184",
+        "file": "nfl-atmo-mobile.jpg",
+        "filename": "sw-layered-nfl-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541501595952",
+        "file": "nfl-shirts-desktop.png",
+        "filename": "sw-layered-nfl-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541972177200",
+        "file": "nfl-shirts-mobile.png",
+        "filename": "sw-layered-nfl-shirts-mobile.png"
+      }
+    },
+    "kids": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541501661488",
+        "file": "kids-atmo-desktop.jpg",
+        "filename": "sw-layered-kids-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541501694256",
+        "file": "kids-atmo-mobile.jpg",
+        "filename": "sw-layered-kids-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541501727024",
+        "file": "kids-shirts-desktop.png",
+        "filename": "sw-layered-kids-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541972209968",
+        "file": "kids-shirts-mobile.png",
+        "filename": "sw-layered-kids-shirts-mobile.png"
+      }
+    },
+    "kids-basketball": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541501792560",
+        "file": "kids-basketball-atmo-desktop.jpg",
+        "filename": "sw-layered-kids-basketball-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541501825328",
+        "file": "kids-basketball-atmo-mobile.jpg",
+        "filename": "sw-layered-kids-basketball-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541501858096",
+        "file": "kids-basketball-shirts-desktop.png",
+        "filename": "sw-layered-kids-basketball-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541972242736",
+        "file": "kids-basketball-shirts-mobile.png",
+        "filename": "sw-layered-kids-basketball-shirts-mobile.png"
+      }
+    },
+    "shorts": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541502382384",
+        "file": "shorts-atmo-desktop.jpg",
+        "filename": "sw-layered-shorts-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541502415152",
+        "file": "shorts-atmo-mobile.jpg",
+        "filename": "sw-layered-shorts-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541502447920",
+        "file": "shorts-shirts-desktop.png",
+        "filename": "sw-layered-shorts-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541972275504",
+        "file": "shorts-shirts-mobile.png",
+        "filename": "sw-layered-shorts-shirts-mobile.png"
+      }
+    },
+    "retro": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541502513456",
+        "file": "retro-atmo-desktop.jpg",
+        "filename": "sw-layered-retro-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541502546224",
+        "file": "retro-atmo-mobile.jpg",
+        "filename": "sw-layered-retro-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541502578992",
+        "file": "retro-shirts-desktop.png",
+        "filename": "sw-layered-retro-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541972308272",
+        "file": "retro-shirts-mobile.png",
+        "filename": "sw-layered-retro-shirts-mobile.png"
+      }
+    },
+    "city-edition": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541502644528",
+        "file": "city-edition-atmo-desktop.jpg",
+        "filename": "sw-layered-city-edition-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541502677296",
+        "file": "city-edition-atmo-mobile.jpg",
+        "filename": "sw-layered-city-edition-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541502710064",
+        "file": "city-edition-shirts-desktop.png",
+        "filename": "sw-layered-city-edition-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541972341040",
+        "file": "city-edition-shirts-mobile.png",
+        "filename": "sw-layered-city-edition-shirts-mobile.png"
+      }
+    },
+    "new": {
+      "banner": {
+        "id": "gid://shopify/MediaImage/46541502775600",
+        "file": "new-atmo-desktop.jpg",
+        "filename": "sw-layered-new-atmo-desktop.jpg"
+      },
+      "banner_mobile": {
+        "id": "gid://shopify/MediaImage/46541502808368",
+        "file": "new-atmo-mobile.jpg",
+        "filename": "sw-layered-new-atmo-mobile.jpg"
+      },
+      "banner_layer": {
+        "id": "gid://shopify/MediaImage/46541502841136",
+        "file": "new-shirts-desktop.png",
+        "filename": "sw-layered-new-shirts-desktop.png"
+      },
+      "banner_layer_mobile": {
+        "id": "gid://shopify/MediaImage/46541972373808",
+        "file": "new-shirts-mobile.png",
+        "filename": "sw-layered-new-shirts-mobile.png"
+      }
+    }
+  },
+  "deleted_files": [
+    "gid://shopify/MediaImage/46541498777904",
+    "gid://shopify/MediaImage/46541498908976",
+    "gid://shopify/MediaImage/46541499040048",
+    "gid://shopify/MediaImage/46541499171120",
+    "gid://shopify/MediaImage/46541499302192",
+    "gid://shopify/MediaImage/46541500219696",
+    "gid://shopify/MediaImage/46541500350768",
+    "gid://shopify/MediaImage/46541500481840",
+    "gid://shopify/MediaImage/46541500612912",
+    "gid://shopify/MediaImage/46541500743984",
+    "gid://shopify/MediaImage/46541501366576",
+    "gid://shopify/MediaImage/46541501497648",
+    "gid://shopify/MediaImage/46541501628720",
+    "gid://shopify/MediaImage/46541501759792",
+    "gid://shopify/MediaImage/46541501890864",
+    "gid://shopify/MediaImage/46541502480688",
+    "gid://shopify/MediaImage/46541502611760",
+    "gid://shopify/MediaImage/46541502742832",
+    "gid://shopify/MediaImage/46541502873904"
+  ]
+}

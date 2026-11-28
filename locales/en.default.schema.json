@@ -100,6 +100,10 @@
           "label": "Show banner",
           "info": "Shows a wide picture at the top with the title on it: the collection's banner (metafield \"Banner\", Products > Collections), else its own image. On phones the metafield \"Phone banner\" replaces it when set. Team and player pages use their league's banners. A focal point set on the picture (Content > Files) moves the crop."
         },
+        "layered_banner": {
+          "label": "Layered banner",
+          "info": "When the collection has a shirts layer (metafields \"Shirts layer\" and \"Phone shirts layer\"), draws the banner in layers: the banner picture as the atmosphere, the collection's name very large behind the shirts, the shirts, then the title. Team and player pages that borrow their league's banner show the picture alone."
+        },
         "show_description": {
           "label": "Show collection description",
           "info": "Long descriptions are shortened, with a \"Read more\" button."

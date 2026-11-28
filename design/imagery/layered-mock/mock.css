@@ -118,6 +118,7 @@ img {
   --font-body: 'SW Body', system-ui, -apple-system, 'Segoe UI', 'Arial', sans-serif;
   --text-md: 14.5px;
   --display-lang-scale: 1;
+  --display-m: calc(clamp(40px, 2.22rem + 1.15vw, 52px) * var(--display-lang-scale));
   --display-l: calc(clamp(46px, 2.36rem + 2.1vw, 68px) * var(--display-lang-scale));
   --leading-display: 0.94;
   --space-1: 4px;
@@ -355,17 +356,33 @@ body {
   .collection-banner__content {
     position: relative;
     z-index: 4;
+    inline-size: 100%;
+
+    /* phones: the title and the count on one line, on the floor under the shirts */
+    @media screen and (max-width: 749px) {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: var(--space-1) var(--space-3);
+      padding-block: var(--space-3);
+    }
+  }
+
+  .collection-banner__title {
+    @media screen and (max-width: 749px) {
+      font-size: var(--display-m);
+    }
   }
 
   /* The scrim: only where the readable title sits (the start side's lower corner on computers, the foot of the
-     picture on phones), so the shirts and the giant title keep their light. */
+     picture on phones, under the shirts, which end at 76% of the height), so no shirt turns grey. */
   &::after {
     background: linear-gradient(
       to top,
-      color-mix(in srgb, var(--color-background) 94%, transparent),
-      color-mix(in srgb, var(--color-background) 86%, transparent) 30%,
-      color-mix(in srgb, var(--color-background) 55%, transparent) 42%,
-      transparent 60%
+      color-mix(in srgb, var(--color-background) 92%, transparent),
+      color-mix(in srgb, var(--color-background) 70%, transparent) 14%,
+      transparent 30%
     );
 
     @media screen and (min-width: 750px) {
@@ -378,6 +395,18 @@ body {
         ),
         linear-gradient(to top, color-mix(in srgb, var(--color-background) 35%, transparent), transparent 40%);
     }
+  }
+}
+
+/* phones: no accent bar under the title (the count carries the accent), so the title stays low on the floor;
+   Arabic display text gets a tighter line there than its usual 1.22 */
+@media screen and (max-width: 749px) {
+  .collection-banner.collection-banner--layered .collection-banner__title::after {
+    display: none;
+  }
+
+  .collection-banner.collection-banner--layered:lang(ar) .collection-banner__title {
+    line-height: 1.08;
   }
 }
 
@@ -436,7 +465,7 @@ body {
   mask-image: radial-gradient(ellipse 50% 150% at var(--scrim-x, 0%) 100%, transparent 42%, #000 86%);
 
   @media screen and (max-width: 749px) {
-    mask-image: linear-gradient(to top, transparent 18%, #000 48%);
+    mask-image: linear-gradient(to top, transparent 22%, #000 50%);
   }
 }
 
@@ -486,7 +515,7 @@ body {
         calc(94cqi / (var(--giant-chars, 8) * var(--giant-char-w)))
       );
       line-height: 0.86;
-      padding-block-start: 3cqb;
+      padding-block-start: 2cqb;
     }
 
     .collection-banner__giant-row--1,
@@ -500,6 +529,12 @@ body {
       -webkit-background-clip: text;
       background-clip: text;
     }
+  }
+
+  /* Karantina and Changa sit low in their em box: pull the word up so it rises above the shirts */
+  .collection-banner--layered[data-giant-mobile='word'][data-giant-cased='false'] .collection-banner__giant {
+    padding-block-start: 0;
+    margin-block-start: -0.12em;
   }
 
   .collection-banner--layered[data-giant-mobile='rows'] .collection-banner__giant {
@@ -523,7 +558,7 @@ body {
 }
 
 /* On load: the giant rows slide in (the middle one from the start side, the others from the end), then the shirts
-   rise into place, then the text appears. Nothing moves for people who ask for reduced motion. */
+   rise into place. Transform only, so nothing waits to be painted (LCP). Nothing moves under reduced motion. */
 @media (prefers-reduced-motion: no-preference) {
   .collection-banner--layered {
     .collection-banner__giant-row {
@@ -535,34 +570,21 @@ body {
     }
 
     .collection-banner__layer picture {
-      animation: banner-shirts-in 900ms var(--ease) 280ms both;
-    }
-
-    .collection-banner__content {
-      animation: banner-content-in 600ms var(--ease) 520ms both;
+      animation: banner-shirts-in 900ms var(--ease) 200ms both;
     }
   }
 }
 
 @keyframes banner-row-in {
   from {
-    opacity: 0;
     transform: translateX(calc(var(--giant-dir) * var(--row-from, 1) * 8%));
   }
 }
 
 @keyframes banner-shirts-in {
   from {
-    opacity: 0;
-    translate: 0 9%;
-    scale: 0.96;
-  }
-}
-
-@keyframes banner-content-in {
-  from {
-    opacity: 0;
-    translate: 0 12px;
+    translate: 0 7%;
+    scale: 0.97;
   }
 }
 

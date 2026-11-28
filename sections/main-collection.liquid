@@ -129,6 +129,19 @@
         endif
       endif
 
+      # The layered banner: the collection's own metafields sportwear.banner_layer (computer) and
+      # banner_layer_mobile (phone) hold its shirts on a transparent background (scripts/images/kit-lineup.py
+      # --layers), drawn over the banner, which is then the atmosphere alone, with the collection's name set
+      # large behind the shirts. Only a collection's own layer counts: team and player pages that borrow their
+      # league's banner get the atmosphere alone, with their own collector card (a team page has no layer of
+      # its own). Without a phone layer the computer one is used.
+      assign banner_layer = blank
+      assign banner_layer_mobile = blank
+      if banner != blank and section.settings.layered_banner
+        assign banner_layer = collection.metafields.sportwear.banner_layer.value
+        assign banner_layer_mobile = collection.metafields.sportwear.banner_layer_mobile.value | default: banner_layer
+      endif
+
       assign banner_loading = 'lazy'
       assign banner_priority = 'auto'
       assign banner_preload = false
@@ -144,7 +157,7 @@
       assign team_cutout = blank
       assign team_color = blank
       assign team_mark = blank
-      if banner != blank
+      if banner != blank and banner_layer == blank
         assign team_cutout = collection.metafields.sportwear.card_image.value
         if team_cutout != blank
           assign team_color = collection.metafields.sportwear.card_color.value
@@ -251,7 +264,20 @@
       <div class="page-width">
         <sw-facets data-section-id="{{ section.id }}" data-layout="{{ layout }}">
           <header class="collection-header{% if banner != blank %} collection-header--banner{% endif %}">
-            {%- if banner != blank -%}
+            {%- if banner_layer != blank -%}
+              {%- render 'collection-banner-layered',
+                collection: collection,
+                banner: banner,
+                banner_mobile: banner_mobile,
+                banner_layer: banner_layer,
+                banner_layer_mobile: banner_layer_mobile,
+                loading: banner_loading,
+                fetchpriority: banner_priority,
+                preload: banner_preload,
+                show_count: section.settings.show_count,
+                has_products: has_products
+              -%}
+            {%- elsif banner != blank -%}
               <div
                 class="collection-banner color-scheme-night{% if team_cutout != blank %} collection-banner--team{% endif %}"
                 {% if team_color != blank %}
@@ -917,6 +943,13 @@
       "label": "t:sections.main_collection.settings.show_image.label",
       "info": "t:sections.main_collection.settings.show_image.info",
       "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "layered_banner",
+      "label": "t:sections.main_collection.settings.layered_banner.label",
+      "info": "t:sections.main_collection.settings.layered_banner.info",
+      "default": true
     },
     {
       "type": "checkbox",

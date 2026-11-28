@@ -241,3 +241,26 @@ shirts, with no AI: crests and sponsors are exactly the products sold.
 
 Previews, the La Liga page mock (the live page with the banner swapped in the DOM) and the Hebrew note for the owner:
 `/home/user/deliverables/sportwear/kit-lineups/`. Nothing was uploaded; no metafield or theme file changed.
+
+## Layered banners (2026-11-28)
+
+The owner liked the kit lineups and asked for a bolder version with the collection's name in it. The banner is now
+built in layers so the shirts stay exact and the name stays real text in he/en/ar
+(`snippets/collection-banner-layered.liquid`, drawn by `sections/main-collection.liquid` when the collection has
+`sportwear.banner_layer`; section setting "Layered banner"):
+
+- **Atmosphere** in `sportwear.banner` (3072 × 614) and `banner_mobile` (1440 × 1080, 4:3): no shirts, no text.
+  For now code-made (`design/imagery/layered-mock/atmosphere-placeholder.py`); the AI ones from the prompt pack
+  (`atmosphere-prompts.md` / `.csv` with the deliverables) replace them as a straight file swap.
+- **The name, very large**, behind the shirts: three staggered rows on computers, one big word on phones (rows
+  when the name has more than 11 characters). Decorative: `aria-hidden`, drawn from a data attribute.
+- **The shirts** in `sportwear.banner_layer` / `banner_layer_mobile`: `kit-lineup.py --layers` (transparent PNG,
+  shadows included, no floor). On phones they end at 76% of the height, so the scrim under the title never greys
+  a shirt.
+- **The readable h1 and count** in front, over a scrim in the start corner (computers) or along the foot (phones).
+  Contrast measured at 5.3:1 or more (`layered-mock/contrast.py`).
+
+Team and player pages that borrow their league's banner get the atmosphere alone with their own collector card.
+The empty cart's category tiles draw the phone atmosphere with the phone shirts on top.
+`scripts/images/layered-banners.py` uploads the files, sets the metafields (keeping the before-values) and rolls
+back. Record: `catalog/published/layered-banners-2026-11-28.json`.

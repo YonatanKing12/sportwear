@@ -1,0 +1,365 @@
+{%- doc -%}
+  The collection banner in layers (sections/main-collection.liquid, design/imagery/README.md "Layered banners"),
+  back to front: the atmosphere picture (the banner metafields), the collection's name set very large behind the
+  shirts, the shirts on a transparent picture (sportwear.banner_layer / banner_layer_mobile, made by
+  scripts/images/kit-lineup.py --layers), a scrim under the readable title, then the h1 and the product count.
+  Nothing is drawn over the shirts, so their crests and sponsors stay exact.
+  The giant name is decoration: aria-hidden, and drawn from a data attribute by CSS, so the page text carries
+  the name once (the h1). Computers show three staggered rows of it; phones one big word, or the rows when the
+  name is too long to be big on one line. Latin names get tight tracking; Hebrew and Arabic never get letter
+  spacing. On load the rows slide in and the shirts rise into place (transform only, so nothing waits to be
+  painted); nothing moves under prefers-reduced-motion.
+
+  @param {collection} collection - The collection
+  @param {image} banner - Atmosphere picture, computers
+  @param {image} [banner_mobile] - Atmosphere picture, phones (4:3); defaults to banner
+  @param {image} banner_layer - Shirts layer, computers (5:1, transparent)
+  @param {image} banner_layer_mobile - Shirts layer, phones (4:3, transparent)
+  @param {string} [loading] - 'lazy' or 'eager'
+  @param {string} [fetchpriority] - 'auto' or 'high'
+  @param {boolean} [preload] - Preload the phone atmosphere picture (the page's LCP image)
+  @param {boolean} [show_count] - Show the product count
+  @param {boolean} [has_products] - The collection has products
+
+  @example
+  {% render 'collection-banner-layered', collection: collection, banner: banner, banner_layer: banner_layer, banner_layer_mobile: banner_layer_mobile %}
+{%- enddoc -%}
+{%- liquid
+  assign layered_mobile_bg = banner_mobile | default: banner
+  assign layered_desktop_sizes = 'min(100vw - 64px, ' | append: settings.page_width | append: 'px)'
+  assign giant_title = collection.title | strip
+  assign giant_chars = giant_title | size
+  # Latin (and any script with letter case) gets tight tracking; Hebrew and Arabic have no case.
+  assign giant_lower = giant_title | downcase
+  assign giant_cased = false
+  if giant_lower != giant_title
+    assign giant_cased = true
+  endif
+  # Phones: one big word for a short name, staggered rows for a long one.
+  assign giant_mobile = 'word'
+  if giant_chars > 11
+    assign giant_mobile = 'rows'
+  endif
+-%}
+<div
+  class="collection-banner collection-banner--layered color-scheme-night"
+  data-giant-mobile="{{ giant_mobile }}"
+  data-giant-cased="{{ giant_cased }}"
+  style="--giant-chars: {{ giant_chars }};"
+>
+  <div class="collection-banner__media">
+    {%- render 'picture-art-direction',
+      image: banner,
+      mobile_image: layered_mobile_bg,
+      sizes: layered_desktop_sizes,
+      mobile_sizes: 'calc(100vw - 40px)',
+      widths: '960,1280,1600,1920,2400',
+      mobile_widths: '540, 720, 960, 1200',
+      loading: loading,
+      fetchpriority: fetchpriority,
+      preload: preload,
+      alt: '',
+      class: 'collection-banner__image'
+    -%}
+  </div>
+  <div class="collection-banner__giant" aria-hidden="true">
+    {%- for row in (1..3) -%}
+      <span class="collection-banner__giant-row collection-banner__giant-row--{{ row }}">
+        {%- for i in (1..7) -%}
+          <span class="collection-banner__giant-word" data-word="{{ giant_title | escape }}"></span>
+        {%- endfor -%}
+      </span>
+    {%- endfor -%}
+  </div>
+  <div class="collection-banner__layer">
+    {%- render 'picture-art-direction',
+      image: banner_layer,
+      mobile_image: banner_layer_mobile,
+      sizes: layered_desktop_sizes,
+      mobile_sizes: 'calc(100vw - 40px)',
+      widths: '960,1280,1600,1920,2400',
+      mobile_widths: '540, 720, 960, 1200',
+      loading: loading,
+      fetchpriority: fetchpriority,
+      alt: '',
+      class: 'collection-banner__shirts'
+    -%}
+  </div>
+  <div class="collection-banner__content">
+    <h1 class="collection-banner__title display-l">{{ collection.title | escape }}</h1>
+    {%- if show_count and has_products -%}
+      <p class="collection-banner__count">
+        {{- 'collections.product_count' | t: count: collection.all_products_count -}}
+      </p>
+    {%- endif -%}
+  </div>
+</div>
+
+{% stylesheet %}
+  /*
+    Layered banner. Stack: atmosphere 0, giant name 1, shirts 2, scrim 3, text 4. Phones: a 4:3 banner, the
+    giant word behind the shirts' tops, the readable title and count on one line on the floor under the shirts,
+    with a scrim only along the foot (the shirts end at 76% of the height, so it never greys a shirt).
+    Computers: 5:1, three rows of the name, the title in the start side's lower corner over a corner scrim.
+  */
+  /* doubled class: these override .collection-banner (sections/main-collection.liquid) whatever the order */
+  .collection-banner.collection-banner--layered {
+    --giant-size: 40cqb;
+    --giant-word-height: 0.4;
+    --giant-char-w: 0.46;
+    --giant-dir: 1;
+    --banner-crop-mobile: 50% 50%;
+    container-type: size;
+    aspect-ratio: 4 / 3;
+    min-block-size: 0;
+
+    @media screen and (min-width: 750px) {
+      aspect-ratio: 5 / 1;
+      min-block-size: 240px;
+    }
+
+    @media screen and (max-width: 749px) {
+      --giant-size: 18cqb;
+    }
+
+    .collection-banner__media {
+      z-index: 0;
+    }
+
+    .collection-banner__giant {
+      z-index: 1;
+    }
+
+    .collection-banner__layer {
+      z-index: 2;
+    }
+
+    &::after {
+      z-index: 3;
+      background: linear-gradient(
+        to top,
+        color-mix(in srgb, var(--color-background) 92%, transparent),
+        color-mix(in srgb, var(--color-background) 70%, transparent) 14%,
+        transparent 30%
+      );
+
+      @media screen and (min-width: 750px) {
+        background:
+          radial-gradient(
+            ellipse 48% 125% at var(--scrim-x, 0%) 100%,
+            color-mix(in srgb, var(--color-background) 92%, transparent),
+            color-mix(in srgb, var(--color-background) 80%, transparent) 50%,
+            transparent 100%
+          ),
+          linear-gradient(to top, color-mix(in srgb, var(--color-background) 35%, transparent), transparent 40%);
+      }
+    }
+
+    .collection-banner__content {
+      position: relative;
+      z-index: 4;
+      inline-size: 100%;
+
+      @media screen and (max-width: 749px) {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: var(--space-1) var(--space-3);
+        padding-block: var(--space-3);
+      }
+    }
+
+    .collection-banner__title {
+      @media screen and (max-width: 749px) {
+        font-size: var(--display-m);
+      }
+    }
+
+    .collection-banner__title::after {
+      content: '';
+      display: block;
+      inline-size: 0.9em;
+      block-size: max(3px, 0.06em);
+      margin-block-start: 0.16em;
+      background: var(--color-accent);
+    }
+
+    .collection-banner__count {
+      color: var(--color-accent-text);
+      text-shadow: 0 1px 10px rgb(0 0 0 / 0.5);
+    }
+  }
+
+  /* phones: no accent bar under the title (the count carries the accent), so the title stays low on the floor;
+     Arabic display text gets a tighter line there than its usual 1.22 */
+  @media screen and (max-width: 749px) {
+    .collection-banner.collection-banner--layered .collection-banner__title::after {
+      display: none;
+    }
+
+    .collection-banner.collection-banner--layered:lang(ar) .collection-banner__title {
+      line-height: 1.08;
+    }
+  }
+
+  [dir='rtl'] .collection-banner--layered {
+    --scrim-x: 100%;
+    --giant-dir: -1;
+  }
+
+  /* Hebrew (Karantina) runs narrower than Anton, Arabic (Changa) wider. */
+  :lang(he) .collection-banner--layered[data-giant-cased='false'] {
+    --giant-char-w: 0.36;
+  }
+
+  :lang(ar) .collection-banner--layered[data-giant-cased='false'] {
+    --giant-char-w: 0.56;
+  }
+
+  .collection-banner__layer {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    picture {
+      display: block;
+      block-size: 100%;
+    }
+  }
+
+  .collection-banner__shirts {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+    object-position: 50% 50%;
+  }
+
+  .collection-banner__giant {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    align-content: start;
+    justify-items: center;
+    overflow: hidden;
+    pointer-events: none;
+    user-select: none;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: var(--giant-size);
+    line-height: 0.9;
+    text-transform: uppercase;
+    white-space: nowrap;
+    /* the rows fade out where the readable title sits */
+    mask-image: radial-gradient(ellipse 50% 150% at var(--scrim-x, 0%) 100%, transparent 42%, #000 86%);
+
+    @media screen and (max-width: 749px) {
+      mask-image: linear-gradient(to top, transparent 22%, #000 50%);
+    }
+  }
+
+  :lang(ar) .collection-banner__giant {
+    line-height: 1.05;
+  }
+
+  .collection-banner--layered[data-giant-cased='true'] .collection-banner__giant {
+    letter-spacing: -0.015em;
+  }
+
+  .collection-banner__giant-row {
+    display: flex;
+    gap: 0.3em;
+    justify-content: center;
+  }
+
+  .collection-banner__giant-row--1 {
+    translate: -0.9em 0;
+  }
+
+  .collection-banner__giant-row--3 {
+    translate: 0.9em 0;
+    opacity: 0.6;
+  }
+
+  .collection-banner__giant-word {
+    flex: none;
+
+    &::before {
+      content: attr(data-word);
+      color: transparent;
+      -webkit-text-stroke: max(1px, 0.012em) rgb(255 255 255 / 0.34);
+    }
+  }
+
+  .collection-banner__giant-row--2 .collection-banner__giant-word::before {
+    -webkit-text-stroke: 0;
+    background: linear-gradient(to bottom, rgb(255 255 255 / 0.82) 10%, rgb(255 255 255 / 0.3) 90%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+
+  @media screen and (max-width: 749px) {
+    .collection-banner--layered[data-giant-mobile='word'] {
+      .collection-banner__giant {
+        font-size: min(
+          calc(var(--giant-word-height) * 100cqb),
+          calc(94cqi / (var(--giant-chars, 8) * var(--giant-char-w)))
+        );
+        line-height: 0.86;
+        padding-block-start: 2cqb;
+      }
+
+      .collection-banner__giant-row--1,
+      .collection-banner__giant-row--3,
+      .collection-banner__giant-word:not(:first-child) {
+        display: none;
+      }
+
+      .collection-banner__giant-row--2 .collection-banner__giant-word::before {
+        background: linear-gradient(to bottom, rgb(255 255 255 / 0.96) 8%, rgb(255 255 255 / 0.12) 96%);
+        -webkit-background-clip: text;
+        background-clip: text;
+      }
+    }
+
+    /* Karantina and Changa sit low in their em box: pull the word up so it rises above the shirts */
+    .collection-banner--layered[data-giant-mobile='word'][data-giant-cased='false'] .collection-banner__giant {
+      padding-block-start: 0;
+      margin-block-start: -0.12em;
+    }
+
+    .collection-banner--layered[data-giant-mobile='rows'] .collection-banner__giant {
+      padding-block-start: 2cqb;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .collection-banner--layered {
+      .collection-banner__giant-row {
+        animation: collection-banner-row-in 1100ms var(--ease) 60ms both;
+      }
+
+      .collection-banner__giant-row--2 {
+        --row-from: -1;
+      }
+
+      .collection-banner__layer picture {
+        animation: collection-banner-shirts-in 900ms var(--ease) 200ms both;
+      }
+    }
+  }
+
+  @keyframes collection-banner-row-in {
+    from {
+      transform: translateX(calc(var(--giant-dir) * var(--row-from, 1) * 8%));
+    }
+  }
+
+  @keyframes collection-banner-shirts-in {
+    from {
+      translate: 0 7%;
+      scale: 0.97;
+    }
+  }
+{% endstylesheet %}

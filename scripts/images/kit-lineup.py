@@ -48,15 +48,16 @@ FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 # The title area on the live collection page (the longest titles, measured with Playwright on 2026-11-28), as
 # fractions of the banner: x0, y0, x1, y1. The start side is the right in Hebrew and Arabic, the left in English.
 # The layered version (--layers): its own sizes and arrangements. The desktop file keeps the banner's 5:1, with
-# the shirts a little smaller so the top of the giant title shows above them; the phone file is 4:3 (the phone
-# banner grows from 12:5), three shirts with room above them for the giant title and below for the readable one.
+# the shirts a little smaller so the giant title rows show around them; the phone file is 4:3 (the phone banner
+# grows from 12:5), three shirts ending at 76% of the height: the giant word runs behind their tops and the
+# readable title sits on the floor below them, so its scrim never greys a shirt.
 # A config's "layered": {"output": ..., "layouts": ...} overrides these.
 LAYERED = {
     'output': {'desktop': [3072, 614], 'mobile': [1440, 1080]},
     'layouts': {
         'desktop': {'front_height': 0.8, 'decay': 0.86, 'bottom': 0.99, 'rise': 0.07, 'step': 0.1, 'tilt': 5,
                     'shade': 0.09},
-        'mobile': {'front_height': 0.64, 'decay': 0.72, 'bottom': 1.0, 'rise': 0.12, 'step': 0.27, 'tilt': 6,
+        'mobile': {'front_height': 0.58, 'decay': 0.74, 'bottom': 0.76, 'rise': 0.1, 'step': 0.27, 'tilt': 6,
                    'shade': 0.1},
     },
 }

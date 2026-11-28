@@ -101,6 +101,12 @@
             if tile_image == blank
               assign tile_image = tile.featured_image
             endif
+            # A layered banner (snippets/collection-banner-layered.liquid): its banner is the atmosphere alone, so
+            # the tile draws the phone atmosphere with the phone shirts layer on top (both 4:3, cropped alike).
+            assign tile_layer = tile.metafields.sportwear.banner_layer_mobile.value
+            if tile_layer != blank
+              assign tile_image = tile.metafields.sportwear.banner_mobile.value | default: tile_image
+            endif
           -%}
           <li>
             <a class="cart-empty__tile color-scheme-night" href="{{ tile.url }}">
@@ -113,6 +119,15 @@
                     alt: '',
                     class: 'cart-empty__tile-image'
                   -%}
+                  {%- if tile_layer != blank -%}
+                    {%- render 'image',
+                      image: tile_layer,
+                      sizes: tile_sizes,
+                      widths: '240, 360, 480, 720',
+                      alt: '',
+                      class: 'cart-empty__tile-image cart-empty__tile-layer'
+                    -%}
+                  {%- endif -%}
                 </span>
               {%- endif -%}
               <span class="cart-empty__tile-name">

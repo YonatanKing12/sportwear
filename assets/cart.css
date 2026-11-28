@@ -1136,6 +1136,12 @@
   transition: transform var(--duration) var(--ease);
 }
 
+/* the shirts layer of a layered banner, over its atmosphere (snippets/cart-empty.liquid) */
+.cart-empty__tile-layer {
+  position: absolute;
+  inset: 0;
+}
+
 @media (hover: hover) {
   .cart-empty__tile:hover .cart-empty__tile-image {
     transform: scale(1.04);
