@@ -385,6 +385,27 @@
       "id": "gid://shopify/Collection/513263337776",
       "prefix": null,
       "to_end": []
+    },
+    "nfl-hoodies": {
+      "id": "gid://shopify/Collection/512863273264",
+      "prefix": null,
+      "to_end": [],
+      "_note": "MANUAL since 2026-11-28, when the 93 hoodies went live (catalog/published/nfl-hoodies-2026-11-28.json): the NFL teams in turn (american_football_priority), each team's men's, women's, then kids' hoodie. The three below: the teams in the same order."
+    },
+    "nfl-hoodies-men": {
+      "id": "gid://shopify/Collection/512863306032",
+      "prefix": null,
+      "to_end": []
+    },
+    "nfl-hoodies-women": {
+      "id": "gid://shopify/Collection/512863338800",
+      "prefix": null,
+      "to_end": []
+    },
+    "nfl-hoodies-kids": {
+      "id": "gid://shopify/Collection/512863371568",
+      "prefix": null,
+      "to_end": []
     }
   },
   "groups": {
