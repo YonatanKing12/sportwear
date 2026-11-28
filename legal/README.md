@@ -3,19 +3,25 @@
 The store's legal texts, kept exactly as they are (or will be) in Shopify. Prettier skips this folder so the files stay
 byte-for-byte comparable with the store.
 
-## What is where (2026-09-27)
+## What is where (2026-11-28)
 
 | Text | Where it lives | State |
 | --- | --- | --- |
 | Shipping & returns page (`/pages/shipping-returns`) | `pages/shipping-returns.{he,en,ar}.html` | **Live.** Hebrew body set with `pageUpdate` (page `gid://shopify/Page/162272149808`); English and Arabic title and body registered with `translationsRegister`. Return terms updated 2026-11-28 (`catalog/published/returns-terms-2026-11-28.json`) |
 | Accessibility statement (`/pages/accessibility`) | `pages/accessibility.{he,en,ar}.html` | **Live**, same way (page `gid://shopify/Page/162272182576`). Accessibility requests go through the contact page until the owner gives a contact name, phone and email |
-| Refund policy, terms of service, privacy policy, shipping policy | `policies/*.he.html` | **Waiting for the owner to paste them.** The Shopify connector has no `write_legal_policies` scope, so `shopPolicyUpdate` is refused |
-| Contact information policy | built on the paste page from the owner's details | Waiting for the business details |
+| Refund policy, terms of service, shipping policy, contact information | the bodies in `catalog/published/policies-2026-11-28.json` (`after`) | **Live since 2026-11-28 (~07:52 UTC)**, on the owner's approval ("כן כן תדאג להדביק ולטפל בהכל"): Hebrew written with `shopPolicyUpdate` through the store's own Admin API app (the connector still lacks `write_legal_policies`), English and Arabic registered with `translationsRegister` (`outdated: false`). Shipping and contact information are new policies |
+| Privacy policy | live body in the store | **Not changed.** Shopify's template in Hebrew, updated in the store on 2026-11-25, with en/ar translations. `policies/privacy-policy.he.html` is our own draft, not pasted |
 
-The policies live on the store now are the owner's own (checked 2026-09-27 21:00 UTC): the refund policy is Shopify's
-template translated to Hebrew (30 days, the line "[INSERT RETURN ADDRESS]" and the owner's personal email), the terms of
-service start with a pasted chat preamble ("הנה טיוטת Terms of Service לחנות SportWear:"), and the privacy policy is
-Shopify's English template with the owner's personal details. There is no shipping policy yet.
+Until 2026-11-28 the refund policy and terms of service were the owner's own (Shopify's refund template in Hebrew with 30 days and
+"[INSERT RETURN ADDRESS]"; terms starting with a pasted chat preamble), and there was no shipping or contact information policy.
+Their before-values are in the same record.
+
+**What was pasted on 2026-11-28.** The base is `scripts/legal/policies.js` (revision 2 of the return terms) run with the business
+details from the theme settings, plus the owner-confirmed facts the builder lacks or gets wrong, taken from the policies deliverable:
+paid personal printing (and that a printed item is not returnable unless faulty or not as ordered; the builder still says there is no
+printing), shipping directly from the supplier abroad with no warehouse in Israel, import charges on us, the business details block.
+Every choice is listed in the record (`sources`). So `policies/*.he.html` and the builder no longer match the store: update the builder
+from the record before the next rebuild, or a rebuild will bring back "no printing".
 
 ## The paste page
 
@@ -77,7 +83,9 @@ None of it has been reviewed by a lawyer yet. The points for the lawyer are on t
 https://claude.ai/code/artifact/81442e94-2e3a-49a1-accb-4e113a95fd39 (and the full terms draft with its notes:
 https://claude.ai/code/artifact/dce0b2bd-e3ab-491d-881e-74eebf55ea14).
 
-## After the owner pastes
+## After a paste
+
+Done on 2026-11-28 for the refund, terms, shipping and contact information policies (see the record). For the next change:
 
 1. Read the pasted bodies back (`shop { shopPolicies { type body } }`) and update `policies/*.he.html` if the owner
    filled in details.
