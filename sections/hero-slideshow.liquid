@@ -27,11 +27,18 @@
   assign scheme = section.settings.color_scheme
   # The phone photo spans the screen, except in the day scheme, framed 14px in from each side
   # (assets/soft-storefront.css, .sw-soft .hero-slideshow.color-scheme-day).
-  assign mobile_sizes = '100vw'
+  # The other schemes draw the hero as a rounded card inside the page gutters (20px on phones, 32px from
+  # 750px, at most the page width), like the collection banners.
+  assign mobile_sizes = 'calc(100vw - 40px)'
+  assign desktop_sizes = 'min(100vw - 64px, ' | append: settings.page_width | append: 'px)'
   if scheme.id == 'scheme-day'
     assign mobile_sizes = 'calc(100vw - 28px)'
+    assign desktop_sizes = '100vw'
   endif
-  assign slide_count = section.blocks.size
+  # Blocks: slides, and up to four trust items drawn as a row along the card's bottom edge.
+  assign slide_blocks = section.blocks | where: 'type', 'slide'
+  assign trust_blocks = section.blocks | where: 'type', 'trust'
+  assign slide_count = slide_blocks.size
   assign autoplay = section.settings.autoplay
   if slide_count < 2
     assign autoplay = false
@@ -78,7 +85,7 @@
       aria-label="{{ 'home.hero_slideshow.label' | t }}"
     >
       <div id="{{ track_id }}" class="hero-slideshow__track" data-slideshow-track>
-        {%- for block in section.blocks -%}
+        {%- for block in slide_blocks -%}
           {%- liquid
             assign copy = block.settings.copy
             assign heading = block.settings.heading | escape
@@ -176,7 +183,7 @@
             aria-label="{{ 'home.hero_slideshow.slide_label' | t: index: forloop.index, count: slide_count }}"
             data-slide
             {% if mobile_height != blank %}
-              style="--hero-mobile-height: {{ mobile_height }}; --hero-text-start: {{ block.settings.mobile_text_start | default: 70 | divided_by: 100.0 }};"
+              style="--hero-mobile-height: {{ mobile_height }}; --hero-mobile-ratio: {{ 1.0 | divided_by: mobile_image.aspect_ratio | round: 4 }}; --hero-text-start: {{ block.settings.mobile_text_start | default: 70 | divided_by: 100.0 }};"
             {% endif %}
             {% unless forloop.first %}
               inert
@@ -197,7 +204,7 @@
                     <source
                       media="(min-width: 750px)"
                       srcset="{{ desktop_srcset | strip }}"
-                      sizes="100vw"
+                      sizes="{{ desktop_sizes }}"
                       width="{{ desktop_image.width }}"
                       height="{{ desktop_image.height }}"
                     >
@@ -218,7 +225,7 @@
                     <img
                       src="{{ desktop_image | image_url: width: 1500, quality: image_quality }}"
                       srcset="{{ desktop_srcset | strip }}"
-                      sizes="100vw"
+                      sizes="{{ desktop_sizes }}"
                       width="{{ desktop_image.width }}"
                       height="{{ desktop_image.height }}"
                       loading="{{ image_loading }}"
@@ -241,9 +248,9 @@
                     {%- capture lcp_links -%}
                       {%- if mobile_image != blank -%}
                         <link rel="preload" as="image" fetchpriority="high" media="(max-width: 749px)" imagesrcset="{{ preload_mobile_srcset }}" imagesizes="{{ mobile_sizes }}">
-                        <link rel="preload" as="image" fetchpriority="high" media="(min-width: 750px)" imagesrcset="{{ preload_desktop_srcset }}" imagesizes="100vw">
+                        <link rel="preload" as="image" fetchpriority="high" media="(min-width: 750px)" imagesrcset="{{ preload_desktop_srcset }}" imagesizes="{{ desktop_sizes }}">
                       {%- else -%}
-                        <link rel="preload" as="image" fetchpriority="high" imagesrcset="{{ preload_desktop_srcset }}" imagesizes="100vw">
+                        <link rel="preload" as="image" fetchpriority="high" imagesrcset="{{ preload_desktop_srcset }}" imagesizes="{{ desktop_sizes }}">
                       {%- endif -%}
                     {%- endcapture -%}
                     {%- # Copied into <head> by snippets/lcp-preload.liquid; an HTML comment here, so the body never preloads it a second time. -%}
@@ -339,7 +346,7 @@
             </button>
           {%- endif -%}
           <div class="hero-slideshow__dots">
-            {%- for block in section.blocks -%}
+            {%- for block in slide_blocks -%}
               <button
                 type="button"
                 class="hero-slideshow__dot"
@@ -356,6 +363,56 @@
             {%- endfor -%}
           </div>
         </div>
+      {%- endif -%}
+
+      {%- if trust_blocks.size > 0 -%}
+        {%- liquid
+          # The same texts as the trust strip (sections/trust-strip.liquid): an empty text follows the position.
+          capture threshold_cents
+            render 'free-shipping-cents'
+          endcapture
+          assign threshold_cents = threshold_cents | plus: 0
+        -%}
+        <ul class="hero-slideshow__trust" role="list">
+          {%- for block in trust_blocks -%}
+            {%- liquid
+              assign icon_name = block.settings.icon
+              if icon_name == 'auto'
+                case forloop.index
+                  when 2
+                    assign icon_name = 'return'
+                  when 3
+                    assign icon_name = 'chat'
+                  when 4
+                    assign icon_name = 'lock'
+                  else
+                    assign icon_name = 'truck'
+                endcase
+              endif
+              assign item_text = block.settings.text | escape
+              if item_text == blank
+                case forloop.index
+                  when 2
+                    assign item_text = 'general.trust.returns' | t
+                  when 3
+                    assign item_text = 'general.trust.stock' | t
+                  when 4
+                    assign item_text = 'general.trust.secure_payment' | t
+                  else
+                    if threshold_cents < 0
+                      assign item_text = 'general.trust.shipping_free' | t
+                    else
+                      assign item_text = 'general.trust.shipping' | t
+                    endif
+                endcase
+              endif
+            -%}
+            <li class="hero-slideshow__trust-item" {{ block.shopify_attributes }}>
+              {%- render 'icon', name: icon_name, size: 16, class: 'hero-slideshow__trust-icon' -%}
+              <span>{{ item_text }}</span>
+            </li>
+          {%- endfor -%}
+        </ul>
       {%- endif -%}
     </div>
   </sw-slideshow>
@@ -962,6 +1019,127 @@
       }
     }
   }
+  /*
+    The hero as a card (every scheme but day, which has its own frame): inside the page gutters and at most
+    the page width, with the rounded corners of the collection banners (--radius-banner, 16px), so the two
+    read as one system. The trust items run along its bottom edge on a dark glass bar (.hero-slideshow__trust);
+    the buttons, the dots and the photo's crop make room for it.
+  */
+  .hero-slideshow:not(.color-scheme-day) {
+    --hero-radius: var(--radius-banner, 16px);
+    --hero-trust-height: 0px;
+    inline-size: min(100% - var(--gutter) * 2, var(--page-width, 1440px));
+    margin-inline: auto;
+    margin-block-start: var(--space-3);
+    overflow: hidden;
+    border-radius: var(--hero-radius);
+    background: #16181d;
+
+    @media screen and (min-width: 750px) {
+      margin-block-start: var(--space-5);
+    }
+
+    &:has(.hero-slideshow__trust) {
+      --hero-trust-height: 46px;
+
+      @media screen and (min-width: 750px) {
+        --hero-trust-height: 52px;
+      }
+    }
+
+    /* the dots sit just above the trust bar, clear of the buttons */
+    & .hero-slideshow__controls {
+      inset-block-end: calc(var(--hero-trust-height) + var(--space-1));
+    }
+
+    @media screen and (max-width: 749px) {
+      & .hero-slideshow__content {
+        padding-inline: var(--space-4);
+        padding-block-end: calc(var(--hero-trust-height) + 40px);
+      }
+
+      /* the phone photo follows the card's width, not the screen's */
+      & .hero-slideshow__slide--phone-photo {
+        --hero-photo-height: min(calc((100vw - var(--gutter) * 2) * var(--hero-mobile-ratio, 1.25)), 80svh);
+      }
+
+      & .hero-slideshow__slide {
+        min-block-size: max(clamp(330px, 100vw, 430px), var(--hero-photo-height, 0px));
+      }
+    }
+
+    @media screen and (min-width: 750px) {
+      & .hero-slideshow__content {
+        padding-block-end: calc(var(--space-8) + var(--hero-trust-height));
+      }
+    }
+
+    /* touch screens: 32px dot targets (24px is the floor), so they never reach the buttons */
+    @media (pointer: coarse) {
+      & .hero-slideshow__dot {
+        block-size: 32px;
+      }
+    }
+  }
+
+  .hero-slideshow__trust {
+    position: absolute;
+    inset-inline: 0;
+    inset-block-end: 0;
+    z-index: 2;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    align-items: center;
+    min-block-size: var(--hero-trust-height);
+    margin: 0;
+    padding: var(--space-1) var(--space-2);
+    list-style: none;
+    border-block-start: 1px solid rgb(255 255 255 / 0.12);
+    /* 0.78 black keeps white text above 6:1 over any photo, even a white wall */
+    background: rgb(13 14 17 / 0.78);
+    backdrop-filter: blur(14px) saturate(1.3);
+    color: #f4f5f7;
+
+    @media screen and (min-width: 750px) {
+      padding-inline: var(--space-8);
+    }
+  }
+
+  .hero-slideshow__trust-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-inline-size: 0;
+    padding-inline: var(--space-1);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    text-wrap: balance;
+
+    & + & {
+      border-inline-start: 1px solid rgb(255 255 255 / 0.14);
+    }
+
+    @media screen and (min-width: 750px) {
+      gap: var(--space-2);
+      font-size: 14px;
+    }
+  }
+
+  .hero-slideshow__trust-icon {
+    flex: none;
+    inline-size: 16px;
+    block-size: 16px;
+    color: var(--color-accent);
+
+    @media screen and (min-width: 750px) {
+      inline-size: 18px;
+      block-size: 18px;
+    }
+  }
 {% endstylesheet %}
 
 {% schema %}
@@ -970,7 +1148,7 @@
   "disabled_on": {
     "groups": ["header", "footer"]
   },
-  "max_blocks": 5,
+  "max_blocks": 9,
   "settings": [
     {
       "type": "color_scheme",
@@ -1036,6 +1214,7 @@
     {
       "type": "slide",
       "name": "t:sections.hero_slideshow.blocks.slide.name",
+      "limit": 5,
       "settings": [
         {
           "type": "image_picker",
@@ -1155,6 +1334,67 @@
           "type": "url",
           "id": "secondary_button_link",
           "label": "t:sections.hero_slideshow.blocks.slide.settings.secondary_button_link.label"
+        }
+      ]
+    },
+    {
+      "type": "trust",
+      "name": "t:sections.hero_slideshow.blocks.trust.name",
+      "limit": 4,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "t:sections.hero_slideshow.blocks.trust.settings.info.content"
+        },
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "t:sections.trust_strip.blocks.item.settings.icon.label",
+          "default": "auto",
+          "options": [
+            {
+              "value": "auto",
+              "label": "t:sections.trust_strip.blocks.item.settings.icon.options.auto"
+            },
+            {
+              "value": "shield-check",
+              "label": "t:sections.trust_strip.blocks.item.settings.icon.options.shield_check"
+            },
+            {
+              "value": "truck",
+              "label": "t:sections.trust_strip.blocks.item.settings.icon.options.truck"
+            },
+            {
+              "value": "return",
+              "label": "t:sections.trust_strip.blocks.item.settings.icon.options.return"
+            },
+            {
+              "value": "lock",
+              "label": "t:sections.trust_strip.blocks.item.settings.icon.options.lock"
+            },
+            {
+              "value": "map-pin",
+              "label": "t:sections.trust_strip.blocks.item.settings.icon.options.map_pin"
+            },
+            {
+              "value": "chat",
+              "label": "t:sections.trust_strip.blocks.item.settings.icon.options.chat"
+            },
+            {
+              "value": "tag",
+              "label": "t:sections.trust_strip.blocks.item.settings.icon.options.tag"
+            },
+            {
+              "value": "users",
+              "label": "t:sections.trust_strip.blocks.item.settings.icon.options.users"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "t:settings.text",
+          "info": "t:sections.trust_strip.blocks.item.settings.text.info"
         }
       ]
     }

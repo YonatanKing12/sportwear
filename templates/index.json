@@ -28,11 +28,32 @@
             "text_side": "auto",
             "mobile_text_start": 55
           }
+        },
+        "trust_delivery": {
+          "type": "trust",
+          "settings": {
+            "icon": "truck"
+          }
+        },
+        "trust_returns": {
+          "type": "trust",
+          "settings": {
+            "icon": "return"
+          }
+        },
+        "trust_support": {
+          "type": "trust",
+          "settings": {
+            "icon": "chat"
+          }
         }
       },
       "block_order": [
         "street",
-        "family"
+        "family",
+        "trust_delivery",
+        "trust_returns",
+        "trust_support"
       ],
       "settings": {
         "color_scheme": "scheme-night",
@@ -91,7 +112,8 @@
         "color_scheme": "scheme-soft",
         "padding_top": 8,
         "padding_bottom": 0
-      }
+      },
+      "disabled": true
     },
     "category_tiles": {
       "type": "category-tiles",

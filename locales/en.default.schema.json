@@ -1239,6 +1239,14 @@
               }
             }
           }
+        },
+        "trust": {
+          "name": "Trust item",
+          "settings": {
+            "info": {
+              "content": "Up to 4 short benefits in a row along the bottom edge of the hero. An empty text uses the default for its position (delivery, returns, customer support, secure payment), already translated into every store language. Use them instead of the separate trust strip."
+            }
+          }
         }
       }
     },

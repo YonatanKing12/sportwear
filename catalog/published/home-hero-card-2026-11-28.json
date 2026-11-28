@@ -1,0 +1,31 @@
+{
+  "_note": "Home hero as a rounded card with the trust items on a glass bar along its bottom edge (owner 28.11: \"ההירו יכול להיות עם פינות מעוגלות יותר פרינדלי והפס שלמטה ממש מכוער צריך או לשלב אותו עם ההירו משהו יפה או למחוק, בוא ננסה לשלב תחילה\"). Built in the repo from the live files of theme 190791844144 (fresh-read; templates/index.json fad4cf3d411116ae817ebf4405243a9f, every file equal to the repo's HEAD). Not on the live theme: the coordinator reviews and upserts.",
+  "theme": "gid://shopify/OnlineStoreTheme/190791844144 (MAIN)",
+  "changes": [
+    "sections/hero-slideshow.liquid: every scheme but day draws the hero as a card inside the page gutters (20 px phones, 32 px from 750 px, at most the page width), radius var(--radius-banner, 16px); new block type 'trust' (up to 4) rendered as a row on a dark glass bar (rgb(13 14 17 / .78), blur) along the card's bottom edge, lime icons, 12 px labels on phones and 14 px from 750 px; the same default texts as the trust strip (general.trust.*), so he/en/ar come for free; the dots sit just above the bar (32 px touch targets) and the copy makes room; slides and dots loop over slide blocks only; the image sizes (and the head preload's imagesizes) follow the card width; phone-photo slides scale with the card (--hero-mobile-ratio)",
+    "sections/main-collection.liquid: collection banners take the same radius, var(--radius-banner, 16px) (was the 4 px card radius)",
+    "templates/index.json: three trust blocks in the hero (truck, return, chat: the support item used the map pin before), the trust_strip section disabled on the home page (kept, so it can be switched back on)",
+    "locales/en.default.schema.json, he.schema.json (+ i18n/home.schema.*): the editor name and note of the new block"
+  ],
+  "check": {
+    "how": "the live home page with the new hero CSS injected and the strip's three items moved into the hero as the new markup renders them (scratchpad home-hero/sim.mjs), 390x844 at 2x and 1440x900, he/en/ar",
+    "phone": "hero 350x534 at x=20 (was full-width 390x524), radius 16 px, trust bar 46 px; buttons to dots 4 px, dots to bar 4 px; category tiles start at 695 px (was 723: the strip's 51 px are gone)",
+    "desktop": "hero 1376x480 at x=32, trust bar 52 px, tiles start at 601 px (was 621)",
+    "trust_label_contrast": [
+      "home-he-mobile  trust labels 17.7:1",
+      "home-he-desktop  trust labels 14.8:1",
+      "home-en-mobile  trust labels 17.7:1",
+      "home-en-desktop  trust labels 14.6:1",
+      "home-ar-mobile  trust labels 17.7:1",
+      "home-ar-desktop  trust labels 14.9:1",
+      "worst 14.6:1 PASS"
+    ],
+    "lcp": "unchanged setup: the first slide's photo is still the only eager, high-priority image, one preload per screen size from <head>; the preload's imagesizes changed together with the img sizes, so it still fetches the file the img picks. Not measured with Lighthouse before the upsert."
+  },
+  "upsert": {
+    "batch_1": "scratchpad home-hero/upsert-hero-1.vars.json: locales/en.default.schema.json d99e925c0de6b360ec123f1e16726192, locales/he.schema.json 472d59e83f61ec151410bc010ae06d0f, sections/hero-slideshow.liquid 6d62a468c9b67dfc331af27be0738830, sections/main-collection.liquid 3069bef09bec9866125b07f9af7f8674",
+    "batch_2": "scratchpad home-hero/upsert-hero-2.vars.json (after batch 1: the template uses the new block type): templates/index.json c3743c261248ce3bf92691f392204785",
+    "backups": "scratchpad home-hero/live-backup/ (the live copies read before the change)",
+    "rollback": "upsert the backups; or in the editor turn the trust strip section back on and remove the hero's trust blocks"
+  }
+}

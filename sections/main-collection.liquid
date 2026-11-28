@@ -645,7 +645,8 @@
     min-block-size: 150px;
     aspect-ratio: 12 / 5;
     overflow: hidden;
-    border-radius: var(--radius-card);
+    /* the hero's radius (sections/hero-slideshow.liquid): banners and hero read as one system */
+    border-radius: var(--radius-banner, 16px);
     background: var(--color-background);
     color: var(--color-text);
 
