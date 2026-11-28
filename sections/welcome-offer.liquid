@@ -1,13 +1,34 @@
+{%- comment -%}
+  First-order offer band: an email sign-up that shows the discount code once the customer subscribes.
+  An optional background picture sits under a dark overlay (60% or more, so white text keeps 4.5:1 on
+  any picture); with a picture the band always uses the dark scheme and its small print turns white.
+{%- endcomment -%}
 {%- liquid
   assign offer_id = 'WelcomeOffer-' | append: section.id
   assign offer_code = section.settings.discount_code | strip
+  assign offer_image = section.settings.background_image
+  assign offer_scheme = section.settings.color_scheme.id
+  if offer_image != blank
+    assign offer_scheme = 'scheme-night'
+  endif
 -%}
 {%- if offer_code != blank -%}
   <section
-    class="section welcome-offer color-{{ section.settings.color_scheme.id }}"
+    class="section welcome-offer color-{{ offer_scheme }}{% if offer_image != blank %} welcome-offer--image{% endif %}"
     aria-labelledby="{{ offer_id }}-heading"
-    style="--section-pt: {{ section.settings.padding_top }}px; --section-pb: {{ section.settings.padding_bottom }}px;"
+    style="--section-pt: {{ section.settings.padding_top }}px; --section-pb: {{ section.settings.padding_bottom }}px;{% if offer_image != blank %} --welcome-overlay: {{ section.settings.overlay_opacity }}%;{% endif %}"
   >
+    {%- if offer_image != blank -%}
+      <div class="welcome-offer__media">
+        {%- render 'image',
+          image: offer_image,
+          sizes: '100vw',
+          widths: '750, 1100, 1500, 1920',
+          alt: '',
+          class: 'welcome-offer__image'
+        -%}
+      </div>
+    {%- endif -%}
     <div class="page-width welcome-offer__layout">
       <div>
         <p class="eyebrow">{{ 'welcome_offer.eyebrow' | t }}</p>
@@ -72,6 +93,34 @@
   </div>
 {%- endif -%}
 {% stylesheet %}
+  .welcome-offer--image {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .welcome-offer__media {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--color-background);
+  }
+  /* A flat overlay in the night background colour: at 60% white text stays above 4.5:1 even over a
+     white picture, so the setting's minimum is 60. */
+  .welcome-offer__media::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgb(13 14 17 / var(--welcome-overlay, 75%));
+  }
+  .welcome-offer__image {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+  }
+  .welcome-offer--image .welcome-offer__terms {
+    color: var(--color-text);
+  }
   .welcome-offer__layout {
     display: grid;
     gap: var(--space-6);
@@ -134,6 +183,24 @@
       "id": "discount_code",
       "label": "t:sections.welcome_offer.code",
       "info": "t:sections.welcome_offer.info"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "t:sections.welcome_offer.background_image.label",
+      "info": "t:sections.welcome_offer.background_image.info"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "min": 60,
+      "max": 90,
+      "step": 5,
+      "unit": "%",
+      "label": "t:sections.welcome_offer.overlay_opacity.label",
+      "info": "t:sections.welcome_offer.overlay_opacity.info",
+      "default": 75,
+      "visible_if": "{{ section.settings.background_image != blank }}"
     },
     {
       "type": "range",

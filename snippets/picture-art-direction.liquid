@@ -1,0 +1,77 @@
+{%- doc -%}
+  A <picture> with a separate phone photo: the desktop photo from 750px (a <source>), the phone photo
+  below it (the <img>, so the Early Hints preload serves the phone visitors). Each photo's focal point
+  (set in admin, Content > Files; x and y are 50 when none is set) applies at its own widths: the img
+  carries --focal-desktop and --focal-mobile, and the caller's stylesheet sets --object-position on the
+  img class from them with its own fallbacks: var(--focal-mobile, …) below 750px, var(--focal-desktop, …)
+  from 750px (sections/main-collection.liquid, .collection-banner__image).
+  (image_tag would otherwise write the phone photo's focal point inline at every width.)
+
+  @param {image} image - Desktop photo (750px and wider)
+  @param {image} mobile_image - Phone photo (under 750px)
+  @param {string} sizes - The desktop sizes value, e.g. 'min(100vw - 64px, 1440px)'
+  @param {string} mobile_sizes - The phone sizes value, e.g. 'calc(100vw - 40px)'
+  @param {string} [widths] - Desktop srcset widths (default '750,1100,1500,1920,2400')
+  @param {string} [mobile_widths] - Phone srcset widths (default '540, 720, 960, 1200')
+  @param {string} [loading] - 'lazy' (default) or 'eager'
+  @param {string} [fetchpriority] - 'auto' (default) or 'high'
+  @param {boolean} [preload] - Send a preload Link header for the phone photo (LCP image only)
+  @param {string} [alt] - Alt text; default '' (decorative)
+  @param {string} [class] - Classes for the img element
+
+  @example
+  {% render 'picture-art-direction', image: banner, mobile_image: banner_mobile, sizes: '100vw', mobile_sizes: '100vw', class: 'banner__image' %}
+{%- enddoc -%}
+{%- liquid
+  assign pic_widths = widths | default: '750,1100,1500,1920,2400' | remove: ' ' | split: ','
+  assign pic_mobile_widths = mobile_widths | default: '540, 720, 960, 1200'
+  assign pic_mobile_max = pic_mobile_widths | remove: ' ' | split: ',' | last | plus: 0
+  assign pic_loading = loading | default: 'lazy'
+  assign pic_priority = fetchpriority | default: 'auto'
+  assign pic_alt = alt | default: ''
+  assign pic_class = class | default: ''
+  assign pic_preload = false
+  if preload
+    assign pic_preload = true
+  endif
+
+  assign pic_style = 'object-position: var(--object-position, 50% 50%);'
+  assign focal = image.presentation.focal_point
+  if focal.x != 50 or focal.y != 50
+    assign pic_style = pic_style | append: ' --focal-desktop: ' | append: focal.x | append: '% ' | append: focal.y | append: '%;'
+  endif
+  assign focal = mobile_image.presentation.focal_point
+  if focal.x != 50 or focal.y != 50
+    assign pic_style = pic_style | append: ' --focal-mobile: ' | append: focal.x | append: '% ' | append: focal.y | append: '%;'
+  endif
+-%}
+<picture>
+  <source
+    media="(min-width: 750px)"
+    srcset="
+      {%- for w in pic_widths -%}
+        {%- assign width = w | plus: 0 -%}
+        {%- if width <= image.width or forloop.first -%}
+          {%- unless forloop.first %}, {% endunless -%}
+          {{- image | image_url: width: width }} {{ width }}w
+        {%- endif -%}
+      {%- endfor -%}
+    "
+    sizes="{{ sizes }}"
+    width="{{ image.width }}"
+    height="{{ image.height }}"
+  >
+  {{-
+    mobile_image
+    | image_url: width: pic_mobile_max
+    | image_tag:
+      widths: pic_mobile_widths,
+      sizes: mobile_sizes,
+      loading: pic_loading,
+      fetchpriority: pic_priority,
+      preload: pic_preload,
+      alt: pic_alt,
+      class: pic_class,
+      style: pic_style
+  -}}
+</picture>

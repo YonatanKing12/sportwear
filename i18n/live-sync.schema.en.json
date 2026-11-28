@@ -24,7 +24,15 @@
     "welcome_offer": {
       "name": "First-order offer",
       "code": "Discount code",
-      "info": "Use an active 15% first-order code with a ₪199 minimum and no combined discounts. Clear the code to hide the offer."
+      "info": "Use an active 15% first-order code with a ₪199 minimum and no combined discounts. Clear the code to hide the offer.",
+      "background_image": {
+        "label": "Background picture",
+        "info": "Optional. A wide picture (3:1) behind the offer, under a dark overlay. With a picture the band uses the dark colors."
+      },
+      "overlay_opacity": {
+        "label": "Overlay strength",
+        "info": "Darkens the picture so the text stays readable. 60% or more keeps the text contrast at 4.5:1 on any picture."
+      }
     }
   }
 }

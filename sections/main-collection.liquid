@@ -101,9 +101,13 @@
       # player's page, the banner of their league (the league of the first product, as in
       # featured-collection's "collection_league"; football leagues without a collection of their own
       # are in other-leagues).
+      # sportwear.banner_mobile (optional) replaces it on phones; it comes from the same collection as the
+      # banner, so a team page that borrows its league's banner borrows the league's phone banner too.
       assign banner = blank
+      assign banner_mobile = blank
       if section.settings.show_image and guide_kind != 'football'
         assign banner = collection.metafields.sportwear.banner.value | default: collection.image
+        assign banner_mobile = collection.metafields.sportwear.banner_mobile.value
         if banner == blank and collection.products_count > 0
           assign first_product = collection.products.first
           assign own_team_tag = 'team:' | append: collection.handle
@@ -112,11 +116,16 @@
             assign banner_league = first_product.metafields.sportwear.league_handle.value
             if banner_league != blank
               assign banner = collections[banner_league].metafields.sportwear.banner.value
+              assign banner_mobile = collections[banner_league].metafields.sportwear.banner_mobile.value
             endif
             if banner == blank and first_product.tags contains 'sport:football'
               assign banner = collections['other-leagues'].metafields.sportwear.banner.value
+              assign banner_mobile = collections['other-leagues'].metafields.sportwear.banner_mobile.value
             endif
           endif
+        endif
+        if banner == blank
+          assign banner_mobile = blank
         endif
       endif
 
@@ -250,16 +259,37 @@
                 {% endif %}
               >
                 <div class="collection-banner__media">
-                  {%- render 'image',
-                    image: banner,
-                    sizes: banner_sizes,
-                    widths: '540, 720, 960, 1280, 1600, 1920, 2400',
-                    loading: banner_loading,
-                    fetchpriority: banner_priority,
-                    preload: banner_preload,
-                    alt: '',
-                    class: 'collection-banner__image'
-                  -%}
+                  {%- if banner_mobile != blank -%}
+                    {%- # The phone banner and the banner share one <picture>; each one's focal point (set in admin) applies at its own widths. Without a phone banner, image_tag applies the banner's own. -%}
+                    {%- assign banner_desktop_sizes = 'min(100vw - 64px, '
+                      | append: settings.page_width
+                      | append: 'px)'
+                    -%}
+                    {%- render 'picture-art-direction',
+                      image: banner,
+                      mobile_image: banner_mobile,
+                      sizes: banner_desktop_sizes,
+                      mobile_sizes: 'calc(100vw - 40px)',
+                      widths: '540,720,960,1280,1600,1920,2400',
+                      mobile_widths: '540, 720, 960, 1280, 1500',
+                      loading: banner_loading,
+                      fetchpriority: banner_priority,
+                      preload: banner_preload,
+                      alt: '',
+                      class: 'collection-banner__image'
+                    -%}
+                  {%- else -%}
+                    {%- render 'image',
+                      image: banner,
+                      sizes: banner_sizes,
+                      widths: '540, 720, 960, 1280, 1600, 1920, 2400',
+                      loading: banner_loading,
+                      fetchpriority: banner_priority,
+                      preload: banner_preload,
+                      alt: '',
+                      class: 'collection-banner__image'
+                    -%}
+                  {%- endif -%}
                 </div>
                 {%- if team_cutout != blank -%}
                   <div class="collection-banner__team" aria-hidden="true">
@@ -595,10 +625,20 @@
   }
 
   .collection-banner__image {
+    --object-position: var(--focal-mobile, 50% 50%);
     display: block;
     inline-size: 100%;
     block-size: 100%;
     object-fit: cover;
+
+    @media screen and (min-width: 750px) {
+      --object-position: var(--focal-desktop, 50% 50%);
+    }
+  }
+
+  .collection-banner__media picture {
+    display: block;
+    block-size: 100%;
   }
 
   .collection-banner__content {

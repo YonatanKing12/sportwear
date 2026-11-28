@@ -1,6 +1,7 @@
 {%- doc -%}
   The empty cart, in the drawer and on the cart page. A dark brand card on top: the picture from Theme
-  settings > Cart (settings.cart_empty_image), a playful heading ("Your cart's still on the bench"), the
+  settings > Cart (settings.cart_empty_image; in English settings.cart_empty_image_ltr when set, so the
+  text on the start side doesn't cover the subject; a focal point set in admin moves the crop), a playful heading ("Your cart's still on the bench"), the
   shopping button and the store's promises (free shipping when it applies, see free-shipping-cents;
   45-day returns; secure payment). Under it, category tiles: the collections of settings.cart_empty_collections,
   each with its banner (metafield sportwear.banner), else its own image or its first product's, and its
@@ -29,6 +30,11 @@
   endcapture
   assign threshold_cents = threshold_cents | plus: 0
 
+  assign empty_image = settings.cart_empty_image
+  if request.locale.direction == 'ltr' and settings.cart_empty_image_ltr != blank
+    assign empty_image = settings.cart_empty_image_ltr
+  endif
+
   if empty_layout == 'page'
     assign hero_sizes = '(min-width: 1440px) 1360px, calc(100vw - 32px)'
     assign hero_widths = '600, 900, 1200, 1600, 2000, 2400'
@@ -41,10 +47,10 @@
 -%}
 <div class="cart-empty cart-empty--{{ empty_layout }}{% if class != blank %} {{ class }}{% endif %}">
   <div class="cart-empty__hero color-scheme-night">
-    {%- if settings.cart_empty_image != blank -%}
+    {%- if empty_image != blank -%}
       <div class="cart-empty__media">
         {%- render 'image',
-          image: settings.cart_empty_image,
+          image: empty_image,
           sizes: hero_sizes,
           widths: hero_widths,
           alt: '',

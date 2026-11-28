@@ -207,6 +207,10 @@
         "cart_empty_picks": {
           "label": "Products in the empty drawer",
           "info": "A row of products with one-tap add, loaded when the drawer opens. Empty: Our picks."
+        },
+        "cart_empty_image_ltr": {
+          "label": "Picture for left-to-right languages (English)",
+          "info": "Optional. Shown in English instead of the picture above, since the text sits on the left there: put the subject on the right. Empty: the picture above shows in every language."
         }
       }
     },

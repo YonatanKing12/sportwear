@@ -435,6 +435,12 @@
         "info": "t:settings_schema.cart.settings.cart_empty_image.info"
       },
       {
+        "type": "image_picker",
+        "id": "cart_empty_image_ltr",
+        "label": "t:settings_schema.cart.settings.cart_empty_image_ltr.label",
+        "info": "t:settings_schema.cart.settings.cart_empty_image_ltr.info"
+      },
+      {
         "type": "collection_list",
         "id": "cart_empty_collections",
         "limit": 4,

@@ -475,6 +475,16 @@
         },
         "speed": {
           "label": "Time per slide"
+        },
+        "desktop_height": {
+          "label": "Height on computers",
+          "info": "The band's shape from 750px wide, capped so it fits the screen. Automatic keeps each color scheme's own height. A dark photo hero looks best at 21:9 or 16:9. Phones keep their own height.",
+          "options": {
+            "auto": "Automatic",
+            "ratio_3x1": "3:1 (wide)",
+            "ratio_21x9": "21:9",
+            "ratio_16x9": "16:9 (tall)"
+          }
         }
       },
       "blocks": {

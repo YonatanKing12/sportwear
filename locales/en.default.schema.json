@@ -98,7 +98,7 @@
       "settings": {
         "show_image": {
           "label": "Show banner",
-          "info": "Shows a wide picture at the top with the title on it: the collection's banner (metafield \"Banner\", Products > Collections), else its own image. Team and player pages use their league's banner."
+          "info": "Shows a wide picture at the top with the title on it: the collection's banner (metafield \"Banner\", Products > Collections), else its own image. On phones the metafield \"Phone banner\" replaces it when set. Team and player pages use their league's banners. A focal point set on the picture (Content > Files) moves the crop."
         },
         "show_description": {
           "label": "Show collection description",
@@ -1156,6 +1156,16 @@
         },
         "speed": {
           "label": "Time per slide"
+        },
+        "desktop_height": {
+          "label": "Height on computers",
+          "info": "The band's shape from 750px wide, capped so it fits the screen. Automatic keeps each color scheme's own height. A dark photo hero looks best at 21:9 or 16:9. Phones keep their own height.",
+          "options": {
+            "auto": "Automatic",
+            "ratio_3x1": "3:1 (wide)",
+            "ratio_21x9": "21:9",
+            "ratio_16x9": "16:9 (tall)"
+          }
         }
       },
       "blocks": {
@@ -1436,7 +1446,15 @@
     "welcome_offer": {
       "name": "First-order offer",
       "code": "Discount code",
-      "info": "Use an active 15% first-order code with a ₪199 minimum and no combined discounts. Clear the code to hide the offer."
+      "info": "Use an active 15% first-order code with a ₪199 minimum and no combined discounts. Clear the code to hide the offer.",
+      "background_image": {
+        "label": "Background picture",
+        "info": "Optional. A wide picture (3:1) behind the offer, under a dark overlay. With a picture the band uses the dark colors."
+      },
+      "overlay_opacity": {
+        "label": "Overlay strength",
+        "info": "Darkens the picture so the text stays readable. 60% or more keeps the text contrast at 4.5:1 on any picture."
+      }
     },
     "cancellation_form": {
       "name": "Cancellation form"
@@ -1650,6 +1668,10 @@
         "cart_empty_picks": {
           "label": "Products in the empty drawer",
           "info": "A row of products with one-tap add, loaded when the drawer opens. Empty: Our picks."
+        },
+        "cart_empty_image_ltr": {
+          "label": "Picture for left-to-right languages (English)",
+          "info": "Optional. Shown in English instead of the picture above, since the text sits on the left there: put the subject on the right. Empty: the picture above shows in every language."
         }
       }
     },

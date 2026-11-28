@@ -9,6 +9,11 @@
   fix the text to one side in every language ("Text side"), for a photo whose people stand on the other
   side and that cannot be mirrored (lettering on the shirts). Texts come from a ready-made, translated
   set (football, basketball, national teams, street style) unless the merchant types them.
+
+  "Height on computers" gives the band a fixed shape from 750px (3:1, 21:9 or 16:9, never taller
+  than most of the screen); Automatic keeps each scheme's own shape. Phones keep their own height.
+  A focal point set on a photo in admin (Content > Files) moves its crop: the desktop photo's from
+  750px, the phone photo's below.
 {%- endcomment -%}
 {%- liquid
   assign scheme = section.settings.color_scheme
@@ -29,6 +34,22 @@
   endif
   assign track_id = 'HeroSlides-' | append: section.id
   assign desktop_widths = '750,1100,1500,1920,2560,3840' | split: ','
+
+  # Height on computers: the slide's shape from 750px (see the stylesheet below).
+  assign desktop_height = section.settings.desktop_height | default: 'auto'
+  assign height_vw = blank
+  assign height_ratio = blank
+  case desktop_height
+    when '3x1'
+      assign height_vw = '33.3333vw'
+      assign height_ratio = '3 / 1'
+    when '21x9'
+      assign height_vw = '42.8571vw'
+      assign height_ratio = '21 / 9'
+    when '16x9'
+      assign height_vw = '56.25vw'
+      assign height_ratio = '16 / 9'
+  endcase
 -%}
 
 {%- if slide_count > 0 -%}
@@ -36,7 +57,10 @@
     class="hero-slideshow color-{{ scheme.id }}"
     data-autoplay="{{ autoplay }}"
     data-interval="{{ section.settings.speed }}"
-    style="--hero-overlay: {{ section.settings.overlay_opacity }}%;"
+    {% if height_ratio != blank %}
+      data-height="{{ desktop_height }}"
+    {% endif %}
+    style="--hero-overlay: {{ section.settings.overlay_opacity }}%;{% if height_ratio != blank %} --hero-desktop-height: {{ height_vw }}; --hero-aspect: {{ height_ratio }};{% endif %}"
   >
     <div
       class="hero-slideshow__viewport"
@@ -79,6 +103,28 @@
               assign desktop_image = mobile_image
             endif
 
+            # Focal points set in admin (x and y are 50 when none is set): each photo's own, as CSS
+            # variables the stylesheet falls back from. The phone photo's applies below 750px, the
+            # desktop photo's from 750px (or at every width when there is no phone photo).
+            assign focal_style = ''
+            if desktop_image != blank
+              assign focal = desktop_image.presentation.focal_point
+              if focal.x != 50 or focal.y != 50
+                assign focal_value = focal.x | append: '% ' | append: focal.y | append: '%'
+                assign focal_style = focal_style | append: '--hero-focal-desktop: ' | append: focal_value | append: ';'
+                if mobile_image == blank
+                  assign focal_style = focal_style | append: ' --hero-focal-mobile: ' | append: focal_value | append: ';'
+                endif
+              endif
+            endif
+            if mobile_image != blank
+              assign focal = mobile_image.presentation.focal_point
+              if focal.x != 50 or focal.y != 50
+                assign focal_value = focal.x | append: '% ' | append: focal.y | append: '%'
+                assign focal_style = focal_style | append: ' --hero-focal-mobile: ' | append: focal_value | append: ';'
+              endif
+            endif
+
             assign image_loading = 'lazy'
             assign image_priority = 'auto'
             assign image_preload = false
@@ -104,10 +150,16 @@
             {% endunless %}
             {{ block.shopify_attributes }}
           >
-            <div class="hero-slideshow__media">
+            <div
+              class="hero-slideshow__media"
+              {% if focal_style != blank %}
+                style="{{ focal_style | strip }}"
+              {% endif %}
+            >
               {%- if desktop_image != blank -%}
                 {%- capture slide_picture -%}
                 <picture>
+                  {%- # image_tag would write the <img> photo's own focal point inline at every width; the style below hands the crop to the stylesheet (--hero-object-position), which knows the width. -%}
                   {%- # Mobile first: the phone photo is the <img>, so the first slide's phone photo gets the Early Hints preload that most visitors need. -%}
                   {%- if mobile_image != blank -%}
                     <source
@@ -135,7 +187,8 @@
                         fetchpriority: image_priority,
                         preload: image_preload,
                         alt: '',
-                        class: 'hero-slideshow__image'
+                        class: 'hero-slideshow__image',
+                        style: 'object-position: var(--hero-object-position);'
                     }}
                   {%- else -%}
                     {{
@@ -148,7 +201,8 @@
                         fetchpriority: image_priority,
                         preload: image_preload,
                         alt: '',
-                        class: 'hero-slideshow__image'
+                        class: 'hero-slideshow__image',
+                        style: 'object-position: var(--hero-object-position);'
                     }}
                   {%- endif -%}
                 </picture>
@@ -352,13 +406,14 @@
      keeps the people's side. On wide phones the slide is wider than the phone photo, so its crop keeps
      the heads and trims the ground under the text. */
   .hero-slideshow__image {
+    --hero-object-position: var(--hero-focal-mobile, 50% 10%);
     inline-size: 100%;
     block-size: 100%;
     object-fit: cover;
-    object-position: 50% 10%;
+    object-position: var(--hero-object-position);
 
     @media screen and (min-width: 750px) {
-      object-position: var(--hero-focus-x, 75%) 15%;
+      --hero-object-position: var(--hero-focal-desktop, var(--hero-focus-x, 75%) 15%);
     }
   }
 
@@ -389,6 +444,12 @@
     [dir='ltr'] .hero-slideshow__slide--text-right .hero-slideshow__text,
     [dir='rtl'] .hero-slideshow__slide--text-left .hero-slideshow__text {
       margin-inline-start: auto;
+    }
+
+    /* Height on computers: the band keeps the chosen shape (capped so it fits most screens) and still
+       grows when the copy needs more room. */
+    .hero-slideshow[data-height]:not(.color-scheme-day) .hero-slideshow__slide {
+      min-block-size: max(clamp(280px, 22vw, 420px), min(var(--hero-desktop-height), 85svh));
     }
   }
 
@@ -600,8 +661,8 @@
     }
 
     & .hero-slideshow__image {
+      --hero-object-position: var(--hero-focal-mobile, 50% 0%);
       object-fit: cover;
-      object-position: center top;
     }
 
     & .hero-slideshow__content {
@@ -712,6 +773,10 @@
       & .hero-slideshow__button {
         min-inline-size: 0;
       }
+
+      & .hero-slideshow__image {
+        --hero-object-position: var(--hero-focal-desktop, 50% 0%);
+      }
     }
   }
   /* Place copy and navigation in the two separate clear areas of the studio artwork. */
@@ -786,6 +851,26 @@
         inset-inline-start: auto;
         inset-inline-end: 0;
       }
+
+      /* "Text side" fixes the copy to one side in every language, as in the dark scheme: the copy box
+         moves to that edge (assets/soft-storefront.css puts it at the start). Automatic keeps the start. */
+      [dir='ltr'] & .hero-slideshow__slide--text-right .hero-slideshow__copy,
+      [dir='rtl'] & .hero-slideshow__slide--text-left .hero-slideshow__copy {
+        inset-inline-start: auto;
+        inset-inline-end: 4%;
+      }
+
+      [dir='rtl'] & .hero-slideshow__slide--text-right .hero-slideshow__copy,
+      [dir='ltr'] & .hero-slideshow__slide--text-left .hero-slideshow__copy {
+        inset-inline-start: 4%;
+        inset-inline-end: auto;
+      }
+
+      /* Height on computers: the card takes the chosen shape instead of its own (3:1, or 2.95:1 in the
+         soft storefront). */
+      &[data-height] .hero-slideshow__slide[data-slide] {
+        aspect-ratio: var(--hero-aspect);
+      }
     }
   }
   /* Crop only the unused floor: retain the artwork scale and let the CTA row size the hero. */
@@ -859,6 +944,31 @@
       "step": 5,
       "unit": "%",
       "default": 55
+    },
+    {
+      "type": "select",
+      "id": "desktop_height",
+      "label": "t:sections.hero_slideshow.settings.desktop_height.label",
+      "info": "t:sections.hero_slideshow.settings.desktop_height.info",
+      "options": [
+        {
+          "value": "auto",
+          "label": "t:sections.hero_slideshow.settings.desktop_height.options.auto"
+        },
+        {
+          "value": "3x1",
+          "label": "t:sections.hero_slideshow.settings.desktop_height.options.ratio_3x1"
+        },
+        {
+          "value": "21x9",
+          "label": "t:sections.hero_slideshow.settings.desktop_height.options.ratio_21x9"
+        },
+        {
+          "value": "16x9",
+          "label": "t:sections.hero_slideshow.settings.desktop_height.options.ratio_16x9"
+        }
+      ],
+      "default": "auto"
     }
   ],
   "blocks": [
