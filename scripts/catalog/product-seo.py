@@ -13,9 +13,13 @@ Usage (run from the repo root):
      products.json: the products export (nodes with id, handle, title, productType, descriptionHtml, seo,
      tags, options, pl/cp/cm metafields). plan.json: {handle: {...}} with he/en/ar body, seo titles, the
      new handle and the digests to register the translations with.
-  python3 scripts/catalog/product-seo.py batch <plan.json> <handles.txt> <out-dir>
-     writes update.graphql (productUpdate per product: descriptionHtml, seo.title, handle with
-     redirectNewHandle) and translations.graphql (translationsRegister en/ar for body_html and meta_title).
+  python3 scripts/catalog/product-seo.py batch <plan.json> <handles.txt> <out-dir> [all|desc|seo]
+     all (first pass): writes update-N.graphql (productUpdate per product: descriptionHtml, seo.title, handle
+     with redirectNewHandle) and translations-N.graphql (translationsRegister en/ar for body_html and meta_title).
+     desc / seo (after job 3): combined-N.graphql, productUpdate + translationsRegister per product, with only
+     the description (body_html) or only the SEO title (meta_title); handles are not touched.
+  The export may carry the readable handles: build maps them back to the old sw-* handle with the record's
+  handle_map, and keeps the current one in current_handle.
 """
 import hashlib, html, importlib.util, json, re, sys, zlib
 
@@ -288,7 +292,9 @@ def title_of(gid, BYID, lang):
 def build_one(p, BYID, OLD):
     f = parse(p)
     h = p['handle']
-    out = {'id': p['id'], 'old_handle': h, 'title': p['title'], 'fields': {k: v for k, v in f.items()}}
+    out = {'id': p['id'], 'old_handle': h, 'current_handle': p.get('current_handle', h), 'title': p['title'],
+           'description_before': p.get('descriptionHtml'), 'seo_before': (p.get('seo') or {}).get('title'),
+           'fields': {k: v for k, v in f.items()}}
     if h in SKIP_GEN or not f['team']:
         out['error'] = 'skipped: ' + ('no team' if not f['team'] else 'see SKIP_GEN'); return out
     texts = {}
@@ -447,6 +453,9 @@ def build_one(p, BYID, OLD):
         # sizes
         if f['sizes']:
             s_he, s_en, s_ar = ', '.join(f['sizes']), ', '.join(f['sizes']), '، '.join(f['sizes'])
+            if not f['kids'] and len(f['sizes']) > 2:  # adult sizes as a range: S עד XXL (XXL since 2026-11-28)
+                a, b = f['sizes'][0], f['sizes'][-1]
+                s_he, s_en, s_ar = f'{a} עד {b}', f'{a} to {b}', f'من {a} إلى {b}'
             if f['kids']:
                 bullets.append({'he': f'מידות ילדים: {s_he}. הספק לא פרסם טבלת מידות לילדים',
                                 'en': f"Kids' sizes: {s_en}. The supplier publishes no kids' size chart",
@@ -570,12 +579,23 @@ def new_handle(p, f):
     return '-'.join(out)
 
 
+RECORD = 'catalog/published/products-seo-2026-11-28.json'
+
+
 def digest(v):
     return hashlib.sha256(v.encode('utf-8')).hexdigest()
 
 
 def build(products_path, plan_path):
     P = json.load(open(products_path))
+    # the export carries the readable handles (job 3); the plan stays keyed by the old sw-* handle
+    try:
+        back = {v: k for k, v in json.load(open(RECORD))['handle_map'].items()}
+    except FileNotFoundError:
+        back = {}
+    for p in P:
+        p['current_handle'] = p['handle']
+        p['handle'] = back.get(p['handle'], p['handle'])
     OLD = json.load(open('catalog/translations/older-products.json'))['products']
     BYID = {p['id']: p for p in P}
     for p in P:
@@ -631,26 +651,40 @@ def q(s):
     return json.dumps(s, ensure_ascii=False)
 
 
-def batch(plan_path, handles_path, out_dir):
+def batch(plan_path, handles_path, out_dir, mode='all'):
+    """mode 'all': description, SEO title and handle (job 1 first pass). Since the handles are done (job 3):
+    'desc' writes descriptionHtml + en/ar body_html only; 'seo' writes seo.title + en/ar meta_title only.
+    In 'desc' and 'seo' each product's productUpdate and translationsRegister share one document
+    (aliases run in order), so the digests always match the Hebrew value just written."""
     plan = json.load(open(plan_path))
     hs = [l.strip() for l in open(handles_path) if l.strip()]
     up, tr = [], []
     for i, h in enumerate(hs):
         x = plan[h]
-        fields = [f'id:"{x["id"].rsplit("/", 1)[1]}"']
-        inp = f'id:"gid://shopify/Product/{x["id"].rsplit("/", 1)[1]}",descriptionHtml:{q(x["body"]["he"])}'
-        if x.get('seo'):
-            inp += f',seo:{{title:{q(x["seo"]["he"])}}}'
-        if x.get('handle'):
-            inp += f',handle:"{x["handle"]}",redirectNewHandle:true'
-        up.append(f'a{i}:productUpdate(product:{{{inp}}}){{userErrors{{message}}}}')
+        gid = f'gid://shopify/Product/{x["id"].rsplit("/", 1)[1]}'
+        if mode == 'all':
+            inp = f'id:"{gid}",descriptionHtml:{q(x["body"]["he"])}'
+            if x.get('seo'):
+                inp += f',seo:{{title:{q(x["seo"]["he"])}}}'
+            if x.get('handle'):
+                inp += f',handle:"{x["handle"]}",redirectNewHandle:true'
+        elif mode == 'desc':
+            inp = f'id:"{gid}",descriptionHtml:{q(x["body"]["he"])}'
+        else:
+            inp = f'id:"{gid}",seo:{{title:{q(x["seo"]["he"])}}}'
+        u = f'u{i}:productUpdate(product:{{{inp}}}){{userErrors{{field message}}}}'
         t = []
         for lang in ('en', 'ar'):
-            t.append(f'{{locale:"{lang}",key:"body_html",value:{q(x["body"][lang])},translatableContentDigest:"{x["digest"]["body_html"]}"}}')
-            if x.get('seo'):
+            if mode in ('all', 'desc'):
+                t.append(f'{{locale:"{lang}",key:"body_html",value:{q(x["body"][lang])},translatableContentDigest:"{x["digest"]["body_html"]}"}}')
+            if x.get('seo') and mode in ('all', 'seo'):
                 t.append(f'{{locale:"{lang}",key:"meta_title",value:{q(x["seo"][lang])},translatableContentDigest:"{x["digest"]["meta_title"]}"}}')
-        tr.append(f'a{i}:translationsRegister(resourceId:"{x["id"]}",translations:[{",".join(t)}]){{userErrors{{message}}}}')
-    for name, parts in (('update', up), ('translations', tr)):
+        r = f't{i}:translationsRegister(resourceId:"{gid}",translations:[{",".join(t)}]){{userErrors{{field message}}}}'
+        if mode == 'all':
+            up.append(u); tr.append(r)
+        else:
+            up.append(u + r)
+    for name, parts in ((('update', up), ('translations', tr)) if mode == 'all' else (('combined', up),)):
         docs, cur = [], []
         for x in parts:
             if cur and len('mutation{' + ''.join(cur + [x]) + '}') > 15800:
