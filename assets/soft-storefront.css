@@ -644,15 +644,64 @@
   column-gap: 6px; row-gap: 2px; margin-block-start: auto; padding-block-start: 4px;
 }
 .sw-soft .product-card__purchase .product-card__price { padding: 0; min-block-size: 0; align-self: center; }
-.sw-soft .product-card__choose-size {
+/* The card's call to action (snippets/product-card.liquid): a lime pill with an arrow that points the
+   reading way and nudges forward on hover and focus. The accent is the theme setting (Theme settings >
+   Colors), dark text on it is 16:1. Narrow cards (two phone columns) switch to the short label, so the
+   pill stays on the price's line. Sold out: a muted pill that says so. */
+/* The query container is the card itself, not its info box: containment makes a container the box that
+   positions absolute children, and the title link's overlay must keep covering the whole card. */
+.sw-soft .product-card { container: product-card / inline-size; }
+.sw-soft .product-card__view {
+  --view-arrow-dir: 1;
   position: relative; z-index: 3; display: inline-flex; align-items: center; justify-content: center;
-  padding-inline: 8px; min-block-size: 36px; border: 1px solid rgb(72 76 61 / 23%);
-  border-radius: 8px; background: var(--sw-soft); color: var(--sw-ink);
-  font: 750 clamp(.7rem, 1.1vw, .82rem)/1.2 var(--font-body); text-decoration: none; text-align: center;
+  gap: 6px; min-block-size: 38px; padding-inline: 14px 12px; border: 0; border-radius: 999px;
+  background: var(--color-brand-accent, var(--sw-lime)); color: var(--color-on-accent, #0d0e11);
+  font: 800 clamp(.8rem, 1vw, .86rem)/1.15 var(--font-body); text-decoration: none; white-space: nowrap;
+  box-shadow: 0 1px 0 rgb(13 14 17 / 18%);
+  transition: transform var(--duration) var(--ease), box-shadow var(--duration) var(--ease);
 }
-.sw-soft .product-card__choose-size:hover { border-color: currentColor; }
-.sw-soft .product-card__choose-size:focus-visible { outline: 2px solid #37522f; outline-offset: 2px; }
+[dir='rtl'] .sw-soft .product-card__view { --view-arrow-dir: -1; }
+.sw-soft .product-card__view-arrow {
+  display: inline-flex; transition: transform var(--duration) var(--ease);
+}
+.sw-soft .product-card__view-arrow .icon { stroke-width: 2.4; }
+.sw-soft .product-card__view-label--short { display: none; }
+.sw-soft .product-card__view:hover,
+.sw-soft .product-card__view:focus-visible {
+  transform: translateY(-1px); box-shadow: 0 6px 14px -6px rgb(13 14 17 / 50%);
+}
+.sw-soft .product-card__view:hover .product-card__view-arrow,
+.sw-soft .product-card__view:focus-visible .product-card__view-arrow {
+  transform: translateX(calc(3px * var(--view-arrow-dir)));
+}
+.sw-soft .product-card__view:focus-visible { outline: 2px solid var(--sw-ink); outline-offset: 2px; }
+.sw-soft .product-card__view--sold-out {
+  padding-inline: 12px; background: var(--sw-soft); color: var(--sw-muted); font-weight: 700;
+  box-shadow: inset 0 0 0 1px rgb(72 76 61 / 22%);
+}
+.sw-soft .product-card__view--sold-out:hover,
+.sw-soft .product-card__view--sold-out:focus-visible { box-shadow: inset 0 0 0 1px currentColor; }
+@container product-card (max-width: 230px) {
+  .sw-soft .product-card__view { gap: 4px; padding-inline: 12px 10px; }
+  .sw-soft .product-card__view--sold-out { padding-inline: 10px; }
+  .sw-soft .product-card__view-label--short { display: inline; }
+  .sw-soft .product-card__view-label--long {
+    position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+  }
+}
+/* Home rows on phones (cards about 145px wide): the short label alone, so price and pill share a line. */
+@container product-card (max-width: 165px) {
+  .sw-soft .product-card__view { padding-inline: 11px; }
+  .sw-soft .product-card__view-arrow { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sw-soft .product-card__view,
+  .sw-soft .product-card__view-arrow { transition: none; }
+  .sw-soft .product-card__view:hover,
+  .sw-soft .product-card__view:focus-visible { transform: none; }
+}
 .sw-soft #ProductSizes { scroll-margin-block-start: 8rem; }
 @media (pointer: coarse), (max-width: 749px) {
-  .sw-soft .product-card__choose-size { min-block-size: 44px; }
+  .sw-soft .product-card__view { min-block-size: 44px; }
 }

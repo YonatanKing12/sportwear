@@ -107,6 +107,30 @@
     "list_empty": "There are no collections to show yet."
   },
   "facets": {
+    "colors": {
+      "black": "Black",
+      "white": "White",
+      "red": "Red",
+      "blue": "Blue",
+      "navy": "Navy",
+      "light_blue": "Light blue",
+      "turquoise": "Turquoise",
+      "green": "Green",
+      "yellow": "Yellow",
+      "orange": "Orange",
+      "purple": "Purple",
+      "pink": "Pink",
+      "gray": "Grey",
+      "brown": "Brown",
+      "beige": "Beige",
+      "burgundy": "Burgundy",
+      "gold": "Gold",
+      "silver": "Silver",
+      "bronze": "Bronze",
+      "rose_gold": "Rose gold",
+      "clear": "Clear",
+      "multicolor": "Multicolour"
+    },
     "groups": {
       "audience": "Shop for",
       "player": "Player",
@@ -872,6 +896,10 @@
         "other": "Only {{ count }} left in this size"
       },
       "in_stock": "In stock"
+    },
+    "card": {
+      "view": "View product",
+      "view_short": "View"
     },
     "buy": {
       "add_to_cart": "Add to cart",

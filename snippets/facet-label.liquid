@@ -14,6 +14,10 @@
   metafield shopify.color-pattern, whose values are colour metaobjects) work the same way: names and
   order from the dictionary (keys season and color, from catalog/filter-values.json), else Shopify's
   label (the colour metaobjects' label is translated too). Availability prints the theme's words.
+  The colour filter on Shopify's category colours (filter.v.t.shopify.color-pattern, the one Search &
+  Discovery offers; values are taxonomy values such as gid://shopify/TaxonomyValue/1, labelled in English
+  in every language) gets the theme's colour names (facets.colors.<colour>), keyed on the label's
+  handle ("Light Blue" -> light_blue); a colour without a key keeps Shopify's label.
   Option filters (size) print the theme's word for the option (snippets/option-name.liquid). Any other
   filter or value prints Shopify's label.
 
@@ -58,6 +62,8 @@
       else
         if filter.param_name == 'filter.v.availability'
           echo 'facets.groups.availability' | t
+        elsif filter.param_name == 'filter.v.t.shopify.color-pattern'
+          echo 'facets.groups.color' | t
         elsif filter.param_name contains 'filter.v.option.'
           render 'option-name', name: filter.label
         else
@@ -72,6 +78,54 @@
       elsif value.value == '0'
         assign label = 'facets.availability.out_of_stock' | t
       endif
+    elsif filter.param_name == 'filter.v.t.shopify.color-pattern'
+      assign color_handle = value.label | handleize
+      case color_handle
+        when 'black'
+          assign label = 'facets.colors.black' | t
+        when 'white'
+          assign label = 'facets.colors.white' | t
+        when 'red'
+          assign label = 'facets.colors.red' | t
+        when 'blue'
+          assign label = 'facets.colors.blue' | t
+        when 'navy', 'navy-blue'
+          assign label = 'facets.colors.navy' | t
+        when 'light-blue', 'sky-blue'
+          assign label = 'facets.colors.light_blue' | t
+        when 'turquoise', 'teal'
+          assign label = 'facets.colors.turquoise' | t
+        when 'green'
+          assign label = 'facets.colors.green' | t
+        when 'yellow'
+          assign label = 'facets.colors.yellow' | t
+        when 'orange'
+          assign label = 'facets.colors.orange' | t
+        when 'purple'
+          assign label = 'facets.colors.purple' | t
+        when 'pink'
+          assign label = 'facets.colors.pink' | t
+        when 'gray', 'grey'
+          assign label = 'facets.colors.gray' | t
+        when 'brown'
+          assign label = 'facets.colors.brown' | t
+        when 'beige'
+          assign label = 'facets.colors.beige' | t
+        when 'burgundy', 'maroon'
+          assign label = 'facets.colors.burgundy' | t
+        when 'gold'
+          assign label = 'facets.colors.gold' | t
+        when 'silver'
+          assign label = 'facets.colors.silver' | t
+        when 'bronze'
+          assign label = 'facets.colors.bronze' | t
+        when 'rose-gold'
+          assign label = 'facets.colors.rose_gold' | t
+        when 'clear'
+          assign label = 'facets.colors.clear' | t
+        when 'multicolor', 'multicolour', 'multi-color', 'multi-colour'
+          assign label = 'facets.colors.multicolor' | t
+      endcase
     elsif key != blank
       if names == blank
         assign names = shop.metafields.sportwear.filter_names.value

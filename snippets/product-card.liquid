@@ -30,17 +30,7 @@
   endif
 
   assign compact_meta = ''
-  assign size_option = false
   if product != blank
-    for option in product.options
-      assign option_key = option | strip | downcase
-      case option_key
-        when 'מידה', 'size', 'المقاس', 'مقاس'
-          assign size_option = true
-          break
-      endcase
-    endfor
-
     # Split only the catalog's explicit Hebrew jersey convention, never change Shopify's title.
     assign nfl_prefix = 'חולצת פוטבול '
     assign basketball_prefix = 'גופיית כדורסל '
@@ -167,9 +157,23 @@
       {%- endif -%}
       <div class="product-card__purchase">
         {%- render 'price', product: product, class: 'product-card__price' -%}
-        {%- if product.available and size_option -%}
-          <a class="product-card__choose-size" href="{{ product.url }}#ProductSizes">
-            <span>{{ 'products.buy.select_size' | t }}</span>
+        {%- comment -%}
+          The card's call to action leads to the product page (the whole card is a link too). Narrow cards
+          (two phone columns) show the short label, chosen by a container query in assets/soft-storefront.css.
+          A sold-out product keeps a muted button that says so, still leading to its page.
+        {%- endcomment -%}
+        {%- if product.available -%}
+          <a class="product-card__view" href="{{ product.url }}">
+            <span class="product-card__view-label product-card__view-label--long">{{ 'products.card.view' | t }}</span>
+            <span class="product-card__view-label product-card__view-label--short" aria-hidden="true">
+              {{- 'products.card.view_short' | t -}}
+            </span>
+            <span class="visually-hidden">: {{ product.title | escape }}</span>
+            <span class="product-card__view-arrow">{% render 'icon', name: 'arrow-forward', size: 16 %}</span>
+          </a>
+        {%- else -%}
+          <a class="product-card__view product-card__view--sold-out" href="{{ product.url }}">
+            <span>{{ 'products.buy.sold_out' | t }}</span>
             <span class="visually-hidden">: {{ product.title | escape }}</span>
           </a>
         {%- endif -%}
