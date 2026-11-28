@@ -915,7 +915,7 @@
   "all_10_after_median": 78.5,
   "accessibility": 100,
   "verdict": "not >= 85: the home page was already at 81 before this batch today (86 in the morning's record). LCP stays about 2.4 s (the hero, unchanged); the gap is Total Blocking Time, mostly Shopify's web-pixel manager and Google Tag Manager plus the theme's own scripts. The new images are all lazy and below the fold, at quality 70 (bytes on the page went down slightly: 1.62 -> 1.56 MB median).",
-  "reports": "/tmp/claude-0/-home-user/89cc30f3-3583-5284-a103-3143ce040977/scratchpad/lh/out/b2-before, b2-after, b2-after2"
+  "reports": "/home/user/deliverables/sportwear/site-images/lighthouse-2026-11-28-batch2/ (b2-before, b2-after, b2-after2)"
  },
  "screenshots": {
   "folder": "/home/user/deliverables/sportwear/site-images/screenshots-2026-11-28-batch2/",
