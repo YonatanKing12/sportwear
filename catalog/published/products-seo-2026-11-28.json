@@ -11,7 +11,8 @@
    ],
    "remaining": "1084 ACTIVE sw-* products still have the old description (title + sizes line, or the shorts template). Rebuild the plan: export the products (fields as in scripts/catalog/product-seo.py), run build, skip the 90 in products, and batch the rest shortest description first (the 106 xingkong shorts first). Docs must stay under 16,384 characters (the batch command splits them). Not touched on 2026-11-28 (second agent): the handles, SEO titles and November title translations went first.",
    "plan_2": "catalog/published/products-seo-2026-11-28-desc-plan.json: 1094 products to write (106 xingkong shorts, 913 adult with the old size range, 75 others). Progress is in descriptions_2 (done per old handle, documents); resume with the first handle of plan order not in descriptions_2.done.",
-   "second_run": "22 of 1094 written (descriptions_2). Resume at plan order position 22: sw-shorts-134500605 (gid://shopify/Product/15310208500016)."
+   "second_run": "34 of 1094 written (descriptions_2). Resume at plan order position 34: sw-shorts-180726943 (gid://shopify/Product/15310214463792).",
+   "meta_descriptions_xxl": "19 of 106 xingkong-shorts meta descriptions changed to S עד XXL (meta_descriptions_xxl). Resume at gid://shopify/Product/15310204436784 (position 19 of meta_descriptions_xxl.order); write the rest from meta_descriptions_xxl.plan (seo title passed unchanged)."
   },
   "job2_seo_titles": "544 of 544 planned SEO titles written with en/ar meta_title (plus the 4 colour titles of job 1), in id order up to gid 15308725027120. 0 left. Resume (2026-11-28, second run): the plan is rebuilt from a fresh export (build maps the readable handles back with handle_map); take the products whose plan has seo and whose old handle is in neither seo_titles.done nor products, skip sw-jerseys-250037084 (its title is being fixed) and the 6 skipped, sort by id, and run 'product-seo.py batch <plan> <handles> <dir> seo' (productUpdate seo.title + translationsRegister meta_title per product, one document each ~23 products under the 16,384-character limit). Every translationsRegister came back without userErrors, so each digest (sha256 of the planned Hebrew title) matched the title just written.",
   "job3_handles": "1168 of the 1168 planned products have readable handles with a 301 (89 with job 1, 1079 handle-only). Done: every planned product has its readable handle. The 6 home-page handles and the 6 skipped products keep their sw-* handles. Handles cut at 80 characters no longer end in a dangling '-and' (8 in the plan fixed before writing, 2026-11-28). Doubled words removed before writing (brazil-special-special-edition -> brazil-special-edition, real-madrid-special-special-edition, real-madrid-training-training; the Bulls 23 red/black retro print shirt sw-jerseys-125238768 took its album number, since the de-doubled handle was taken).",
@@ -15189,6 +15190,138 @@
      "ar": "<p>نيويورك نيكس: شورت كرة سلة باللون الأبيض.</p>\n<p>نسخة المشجعين. يلعب نيويورك نيكس في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان نيويورك نيكس بالأرقام 0، 3 و32. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
     },
     "digest": "2702b2c9babcd7a57d095cf0a2af73de548c8a002a590ca83c76a3964fe10461"
+   },
+   "sw-shorts-134500605": {
+    "id": "gid://shopify/Product/15310208500016",
+    "handle": "philadelphia-76ers-blue-shorts",
+    "before": "<p>מכנסי הכדורסל של פילדלפיה 76׳, בצבע כחול, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>פילדלפיה 76׳: מכנסי כדורסל בצבע כחול.</p>\n<p>גרסת אוהד. פילדלפיה 76׳ משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות פילדלפיה 76׳ עם המספרים 20, 0 (טייריס מקסי), 1 ו־25. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>Philadelphia 76ers: basketball shorts in blue.</p>\n<p>Fan version. Philadelphia 76ers play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Philadelphia 76ers jerseys numbered 20, 0 (Tyrese Maxey), 1 and 25 in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>فيلادلفيا سفنتي سيكسرز: شورت كرة سلة باللون الأزرق.</p>\n<p>نسخة المشجعين. يلعب فيلادلفيا سفنتي سيكسرز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان فيلادلفيا سفنتي سيكسرز بالأرقام 20، 0 (تايريس ماكسي)، 1 و25. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    },
+    "digest": "09f7d7f0dd004c8f0f73b50e453dc08dc132286d343e42b5f5ce3bb69873a29e"
+   },
+   "sw-shorts-154080335": {
+    "id": "gid://shopify/Product/15310210367792",
+    "handle": "sacramento-kings-white-2024-shorts",
+    "before": "<p>מכנסי הכדורסל של סקרמנטו קינגס, בצבע לבן, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של סקרמנטו קינגס בצבע לבן דגם 2024.</p>\n<p>גרסת אוהד. סקרמנטו קינגס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n</ul>\n</div>",
+     "en": "<p>Sacramento Kings basketball shorts in white, the 2024 version.</p>\n<p>Fan version. Sacramento Kings play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق ساكرامنتو كينغز باللون الأبيض إصدار 2024.</p>\n<p>نسخة المشجعين. يلعب ساكرامنتو كينغز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n</ul>"
+    },
+    "digest": "ac9807d0b8a907bd24fcb96a96b07efd8c2c7990fd116ba775129e76c1f90c4c"
+   },
+   "sw-shorts-179568568": {
+    "id": "gid://shopify/Product/15310215020848",
+    "handle": "charlotte-hornets-white-shorts",
+    "before": "<p>מכנסי הכדורסל של שארלוט הורנטס, בצבע לבן, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של שארלוט הורנטס בצבע לבן.</p>\n<p>גרסת אוהד. שארלוט הורנטס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n</ul>\n</div>",
+     "en": "<p>Charlotte Hornets basketball shorts in white.</p>\n<p>Fan version. Charlotte Hornets play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق شارلوت هورنتس باللون الأبيض.</p>\n<p>نسخة المشجعين. يلعب شارلوت هورنتس في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n</ul>"
+    },
+    "digest": "0177982cf22485464ebab9531299c18dfe988617bb342448beafa92c5706424c"
+   },
+   "sw-shorts-112290479": {
+    "id": "gid://shopify/Product/15310204436784",
+    "handle": "memphis-grizzlies-light-blue-shorts",
+    "before": "<p>מכנסי הכדורסל של ממפיס גריזליס, בצבע תכלת, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>ממפיס גריזליס: מכנסי כדורסל בצבע תכלת.</p>\n<p>גרסת אוהד. ממפיס גריזליס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n</ul>\n</div>",
+     "en": "<p>Memphis Grizzlies: basketball shorts in light blue.</p>\n<p>Fan version. Memphis Grizzlies play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n</ul>",
+     "ar": "<p>ممفيس غريزليز: شورت كرة سلة باللون السماوي.</p>\n<p>نسخة المشجعين. يلعب ممفيس غريزليز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n</ul>"
+    },
+    "digest": "3a5420f5e10c85d3ad7322fb307b9d709325b747b09b300ce5d2784cb1ba5735"
+   },
+   "sw-shorts-116518878": {
+    "id": "gid://shopify/Product/15310205616432",
+    "handle": "boston-celtics-green-shorts",
+    "before": "<p>מכנסי הכדורסל של בוסטון סלטיקס, בצבע ירוק, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של בוסטון סלטיקס בצבע ירוק.</p>\n<p>גרסת אוהד. בוסטון סלטיקס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות בוסטון סלטיקס עם המספרים 0 (ג׳ייסון טייטום), 4, 42 ו־7 (ג׳יילן בראון). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>Boston Celtics basketball shorts in green.</p>\n<p>Fan version. Boston Celtics play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Boston Celtics jerseys numbered 0 (Jayson Tatum), 4, 42 and 7 (Jaylen Brown) in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق بوسطن سيلتيكس باللون الأخضر.</p>\n<p>نسخة المشجعين. يلعب بوسطن سيلتيكس في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان بوسطن سيلتيكس بالأرقام 0 (جايسون تاتوم)، 4، 42 و7 (جايلن براون). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    },
+    "digest": "1e990d0b7d5909e8d31f2b55f6853cf5066a457e8e77944120f4cea35de3ea94"
+   },
+   "sw-shorts-118413057": {
+    "id": "gid://shopify/Product/15310206173488",
+    "handle": "new-york-knicks-blue-shorts",
+    "before": "<p>מכנסי הכדורסל של ניו יורק ניקס, בצבע כחול, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של ניו יורק ניקס בצבע כחול.</p>\n<p>גרסת אוהד. ניו יורק ניקס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות ניו יורק ניקס עם המספרים 11 (ג׳יילן ברונסון), 32 ו־0. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>New York Knicks basketball shorts in blue.</p>\n<p>Fan version. New York Knicks play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the New York Knicks jerseys numbered 11 (Jalen Brunson), 32 and 0 in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق نيويورك نيكس باللون الأزرق.</p>\n<p>نسخة المشجعين. يلعب نيويورك نيكس في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان نيويورك نيكس بالأرقام 11 (جالين برونسون)، 32 و0. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    },
+    "digest": "377b1ad6ab5d673be93d624e7d8e59d817a00019aaedcee4471544edd5b778db"
+   },
+   "sw-shorts-117771224": {
+    "id": "gid://shopify/Product/15310206730544",
+    "handle": "boston-celtics-black-shorts",
+    "before": "<p>מכנסי הכדורסל של בוסטון סלטיקס, בצבע שחור, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>בוסטון סלטיקס: מכנסי כדורסל בצבע שחור.</p>\n<p>גרסת אוהד. בוסטון סלטיקס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיית בוסטון סלטיקס עם המספר 33 (לארי בירד). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>Boston Celtics: basketball shorts in black.</p>\n<p>Fan version. Boston Celtics play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Boston Celtics jersey with number 33 (Larry Bird) in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>بوسطن سيلتيكس: شورت كرة سلة باللون الأسود.</p>\n<p>نسخة المشجعين. يلعب بوسطن سيلتيكس في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قميص بوسطن سيلتيكس بالرقم 33 (لاري بيرد). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    },
+    "digest": "1bfa81d8f64fde52597ef2eb57ca248d7e44112f834d6ba3855c34ea88dcdd56"
+   },
+   "sw-shorts-154080354": {
+    "id": "gid://shopify/Product/15310210662704",
+    "handle": "sacramento-kings-black-2024-shorts",
+    "before": "<p>מכנסי הכדורסל של סקרמנטו קינגס, בצבע שחור, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של סקרמנטו קינגס בצבע שחור דגם 2024.</p>\n<p>גרסת אוהד. סקרמנטו קינגס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיית סקרמנטו קינגס עם המספר 5. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>Sacramento Kings basketball shorts in black, the 2024 version.</p>\n<p>Fan version. Sacramento Kings play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Sacramento Kings jersey with number 5 in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق ساكرامنتو كينغز باللون الأسود إصدار 2024.</p>\n<p>نسخة المشجعين. يلعب ساكرامنتو كينغز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قميص ساكرامنتو كينغز بالرقم 5. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    },
+    "digest": "dfec5e27ce1bad4f03806e98620be53313f52d4e35893e84ea10ed3dc0c7d60a"
+   },
+   "sw-shorts-154517406": {
+    "id": "gid://shopify/Product/15310210793776",
+    "handle": "cleveland-cavaliers-white-2021-shorts",
+    "before": "<p>מכנסי הכדורסל של קליבלנד קאבלירס, בצבע לבן, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>קליבלנד קאבלירס: מכנסי כדורסל בצבע לבן דגם 2021.</p>\n<p>גרסת אוהד. קליבלנד קאבלירס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n</ul>\n</div>",
+     "en": "<p>Cleveland Cavaliers: basketball shorts in white, the 2021 version.</p>\n<p>Fan version. Cleveland Cavaliers play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n</ul>",
+     "ar": "<p>كليفلاند كافالييرز: شورت كرة سلة باللون الأبيض إصدار 2021.</p>\n<p>نسخة المشجعين. يلعب كليفلاند كافالييرز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n</ul>"
+    },
+    "digest": "6752773b86a7d33f4d8694a646b3e32354b85b48c5c71c34d34afa245b7b1b6d"
+   },
+   "sw-shorts-166290347": {
+    "id": "gid://shopify/Product/15310213841200",
+    "handle": "cleveland-cavaliers-white-2023-shorts",
+    "before": "<p>מכנסי הכדורסל של קליבלנד קאבלירס, בצבע לבן, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של קליבלנד קאבלירס בצבע לבן דגם 2023.</p>\n<p>גרסת אוהד. קליבלנד קאבלירס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיית קליבלנד קאבלירס עם המספר 45. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>Cleveland Cavaliers basketball shorts in white, the 2023 version.</p>\n<p>Fan version. Cleveland Cavaliers play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Cleveland Cavaliers jersey with number 45 in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق كليفلاند كافالييرز باللون الأبيض إصدار 2023.</p>\n<p>نسخة المشجعين. يلعب كليفلاند كافالييرز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قميص كليفلاند كافالييرز بالرقم 45. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    },
+    "digest": "9cd5f4c1eb0860f39eda8c9df1802051b32090a819b629f56897cc9d0f0ce8fe"
+   },
+   "sw-shorts-148160084": {
+    "id": "gid://shopify/Product/15310209679664",
+    "handle": "cleveland-cavaliers-black-2021-shorts",
+    "before": "<p>מכנסי הכדורסל של קליבלנד קאבלירס, בצבע שחור, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של קליבלנד קאבלירס בצבע שחור דגם 2021.</p>\n<p>גרסת אוהד. קליבלנד קאבלירס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n</ul>\n</div>",
+     "en": "<p>Cleveland Cavaliers basketball shorts in black, the 2021 version.</p>\n<p>Fan version. Cleveland Cavaliers play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n</ul>",
+     "ar": "<p>شورت كرة سلة لفريق كليفلاند كافالييرز باللون الأسود إصدار 2021.</p>\n<p>نسخة المشجعين. يلعب كليفلاند كافالييرز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n</ul>"
+    },
+    "digest": "0eefdade76f4fa8beec7324e0416e4efa65524a876d62a5dfc54026d7071708a"
+   },
+   "sw-shorts-162704188": {
+    "id": "gid://shopify/Product/15310213218608",
+    "handle": "cleveland-cavaliers-black-2023-shorts",
+    "before": "<p>מכנסי הכדורסל של קליבלנד קאבלירס, בצבע שחור, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
+    "after": {
+     "he": "<div dir=\"rtl\">\n<p>קליבלנד קאבלירס: מכנסי כדורסל בצבע שחור דגם 2023.</p>\n<p>גרסת אוהד. קליבלנד קאבלירס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיית קליבלנד קאבלירס עם המספר 45. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+     "en": "<p>Cleveland Cavaliers: basketball shorts in black, the 2023 version.</p>\n<p>Fan version. Cleveland Cavaliers play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Cleveland Cavaliers jersey with number 45 in design. Together they get the set price in the cart.</li>\n</ul>",
+     "ar": "<p>كليفلاند كافالييرز: شورت كرة سلة باللون الأسود إصدار 2023.</p>\n<p>نسخة المشجعين. يلعب كليفلاند كافالييرز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قميص كليفلاند كافالييرز بالرقم 45. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+    },
+    "digest": "a8e3570835a7b934730800cb3e77900270c82058abe5e5bc45eefa37e6ed1c53"
    }
   },
   "documents": [
@@ -15200,6 +15333,1742 @@
    {
     "doc": "d002",
     "count": 11,
+    "userErrors": "none"
+   },
+   {
+    "doc": "d003",
+    "count": 12,
+    "userErrors": "none"
+   }
+  ]
+ },
+ "meta_descriptions_xxl": {
+  "_note": "The 106 xingkong shorts carry a meta description (seo.description, with en/ar meta_description) from their import that says 'במידות S עד XL' / 'sizes S to XL' / 'بمقاسات من S إلى XL'; it shows in search results and as the page's meta description. Only the size range is changed to XXL (S עד XXL / S to XXL / من S إلى XXL), everything else kept as it was. productUpdate seo:{title: the current seo.title, unchanged, description: new}, then translationsRegister meta_description en/ar with digest = sha256 of the new Hebrew, in the same document. Documents of ~19 products; plan order = the order of 'plan' below.",
+  "plan": {
+   "gid://shopify/Product/15310199226672": {
+    "handle": "golden-state-warriors-black-city-edition-2024-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס שחור מהדורת עיר 2024",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, City Edition, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, City Edition, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "b327667fa4982ae0a04b2f8ea86e3ef0b95cd7c0b54c4f4b19a36c62c092a0f3"
+   },
+   "gid://shopify/Product/15310202306864": {
+    "handle": "golden-state-warriors-white-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס לבן | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "4ea8591d40618af5701ba8c71fcf2bdad03eb1633ef7b31c47122ffba1230c1b"
+   },
+   "gid://shopify/Product/15310202339632": {
+    "handle": "los-angeles-lakers-purple-2021-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס לייקרס סגול 2021 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס, בצבע סגול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Lakers basketball shorts, in purple, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס, בצבע סגול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Lakers basketball shorts, in purple, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "1ed40cc64eb54c78b6919b96f08e0dc3ed10b08a275f5f73fd112d3923b2304f"
+   },
+   "gid://shopify/Product/15310202634544": {
+    "handle": "brooklyn-nets-white-shorts",
+    "seo_title": "מכנסי כדורסל ברוקלין נטס לבן | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Brooklyn Nets basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Brooklyn Nets basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "bb3d1c73cf0638c07bbf5018e337d01428c76b8542f672b583f598a4f100c9dd"
+   },
+   "gid://shopify/Product/15310202863920": {
+    "handle": "los-angeles-clippers-white-blue-red-sides-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס קליפרס לבן עם צדדים בכחול ובאדום",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס קליפרס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Clippers basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس كليبرز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס קליפרס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Clippers basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس كليبرز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "3eaa6af80f6ff8536f978b893043bc9b8672d6fc0b6516dd71cd4e5591565c12"
+   },
+   "gid://shopify/Product/15310202962224": {
+    "handle": "los-angeles-clippers-blue-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס קליפרס כחול | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס קליפרס, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Clippers basketball shorts, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس كليبرز، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס קליפרס, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Clippers basketball shorts, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس كليبرز، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "f93edaaf8c8fffb00b40099edb2100727fb3d0fbc591a32aac97549c7f4f1cfe"
+   },
+   "gid://shopify/Product/15310203093296": {
+    "handle": "los-angeles-clippers-black-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס קליפרס שחור | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס קליפרס, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Clippers basketball shorts, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس كليبرز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס קליפרס, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Clippers basketball shorts, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس كليبرز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "73f94629d2e2a041ee95b26833988200408df4f8069c94b2f6019902688dd810"
+   },
+   "gid://shopify/Product/15310203126064": {
+    "handle": "golden-state-warriors-blue-warriors-lettering-side-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס כחול עם כיתוב WARRIORS בצד",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "49049f7c5a906a5c8b5ec8c538da02e5d142391b2df91449befb8d4401963708"
+   },
+   "gid://shopify/Product/15310203224368": {
+    "handle": "los-angeles-lakers-purple-city-edition-2022-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס לייקרס סגול מהדורת עיר 2022",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס במהדורת העיר, בצבע סגול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Lakers basketball shorts, City Edition, in purple, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز من إصدار المدينة، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס במהדורת העיר, בצבע סגול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Lakers basketball shorts, City Edition, in purple, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز من إصدار المدينة، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "5337ced3238833e879c7991db1c471ba803a1e6d9d46a1a04bd43e5d19fbd390"
+   },
+   "gid://shopify/Product/15310203289904": {
+    "handle": "golden-state-warriors-blue-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס כחול | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "49049f7c5a906a5c8b5ec8c538da02e5d142391b2df91449befb8d4401963708"
+   },
+   "gid://shopify/Product/15310203388208": {
+    "handle": "brooklyn-nets-white-colourful-stripes-pinstripe-shorts",
+    "seo_title": "מכנסי כדורסל ברוקלין נטס לבן עם פסים צבעוניים | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Brooklyn Nets basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Brooklyn Nets basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "bb3d1c73cf0638c07bbf5018e337d01428c76b8542f672b583f598a4f100c9dd"
+   },
+   "gid://shopify/Product/15310203519280": {
+    "handle": "brooklyn-nets-black-shorts",
+    "seo_title": "מכנסי כדורסל ברוקלין נטס שחור | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Brooklyn Nets basketball shorts, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Brooklyn Nets basketball shorts, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "de91e03a9995f1212969a521b57967a23979321e63593b6917b997604f8ef827"
+   },
+   "gid://shopify/Product/15310203617584": {
+    "handle": "golden-state-warriors-black-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס שחור | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "eab384caa7af49eafe23f268efe680d3e6c67dcdf28faf05174c0deb0f4def98"
+   },
+   "gid://shopify/Product/15310203748656": {
+    "handle": "brooklyn-nets-dark-blue-city-edition-2022-shorts",
+    "seo_title": "מכנסי כדורסל ברוקלין נטס כחול כהה מהדורת עיר 2022",
+    "before": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס במהדורת העיר, בצבע כחול כהה, בגרסת אוהד, במידות S עד XL.",
+     "en": "Brooklyn Nets basketball shorts, City Edition, in dark blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس من إصدار المدينة، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס במהדורת העיר, בצבע כחול כהה, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Brooklyn Nets basketball shorts, City Edition, in dark blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس من إصدار المدينة، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "ae49cd6d4edf9597dc67a0a23267780af8103fc73319717f923d74a1fd0ab010"
+   },
+   "gid://shopify/Product/15310203945264": {
+    "handle": "memphis-grizzlies-dark-blue-city-edition-2022-shorts",
+    "seo_title": "מכנסי כדורסל ממפיס גריזליס כחול כהה מהדורת עיר 2022",
+    "before": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס במהדורת העיר, בצבע כחול כהה, בגרסת אוהד, במידות S עד XL.",
+     "en": "Memphis Grizzlies basketball shorts, City Edition, in dark blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز من إصدار المدينة، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס במהדורת העיר, בצבע כחול כהה, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Memphis Grizzlies basketball shorts, City Edition, in dark blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز من إصدار المدينة، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "c7f430ec4c947693a41d8e1b994ab62dba4885a617a5b4c8cb394d7ff4e4fbf9"
+   },
+   "gid://shopify/Product/15310204010800": {
+    "handle": "los-angeles-lakers-yellow-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס לייקרס צהוב | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס, בצבע צהוב, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Lakers basketball shorts, in yellow, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز، باللون الأصفر، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס, בצבע צהוב, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Lakers basketball shorts, in yellow, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز، باللون الأصفر، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "46025351bbfc21a413f8469458ae0099265d1f4cbbb485255027ca76ca1a7f31"
+   },
+   "gid://shopify/Product/15310204076336": {
+    "handle": "miami-heat-black-city-edition-2022-shorts",
+    "seo_title": "מכנסי כדורסל מיאמי היט שחור מהדורת עיר 2022 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מיאמי היט במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Miami Heat basketball shorts, City Edition, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מיאמי היט במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Miami Heat basketball shorts, City Edition, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "72bd45847e5d4719f865ee58bb5396e30c3d24834fdef065f44b2c29e5a04c65"
+   },
+   "gid://shopify/Product/15310204272944": {
+    "handle": "golden-state-warriors-blue-retro-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס כחול רטרו | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס בעיצוב רטרו, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, retro design, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز بتصميم ريترو، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס בעיצוב רטרו, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, retro design, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز بتصميم ريترو، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "307ec2bc88023cd12ca3a264af51a70f2ea6b5306d6aac4162b7560b0ed7671e"
+   },
+   "gid://shopify/Product/15310204371248": {
+    "handle": "los-angeles-clippers-light-blue-city-edition-2022-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס קליפרס תכלת מהדורת עיר 2022",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס קליפרס במהדורת העיר, בצבע תכלת, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Clippers basketball shorts, City Edition, in light blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس كليبرز من إصدار المدينة، باللون السماوي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס קליפרס במהדורת העיר, בצבע תכלת, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Clippers basketball shorts, City Edition, in light blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس كليبرز من إصدار المدينة، باللون السماوي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "c6e71c4aa20b64b43007e641a5e70802fe377e8e74a941edb31358fcd60cd328"
+   },
+   "gid://shopify/Product/15310204436784": {
+    "handle": "memphis-grizzlies-light-blue-shorts",
+    "seo_title": "מכנסי כדורסל ממפיס גריזליס תכלת | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס, בצבע תכלת, בגרסת אוהד, במידות S עד XL.",
+     "en": "Memphis Grizzlies basketball shorts, in light blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز، باللون السماوي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס, בצבע תכלת, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Memphis Grizzlies basketball shorts, in light blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز، باللون السماوي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "e309033935a04fd6912379a8fd5c713501fa5807c831a91ea88fb1e74656f09e"
+   },
+   "gid://shopify/Product/15310204535088": {
+    "handle": "golden-state-warriors-black-city-edition-2022-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס שחור מהדורת עיר 2022",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, City Edition, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, City Edition, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "b327667fa4982ae0a04b2f8ea86e3ef0b95cd7c0b54c4f4b19a36c62c092a0f3"
+   },
+   "gid://shopify/Product/15310204698928": {
+    "handle": "chicago-bulls-white-shorts",
+    "seo_title": "מכנסי כדורסל שיקגו בולס לבן | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של שיקגו בולס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Chicago Bulls basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق شيكاغو بولز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של שיקגו בולס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Chicago Bulls basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق شيكاغو بولز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "f40009f6dfce56b87cee5524de66eca664310d9a3ff7d4549dcbd14d9aa3dfc3"
+   },
+   "gid://shopify/Product/15310204830000": {
+    "handle": "chicago-bulls-red-shorts",
+    "seo_title": "מכנסי כדורסל שיקגו בולס אדום | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של שיקגו בולס, בצבע אדום, בגרסת אוהד, במידות S עד XL.",
+     "en": "Chicago Bulls basketball shorts, in red, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق شيكاغو بولز، باللون الأحمر، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של שיקגו בולס, בצבע אדום, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Chicago Bulls basketball shorts, in red, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق شيكاغو بولز، باللون الأحمر، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "c654993a203380aa917b0a02b30d60740304f052a556c06af328bb1f2c895bb5"
+   },
+   "gid://shopify/Product/15310204895536": {
+    "handle": "minnesota-timberwolves-blue-city-edition-2022-shorts",
+    "seo_title": "מכנסי כדורסל מינסוטה טימברוולבס כחול מהדורת עיר 2022",
+    "before": {
+     "he": "מכנסי הכדורסל של מינסוטה טימברוולבס במהדורת העיר, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Minnesota Timberwolves basketball shorts, City Edition, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق مينيسوتا تمبروولفز من إصدار المدينة، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מינסוטה טימברוולבס במהדורת העיר, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Minnesota Timberwolves basketball shorts, City Edition, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق مينيسوتا تمبروولفز من إصدار المدينة، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "bad0fa9365511925e79a132b8aa17bd6fce5dfa7f6be0701520595ea8b34f814"
+   },
+   "gid://shopify/Product/15310204928304": {
+    "handle": "charlotte-hornets-gradient-city-edition-2022-shorts",
+    "seo_title": "מכנסי כדורסל שארלוט הורנטס צבע מדורג מהדורת עיר 2022 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של שארלוט הורנטס במהדורת העיר, בצבע מדורג מטורקיז לכחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Charlotte Hornets basketball shorts, City Edition, in a teal-to-blue gradient, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق شارلوت هورنتس من إصدار المدينة، بلون متدرج من الفيروزي إلى الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של שארלוט הורנטס במהדורת העיר, בצבע מדורג מטורקיז לכחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Charlotte Hornets basketball shorts, City Edition, in a teal-to-blue gradient, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق شارلوت هورنتس من إصدار المدينة، بلون متدرج من الفيروزي إلى الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "b7d6450e8f499cfec9709f14f09cb654559af66a438e1203bb09f9b5d44a5a4c"
+   },
+   "gid://shopify/Product/15310205059376": {
+    "handle": "boston-celtics-white-shorts",
+    "seo_title": "מכנסי כדורסל בוסטון סלטיקס לבן | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של בוסטון סלטיקס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Boston Celtics basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بوسطن سيلتيكس، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של בוסטון סלטיקס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Boston Celtics basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بوسطن سيلتيكس، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "c4a5e108798422b0779d957be05684a1113209ebe339912da0a03dee1fbec45c"
+   },
+   "gid://shopify/Product/15310205223216": {
+    "handle": "memphis-grizzlies-turquoise-retro-shorts",
+    "seo_title": "מכנסי כדורסל ממפיס גריזליס טורקיז רטרו | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס בעיצוב רטרו, בצבע טורקיז, בגרסת אוהד, במידות S עד XL.",
+     "en": "Memphis Grizzlies basketball shorts, retro design, in turquoise, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز بتصميم ريترو، باللون الفيروزي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס בעיצוב רטרו, בצבע טורקיז, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Memphis Grizzlies basketball shorts, retro design, in turquoise, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز بتصميم ريترو، باللون الفيروزي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "2e357a26b164ea05381a653d41d86761c3fdf8209f50285a4ab1d939b22ce34e"
+   },
+   "gid://shopify/Product/15310205255984": {
+    "handle": "chicago-bulls-black-shorts",
+    "seo_title": "מכנסי כדורסל שיקגו בולס שחור | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של שיקגו בולס, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Chicago Bulls basketball shorts, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق شيكاغو بولز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של שיקגו בולס, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Chicago Bulls basketball shorts, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق شيكاغو بولز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "52375a13dd04c0bf13c7733556430d3b91a11f504428d0dd90796b17f99ca088"
+   },
+   "gid://shopify/Product/15310205518128": {
+    "handle": "los-angeles-lakers-blue-retro-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס לייקרס כחול רטרו | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס בעיצוב רטרו, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Lakers basketball shorts, retro design, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز بتصميم ريترو، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס בעיצוב רטרו, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Lakers basketball shorts, retro design, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز بتصميم ريترو، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "bef3bb32d0eb295fcfb817bfb2054805ba789547dced001072edbecbd6d0be61"
+   },
+   "gid://shopify/Product/15310205616432": {
+    "handle": "boston-celtics-green-shorts",
+    "seo_title": "מכנסי כדורסל בוסטון סלטיקס ירוק | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של בוסטון סלטיקס, בצבע ירוק, בגרסת אוהד, במידות S עד XL.",
+     "en": "Boston Celtics basketball shorts, in green, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بوسطن سيلتيكس، باللون الأخضر، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של בוסטון סלטיקס, בצבע ירוק, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Boston Celtics basketball shorts, in green, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بوسطن سيلتيكس، باللون الأخضر، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "3a777958d67ff980a4e13df3377f1d4a3a4fe0a9c55d0bb3c3fee0fce5a66a41"
+   },
+   "gid://shopify/Product/15310205681968": {
+    "handle": "memphis-grizzlies-white-shorts",
+    "seo_title": "מכנסי כדורסל ממפיס גריזליס לבן | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Memphis Grizzlies basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Memphis Grizzlies basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "c14f08b6c4b170f76a542eb3535ff818db7a2692897ad6449d8beb57ac65d317"
+   },
+   "gid://shopify/Product/15310205714736": {
+    "handle": "dallas-mavericks-dark-blue-shorts",
+    "seo_title": "מכנסי כדורסל דאלאס מאבריקס כחול כהה | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של דאלאס מאבריקס, בצבע כחול כהה, בגרסת אוהד, במידות S עד XL.",
+     "en": "Dallas Mavericks basketball shorts, in dark blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق دالاس مافريكس، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של דאלאס מאבריקס, בצבע כחול כהה, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Dallas Mavericks basketball shorts, in dark blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق دالاس مافريكس، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "88d418384a7c7338ae5da626878bda17faefc6e69d98f8f94afd42e4bca492ff"
+   },
+   "gid://shopify/Product/15310205976880": {
+    "handle": "golden-state-warriors-white-retro-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס לבן רטרו | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, retro design, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, retro design, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "4ea66af573178d6ad2a6f1a8ff54ac82242f7049baf9dbce27cffb6ee1f80e75"
+   },
+   "gid://shopify/Product/15310206075184": {
+    "handle": "dallas-mavericks-white-shorts",
+    "seo_title": "מכנסי כדורסל דאלאס מאבריקס לבן | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של דאלאס מאבריקס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Dallas Mavericks basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق دالاس مافريكس، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של דאלאס מאבריקס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Dallas Mavericks basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق دالاس مافريكس، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "227dfdfccacee8b9d1ec3fff5d856a2964d4141c507612c5434839d032382089"
+   },
+   "gid://shopify/Product/15310206173488": {
+    "handle": "new-york-knicks-blue-shorts",
+    "seo_title": "מכנסי כדורסל ניו יורק ניקס כחול | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ניו יורק ניקס, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "New York Knicks basketball shorts, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق نيويورك نيكس، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ניו יורק ניקס, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "New York Knicks basketball shorts, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق نيويورك نيكس، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "27a80eafcb88428d233f7c5e8e0bac728fb7ae9f184b001fbcfd85f2ac366955"
+   },
+   "gid://shopify/Product/15310206206256": {
+    "handle": "memphis-grizzlies-dark-blue-shorts",
+    "seo_title": "מכנסי כדורסל ממפיס גריזליס כחול כהה | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס, בצבע כחול כהה, בגרסת אוהד, במידות S עד XL.",
+     "en": "Memphis Grizzlies basketball shorts, in dark blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס, בצבע כחול כהה, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Memphis Grizzlies basketball shorts, in dark blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "229df740ccb67a6a08916c2f11d6bb48f14acd18d99cb691ceab0298fd2ffb1a"
+   },
+   "gid://shopify/Product/15310206533936": {
+    "handle": "golden-state-warriors-black-2020-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס שחור 2020 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "eab384caa7af49eafe23f268efe680d3e6c67dcdf28faf05174c0deb0f4def98"
+   },
+   "gid://shopify/Product/15310206665008": {
+    "handle": "golden-state-warriors-yellow-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס צהוב | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע צהוב, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, in yellow, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأصفر، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע צהוב, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, in yellow, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأصفر، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "8163734ea46119eafe1762c8d5a00428756a925f6d2ff9fe157c69e5812c89d2"
+   },
+   "gid://shopify/Product/15310206730544": {
+    "handle": "boston-celtics-black-shorts",
+    "seo_title": "מכנסי כדורסל בוסטון סלטיקס שחור | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של בוסטון סלטיקס, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Boston Celtics basketball shorts, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بوسطن سيلتيكس، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של בוסטון סלטיקס, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Boston Celtics basketball shorts, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بوسطن سيلتيكس، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "ea43c704a63f25e3a6d2def6a9b15de1a17c4edf395d91f6c96cb6fdafe25024"
+   },
+   "gid://shopify/Product/15310206828848": {
+    "handle": "golden-state-warriors-white-city-edition-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס לבן מהדורת עיר | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, City Edition, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز من إصدار المدينة، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, City Edition, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز من إصدار المدينة، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "a80b7b48351c328b1fd9a4f5b276fea5dda8f504310798cb194842c51d863c47"
+   },
+   "gid://shopify/Product/15310206959920": {
+    "handle": "new-york-knicks-white-shorts",
+    "seo_title": "מכנסי כדורסל ניו יורק ניקס לבן | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ניו יורק ניקס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "New York Knicks basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق نيويورك نيكس، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ניו יורק ניקס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "New York Knicks basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق نيويورك نيكس، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "6dd0e558e866f3ea46392a73198e464c56e9acd11a81df050c7cb9c85733da46"
+   },
+   "gid://shopify/Product/15310207123760": {
+    "handle": "oklahoma-city-thunder-white-shorts",
+    "seo_title": "מכנסי כדורסל אוקלהומה סיטי ת׳אנדר לבן | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של אוקלהומה סיטי ת׳אנדר, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Oklahoma City Thunder basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق أوكلاهوما سيتي ثاندر، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של אוקלהומה סיטי ת׳אנדר, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Oklahoma City Thunder basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق أوكلاهوما سيتي ثاندر، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "d20da551e14f534d1206de2b9427e8d725350f23e1fd8664c5199fd0fc557b65"
+   },
+   "gid://shopify/Product/15310207222064": {
+    "handle": "phoenix-suns-white-shorts",
+    "seo_title": "מכנסי כדורסל פיניקס סאנס לבן | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Phoenix Suns basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Phoenix Suns basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "6524695368c95c6cf7dc0cf88cacc02fcc34cc018588000a771e4459425f8d56"
+   },
+   "gid://shopify/Product/15310207254832": {
+    "handle": "minnesota-timberwolves-black-retro-shorts",
+    "seo_title": "מכנסי כדורסל מינסוטה טימברוולבס שחור רטרו | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מינסוטה טימברוולבס בעיצוב רטרו, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Minnesota Timberwolves basketball shorts, retro design, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق مينيسوتا تمبروولفز بتصميم ريترو، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מינסוטה טימברוולבס בעיצוב רטרו, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Minnesota Timberwolves basketball shorts, retro design, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق مينيسوتا تمبروولفز بتصميم ريترو، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "ea2dad764d516bc00216c1387037349fef2cb2c59b760d8b02ee899f68f63b78"
+   },
+   "gid://shopify/Product/15310207484208": {
+    "handle": "oklahoma-city-thunder-blue-shorts",
+    "seo_title": "מכנסי כדורסל אוקלהומה סיטי ת׳אנדר כחול | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של אוקלהומה סיטי ת׳אנדר, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Oklahoma City Thunder basketball shorts, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق أوكلاهوما سيتي ثاندر، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של אוקלהומה סיטי ת׳אנדר, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Oklahoma City Thunder basketball shorts, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق أوكلاهوما سيتي ثاندر، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "d5b2d4306d14f3a28d69fd2eb64fbc3a570ddd9a23f2e366afbab29481aa3c5a"
+   },
+   "gid://shopify/Product/15310207549744": {
+    "handle": "phoenix-suns-purple-shorts",
+    "seo_title": "מכנסי כדורסל פיניקס סאנס סגול | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס, בצבע סגול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Phoenix Suns basketball shorts, in purple, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס, בצבע סגול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Phoenix Suns basketball shorts, in purple, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "3fc0b29a4b817969f161e739e6bf8e4d3f367c378cfabfd225f9ac443a136504"
+   },
+   "gid://shopify/Product/15310207582512": {
+    "handle": "brooklyn-nets-grey-shorts",
+    "seo_title": "מכנסי כדורסל ברוקלין נטס אפור | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס, בצבע אפור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Brooklyn Nets basketball shorts, in grey, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس، باللون الرمادي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס, בצבע אפור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Brooklyn Nets basketball shorts, in grey, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس، باللون الرمادي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "fd155dbea8e0d31d02c9375dddbe0540e8342f76710202071b36d6058e69fbf4"
+   },
+   "gid://shopify/Product/15310207680816": {
+    "handle": "brooklyn-nets-white-retro-2023-shorts",
+    "seo_title": "מכנסי כדורסל ברוקלין נטס לבן רטרו 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Brooklyn Nets basketball shorts, retro design, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Brooklyn Nets basketball shorts, retro design, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "2de02dab747d94870a577016efa876b5fe4b0fca95c7687abfffc1eb75720705"
+   },
+   "gid://shopify/Product/15310207844656": {
+    "handle": "phoenix-suns-orange-shorts",
+    "seo_title": "מכנסי כדורסל פיניקס סאנס כתום | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס, בצבע כתום, בגרסת אוהד, במידות S עד XL.",
+     "en": "Phoenix Suns basketball shorts, in orange, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز، باللون البرتقالي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס, בצבע כתום, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Phoenix Suns basketball shorts, in orange, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز، باللون البرتقالي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "56e9b34268da2354589f19704e066902d59644732c2845b7ca4f7572c9e83b20"
+   },
+   "gid://shopify/Product/15310207975728": {
+    "handle": "brooklyn-nets-white-city-edition-2023-shorts",
+    "seo_title": "מכנסי כדורסל ברוקלין נטס לבן מהדורת עיר 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס במהדורת העיר, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Brooklyn Nets basketball shorts, City Edition, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس من إصدار المدينة، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס במהדורת העיר, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Brooklyn Nets basketball shorts, City Edition, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس من إصدار المدينة، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "02153aaeb18dde9c2fca9011972e63eceebdac69256b413f2584b700d3deeb0b"
+   },
+   "gid://shopify/Product/15310208074032": {
+    "handle": "golden-state-warriors-black-city-edition-2023-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס שחור מהדורת עיר 2023",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, City Edition, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, City Edition, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "b327667fa4982ae0a04b2f8ea86e3ef0b95cd7c0b54c4f4b19a36c62c092a0f3"
+   },
+   "gid://shopify/Product/15310208139568": {
+    "handle": "los-angeles-lakers-white-city-edition-2023-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס לייקרס לבן מהדורת עיר 2023",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס במהדורת העיר, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Lakers basketball shorts, City Edition, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز من إصدار المدينة، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס במהדורת העיר, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Lakers basketball shorts, City Edition, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز من إصدار المدينة، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "0b0430324e716e8064b2e6fcdc9e339a39813c72050f8cc6e75739b0254a338b"
+   },
+   "gid://shopify/Product/15310208270640": {
+    "handle": "los-angeles-lakers-purple-2023-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס לייקרס סגול 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס, בצבע סגול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Lakers basketball shorts, in purple, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס, בצבע סגול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Lakers basketball shorts, in purple, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "1ed40cc64eb54c78b6919b96f08e0dc3ed10b08a275f5f73fd112d3923b2304f"
+   },
+   "gid://shopify/Product/15310208467248": {
+    "handle": "golden-state-warriors-blue-retro-2023-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס כחול רטרו 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס בעיצוב רטרו, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, retro design, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز بتصميم ريترو، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס בעיצוב רטרו, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, retro design, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز بتصميم ريترو، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "307ec2bc88023cd12ca3a264af51a70f2ea6b5306d6aac4162b7560b0ed7671e"
+   },
+   "gid://shopify/Product/15310208500016": {
+    "handle": "philadelphia-76ers-blue-shorts",
+    "seo_title": "מכנסי כדורסל פילדלפיה 76׳ כחול | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של פילדלפיה 76׳, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Philadelphia 76ers basketball shorts, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق فيلادلفيا سفنتي سيكسرز، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של פילדלפיה 76׳, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Philadelphia 76ers basketball shorts, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق فيلادلفيا سفنتي سيكسرز، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "a5a7e2f72ad6bcca26c02a8c6eefba1be74254879b4123c1896f023dec5badd3"
+   },
+   "gid://shopify/Product/15310208565552": {
+    "handle": "los-angeles-lakers-white-retro-2023-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס לייקרס לבן רטרו 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Lakers basketball shorts, retro design, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Lakers basketball shorts, retro design, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "5c2f9d23f45b34c583318a6c46ea0e4fc5f49f889437a9529085de0961b80eb2"
+   },
+   "gid://shopify/Product/15310208762160": {
+    "handle": "washington-wizards-white-retro-2023-shorts",
+    "seo_title": "מכנסי כדורסל וושינגטון וויזארדס לבן רטרו 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של וושינגטון וויזארדס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Washington Wizards basketball shorts, retro design, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق واشنطن ويزاردز بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של וושינגטון וויזארדס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Washington Wizards basketball shorts, retro design, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق واشنطن ويزاردز بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "57c7e32d51bc4340eed0a55050c787c74bc10cea03de894840599ceddcac8f0c"
+   },
+   "gid://shopify/Product/15310208893232": {
+    "handle": "miami-heat-black-shorts",
+    "seo_title": "מכנסי כדורסל מיאמי היט שחור | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מיאמי היט, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Miami Heat basketball shorts, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מיאמי היט, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Miami Heat basketball shorts, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "25fb1b50282a4ea76d5f0ee8256276bc80b2f4568439acc7f09da8d3889981da"
+   },
+   "gid://shopify/Product/15310208958768": {
+    "handle": "dallas-mavericks-blue-city-edition-2023-shorts",
+    "seo_title": "מכנסי כדורסל דאלאס מאבריקס כחול מהדורת עיר 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של דאלאס מאבריקס במהדורת העיר, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Dallas Mavericks basketball shorts, City Edition, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق دالاس مافريكس من إصدار المدينة، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של דאלאס מאבריקס במהדורת העיר, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Dallas Mavericks basketball shorts, City Edition, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق دالاس مافريكس من إصدار المدينة، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "0409379adb0543cfbe162e51fc8c972b85aa4221ce90a55a7e880d048dbcbcdb"
+   },
+   "gid://shopify/Product/15310209024304": {
+    "handle": "boston-celtics-green-city-edition-2023-shorts",
+    "seo_title": "מכנסי כדורסל בוסטון סלטיקס ירוק מהדורת עיר 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של בוסטון סלטיקס במהדורת העיר, בצבע ירוק, בגרסת אוהד, במידות S עד XL.",
+     "en": "Boston Celtics basketball shorts, City Edition, in green, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بوسطن سيلتيكس من إصدار المدينة، باللون الأخضر، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של בוסטון סלטיקס במהדורת העיר, בצבע ירוק, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Boston Celtics basketball shorts, City Edition, in green, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بوسطن سيلتيكس من إصدار المدينة، باللون الأخضر، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "0a7202227aa13869fc30c35029ad891897a88cc1166a668a144b7709229a97f9"
+   },
+   "gid://shopify/Product/15310209155376": {
+    "handle": "miami-heat-white-city-edition-2023-shorts",
+    "seo_title": "מכנסי כדורסל מיאמי היט לבן מהדורת עיר 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מיאמי היט במהדורת העיר, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Miami Heat basketball shorts, City Edition, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت من إصدار المدينة، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מיאמי היט במהדורת העיר, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Miami Heat basketball shorts, City Edition, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت من إصدار المدينة، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "2b866e4d5ba905e457837d502bdc02bc3c57294c0f1456c0b634ec02f317b3ae"
+   },
+   "gid://shopify/Product/15310209253680": {
+    "handle": "phoenix-suns-black-2023-shorts",
+    "seo_title": "מכנסי כדורסל פיניקס סאנס שחור 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Phoenix Suns basketball shorts, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Phoenix Suns basketball shorts, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "f0247cdabfa10c89272afd61070049593c413d1e7929f05a1c90420b42bd131c"
+   },
+   "gid://shopify/Product/15310209351984": {
+    "handle": "miami-heat-black-city-edition-shorts",
+    "seo_title": "מכנסי כדורסל מיאמי היט שחור מהדורת עיר | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מיאמי היט במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Miami Heat basketball shorts, City Edition, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מיאמי היט במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Miami Heat basketball shorts, City Edition, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "72bd45847e5d4719f865ee58bb5396e30c3d24834fdef065f44b2c29e5a04c65"
+   },
+   "gid://shopify/Product/15310209450288": {
+    "handle": "cleveland-cavaliers-burgundy-2021-shorts",
+    "seo_title": "מכנסי כדורסל קליבלנד קאבלירס בורדו 2021 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של קליבלנד קאבלירס, בצבע בורדו, בגרסת אוהד, במידות S עד XL.",
+     "en": "Cleveland Cavaliers basketball shorts, in burgundy, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق كليفلاند كافالييرز، باللون العنابي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של קליבלנד קאבלירס, בצבע בורדו, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Cleveland Cavaliers basketball shorts, in burgundy, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق كليفلاند كافالييرز، باللون العنابي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "a51fe7aae2a6fc2faa429fc1d27cc6d16b4a33bcfc1c0938e844fb1cfc025d23"
+   },
+   "gid://shopify/Product/15310209581360": {
+    "handle": "golden-state-warriors-dark-blue-2023-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס כחול כהה 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע כחול כהה, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, in dark blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס, בצבע כחול כהה, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, in dark blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "4988348d2f7456161615e07be5c3bd86eae36479c7603e14fd60c6afb20288fe"
+   },
+   "gid://shopify/Product/15310209679664": {
+    "handle": "cleveland-cavaliers-black-2021-shorts",
+    "seo_title": "מכנסי כדורסל קליבלנד קאבלירס שחור 2021 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של קליבלנד קאבלירס, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Cleveland Cavaliers basketball shorts, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق كليفلاند كافالييرز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של קליבלנד קאבלירס, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Cleveland Cavaliers basketball shorts, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق كليفلاند كافالييرز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "f2f9cc31aa3cf4e1cfeaa2906361b44cb944e92d74b4e8fc15fafc8fbe346b10"
+   },
+   "gid://shopify/Product/15310209745200": {
+    "handle": "phoenix-suns-purple-city-edition-2024-shorts",
+    "seo_title": "מכנסי כדורסל פיניקס סאנס סגול מהדורת עיר 2024 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס במהדורת העיר, בצבע סגול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Phoenix Suns basketball shorts, City Edition, in purple, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز من إصدار المدينة، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס במהדורת העיר, בצבע סגול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Phoenix Suns basketball shorts, City Edition, in purple, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز من إصدار المدينة، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "f44e1f8869deed804f03f7ab5700cb260815390a13095481359a87e30ea85e11"
+   },
+   "gid://shopify/Product/15310209941808": {
+    "handle": "los-angeles-lakers-black-city-edition-2024-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס לייקרס שחור מהדורת עיר 2024",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Lakers basketball shorts, City Edition, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Lakers basketball shorts, City Edition, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "72164597df88b320cca89ddf9ad65a589f1cfd4db3ac423189d050c66b58a85e"
+   },
+   "gid://shopify/Product/15310210040112": {
+    "handle": "phoenix-suns-white-2024-shorts",
+    "seo_title": "מכנסי כדורסל פיניקס סאנס לבן 2024 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Phoenix Suns basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Phoenix Suns basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "6524695368c95c6cf7dc0cf88cacc02fcc34cc018588000a771e4459425f8d56"
+   },
+   "gid://shopify/Product/15310210269488": {
+    "handle": "orlando-magic-blue-retro-2024-shorts",
+    "seo_title": "מכנסי כדורסל אורלנדו מג׳יק כחול רטרו 2024 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של אורלנדו מג׳יק בעיצוב רטרו, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Orlando Magic basketball shorts, retro design, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق أورلاندو ماجيك بتصميم ريترو، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של אורלנדו מג׳יק בעיצוב רטרו, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Orlando Magic basketball shorts, retro design, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق أورلاندو ماجيك بتصميم ريترو، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "d9b40a9cd8813abe9d012339f21ef4de2be51aeb3e35c8b8e48c3e9c794f930a"
+   },
+   "gid://shopify/Product/15310210367792": {
+    "handle": "sacramento-kings-white-2024-shorts",
+    "seo_title": "מכנסי כדורסל סקרמנטו קינגס לבן 2024 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של סקרמנטו קינגס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Sacramento Kings basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ساكرامنتو كينغز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של סקרמנטו קינגס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Sacramento Kings basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ساكرامنتو كينغز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "0f8af2d1a6786f30ffe7030b56d8b4c05f6241d71a154293f075c2730137e339"
+   },
+   "gid://shopify/Product/15310210564400": {
+    "handle": "phoenix-suns-purple-2024-shorts",
+    "seo_title": "מכנסי כדורסל פיניקס סאנס סגול 2024 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס, בצבע סגול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Phoenix Suns basketball shorts, in purple, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס, בצבע סגול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Phoenix Suns basketball shorts, in purple, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "3fc0b29a4b817969f161e739e6bf8e4d3f367c378cfabfd225f9ac443a136504"
+   },
+   "gid://shopify/Product/15310210662704": {
+    "handle": "sacramento-kings-black-2024-shorts",
+    "seo_title": "מכנסי כדורסל סקרמנטו קינגס שחור 2024 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של סקרמנטו קינגס, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Sacramento Kings basketball shorts, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ساكرامنتو كينغز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של סקרמנטו קינגס, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Sacramento Kings basketball shorts, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ساكرامنتو كينغز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "ace47f5ca9e51664a326e78900ee525656212289773c9a1e397d166b3d6ef229"
+   },
+   "gid://shopify/Product/15310210793776": {
+    "handle": "cleveland-cavaliers-white-2021-shorts",
+    "seo_title": "מכנסי כדורסל קליבלנד קאבלירס לבן 2021 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של קליבלנד קאבלירס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Cleveland Cavaliers basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق كليفلاند كافالييرز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של קליבלנד קאבלירס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Cleveland Cavaliers basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق كليفلاند كافالييرز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "c73e3d2e96e7e15824cf9e464a4b16cdf4804777aafbf10de9820215a5399532"
+   },
+   "gid://shopify/Product/15310210990384": {
+    "handle": "phoenix-suns-purple-retro-2023-shorts",
+    "seo_title": "מכנסי כדורסל פיניקס סאנס סגול רטרו 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס בעיצוב רטרו, בצבע סגול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Phoenix Suns basketball shorts, retro design, in purple, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز بتصميم ريترو، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של פיניקס סאנס בעיצוב רטרו, בצבע סגול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Phoenix Suns basketball shorts, retro design, in purple, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق فينيكس صنز بتصميم ريترو، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "19dc9c27cd0a1d83a42e07e7050c9ecff3b5ff583069a213b1cd7915d7c33979"
+   },
+   "gid://shopify/Product/15310211121456": {
+    "handle": "miami-heat-white-shorts",
+    "seo_title": "מכנסי כדורסל מיאמי היט לבן | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מיאמי היט, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Miami Heat basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מיאמי היט, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Miami Heat basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "dbc574ea4a4ac8db6de1c53f291b1657ffe1e91365610ee690891c85bf7ebce5"
+   },
+   "gid://shopify/Product/15310211219760": {
+    "handle": "dallas-mavericks-black-city-edition-2024-shorts",
+    "seo_title": "מכנסי כדורסל דאלאס מאבריקס שחור מהדורת עיר 2024 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של דאלאס מאבריקס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Dallas Mavericks basketball shorts, City Edition, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق دالاس مافريكس من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של דאלאס מאבריקס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Dallas Mavericks basketball shorts, City Edition, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق دالاس مافريكس من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "42584c46583778ca7fc8105eed28cd1e4ef0f74d76a0bd03e67e324fa9c9b2e4"
+   },
+   "gid://shopify/Product/15310211416368": {
+    "handle": "boston-celtics-white-city-edition-2024-shorts",
+    "seo_title": "מכנסי כדורסל בוסטון סלטיקס לבן מהדורת עיר 2024 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של בוסטון סלטיקס במהדורת העיר, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Boston Celtics basketball shorts, City Edition, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بوسطن سيلتيكس من إصدار المدينة، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של בוסטון סלטיקס במהדורת העיר, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Boston Celtics basketball shorts, City Edition, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بوسطن سيلتيكس من إصدار المدينة، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "2601711a5a190c0c2e38388190fdb6f8cb1cd5d5b304646359f3c0ddd5e4051a"
+   },
+   "gid://shopify/Product/15310211907888": {
+    "handle": "indiana-pacers-black-city-edition-2024-shorts",
+    "seo_title": "מכנסי כדורסל אינדיאנה פייסרס שחור מהדורת עיר 2024",
+    "before": {
+     "he": "מכנסי הכדורסל של אינדיאנה פייסרס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Indiana Pacers basketball shorts, City Edition, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق إنديانا بيسرز من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של אינדיאנה פייסרס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Indiana Pacers basketball shorts, City Edition, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق إنديانا بيسرز من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "5c377b0027eaf14c3a7e19cc0b85bae9c2e0a1d2617a224bb80d00bed7a4fe1d"
+   },
+   "gid://shopify/Product/15310212333872": {
+    "handle": "los-angeles-clippers-dark-blue-city-edition-2024-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס קליפרס כחול כהה מהדורת עיר 2024",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס קליפרס במהדורת העיר, בצבע כחול כהה, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Clippers basketball shorts, City Edition, in dark blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس كليبرز من إصدار المدينة، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס קליפרס במהדורת העיר, בצבע כחול כהה, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Clippers basketball shorts, City Edition, in dark blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس كليبرز من إصدار المدينة، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "bdcad1a027b39fa802e77874b38394479c8a7dec33cf51de2a516ffe25db408f"
+   },
+   "gid://shopify/Product/15310212628784": {
+    "handle": "miami-heat-black-city-edition-2024-shorts",
+    "seo_title": "מכנסי כדורסל מיאמי היט שחור מהדורת עיר 2024 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מיאמי היט במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Miami Heat basketball shorts, City Edition, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מיאמי היט במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Miami Heat basketball shorts, City Edition, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "72bd45847e5d4719f865ee58bb5396e30c3d24834fdef065f44b2c29e5a04c65"
+   },
+   "gid://shopify/Product/15310212694320": {
+    "handle": "cleveland-cavaliers-burgundy-2023-shorts",
+    "seo_title": "מכנסי כדורסל קליבלנד קאבלירס בורדו 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של קליבלנד קאבלירס, בצבע בורדו, בגרסת אוהד, במידות S עד XL.",
+     "en": "Cleveland Cavaliers basketball shorts, in burgundy, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق كليفلاند كافالييرز، باللون العنابي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של קליבלנד קאבלירס, בצבע בורדו, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Cleveland Cavaliers basketball shorts, in burgundy, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق كليفلاند كافالييرز، باللون العنابي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "a51fe7aae2a6fc2faa429fc1d27cc6d16b4a33bcfc1c0938e844fb1cfc025d23"
+   },
+   "gid://shopify/Product/15310212989232": {
+    "handle": "minnesota-timberwolves-blue-city-edition-2024-shorts",
+    "seo_title": "מכנסי כדורסל מינסוטה טימברוולבס כחול מהדורת עיר 2024",
+    "before": {
+     "he": "מכנסי הכדורסל של מינסוטה טימברוולבס במהדורת העיר, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Minnesota Timberwolves basketball shorts, City Edition, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق مينيسوتا تمبروولفز من إصدار المدينة، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מינסוטה טימברוולבס במהדורת העיר, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Minnesota Timberwolves basketball shorts, City Edition, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق مينيسوتا تمبروولفز من إصدار المدينة، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "bad0fa9365511925e79a132b8aa17bd6fce5dfa7f6be0701520595ea8b34f814"
+   },
+   "gid://shopify/Product/15310213087536": {
+    "handle": "miami-heat-burgundy-2023-shorts",
+    "seo_title": "מכנסי כדורסל מיאמי היט בורדו 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מיאמי היט, בצבע בורדו, בגרסת אוהד, במידות S עד XL.",
+     "en": "Miami Heat basketball shorts, in burgundy, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت، باللون العنابي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מיאמי היט, בצבע בורדו, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Miami Heat basketball shorts, in burgundy, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت، باللون العنابي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "50565d8a58b92df3ae2ae376a075c3620016b608f61fc37c92b7a7d75bba511b"
+   },
+   "gid://shopify/Product/15310213218608": {
+    "handle": "cleveland-cavaliers-black-2023-shorts",
+    "seo_title": "מכנסי כדורסל קליבלנד קאבלירס שחור 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של קליבלנד קאבלירס, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Cleveland Cavaliers basketball shorts, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق كليفلاند كافالييرز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של קליבלנד קאבלירס, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Cleveland Cavaliers basketball shorts, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق كليفلاند كافالييرز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "f2f9cc31aa3cf4e1cfeaa2906361b44cb944e92d74b4e8fc15fafc8fbe346b10"
+   },
+   "gid://shopify/Product/15310213284144": {
+    "handle": "minnesota-timberwolves-white-shorts",
+    "seo_title": "מכנסי כדורסל מינסוטה טימברוולבס לבן | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מינסוטה טימברוולבס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Minnesota Timberwolves basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق مينيسوتا تمبروولفز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מינסוטה טימברוולבס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Minnesota Timberwolves basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق مينيسوتا تمبروولفز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "74947f37cf1665cfff07df6a4c0e6db48d58dc648f288e00f384f0c18a919693"
+   },
+   "gid://shopify/Product/15310213546288": {
+    "handle": "denver-nuggets-blue-2023-shorts",
+    "seo_title": "מכנסי כדורסל דנבר נאגטס כחול 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של דנבר נאגטס, בצבע כחול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Denver Nuggets basketball shorts, in blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق دنفر ناغتس، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של דנבר נאגטס, בצבע כחול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Denver Nuggets basketball shorts, in blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق دنفر ناغتس، باللون الأزرق، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "d3b7116fc2ae85f6f862cb1c2dd90a3eb2fac362584d7a9708a5cefc7978c1bd"
+   },
+   "gid://shopify/Product/15310213611824": {
+    "handle": "chicago-bulls-black-2023-shorts",
+    "seo_title": "מכנסי כדורסל שיקגו בולס שחור 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של שיקגו בולס, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Chicago Bulls basketball shorts, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق شيكاغو بولز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של שיקגו בולס, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Chicago Bulls basketball shorts, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق شيكاغو بولز، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "52375a13dd04c0bf13c7733556430d3b91a11f504428d0dd90796b17f99ca088"
+   },
+   "gid://shopify/Product/15310213841200": {
+    "handle": "cleveland-cavaliers-white-2023-shorts",
+    "seo_title": "מכנסי כדורסל קליבלנד קאבלירס לבן 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של קליבלנד קאבלירס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Cleveland Cavaliers basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق كليفلاند كافالييرز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של קליבלנד קאבלירס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Cleveland Cavaliers basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق كليفلاند كافالييرز، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "c73e3d2e96e7e15824cf9e464a4b16cdf4804777aafbf10de9820215a5399532"
+   },
+   "gid://shopify/Product/15310213873968": {
+    "handle": "utah-jazz-purple-city-edition-2024-shorts",
+    "seo_title": "מכנסי כדורסל יוטה ג׳אז סגול מהדורת עיר 2024 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של יוטה ג׳אז במהדורת העיר, בצבע סגול, בגרסת אוהד, במידות S עד XL.",
+     "en": "Utah Jazz basketball shorts, City Edition, in purple, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق يوتا جاز من إصدار المدينة، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של יוטה ג׳אז במהדורת העיר, בצבע סגול, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Utah Jazz basketball shorts, City Edition, in purple, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق يوتا جاز من إصدار المدينة، باللون البنفسجي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "b356ec42b52a61c54194f826cbf9b320a433f94216aa46d9e0cae503e40375d7"
+   },
+   "gid://shopify/Product/15310214168880": {
+    "handle": "miami-heat-white-city-edition-shorts",
+    "seo_title": "מכנסי כדורסל מיאמי היט לבן מהדורת עיר | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מיאמי היט במהדורת העיר, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Miami Heat basketball shorts, City Edition, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت من إصدار المدينة، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מיאמי היט במהדורת העיר, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Miami Heat basketball shorts, City Edition, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت من إصدار المدينة، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "2b866e4d5ba905e457837d502bdc02bc3c57294c0f1456c0b634ec02f317b3ae"
+   },
+   "gid://shopify/Product/15310214201648": {
+    "handle": "minnesota-timberwolves-white-retro-2024-shorts",
+    "seo_title": "מכנסי כדורסל מינסוטה טימברוולבס לבן רטרו 2024 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מינסוטה טימברוולבס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Minnesota Timberwolves basketball shorts, retro design, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق مينيسوتا تمبروولفز بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מינסוטה טימברוולבס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Minnesota Timberwolves basketball shorts, retro design, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق مينيسوتا تمبروولفز بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "c9b414f1aa415192f1e5c0daa9d6c1662aa3d4a636f8c1419f736799539c9b21"
+   },
+   "gid://shopify/Product/15310214431024": {
+    "handle": "minnesota-timberwolves-dark-blue-2023-shorts",
+    "seo_title": "מכנסי כדורסל מינסוטה טימברוולבס כחול כהה 2023 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מינסוטה טימברוולבס, בצבע כחול כהה, בגרסת אוהד, במידות S עד XL.",
+     "en": "Minnesota Timberwolves basketball shorts, in dark blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق مينيسوتا تمبروولفز، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מינסוטה טימברוולבס, בצבע כחול כהה, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Minnesota Timberwolves basketball shorts, in dark blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق مينيسوتا تمبروولفز، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "b2b701207a00ee78a275aaf5b52781afac11a85aa52fd6484b69408cb73535af"
+   },
+   "gid://shopify/Product/15310214463792": {
+    "handle": "charlotte-hornets-turquoise-shorts",
+    "seo_title": "מכנסי כדורסל שארלוט הורנטס טורקיז | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של שארלוט הורנטס, בצבע טורקיז, בגרסת אוהד, במידות S עד XL.",
+     "en": "Charlotte Hornets basketball shorts, in turquoise, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق شارلوت هورنتس، باللون الفيروزي، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של שארלוט הורנטס, בצבע טורקיז, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Charlotte Hornets basketball shorts, in turquoise, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق شارلوت هورنتس، باللون الفيروزي، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "e2849cc54b5384f15d54f669ba26e2cfc6fbe06df04964db2880f81b1ef36084"
+   },
+   "gid://shopify/Product/15310214824240": {
+    "handle": "los-angeles-clippers-dark-blue-2025-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס קליפרס כחול כהה 2025 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס קליפרס, בצבע כחול כהה, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Clippers basketball shorts, in dark blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس كليبرز، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס קליפרס, בצבע כחול כהה, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Clippers basketball shorts, in dark blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس كليبرز، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "e1ff236d86211bd745e24d6dd3531ab0e8bc1caaff3f35bf0e4d7c856f454948"
+   },
+   "gid://shopify/Product/15310214857008": {
+    "handle": "golden-state-warriors-dark-blue-city-edition-2025-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס כחול כהה מהדורת עיר 2025",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע כחול כהה, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, City Edition, in dark blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز من إصدار المدينة، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע כחול כהה, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, City Edition, in dark blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز من إصدار المدينة، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "33b9ed4f056defc163c3a1e8e2381f189dc65bd56011585ac8b662ee7a1c2633"
+   },
+   "gid://shopify/Product/15310215020848": {
+    "handle": "charlotte-hornets-white-shorts",
+    "seo_title": "מכנסי כדורסל שארלוט הורנטס לבן | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של שארלוט הורנטס, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Charlotte Hornets basketball shorts, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق شارلوت هورنتس، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של שארלוט הורנטס, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Charlotte Hornets basketball shorts, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق شارلوت هورنتس، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "dcf80557c1bce5a4fbff5a7cd5677c95767efd28a54c4ba4cc9c5013a9ed15a5"
+   },
+   "gid://shopify/Product/15310215119152": {
+    "handle": "los-angeles-lakers-gradient-city-edition-2025-shorts",
+    "seo_title": null,
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס במהדורת העיר, בצבע מדורג מסגול לשחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Lakers basketball shorts, City Edition, in a purple-to-black gradient, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز من إصدار المدينة، بلون متدرج من البنفسجي إلى الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס במהדורת העיר, בצבע מדורג מסגול לשחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Lakers basketball shorts, City Edition, in a purple-to-black gradient, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز من إصدار المدينة، بلون متدرج من البنفسجي إلى الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "75c8e7ba25add90a0bf4a7f9959aa717255df50e63f0ef209727eb61f16c3ab4"
+   },
+   "gid://shopify/Product/15310215315760": {
+    "handle": "brooklyn-nets-black-city-edition-2021-shorts",
+    "seo_title": "מכנסי כדורסל ברוקלין נטס שחור מהדורת עיר 2021 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Brooklyn Nets basketball shorts, City Edition, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Brooklyn Nets basketball shorts, City Edition, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "afce2e26ff5b3ab9559d6a11c270d34e3daec79e4be95c1ebad05ac07ca8c35c"
+   },
+   "gid://shopify/Product/15310215414064": {
+    "handle": "memphis-grizzlies-white-retro-2025-shorts",
+    "seo_title": "מכנסי כדורסל ממפיס גריזליס לבן רטרו 2025 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Memphis Grizzlies basketball shorts, retro design, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Memphis Grizzlies basketball shorts, retro design, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "66a666da71575e65d5e761a66f662f6e4987fce014678c4312cc33d623ff6a8d"
+   },
+   "gid://shopify/Product/15310215610672": {
+    "handle": "golden-state-warriors-white-retro-2025-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס לבן רטרו 2025 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, retro design, in white, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס בעיצוב רטרו, בצבע לבן, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, retro design, in white, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز بتصميم ريترو، باللون الأبيض، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "4ea66af573178d6ad2a6f1a8ff54ac82242f7049baf9dbce27cffb6ee1f80e75"
+   },
+   "gid://shopify/Product/15310215643440": {
+    "handle": "miami-heat-gradient-city-edition-2021-shorts",
+    "seo_title": "מכנסי כדורסל מיאמי היט צבע מדורג מהדורת עיר 2021 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של מיאמי היט במהדורת העיר, בצבע מדורג, בגרסת אוהד, במידות S עד XL.",
+     "en": "Miami Heat basketball shorts, City Edition, in a colour gradient, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت من إصدار المدينة، بلون متدرج، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של מיאמי היט במהדורת העיר, בצבע מדורג, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Miami Heat basketball shorts, City Edition, in a colour gradient, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ميامي هيت من إصدار المدينة، بلون متدرج، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "5b83a8d8bb3149e8633528edafb089c65da71bcd94eedeaa2c72361d79ededaa"
+   },
+   "gid://shopify/Product/15310215938352": {
+    "handle": "los-angeles-lakers-black-snakeskin-shorts",
+    "seo_title": "מכנסי כדורסל לוס אנג׳לס לייקרס שחור דוגמת נחש | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס, בצבע שחור עם דוגמת עור נחש, בגרסת אוהד, במידות S עד XL.",
+     "en": "Los Angeles Lakers basketball shorts, in black with a snakeskin pattern, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز، باللون الأسود بنقشة جلد الثعبان، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של לוס אנג׳לס לייקרס, בצבע שחור עם דוגמת עור נחש, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Los Angeles Lakers basketball shorts, in black with a snakeskin pattern, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق لوس أنجلوس ليكرز، باللون الأسود بنقشة جلد الثعبان، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "6c82ea47970b3bbda66524c21a3c02965e3dfc49495fefe664a8f7a7d96581e4"
+   },
+   "gid://shopify/Product/15310216003888": {
+    "handle": "brooklyn-nets-black-city-edition-2020-shorts",
+    "seo_title": "מכנסי כדורסל ברוקלין נטס שחור מהדורת עיר 2020 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Brooklyn Nets basketball shorts, City Edition, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ברוקלין נטס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Brooklyn Nets basketball shorts, City Edition, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق بروكلين نتس من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "afce2e26ff5b3ab9559d6a11c270d34e3daec79e4be95c1ebad05ac07ca8c35c"
+   },
+   "gid://shopify/Product/15310216200496": {
+    "handle": "memphis-grizzlies-black-city-edition-2021-shorts",
+    "seo_title": "מכנסי כדורסל ממפיס גריזליס שחור מהדורת עיר 2021 | SportWear",
+    "before": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XL.",
+     "en": "Memphis Grizzlies basketball shorts, City Edition, in black, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של ממפיס גריזליס במהדורת העיר, בצבע שחור, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Memphis Grizzlies basketball shorts, City Edition, in black, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق ممفيس غريزليز من إصدار المدينة، باللون الأسود، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "1b404e99c887ca648e99f6fbe5c41909524486dee4e954d925be97618438108d"
+   },
+   "gid://shopify/Product/15310216790320": {
+    "handle": "golden-state-warriors-dark-blue-city-edition-2021-shorts",
+    "seo_title": "מכנסי כדורסל גולדן סטייט ווריורס כחול כהה מהדורת עיר 2021",
+    "before": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע כחול כהה, בגרסת אוהד, במידות S עד XL.",
+     "en": "Golden State Warriors basketball shorts, City Edition, in dark blue, fan version, sizes S to XL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز من إصدار المدينة، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XL."
+    },
+    "after": {
+     "he": "מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע כחול כהה, בגרסת אוהד, במידות S עד XXL.",
+     "en": "Golden State Warriors basketball shorts, City Edition, in dark blue, fan version, sizes S to XXL.",
+     "ar": "شورت كرة السلة لفريق غولدن ستايت ووريرز من إصدار المدينة، باللون الأزرق الداكن، نسخة المشجعين، بمقاسات من S إلى XXL."
+    },
+    "digest": "33b9ed4f056defc163c3a1e8e2381f189dc65bd56011585ac8b662ee7a1c2633"
+   }
+  },
+  "order": [
+   "gid://shopify/Product/15310199226672",
+   "gid://shopify/Product/15310202306864",
+   "gid://shopify/Product/15310202339632",
+   "gid://shopify/Product/15310202634544",
+   "gid://shopify/Product/15310202863920",
+   "gid://shopify/Product/15310202962224",
+   "gid://shopify/Product/15310203093296",
+   "gid://shopify/Product/15310203126064",
+   "gid://shopify/Product/15310203224368",
+   "gid://shopify/Product/15310203289904",
+   "gid://shopify/Product/15310203388208",
+   "gid://shopify/Product/15310203519280",
+   "gid://shopify/Product/15310203617584",
+   "gid://shopify/Product/15310203748656",
+   "gid://shopify/Product/15310203945264",
+   "gid://shopify/Product/15310204010800",
+   "gid://shopify/Product/15310204076336",
+   "gid://shopify/Product/15310204272944",
+   "gid://shopify/Product/15310204371248",
+   "gid://shopify/Product/15310204436784",
+   "gid://shopify/Product/15310204535088",
+   "gid://shopify/Product/15310204698928",
+   "gid://shopify/Product/15310204830000",
+   "gid://shopify/Product/15310204895536",
+   "gid://shopify/Product/15310204928304",
+   "gid://shopify/Product/15310205059376",
+   "gid://shopify/Product/15310205223216",
+   "gid://shopify/Product/15310205255984",
+   "gid://shopify/Product/15310205518128",
+   "gid://shopify/Product/15310205616432",
+   "gid://shopify/Product/15310205681968",
+   "gid://shopify/Product/15310205714736",
+   "gid://shopify/Product/15310205976880",
+   "gid://shopify/Product/15310206075184",
+   "gid://shopify/Product/15310206173488",
+   "gid://shopify/Product/15310206206256",
+   "gid://shopify/Product/15310206533936",
+   "gid://shopify/Product/15310206665008",
+   "gid://shopify/Product/15310206730544",
+   "gid://shopify/Product/15310206828848",
+   "gid://shopify/Product/15310206959920",
+   "gid://shopify/Product/15310207123760",
+   "gid://shopify/Product/15310207222064",
+   "gid://shopify/Product/15310207254832",
+   "gid://shopify/Product/15310207484208",
+   "gid://shopify/Product/15310207549744",
+   "gid://shopify/Product/15310207582512",
+   "gid://shopify/Product/15310207680816",
+   "gid://shopify/Product/15310207844656",
+   "gid://shopify/Product/15310207975728",
+   "gid://shopify/Product/15310208074032",
+   "gid://shopify/Product/15310208139568",
+   "gid://shopify/Product/15310208270640",
+   "gid://shopify/Product/15310208467248",
+   "gid://shopify/Product/15310208500016",
+   "gid://shopify/Product/15310208565552",
+   "gid://shopify/Product/15310208762160",
+   "gid://shopify/Product/15310208893232",
+   "gid://shopify/Product/15310208958768",
+   "gid://shopify/Product/15310209024304",
+   "gid://shopify/Product/15310209155376",
+   "gid://shopify/Product/15310209253680",
+   "gid://shopify/Product/15310209351984",
+   "gid://shopify/Product/15310209450288",
+   "gid://shopify/Product/15310209581360",
+   "gid://shopify/Product/15310209679664",
+   "gid://shopify/Product/15310209745200",
+   "gid://shopify/Product/15310209941808",
+   "gid://shopify/Product/15310210040112",
+   "gid://shopify/Product/15310210269488",
+   "gid://shopify/Product/15310210367792",
+   "gid://shopify/Product/15310210564400",
+   "gid://shopify/Product/15310210662704",
+   "gid://shopify/Product/15310210793776",
+   "gid://shopify/Product/15310210990384",
+   "gid://shopify/Product/15310211121456",
+   "gid://shopify/Product/15310211219760",
+   "gid://shopify/Product/15310211416368",
+   "gid://shopify/Product/15310211907888",
+   "gid://shopify/Product/15310212333872",
+   "gid://shopify/Product/15310212628784",
+   "gid://shopify/Product/15310212694320",
+   "gid://shopify/Product/15310212989232",
+   "gid://shopify/Product/15310213087536",
+   "gid://shopify/Product/15310213218608",
+   "gid://shopify/Product/15310213284144",
+   "gid://shopify/Product/15310213546288",
+   "gid://shopify/Product/15310213611824",
+   "gid://shopify/Product/15310213841200",
+   "gid://shopify/Product/15310213873968",
+   "gid://shopify/Product/15310214168880",
+   "gid://shopify/Product/15310214201648",
+   "gid://shopify/Product/15310214431024",
+   "gid://shopify/Product/15310214463792",
+   "gid://shopify/Product/15310214824240",
+   "gid://shopify/Product/15310214857008",
+   "gid://shopify/Product/15310215020848",
+   "gid://shopify/Product/15310215119152",
+   "gid://shopify/Product/15310215315760",
+   "gid://shopify/Product/15310215414064",
+   "gid://shopify/Product/15310215610672",
+   "gid://shopify/Product/15310215643440",
+   "gid://shopify/Product/15310215938352",
+   "gid://shopify/Product/15310216003888",
+   "gid://shopify/Product/15310216200496",
+   "gid://shopify/Product/15310216790320"
+  ],
+  "done": {
+   "gid://shopify/Product/15310199226672": "golden-state-warriors-black-city-edition-2024-shorts",
+   "gid://shopify/Product/15310202306864": "golden-state-warriors-white-shorts",
+   "gid://shopify/Product/15310202339632": "los-angeles-lakers-purple-2021-shorts",
+   "gid://shopify/Product/15310202634544": "brooklyn-nets-white-shorts",
+   "gid://shopify/Product/15310202863920": "los-angeles-clippers-white-blue-red-sides-shorts",
+   "gid://shopify/Product/15310202962224": "los-angeles-clippers-blue-shorts",
+   "gid://shopify/Product/15310203093296": "los-angeles-clippers-black-shorts",
+   "gid://shopify/Product/15310203126064": "golden-state-warriors-blue-warriors-lettering-side-shorts",
+   "gid://shopify/Product/15310203224368": "los-angeles-lakers-purple-city-edition-2022-shorts",
+   "gid://shopify/Product/15310203289904": "golden-state-warriors-blue-shorts",
+   "gid://shopify/Product/15310203388208": "brooklyn-nets-white-colourful-stripes-pinstripe-shorts",
+   "gid://shopify/Product/15310203519280": "brooklyn-nets-black-shorts",
+   "gid://shopify/Product/15310203617584": "golden-state-warriors-black-shorts",
+   "gid://shopify/Product/15310203748656": "brooklyn-nets-dark-blue-city-edition-2022-shorts",
+   "gid://shopify/Product/15310203945264": "memphis-grizzlies-dark-blue-city-edition-2022-shorts",
+   "gid://shopify/Product/15310204010800": "los-angeles-lakers-yellow-shorts",
+   "gid://shopify/Product/15310204076336": "miami-heat-black-city-edition-2022-shorts",
+   "gid://shopify/Product/15310204272944": "golden-state-warriors-blue-retro-shorts",
+   "gid://shopify/Product/15310204371248": "los-angeles-clippers-light-blue-city-edition-2022-shorts"
+  },
+  "documents": [
+   {
+    "doc": "m01",
+    "count": 19,
     "userErrors": "none"
    }
   ]
