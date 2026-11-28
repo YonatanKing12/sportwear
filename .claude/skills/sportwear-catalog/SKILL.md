@@ -187,6 +187,7 @@ Each product is one team × one kit × one season × one audience.
 
 - Follow the Shopify MCP GraphQL workflow every time: `graphql_schema`, then
   `validate_graphql_codeblocks`, then execute.
+- Sizes: every size the supplier offers for a product is sold on the site at the same price (owner, 28.11)
 - **Create as DRAFT only.** Never set ACTIVE, publish to channels, delete products, or change the
   price or stock of existing products without an explicit owner instruction in the conversation.
 - **Before creating, look the handle up.** If it already exists, stop and report. Do not overwrite
