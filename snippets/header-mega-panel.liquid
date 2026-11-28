@@ -648,7 +648,25 @@
       min-block-size: 0;
       block-size: auto;
       max-block-size: 360px;
-      padding: var(--space-5);
+    }
+  }
+
+  /* Both are narrower than the end column: a smaller heading and no paragraph, so the copy stays on
+     the calm lower part of the photo and the shirt above it shows. */
+  .header-mega__intro-promo,
+  .header-mega__kids-promo {
+    & .header-mega-promo {
+      gap: var(--space-1);
+      padding: var(--space-4) var(--space-5);
+    }
+
+    & .header-mega-promo__heading {
+      font-size: 1.5rem;
+      line-height: 1.05;
+    }
+
+    & .header-mega-promo__text {
+      display: none;
     }
   }
 
@@ -667,13 +685,12 @@
     min-inline-size: 0;
 
     & .header-mega-promo {
-      min-block-size: 100%;
+      min-block-size: max(100%, 340px);
       max-block-size: none;
-      padding: var(--space-5);
     }
 
     & .header-mega-promo__image {
-      object-position: 50% 15%;
+      object-position: 50% 0%;
     }
   }
 

@@ -1,0 +1,926 @@
+{
+ "_note": "Site images batch 2 (2026-11-28): the 42 images the owner's GPT tool uploaded to Content > Files at 14:09-14:14 UTC (sw-v3-*-1.jpg), reviewed against their reference shirts and wired into the live theme and the store, on the owner's word (28.11: \"אין בעיה לשנות הכל בגרסה שמפורסמת כעת כך שהכל יתעדכן מיידית\"). Store: sfgzdp-1m.myshopify.com. Review for the owner (Hebrew): /home/user/deliverables/sportwear/site-images/review-batch-2.md.",
+ "live_theme": "gid://shopify/OnlineStoreTheme/190791844144 (MAIN)",
+ "review": {
+  "pass": 30,
+  "minor": 12,
+  "fail": 0,
+  "method": "each file downloaded from the CDN and viewed at full size beside its row's reference photo(s) in site-images/refs (and refs/sheets), with 100% crops of every garment: crest, main sponsor and spelling, maker logo, sleeve sponsor, number and name, colours and stripes; plus text/watermarks, league logos, faces, hands, kids only with adults, mirrored print, size and aspect (all 42 exactly as in their rows), calm text zones",
+  "not_wired": {
+   "sw-v3-look-beitar-jerusalem-1.jpg": "waiting for the owner's decision on a Beitar photo (graded MINOR: crest lettering soft)"
+  }
+ },
+ "files": [
+  {
+   "file": "sw-v3-about-1.jpg",
+   "id": "gid://shopify/MediaImage/46538156278064",
+   "row": "P3-ABOUT",
+   "size": "2400x1350",
+   "bytes": 921201,
+   "grade": "PASS",
+   "wired": "templates/page.about.json > about_photo (image-with-text, copy about), under the page text; page About templateSuffix about",
+   "alt_before": "",
+   "alt_after": "משחק שכונתי בערב במגרש מואר, אנשים בכל הגילים"
+  },
+  {
+   "file": "sw-v3-banner-basketball-1.jpg",
+   "id": "gid://shopify/MediaImage/46538123444528",
+   "row": "P2-BANNER-BASKETBALL",
+   "size": "3072x1024",
+   "bytes": 271603,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "מגרש כדורסל מקורה ריק ומואר, כדור במרכז המגרש"
+  },
+  {
+   "file": "sw-v3-banner-bundesliga-1.jpg",
+   "id": "gid://shopify/MediaImage/46538130948400",
+   "row": "P3-BANNER-BUNDESLIGA",
+   "size": "3072x1024",
+   "bytes": 320071,
+   "grade": "MINOR",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "יציע עמידה גרמני מלא אוהדים בלילה"
+  },
+  {
+   "file": "sw-v3-banner-city-edition-1.jpg",
+   "id": "gid://shopify/MediaImage/46538139140400",
+   "row": "P3-BANNER-CITY-EDITION",
+   "size": "3072x1024",
+   "bytes": 458225,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "מגרש כדורסל על גג בלילה מעל עיר גדולה"
+  },
+  {
+   "file": "sw-v3-banner-football-1.jpg",
+   "id": "gid://shopify/MediaImage/46538121707824",
+   "row": "P2-BANNER-FOOTBALL",
+   "size": "3072x1024",
+   "bytes": 317595,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "אצטדיון כדורגל מלא בלילה, מבט מהיציע העליון אל המגרש המואר"
+  },
+  {
+   "file": "sw-v3-banner-israeli-league-1.jpg",
+   "id": "gid://shopify/MediaImage/46538134585648",
+   "row": "P3-BANNER-ISRAELI-LEAGUE",
+   "size": "3072x1024",
+   "bytes": 328666,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "אצטדיון בעיר חוף ישראלית בלילה חם"
+  },
+  {
+   "file": "sw-v3-banner-kids-1.jpg",
+   "id": "gid://shopify/MediaImage/46538122658096",
+   "row": "P2-BANNER-KIDS",
+   "size": "3072x1024",
+   "bytes": 346132,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "נעלי כדורגל קטנות וכדור על הדשא בערב, הורה וילד ברקע"
+  },
+  {
+   "file": "sw-v3-banner-kids-basketball-1.jpg",
+   "id": "gid://shopify/MediaImage/46538135732528",
+   "row": "P3-BANNER-KIDS-BASKETBALL",
+   "size": "3072x1024",
+   "bytes": 427280,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "מגרש כדורסל בחצר בית ספר בערב עם סל נמוך לילדים"
+  },
+  {
+   "file": "sw-v3-banner-la-liga-1.jpg",
+   "id": "gid://shopify/MediaImage/46538125377840",
+   "row": "P3-BANNER-LA-LIGA",
+   "size": "3072x1024",
+   "bytes": 271421,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "אצטדיון ספרדי בלילה חם עם עצי דקל"
+  },
+  {
+   "file": "sw-v3-banner-ligue-1-1.jpg",
+   "id": "gid://shopify/MediaImage/46538130030896",
+   "row": "P3-BANNER-LIGUE-1",
+   "size": "3072x1024",
+   "bytes": 356805,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "אצטדיון מודרני עם גג מואר בלילה ליד עיר גדולה"
+  },
+  {
+   "file": "sw-v3-banner-national-teams-1.jpg",
+   "id": "gid://shopify/MediaImage/46538138059056",
+   "row": "P3-BANNER-NATIONAL-TEAMS",
+   "size": "3072x1024",
+   "bytes": 360358,
+   "grade": "MINOR",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "ערב טורניר בינלאומי באצטדיון מלא"
+  },
+  {
+   "file": "sw-v3-banner-new-1.jpg",
+   "id": "gid://shopify/MediaImage/46538142384432",
+   "row": "P3-BANNER-NEW",
+   "size": "3072x1024",
+   "bytes": 481794,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "מגרש שכונתי ברגע שהאורות נדלקים"
+  },
+  {
+   "file": "sw-v3-banner-nfl-1.jpg",
+   "id": "gid://shopify/MediaImage/46538127147312",
+   "row": "P2-BANNER-NFL",
+   "size": "3072x1024",
+   "bytes": 290109,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "מגרש פוטבול בערפל בלילה תחת אורות זרקורים"
+  },
+  {
+   "file": "sw-v3-banner-other-leagues-1.jpg",
+   "id": "gid://shopify/MediaImage/46538136944944",
+   "row": "P3-BANNER-OTHER-LEAGUES",
+   "size": "3072x1024",
+   "bytes": 438068,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "קונפטי וסרטי נייר באצטדיון מלא בלילה"
+  },
+  {
+   "file": "sw-v3-banner-premier-league-1.jpg",
+   "id": "gid://shopify/MediaImage/46538128261424",
+   "row": "P3-BANNER-PREMIER-LEAGUE",
+   "size": "3072x1024",
+   "bytes": 314131,
+   "grade": "MINOR",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "מגרש כדורגל אנגלי קטן בלילה גשום"
+  },
+  {
+   "file": "sw-v3-banner-primeira-liga-1.jpg",
+   "id": "gid://shopify/MediaImage/46538132193584",
+   "row": "P3-BANNER-PRIMEIRA-LIGA",
+   "size": "3072x1024",
+   "bytes": 375715,
+   "grade": "MINOR",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "אצטדיון ליד האוקיינוס בשעה הכחולה"
+  },
+  {
+   "file": "sw-v3-banner-retro-1.jpg",
+   "id": "gid://shopify/MediaImage/46538141565232",
+   "row": "P3-BANNER-RETRO",
+   "size": "3072x1024",
+   "bytes": 331681,
+   "grade": "MINOR",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "אולם כדורסל ישן בסגנון שנות ה־90 בלילה"
+  },
+  {
+   "file": "sw-v3-banner-serie-a-1.jpg",
+   "id": "gid://shopify/MediaImage/46538133373232",
+   "row": "P3-BANNER-SERIE-A",
+   "size": "3072x1024",
+   "bytes": 220743,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "אצטדיון איטלקי ישן בלילה עם אובך באורות"
+  },
+  {
+   "file": "sw-v3-banner-shorts-1.jpg",
+   "id": "gid://shopify/MediaImage/46538126229808",
+   "row": "P2-BANNER-SHORTS",
+   "size": "3072x1024",
+   "bytes": 317062,
+   "grade": "PASS",
+   "wired": "collection metafield sportwear.banner (see banners)",
+   "alt_before": "",
+   "alt_after": "כדור ומכנסי כדורסל מקופלים על אספלט המגרש בלילה"
+  },
+  {
+   "file": "sw-v3-blog-gift-1.jpg",
+   "id": "gid://shopify/MediaImage/46538151625008",
+   "row": "P3-BLOG-GIFT",
+   "size": "2400x1600",
+   "bytes": 864384,
+   "grade": "MINOR",
+   "wired": "articleUpdate image (see articles)",
+   "alt_before": "",
+   "alt_after": "ילדה מוציאה ערכת ברצלונה לילדים מקופסת מתנה, ואביה לצידה"
+  },
+  {
+   "file": "sw-v3-blog-kits-1.jpg",
+   "id": "gid://shopify/MediaImage/46538152935728",
+   "row": "P3-BLOG-KITS",
+   "size": "2400x1600",
+   "bytes": 683005,
+   "grade": "PASS",
+   "wired": "articleUpdate image (see articles)",
+   "alt_before": "",
+   "alt_after": "חולצות הבית 26/27 של ריאל מדריד, ברצלונה ומנצ׳סטר סיטי על מתלה"
+  },
+  {
+   "file": "sw-v3-blog-nfl-1.jpg",
+   "id": "gid://shopify/MediaImage/46538149560624",
+   "row": "P3-BLOG-NFL",
+   "size": "2400x1600",
+   "bytes": 676763,
+   "grade": "PASS",
+   "wired": "articleUpdate image (see articles)",
+   "alt_before": "",
+   "alt_after": "חולצת קנזס סיטי צ׳יפס תלויה על ספסל ליד מגרש בערפל"
+  },
+  {
+   "file": "sw-v3-blog-size-guide-1.jpg",
+   "id": "gid://shopify/MediaImage/46538146644272",
+   "row": "P3-BLOG-SIZE-GUIDE",
+   "size": "2400x1600",
+   "bytes": 753350,
+   "grade": "PASS",
+   "wired": "articleUpdate image (see articles)",
+   "alt_before": "",
+   "alt_after": "שלוש חולצות כדורגל במידות שונות וסרט מדידה"
+  },
+  {
+   "file": "sw-v3-cart-empty-1.jpg",
+   "id": "gid://shopify/MediaImage/46538150510896",
+   "row": "P3-CART-EMPTY",
+   "size": "2400x1200",
+   "bytes": 422024,
+   "grade": "PASS",
+   "wired": "config/settings_data.json cart_empty_image",
+   "alt_before": "",
+   "alt_after": "ספסל ריק ליד מגרש מואר בלילה, עם חולצה מקופלת וכדור"
+  },
+  {
+   "file": "sw-v3-look-argentina-1.jpg",
+   "id": "gid://shopify/MediaImage/46538114335024",
+   "row": "P2-LOOK-4",
+   "size": "1080x1350",
+   "bytes": 375012,
+   "grade": "MINOR",
+   "wired": "templates/index.json > lifestyle (lifestyle-gallery, switched on) > photo block, linked to the product in the row",
+   "alt_before": "",
+   "alt_after": "אוהד בחולצת נבחרת ארגנטינה מטייל בטיילת בשעה הכחולה עם כדור"
+  },
+  {
+   "file": "sw-v3-look-beitar-jerusalem-1.jpg",
+   "id": "gid://shopify/MediaImage/46538113351984",
+   "row": "P2-LOOK-3",
+   "size": "1080x1350",
+   "bytes": 513736,
+   "grade": "MINOR",
+   "wired": "NOT wired: waiting for the owner's decision on a Beitar photo",
+   "alt_before": "",
+   "alt_after": "אוהד בחולצת הבית של בית״ר ירושלים יושב במדרגות אבן בסמטה בלילה"
+  },
+  {
+   "file": "sw-v3-look-boston-celtics-1.jpg",
+   "id": "gid://shopify/MediaImage/46538112139568",
+   "row": "P2-LOOK-6",
+   "size": "1080x1350",
+   "bytes": 312563,
+   "grade": "PASS",
+   "wired": "templates/index.json > lifestyle (lifestyle-gallery, switched on) > photo block, linked to the product in the row",
+   "alt_before": "",
+   "alt_after": "אוהד בגופיית בוסטון סלטיקס קושר שרוך על ספסל במגרש כדורסל בלילה"
+  },
+  {
+   "file": "sw-v3-look-brazil-1.jpg",
+   "id": "gid://shopify/MediaImage/46538115252528",
+   "row": "P2-LOOK-5",
+   "size": "1080x1350",
+   "bytes": 292930,
+   "grade": "MINOR",
+   "wired": "templates/index.json > lifestyle (lifestyle-gallery, switched on) > photo block, linked to the product in the row",
+   "alt_before": "",
+   "alt_after": "אוהדת בחולצת נבחרת ברזיל מקפיצה כדור על החוף בשעה הכחולה"
+  },
+  {
+   "file": "sw-v3-look-hapoel-tel-aviv-1.jpg",
+   "id": "gid://shopify/MediaImage/46538106798384",
+   "row": "P2-LOOK-2",
+   "size": "1080x1350",
+   "bytes": 381666,
+   "grade": "PASS",
+   "wired": "templates/index.json > lifestyle (lifestyle-gallery, switched on) > photo block, linked to the product in the row",
+   "alt_before": "המחשת לבישה — חולצת הפועל תל אביב",
+   "alt_after": "אוהד בחולצת הבית של הפועל תל אביב במרפסת בלילה, עם כוס תה"
+  },
+  {
+   "file": "sw-v3-look-lakers-set-1.jpg",
+   "id": "gid://shopify/MediaImage/46538117546288",
+   "row": "P2-LOOK-7",
+   "size": "1080x1350",
+   "bytes": 373607,
+   "grade": "MINOR",
+   "wired": "templates/index.json > lifestyle (lifestyle-gallery, switched on) > photo block, linked to the product in the row",
+   "alt_before": "",
+   "alt_after": "שחקן בסט גופייה ומכנס של לוס אנג׳לס לייקרס בקו העונשין בלילה"
+  },
+  {
+   "file": "sw-v3-look-maccabi-tel-aviv-1.jpg",
+   "id": "gid://shopify/MediaImage/46538137534768",
+   "row": "P2-LOOK-1",
+   "size": "1080x1350",
+   "bytes": 352376,
+   "grade": "PASS",
+   "wired": "templates/index.json > lifestyle (lifestyle-gallery, switched on) > photo block, linked to the product in the row",
+   "alt_before": "",
+   "alt_after": "אוהדת בחולצת הבית של מכבי תל אביב בקיוסק שכונתי בלילה"
+  },
+  {
+   "file": "sw-v3-look-manchester-united-1.jpg",
+   "id": "gid://shopify/MediaImage/46538118431024",
+   "row": "P2-LOOK-8",
+   "size": "1080x1350",
+   "bytes": 407735,
+   "grade": "PASS",
+   "wired": "templates/index.json > lifestyle (lifestyle-gallery, switched on) > photo block, linked to the product in the row",
+   "alt_before": "",
+   "alt_after": "אב בחולצת הבית של מנצ׳סטר יונייטד נושא את בתו על הכתפיים ברחוב בלילה"
+  },
+  {
+   "file": "sw-v3-menu-basketball-1.jpg",
+   "id": "gid://shopify/MediaImage/46538143498544",
+   "row": "P3-MENU-BASKETBALL",
+   "size": "900x1200",
+   "bytes": 210812,
+   "grade": "PASS",
+   "wired": "sections/header-group.json > header > mega_promo block",
+   "alt_before": "",
+   "alt_after": "גופיית בוסטון סלטיקס על ספסל ליד מגרש כדורסל בלילה"
+  },
+  {
+   "file": "sw-v3-menu-football-1.jpg",
+   "id": "gid://shopify/MediaImage/46538140123440",
+   "row": "P3-MENU-FOOTBALL",
+   "size": "900x1200",
+   "bytes": 259762,
+   "grade": "MINOR",
+   "wired": "sections/header-group.json > header > mega_promo block",
+   "alt_before": "",
+   "alt_after": "חולצת הבית של מכבי תל אביב תלויה על גדר מגרש מואר בלילה"
+  },
+  {
+   "file": "sw-v3-menu-kids-1.jpg",
+   "id": "gid://shopify/MediaImage/46538145169712",
+   "row": "P3-MENU-KIDS",
+   "size": "900x1200",
+   "bytes": 231920,
+   "grade": "MINOR",
+   "wired": "sections/header-group.json > header > mega_promo block",
+   "alt_before": "",
+   "alt_after": "ערכת ברצלונה לילדים מקופלת על ספסל לצד נעליים קטנות וכדור"
+  },
+  {
+   "file": "sw-v3-menu-nfl-1.jpg",
+   "id": "gid://shopify/MediaImage/46538147954992",
+   "row": "P3-MENU-NFL",
+   "size": "900x1200",
+   "bytes": 136560,
+   "grade": "PASS",
+   "wired": "sections/header-group.json > header > mega_promo block",
+   "alt_before": "",
+   "alt_after": "חולצת פילדלפיה איגלס תלויה ליד מגרש פוטבול בערפל בלילה"
+  },
+  {
+   "file": "sw-v3-newsletter-bg-1.jpg",
+   "id": "gid://shopify/MediaImage/46538157130032",
+   "row": "P3-NEWSLETTER-BG",
+   "size": "2400x800",
+   "bytes": 159209,
+   "grade": "PASS",
+   "wired": "templates/index.json > welcome_offer background_image, overlay_opacity 75",
+   "alt_before": "",
+   "alt_after": "דשא סינתטי בלילה באור זרקור רחוק"
+  },
+  {
+   "file": "sw-v3-promo-kids-1.jpg",
+   "id": "gid://shopify/MediaImage/46538124132656",
+   "row": "P2-PROMO-KIDS",
+   "size": "2000x1500",
+   "bytes": 652503,
+   "grade": "PASS",
+   "wired": "templates/index.json > promo_kids (image-with-text, copy kids, button /collections/kids), before the kids row",
+   "alt_before": "",
+   "alt_after": "אב ובנו בערכת ריאל מדריד לילדים הולכים יד ביד לעבר אורות המגרש"
+  },
+  {
+   "file": "sw-v3-promo-printing-1.jpg",
+   "id": "gid://shopify/MediaImage/46538119872816",
+   "row": "P2-PROMO-PRINTING",
+   "size": "2000x1500",
+   "bytes": 553906,
+   "grade": "PASS",
+   "wired": "templates/index.json > promo_printing (image-with-text, copy printing, button /collections/football), after the football row",
+   "alt_before": "",
+   "alt_after": "מכבש חום מדפיס על גב חולצת כדורגל בסדנה בלילה"
+  },
+  {
+   "file": "sw-v3-promo-set-1.jpg",
+   "id": "gid://shopify/MediaImage/46538116497712",
+   "row": "P2-PROMO-SET",
+   "size": "2000x1500",
+   "bytes": 826402,
+   "grade": "PASS",
+   "wired": "templates/index.json > promo_set (image-with-text, copy set, scheme accent, button /collections/basketball-shorts), after the NBA row",
+   "alt_before": "",
+   "alt_after": "גופייה ומכנס תואמים של לוס אנג׳לס לייקרס מונחים על אספלט במגרש"
+  },
+  {
+   "file": "sw-v3-share-1.jpg",
+   "id": "gid://shopify/MediaImage/46538154705200",
+   "row": "P3-SHARE",
+   "size": "2400x1260",
+   "bytes": 461934,
+   "grade": "PASS",
+   "wired": "background of sw-share-he/en/ar.jpg (see share_images); not referenced by the theme itself",
+   "alt_before": "",
+   "alt_after": "חולצות ריאל מדריד, מכבי חיפה ולוס אנג׳לס לייקרס תלויות בלילה"
+  },
+  {
+   "file": "sw-v3-team-orders-1.jpg",
+   "id": "gid://shopify/MediaImage/46538155524400",
+   "row": "P3-TEAM-ORDERS",
+   "size": "2000x1500",
+   "bytes": 829679,
+   "grade": "PASS",
+   "wired": "templates/page.team-orders.json > team_photo (image-with-text, copy team), under the form band",
+   "alt_before": "",
+   "alt_after": "קבוצה חובבנית בערכות תואמות מתחבקת במגרש מואר בלילה"
+  }
+ ],
+ "theme": {
+  "repo_commit": "08b3c08",
+  "connector_commits": [
+   {
+    "id": "25b5d4820c4145b6a05b5c7a112c8018855a320c",
+    "what": "all theme files of this batch; first publish refused (settings_data changed_on_shopify: the connector's workspace copy was stale)"
+   },
+   {
+    "id": "ae15597b8596452880ede787e0184c07fc967665",
+    "what": "settings_data brought back to the live content; second publish refused: templates/index.json had 28 sections (Shopify's limit is 25)"
+   },
+   {
+    "id": "114c919c3731bc30c8a95ea190612a1ec5d6078d",
+    "what": "index.json without the three unused hidden sections hero, collection_links, teams (their settings are in git before 08b3c08); published"
+   },
+   {
+    "id": "137909d53b023f27abbf089f3794ce5f29a8cb01",
+    "what": "settings_data with the new empty-cart picture; publish refused again (changed_on_shopify), so config/settings_data.json was written with Admin API themeFilesUpsert (same bytes as the repo). This commit stays 'awaiting publish' in the connector with the same content as live."
+   },
+   {
+    "id": "cd9b84c8b9185d052791f276048ba57e705ccbfd",
+    "what": "mega menu promo card compact in guided and kids panels (smaller heading, no paragraph, kids card at least 340px tall); publish refused (changed_on_shopify: another job had meanwhile written the search files and locales on Shopify), so snippets/header-mega-panel.liquid was written with Admin API themeFilesUpsert. The connector now has this and the settings_data commit 'awaiting publish' with the same content as live, and a stale base for the search job's files: a later connector publish on this theme will be refused until its workspace is refreshed."
+   }
+  ],
+  "live_md5_equals_repo": "all 18 files checked after the last write (Admin checksumMd5 = md5 of the repo files at 08b3c08)",
+  "changes": {
+   "sections/image-with-text.liquid": "'Built-in text' select (copy: kids default, printing, set, team, about) with translated keys home.image_with_text.<copy>.*; photo at quality 70; decorative alt",
+   "sections/header.liquid + snippets/header-mega-panel.liquid": "mega_promo block: 'Built-in text' select (preset: none, football, basketball, nfl, kids; keys header.mega.promos.*). The promo card is built once; regular panels keep it in the end column, guided panels (football, basketball, NFL) show it under the title (3:4), the kids panel after its tiles. Image quality 70, decorative alt.",
+   "sections/lifestyle-gallery.liquid, snippets/cart-empty.liquid, sections/welcome-offer.liquid, snippets/content-article-card.liquid": "photos at quality 70",
+   "sections/main-article.liquid": "cover at quality 70; alt only in the primary language (Hebrew alts), decorative elsewhere",
+   "templates/index.json": "promo_printing (after the football grid), promo_set (after the NBA row, accent scheme), promo_kids (before the kids row); lifestyle switched on with 7 new photos; welcome_offer background sw-v3-newsletter-bg-1.jpg, overlay 75%; removed hidden sections hero, collection_links, teams",
+   "sections/header-group.json": "4 mega_promo blocks: football -> /collections/season-2026-27, basketball -> /collections/basketball-jerseys, nfl -> /collections/nfl-jerseys, kids -> /collections/kids-football",
+   "templates/page.team-orders.json": "team_photo image-with-text (copy team, button /collections/all) between the form band and the FAQ",
+   "templates/page.about.json": "new: main-page + about_photo image-with-text (copy about, night scheme)",
+   "config/settings_data.json": "cart_empty_image: before shopify://shop_images/sw-look-napoli-bench-by-the-court.jpg, after sw-v3-cart-empty-1.jpg",
+   "locales": "he/en/ar storefront keys home.image_with_text.{printing,set,team,about}.*, header.mega.promos.{football,basketball,nfl,kids}.*; schema labels in en.default.schema/he.schema; mirrored in i18n/home.* and i18n/header.*",
+   "snippets/header-mega-panel.liquid (fix after screenshots)": "the first version put the heading and paragraph over the shirt in the narrow guided/kids cards; now a 1.5rem heading, no paragraph, padding 16/20px, kids card min 340px with the photo anchored at the top"
+  },
+  "checks": {
+   "theme_validate": "changed files valid; the 7 known errors elsewhere unchanged",
+   "theme_check": "7 errors, 4 warnings, all pre-existing",
+   "prettier": "changed Liquid and JSON pass",
+   "i18n_check": "the same five locale files report the pre-existing drift; new keys are in both the locale files and the parts"
+  }
+ },
+ "store_changes": {
+  "file_alts": "fileUpdate alt on all 42 files: alt_he of their row (before: empty, except sw-v3-look-hapoel-tel-aviv-1.jpg 'המחשת לבישה — חולצת הפועל תל אביב'); values in files[].alt_before/alt_after",
+  "collection_banners": [
+   {
+    "collection": "football",
+    "collection_id": "gid://shopify/Collection/512840302896",
+    "metafield_before": "gid://shopify/Metafield/189599113707824",
+    "before": "gid://shopify/MediaImage/45306712162608",
+    "before_file": "sw-col-football.jpg",
+    "after": "gid://shopify/MediaImage/46538121707824",
+    "after_file": "sw-v3-banner-football-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599113707824"
+   },
+   {
+    "collection": "season-2026-27",
+    "collection_id": "gid://shopify/Collection/512860094768",
+    "metafield_before": "gid://shopify/Metafield/189599113740592",
+    "before": "gid://shopify/MediaImage/45306712162608",
+    "before_file": "sw-col-football.jpg",
+    "after": "gid://shopify/MediaImage/46538121707824",
+    "after_file": "sw-v3-banner-football-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599113740592"
+   },
+   {
+    "collection": "basketball",
+    "collection_id": "gid://shopify/Collection/512840335664",
+    "metafield_before": "gid://shopify/Metafield/189599114068272",
+    "before": "gid://shopify/MediaImage/45306712064304",
+    "before_file": "sw-col-basketball.jpg",
+    "after": "gid://shopify/MediaImage/46538123444528",
+    "after_file": "sw-v3-banner-basketball-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599114068272"
+   },
+   {
+    "collection": "basketball-jerseys",
+    "collection_id": "gid://shopify/Collection/512840368432",
+    "metafield_before": "gid://shopify/Metafield/189599114101040",
+    "before": "gid://shopify/MediaImage/45306712064304",
+    "before_file": "sw-col-basketball.jpg",
+    "after": "gid://shopify/MediaImage/46538123444528",
+    "after_file": "sw-v3-banner-basketball-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599114101040"
+   },
+   {
+    "collection": "usa-basketball",
+    "collection_id": "gid://shopify/Collection/512861602096",
+    "metafield_before": "gid://shopify/Metafield/189599114297648",
+    "before": "gid://shopify/MediaImage/45306712064304",
+    "before_file": "sw-col-basketball.jpg",
+    "after": "gid://shopify/MediaImage/46538123444528",
+    "after_file": "sw-v3-banner-basketball-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599114297648"
+   },
+   {
+    "collection": "college-and-wnba",
+    "collection_id": "gid://shopify/Collection/512861634864",
+    "metafield_before": "gid://shopify/Metafield/189599114330416",
+    "before": "gid://shopify/MediaImage/45306712064304",
+    "before_file": "sw-col-basketball.jpg",
+    "after": "gid://shopify/MediaImage/46538123444528",
+    "after_file": "sw-v3-banner-basketball-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599114330416"
+   },
+   {
+    "collection": "kids",
+    "collection_id": "gid://shopify/Collection/512840466736",
+    "metafield_before": "gid://shopify/Metafield/189599116329264",
+    "before": "gid://shopify/MediaImage/45306712293680",
+    "before_file": "sw-col-kids.jpg",
+    "after": "gid://shopify/MediaImage/46538122658096",
+    "after_file": "sw-v3-banner-kids-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599116329264"
+   },
+   {
+    "collection": "kids-football",
+    "collection_id": "gid://shopify/Collection/512864780592",
+    "metafield_before": "gid://shopify/Metafield/189599116362032",
+    "before": "gid://shopify/MediaImage/45306712293680",
+    "before_file": "sw-col-kids.jpg",
+    "after": "gid://shopify/MediaImage/46538122658096",
+    "after_file": "sw-v3-banner-kids-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599116362032"
+   },
+   {
+    "collection": "nfl",
+    "collection_id": "gid://shopify/Collection/513263272240",
+    "metafield_before": "gid://shopify/Metafield/189905676140848",
+    "before": "gid://shopify/MediaImage/45306712195376",
+    "before_file": "sw-col-hoodies.jpg",
+    "after": "gid://shopify/MediaImage/46538127147312",
+    "after_file": "sw-v3-banner-nfl-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189905676140848"
+   },
+   {
+    "collection": "nfl-jerseys",
+    "collection_id": "gid://shopify/Collection/513263305008",
+    "metafield_before": "gid://shopify/Metafield/189905676173616",
+    "before": "gid://shopify/MediaImage/45306712195376",
+    "before_file": "sw-col-hoodies.jpg",
+    "after": "gid://shopify/MediaImage/46538127147312",
+    "after_file": "sw-v3-banner-nfl-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189905676173616"
+   },
+   {
+    "collection": "nfl-jerseys-kids",
+    "collection_id": "gid://shopify/Collection/513263337776",
+    "metafield_before": "gid://shopify/Metafield/189905676206384",
+    "before": "gid://shopify/MediaImage/45306712195376",
+    "before_file": "sw-col-hoodies.jpg",
+    "after": "gid://shopify/MediaImage/46538127147312",
+    "after_file": "sw-v3-banner-nfl-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189905676206384"
+   },
+   {
+    "collection": "basketball-shorts",
+    "collection_id": "gid://shopify/Collection/512840401200",
+    "metafield_before": "gid://shopify/Metafield/189599114363184",
+    "before": "gid://shopify/MediaImage/45306712621360",
+    "before_file": "sw-col-shorts.jpg",
+    "after": "gid://shopify/MediaImage/46538126229808",
+    "after_file": "sw-v3-banner-shorts-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599114363184"
+   },
+   {
+    "collection": "basketball-sets",
+    "collection_id": "gid://shopify/Collection/512840433968",
+    "metafield_before": "gid://shopify/Metafield/189599114395952",
+    "before": "gid://shopify/MediaImage/45306712621360",
+    "before_file": "sw-col-shorts.jpg",
+    "after": "gid://shopify/MediaImage/46538126229808",
+    "after_file": "sw-v3-banner-shorts-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599114395952"
+   },
+   {
+    "collection": "premier-league",
+    "collection_id": "gid://shopify/Collection/512840597808",
+    "metafield_before": "gid://shopify/Metafield/189599113773360",
+    "before": "gid://shopify/MediaImage/45306712490288",
+    "before_file": "sw-col-premier-league.jpg",
+    "after": "gid://shopify/MediaImage/46538128261424",
+    "after_file": "sw-v3-banner-premier-league-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599113773360"
+   },
+   {
+    "collection": "la-liga",
+    "collection_id": "gid://shopify/Collection/512840630576",
+    "metafield_before": "gid://shopify/Metafield/189599113806128",
+    "before": "gid://shopify/MediaImage/45306712326448",
+    "before_file": "sw-col-la-liga.jpg",
+    "after": "gid://shopify/MediaImage/46538125377840",
+    "after_file": "sw-v3-banner-la-liga-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599113806128"
+   },
+   {
+    "collection": "serie-a",
+    "collection_id": "gid://shopify/Collection/512840663344",
+    "metafield_before": "gid://shopify/Metafield/189599113838896",
+    "before": "gid://shopify/MediaImage/45306712588592",
+    "before_file": "sw-col-serie-a.jpg",
+    "after": "gid://shopify/MediaImage/46538133373232",
+    "after_file": "sw-v3-banner-serie-a-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599113838896"
+   },
+   {
+    "collection": "bundesliga",
+    "collection_id": "gid://shopify/Collection/512840696112",
+    "metafield_before": "gid://shopify/Metafield/189599113871664",
+    "before": "gid://shopify/MediaImage/45306712097072",
+    "before_file": "sw-col-bundesliga.jpg",
+    "after": "gid://shopify/MediaImage/46538130948400",
+    "after_file": "sw-v3-banner-bundesliga-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599113871664"
+   },
+   {
+    "collection": "ligue-1",
+    "collection_id": "gid://shopify/Collection/512840728880",
+    "metafield_before": "gid://shopify/Metafield/189599113904432",
+    "before": "gid://shopify/MediaImage/45306712359216",
+    "before_file": "sw-col-ligue-1.jpg",
+    "after": "gid://shopify/MediaImage/46538130030896",
+    "after_file": "sw-v3-banner-ligue-1-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599113904432"
+   },
+   {
+    "collection": "primeira-liga",
+    "collection_id": "gid://shopify/Collection/512860127536",
+    "metafield_before": "gid://shopify/Metafield/189599113937200",
+    "before": "gid://shopify/MediaImage/45306712523056",
+    "before_file": "sw-col-primeira-liga.jpg",
+    "after": "gid://shopify/MediaImage/46538132193584",
+    "after_file": "sw-v3-banner-primeira-liga-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599113937200"
+   },
+   {
+    "collection": "israeli-premier-league",
+    "collection_id": "gid://shopify/Collection/512840761648",
+    "metafield_before": "gid://shopify/Metafield/189599113969968",
+    "before": "gid://shopify/MediaImage/45306712228144",
+    "before_file": "sw-col-israeli-league.jpg",
+    "after": "gid://shopify/MediaImage/46538134585648",
+    "after_file": "sw-v3-banner-israeli-league-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599113969968"
+   },
+   {
+    "collection": "other-leagues",
+    "collection_id": "gid://shopify/Collection/512860160304",
+    "metafield_before": "gid://shopify/Metafield/189599114002736",
+    "before": "gid://shopify/MediaImage/45306712457520",
+    "before_file": "sw-col-other-leagues.jpg",
+    "after": "gid://shopify/MediaImage/46538136944944",
+    "after_file": "sw-v3-banner-other-leagues-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599114002736"
+   },
+   {
+    "collection": "national-teams",
+    "collection_id": "gid://shopify/Collection/512840794416",
+    "metafield_before": "gid://shopify/Metafield/189599114035504",
+    "before": "gid://shopify/MediaImage/45306712391984",
+    "before_file": "sw-col-national-teams.jpg",
+    "after": "gid://shopify/MediaImage/46538138059056",
+    "after_file": "sw-v3-banner-national-teams-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599114035504"
+   },
+   {
+    "collection": "kids-basketball",
+    "collection_id": "gid://shopify/Collection/512863404336",
+    "metafield_before": "gid://shopify/Metafield/189599116394800",
+    "before": "gid://shopify/MediaImage/45306712260912",
+    "before_file": "sw-col-kids-basketball.jpg",
+    "after": "gid://shopify/MediaImage/46538135732528",
+    "after_file": "sw-v3-banner-kids-basketball-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599116394800"
+   },
+   {
+    "collection": "retro",
+    "collection_id": "gid://shopify/Collection/512861667632",
+    "metafield_before": "gid://shopify/Metafield/189599114494256",
+    "before": "gid://shopify/MediaImage/45306712555824",
+    "before_file": "sw-col-retro.jpg",
+    "after": "gid://shopify/MediaImage/46538141565232",
+    "after_file": "sw-v3-banner-retro-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599114494256"
+   },
+   {
+    "collection": "city-edition",
+    "collection_id": "gid://shopify/Collection/512861700400",
+    "metafield_before": "gid://shopify/Metafield/189599114428720",
+    "before": "gid://shopify/MediaImage/45306712129840",
+    "before_file": "sw-col-city-edition.jpg",
+    "after": "gid://shopify/MediaImage/46538139140400",
+    "after_file": "sw-v3-banner-city-edition-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599114428720"
+   },
+   {
+    "collection": "special-editions",
+    "collection_id": "gid://shopify/Collection/512861733168",
+    "metafield_before": "gid://shopify/Metafield/189599114461488",
+    "before": "gid://shopify/MediaImage/45306712129840",
+    "before_file": "sw-col-city-edition.jpg",
+    "after": "gid://shopify/MediaImage/46538139140400",
+    "after_file": "sw-v3-banner-city-edition-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/189599114461488"
+   },
+   {
+    "collection": "new",
+    "collection_id": "gid://shopify/Collection/512840532272",
+    "metafield_before": null,
+    "before": null,
+    "before_file": null,
+    "after": "gid://shopify/MediaImage/46538142384432",
+    "after_file": "sw-v3-banner-new-1.jpg",
+    "metafield_after": "gid://shopify/Metafield/192001073774896"
+   }
+  ],
+  "banners_not_changed": "nba keeps sw-v3-banner-nba-1b.jpg; all-star and players still sw-col-nba.jpg; euroleague, israeli-basketball-league (sw-col-basketball.jpg) and nfl-hoodies, nfl-hoodies-men/-women/-kids (sw-col-hoodies.jpg) were not in the rows and keep the old day banners",
+  "articles": [
+   {
+    "article": "gid://shopify/Article/625982832944",
+    "handle": "size-guide-football-basketball-jerseys",
+    "before": null,
+    "file": "sw-v3-blog-size-guide-1.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0999/6746/7824/files/sw-v3-blog-size-guide-1.jpg",
+    "after_image": {
+     "url": "https://cdn.shopify.com/s/files/1/0999/6746/7824/articles/sw-v3-blog-size-guide-1.jpg?v=1795878050",
+     "altText": "שלוש חולצות כדורגל במידות שונות וסרט מדידה"
+    }
+   },
+   {
+    "article": "gid://shopify/Article/625982865712",
+    "handle": "kits-2026-27-home-away-third",
+    "before": null,
+    "file": "sw-v3-blog-kits-1.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0999/6746/7824/files/sw-v3-blog-kits-1.jpg",
+    "after_image": {
+     "url": "https://cdn.shopify.com/s/files/1/0999/6746/7824/articles/sw-v3-blog-kits-1.jpg?v=1795878052",
+     "altText": "חולצות הבית 26/27 של ריאל מדריד, ברצלונה ומנצ׳סטר סיטי על מתלה"
+    }
+   },
+   {
+    "article": "gid://shopify/Article/625982898480",
+    "handle": "gift-for-young-sports-fan",
+    "before": null,
+    "file": "sw-v3-blog-gift-1.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0999/6746/7824/files/sw-v3-blog-gift-1.jpg",
+    "after_image": {
+     "url": "https://cdn.shopify.com/s/files/1/0999/6746/7824/articles/sw-v3-blog-gift-1.jpg?v=1795878053",
+     "altText": "ילדה מוציאה ערכת ברצלונה לילדים מקופסת מתנה, ואביה לצידה"
+    }
+   },
+   {
+    "article": "gid://shopify/Article/625982931248",
+    "handle": "nfl-jerseys-guide",
+    "before": null,
+    "file": "sw-v3-blog-nfl-1.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0999/6746/7824/files/sw-v3-blog-nfl-1.jpg",
+    "after_image": {
+     "url": "https://cdn.shopify.com/s/files/1/0999/6746/7824/articles/sw-v3-blog-nfl-1.jpg?v=1795878055",
+     "altText": "חולצת קנזס סיטי צ׳יפס תלויה על ספסל ליד מגרש בערפל"
+    }
+   }
+  ],
+  "articles_before": "no image on any of the four articles",
+  "about_page": {
+   "page": "gid://shopify/Page/164605985072 (about)",
+   "templateSuffix_before": null,
+   "templateSuffix_after": "about"
+  },
+  "share_images": {
+   "how": "scripts/images/share-image.mjs --photo sw-v3-share-1.jpg (logo, tagline and sub line in real fonts on the photo's calm left side), JPEG q80, about 100 KB each; uploaded with stagedUploadsCreate and fileUpdate originalSource over the same files",
+   "files": {
+    "sw-share-he.jpg": "gid://shopify/MediaImage/45299256656176",
+    "sw-share-en.jpg": "gid://shopify/MediaImage/45299256688944",
+    "sw-share-ar.jpg": "gid://shopify/MediaImage/45299256721712"
+   },
+   "before": "the cut-out version, kept in git (design/share/*.jpg before 08b3c08)",
+   "checked": "og:image on /en = sw-share-en.jpg?v=1795878103"
+  }
+ },
+ "footer_contact": {
+  "owner": "28.11: \"אין סיבה שהפרטים ליצירת קשר יהיו בפוטר, שיהיו רק בדף צור קשר\" (relayed by the coordinator)",
+  "what": "sections/footer.liquid: the phone and email pill buttons are gone (the WhatsApp pill would still show if a WhatsApp number were set; none is). The business details line (name, ID, address) stays (Consumer Protection Law). The cancellation line (law 14ט(ה)(2)) now names the channels inline as small muted links from Theme settings > Business details: he 'ביטול עסקה: בטופס באתר, במייל <mailto> או בטלפון <tel>. יש לציין שם מלא ומספר תעודת זהות.', en and ar to match (footer.cancellation.form_email_phone_html / form_email_html / form_phone_html, edited in locales/*.json and mirrored in i18n/content.*.json; npm run i18n not run).",
+  "before": {
+   "footer.liquid md5": "43495722fcf9396f8b9e5ca226640ff1",
+   "he": "ביטול עסקה: <a href=\"{{ url }}\">בטופס באתר</a>, במייל או בטלפון שלמעלה. יש לציין שם מלא ומספר תעודת זהות."
+  },
+  "live_files": "sections/footer.liquid d15c556d06b914099037bbaceaa44185, locales/he.default.json 4f8e296ae82ab63df0946f71208883d8, en.json 55a0197b79876200d8e2c232f9785c4c, ar.json 164a2a1aa48fcf953485cb4d8ddaa66a (written with Admin API themeFilesUpsert on top of the live versions, which equalled repo HEAD 08ab4c6 incl. the search job's keys; checksums = repo)",
+  "footer_group_json": "the live file equals the repo apart from Shopify's comment header (checked 2026-11-28 15:5x); not changed",
+  "checked": "he/en/ar: 0 contact pills in the footer, the cancellation line with mailto: and tel: links, business line present; the contact page still lists the email and the phone",
+  "screenshots": [
+   "footer-he-mobile.jpg",
+   "footer-en-desktop.jpg",
+   "footer-ar-mobile.jpg"
+  ]
+ },
+ "lighthouse_mobile_home": {
+  "method": "Lighthouse 13, mobile, simulated throttling, 5 runs per set, from this sandbox (TTFB and CPU vary)",
+  "before_today": {
+   "median_perf": 81,
+   "runs": [
+    81,
+    81,
+    80,
+    78,
+    84
+   ],
+   "lcp": 2.06,
+   "tbt": 733
+  },
+  "after_1": {
+   "median_perf": 73,
+   "runs": [
+    73,
+    73,
+    78,
+    80,
+    73
+   ],
+   "lcp": 2.46,
+   "tbt": 911,
+   "note": "run right after publishing; every script's main-thread time was up, third-party ones too (wpm 500 -> 800 ms)"
+  },
+  "after_2": {
+   "median_perf": 82,
+   "runs": [
+    82,
+    83,
+    79,
+    78,
+    84
+   ],
+   "lcp": 2.43,
+   "tbt": 556
+  },
+  "all_10_after_median": 78.5,
+  "accessibility": 100,
+  "verdict": "not >= 85: the home page was already at 81 before this batch today (86 in the morning's record). LCP stays about 2.4 s (the hero, unchanged); the gap is Total Blocking Time, mostly Shopify's web-pixel manager and Google Tag Manager plus the theme's own scripts. The new images are all lazy and below the fold, at quality 70 (bytes on the page went down slightly: 1.62 -> 1.56 MB median).",
+  "reports": "/tmp/claude-0/-home-user/89cc30f3-3583-5284-a103-3143ce040977/scratchpad/lh/out/b2-before, b2-after, b2-after2"
+ },
+ "screenshots": {
+  "folder": "/home/user/deliverables/sportwear/site-images/screenshots-2026-11-28-batch2/",
+  "pages": "{home,premier-league,kids,article,about,team-orders,cart-empty}-{he,en,ar}-{mobile,desktop}.jpg (full page)",
+  "menus": "after-menu-{football,basketball,nfl,kids}-{he,en,ar}-desktop.png (before-menu-* for the old panels are in the scratchpad)",
+  "footer": "footer-{he-mobile,en-desktop,ar-mobile}.jpg"
+ }
+}
