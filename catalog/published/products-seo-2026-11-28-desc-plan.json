@@ -1,5 +1,5 @@
 {
-"_note": "Job 1 plan, rebuilt on 2026-11-28 (second run) from a fresh export of the 1,180 ACTIVE source:yupoo / source:xingkong-sports products, after XXL was added to every adult shirt and shorts product. Built by 'scripts/catalog/product-seo.py build' (adult sizes now read 'S עד XXL' / 'S to XXL' / 'من S إلى XXL'; kids products keep their own sizes as a list). Order: the 106 xingkong shorts, then the 913 adult products whose description states the old range (S, M, L, XL / S עד XL), incl. 9 of the first 90 that said 'S, M, L, XL', then the 75 others (72 kids jerseys, 3 more), each group shortest old description first. Skipped: the 6 in skipped and sw-jerseys-250037084 (title being fixed). Write with 'product-seo.py batch <plan> <handles> <dir> desc' (descriptionHtml + en/ar body_html, digest = sha256 of the Hebrew body). Keyed by the old sw-* handle; current_handle is the live one.",
+"_note": "Job 1 plan, rebuilt on 2026-11-28 (second run) from a fresh export of the 1,180 ACTIVE source:yupoo / source:xingkong-sports products, after XXL was added to every adult shirt and shorts product. Built by 'scripts/catalog/product-seo.py build' (adult sizes now read 'S עד XXL' / 'S to XXL' / 'من S إلى XXL'; kids products keep their own sizes as a list). Order: the 106 xingkong shorts, then the 913 adult products whose description states the old range (S, M, L, XL / S עד XL), incl. 9 of the first 90 that said 'S, M, L, XL', then the 75 others (72 kids jerseys, 3 more), each group shortest old description first. Skipped: the 6 in skipped and sw-jerseys-250037084 (title being fixed). Write with 'product-seo.py batch <plan> <handles> <dir> desc' (descriptionHtml + en/ar body_html, digest = sha256 of the Hebrew body). Keyed by the old sw-* handle; current_handle is the live one. Shorts paired with two jerseys of the same number and player name it once (8 bodies rebuilt before writing).",
 "groups": {
 "xingkong_shorts": 106,
 "old_adult_range": 913,
@@ -1336,11 +1336,11 @@
 "title": "מכנסי כדורסל ממפיס גריזליס לבן",
 "before": "<p>מכנסי הכדורסל של ממפיס גריזליס, בצבע לבן, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
 "body": {
-"he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של ממפיס גריזליס בצבע לבן.</p>\n<p>גרסת אוהד. ממפיס גריזליס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות ממפיס גריזליס עם המספרים 12 (ג׳ה מוראנט) ו־12 (ג׳ה מוראנט). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
-"en": "<p>Memphis Grizzlies basketball shorts in white.</p>\n<p>Fan version. Memphis Grizzlies play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Memphis Grizzlies jerseys numbered 12 (Ja Morant) and 12 (Ja Morant) in design. Together they get the set price in the cart.</li>\n</ul>",
-"ar": "<p>شورت كرة سلة لفريق ممفيس غريزليز باللون الأبيض.</p>\n<p>نسخة المشجعين. يلعب ممفيس غريزليز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان ممفيس غريزليز بالأرقام 12 (جا مورانت) و12 (جا مورانت). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+"he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של ממפיס גריזליס בצבע לבן.</p>\n<p>גרסת אוהד. ממפיס גריזליס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיית ממפיס גריזליס עם המספר 12 (ג׳ה מוראנט). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+"en": "<p>Memphis Grizzlies basketball shorts in white.</p>\n<p>Fan version. Memphis Grizzlies play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Memphis Grizzlies jersey with number 12 (Ja Morant) in design. Together they get the set price in the cart.</li>\n</ul>",
+"ar": "<p>شورت كرة سلة لفريق ممفيس غريزليز باللون الأبيض.</p>\n<p>نسخة المشجعين. يلعب ممفيس غريزليز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قميص ممفيس غريزليز بالرقم 12 (جا مورانت). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
 },
-"digest": "02ad1add7c060ed837ac3e917bb8f0428cea71248c090a31563c02a4cc727fbb"
+"digest": "a71fa2768e83f8b8be408fc66863314f01ca6a9bfd09d1021394b6cecc817e7b"
 },
 "sw-shorts-117771220": {
 "id": "gid://shopify/Product/15310206075184",
@@ -1432,11 +1432,11 @@
 "title": "מכנסי כדורסל ניו יורק ניקס כחול",
 "before": "<p>מכנסי הכדורסל של ניו יורק ניקס, בצבע כחול, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
 "body": {
-"he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של ניו יורק ניקס בצבע כחול.</p>\n<p>גרסת אוהד. ניו יורק ניקס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות ניו יורק ניקס עם המספרים 11 (ג׳יילן ברונסון), 32, 0 ו־11 (ג׳יילן ברונסון). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
-"en": "<p>New York Knicks basketball shorts in blue.</p>\n<p>Fan version. New York Knicks play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the New York Knicks jerseys numbered 11 (Jalen Brunson), 32, 0 and 11 (Jalen Brunson) in design. Together they get the set price in the cart.</li>\n</ul>",
-"ar": "<p>شورت كرة سلة لفريق نيويورك نيكس باللون الأزرق.</p>\n<p>نسخة المشجعين. يلعب نيويورك نيكس في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان نيويورك نيكس بالأرقام 11 (جالين برونسون)، 32، 0 و11 (جالين برونسون). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+"he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של ניו יורק ניקס בצבע כחול.</p>\n<p>גרסת אוהד. ניו יורק ניקס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות ניו יורק ניקס עם המספרים 11 (ג׳יילן ברונסון), 32 ו־0. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+"en": "<p>New York Knicks basketball shorts in blue.</p>\n<p>Fan version. New York Knicks play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the New York Knicks jerseys numbered 11 (Jalen Brunson), 32 and 0 in design. Together they get the set price in the cart.</li>\n</ul>",
+"ar": "<p>شورت كرة سلة لفريق نيويورك نيكس باللون الأزرق.</p>\n<p>نسخة المشجعين. يلعب نيويورك نيكس في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان نيويورك نيكس بالأرقام 11 (جالين برونسون)، 32 و0. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
 },
-"digest": "4e2916f81b283a79998aacfb95ce7045907a5492f261781fdf79c185c0fbf569"
+"digest": "377b1ad6ab5d673be93d624e7d8e59d817a00019aaedcee4471544edd5b778db"
 },
 "sw-shorts-117771224": {
 "id": "gid://shopify/Product/15310206730544",
@@ -1600,11 +1600,11 @@
 "title": "מכנסי כדורסל לוס אנג׳לס לייקרס צהוב",
 "before": "<p>מכנסי הכדורסל של לוס אנג׳לס לייקרס, בצבע צהוב, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
 "body": {
-"he": "<div dir=\"rtl\">\n<p>לוס אנג׳לס לייקרס: מכנסי כדורסל בצבע צהוב.</p>\n<p>גרסת אוהד. לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות לוס אנג׳לס לייקרס עם המספרים 77 (לוקה דונצ׳יץ׳), 0, 0 ו־15. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
-"en": "<p>Los Angeles Lakers: basketball shorts in yellow.</p>\n<p>Fan version. Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Los Angeles Lakers jerseys numbered 77 (Luka Dončić), 0, 0 and 15 in design. Together they get the set price in the cart.</li>\n</ul>",
-"ar": "<p>لوس أنجلوس ليكرز: شورت كرة سلة باللون الأصفر.</p>\n<p>نسخة المشجعين. يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان لوس أنجلوس ليكرز بالأرقام 77 (لوكا دونتشيتش)، 0، 0 و15. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+"he": "<div dir=\"rtl\">\n<p>לוס אנג׳לס לייקרס: מכנסי כדורסל בצבע צהוב.</p>\n<p>גרסת אוהד. לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות לוס אנג׳לס לייקרס עם המספרים 77 (לוקה דונצ׳יץ׳), 0 ו־15. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+"en": "<p>Los Angeles Lakers: basketball shorts in yellow.</p>\n<p>Fan version. Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Los Angeles Lakers jerseys numbered 77 (Luka Dončić), 0 and 15 in design. Together they get the set price in the cart.</li>\n</ul>",
+"ar": "<p>لوس أنجلوس ليكرز: شورت كرة سلة باللون الأصفر.</p>\n<p>نسخة المشجعين. يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان لوس أنجلوس ليكرز بالأرقام 77 (لوكا دونتشيتش)، 0 و15. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
 },
-"digest": "00148e28fbafe21781815dfcb9e62488c5c520ef80cb44849c3cb87ce1ab09da"
+"digest": "ad7db22696431ae586fa956bb020df3015277c2daa3e107c0d19d55e0f0e7fdd"
 },
 "sw-shorts-117771215": {
 "id": "gid://shopify/Product/15310205714736",
@@ -1936,11 +1936,11 @@
 "title": "מכנסי כדורסל ממפיס גריזליס לבן רטרו 2025",
 "before": "<p>מכנסי הכדורסל של ממפיס גריזליס בעיצוב רטרו, בצבע לבן, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
 "body": {
-"he": "<div dir=\"rtl\">\n<p>ממפיס גריזליס: מכנסי כדורסל בצבע לבן בעיצוב רטרו דגם 2025.</p>\n<p>גרסת אוהד. ממפיס גריזליס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות ממפיס גריזליס עם המספרים 12 (ג׳ה מוראנט), 12 (ג׳ה מוראנט) ו־23. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
-"en": "<p>Memphis Grizzlies: basketball shorts in white, in a retro design, the 2025 version.</p>\n<p>Fan version. Memphis Grizzlies play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Memphis Grizzlies jerseys numbered 12 (Ja Morant), 12 (Ja Morant) and 23 in design. Together they get the set price in the cart.</li>\n</ul>",
-"ar": "<p>ممفيس غريزليز: شورت كرة سلة باللون الأبيض بتصميم ريترو إصدار 2025.</p>\n<p>نسخة المشجعين. يلعب ممفيس غريزليز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان ممفيس غريزليز بالأرقام 12 (جا مورانت)، 12 (جا مورانت) و23. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+"he": "<div dir=\"rtl\">\n<p>ממפיס גריזליס: מכנסי כדורסל בצבע לבן בעיצוב רטרו דגם 2025.</p>\n<p>גרסת אוהד. ממפיס גריזליס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות ממפיס גריזליס עם המספרים 12 (ג׳ה מוראנט) ו־23. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+"en": "<p>Memphis Grizzlies: basketball shorts in white, in a retro design, the 2025 version.</p>\n<p>Fan version. Memphis Grizzlies play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Memphis Grizzlies jerseys numbered 12 (Ja Morant) and 23 in design. Together they get the set price in the cart.</li>\n</ul>",
+"ar": "<p>ممفيس غريزليز: شورت كرة سلة باللون الأبيض بتصميم ريترو إصدار 2025.</p>\n<p>نسخة المشجعين. يلعب ممفيس غريزليز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان ممفيس غريزليز بالأرقام 12 (جا مورانت) و23. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
 },
-"digest": "869ca6392cdd97a0441df34e5391bfe8951ae2ae2dca735984c1dee2299e2dc9"
+"digest": "91f36d1955bab9bd313486ff545142c36b58d4d7f3e9d28b7e11b6d1a7067381"
 },
 "sw-shorts-98995595": {
 "id": "gid://shopify/Product/15310216003888",
@@ -1972,11 +1972,11 @@
 "title": "מכנסי כדורסל בוסטון סלטיקס לבן מהדורת עיר 2024",
 "before": "<p>מכנסי הכדורסל של בוסטון סלטיקס במהדורת העיר, בצבע לבן, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
 "body": {
-"he": "<div dir=\"rtl\">\n<p>בוסטון סלטיקס: מכנסי כדורסל בצבע לבן במהדורת העיר 2024.</p>\n<p>גרסת אוהד. בוסטון סלטיקס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות בוסטון סלטיקס עם המספרים 0 (ג׳ייסון טייטום), 7 (ג׳יילן בראון), 0 (ג׳ייסון טייטום) ו־7 (ג׳יילן בראון). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
-"en": "<p>Boston Celtics: basketball shorts in white, City Edition 2024.</p>\n<p>Fan version. Boston Celtics play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Boston Celtics jerseys numbered 0 (Jayson Tatum), 7 (Jaylen Brown), 0 (Jayson Tatum) and 7 (Jaylen Brown) in design. Together they get the set price in the cart.</li>\n</ul>",
-"ar": "<p>بوسطن سيلتيكس: شورت كرة سلة باللون الأبيض بإصدار المدينة 2024.</p>\n<p>نسخة المشجعين. يلعب بوسطن سيلتيكس في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان بوسطن سيلتيكس بالأرقام 0 (جايسون تاتوم)، 7 (جايلن براون)، 0 (جايسون تاتوم) و7 (جايلن براون). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+"he": "<div dir=\"rtl\">\n<p>בוסטון סלטיקס: מכנסי כדורסל בצבע לבן במהדורת העיר 2024.</p>\n<p>גרסת אוהד. בוסטון סלטיקס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות בוסטון סלטיקס עם המספרים 0 (ג׳ייסון טייטום) ו־7 (ג׳יילן בראון). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+"en": "<p>Boston Celtics: basketball shorts in white, City Edition 2024.</p>\n<p>Fan version. Boston Celtics play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Boston Celtics jerseys numbered 0 (Jayson Tatum) and 7 (Jaylen Brown) in design. Together they get the set price in the cart.</li>\n</ul>",
+"ar": "<p>بوسطن سيلتيكس: شورت كرة سلة باللون الأبيض بإصدار المدينة 2024.</p>\n<p>نسخة المشجعين. يلعب بوسطن سيلتيكس في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان بوسطن سيلتيكس بالأرقام 0 (جايسون تاتوم) و7 (جايلن براون). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
 },
-"digest": "0cdd299e87e15f2eecc5aee0ffb5a58cf6c9909f952926ba525b121c8112a94f"
+"digest": "667d27e2c53178a848b569b1fa7e62059aa94024249455df6d445f653e83f9b6"
 },
 "sw-shorts-133346216": {
 "id": "gid://shopify/Product/15310208958768",
@@ -2224,11 +2224,11 @@
 "title": "מכנסי כדורסל מינסוטה טימברוולבס כחול מהדורת עיר 2022",
 "before": "<p>מכנסי הכדורסל של מינסוטה טימברוולבס במהדורת העיר, בצבע כחול, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
 "body": {
-"he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של מינסוטה טימברוולבס בצבע כחול במהדורת העיר 2022.</p>\n<p>גרסת אוהד. מינסוטה טימברוולבס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות מינסוטה טימברוולבס עם המספרים 5 (אנתוני אדוארדס), 11 ו־5 (אנתוני אדוארדס). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
-"en": "<p>Minnesota Timberwolves basketball shorts in blue, City Edition 2022.</p>\n<p>Fan version. Minnesota Timberwolves play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Minnesota Timberwolves jerseys numbered 5 (Anthony Edwards), 11 and 5 (Anthony Edwards) in design. Together they get the set price in the cart.</li>\n</ul>",
-"ar": "<p>شورت كرة سلة لفريق مينيسوتا تمبروولفز باللون الأزرق بإصدار المدينة 2022.</p>\n<p>نسخة المشجعين. يلعب مينيسوتا تمبروولفز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان مينيسوتا تمبروولفز بالأرقام 5 (أنتوني إدواردز)، 11 و5 (أنتوني إدواردز). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+"he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של מינסוטה טימברוולבס בצבע כחול במהדורת העיר 2022.</p>\n<p>גרסת אוהד. מינסוטה טימברוולבס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות מינסוטה טימברוולבס עם המספרים 5 (אנתוני אדוארדס) ו־11. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+"en": "<p>Minnesota Timberwolves basketball shorts in blue, City Edition 2022.</p>\n<p>Fan version. Minnesota Timberwolves play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Minnesota Timberwolves jerseys numbered 5 (Anthony Edwards) and 11 in design. Together they get the set price in the cart.</li>\n</ul>",
+"ar": "<p>شورت كرة سلة لفريق مينيسوتا تمبروولفز باللون الأزرق بإصدار المدينة 2022.</p>\n<p>نسخة المشجعين. يلعب مينيسوتا تمبروولفز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان مينيسوتا تمبروولفز بالأرقام 5 (أنتوني إدواردز) و11. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
 },
-"digest": "14cc78a910e5530b7b5fae1542e277d1f56edcc08b3526b28d5f3ce068058ed1"
+"digest": "7ccc9d7a74420fe2cf72488cdbb571b4ca17daece355a7dc2d3de9b6ff07e842"
 },
 "sw-shorts-118413059": {
 "id": "gid://shopify/Product/15310206828848",
@@ -2320,11 +2320,11 @@
 "title": "מכנסי כדורסל לוס אנג׳לס לייקרס שחור דוגמת נחש",
 "before": "<p>מכנסי הכדורסל של לוס אנג׳לס לייקרס, בצבע שחור עם דוגמת עור נחש, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
 "body": {
-"he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של לוס אנג׳לס לייקרס בצבע שחור בדוגמת עור נחש.</p>\n<p>גרסת אוהד. לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות לוס אנג׳לס לייקרס עם המספרים 24 (קובי בראיינט), 24 (קובי בראיינט), 6 (לברון ג׳יימס) ו־9. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
-"en": "<p>Los Angeles Lakers basketball shorts in black, with a snakeskin pattern.</p>\n<p>Fan version. Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Los Angeles Lakers jerseys numbered 24 (Kobe Bryant), 24 (Kobe Bryant), 6 (LeBron James) and 9 in design. Together they get the set price in the cart.</li>\n</ul>",
-"ar": "<p>شورت كرة سلة لفريق لوس أنجلوس ليكرز باللون الأسود بنقشة جلد الثعبان.</p>\n<p>نسخة المشجعين. يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان لوس أنجلوس ليكرز بالأرقام 24 (كوبي براينت)، 24 (كوبي براينت)، 6 (ليبرون جيمس) و9. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+"he": "<div dir=\"rtl\">\n<p>מכנסי כדורסל של לוס אנג׳לס לייקרס בצבע שחור בדוגמת עור נחש.</p>\n<p>גרסת אוהד. לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות לוס אנג׳לס לייקרס עם המספרים 24 (קובי בראיינט), 6 (לברון ג׳יימס) ו־9. יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+"en": "<p>Los Angeles Lakers basketball shorts in black, with a snakeskin pattern.</p>\n<p>Fan version. Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Los Angeles Lakers jerseys numbered 24 (Kobe Bryant), 6 (LeBron James) and 9 in design. Together they get the set price in the cart.</li>\n</ul>",
+"ar": "<p>شورت كرة سلة لفريق لوس أنجلوس ليكرز باللون الأسود بنقشة جلد الثعبان.</p>\n<p>نسخة المشجعين. يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان لوس أنجلوس ليكرز بالأرقام 24 (كوبي براينت)، 6 (ليبرون جيمس) و9. معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
 },
-"digest": "4ed17543c4ad13dc8135a6827d4ae896c01267ec816177ee48f5b43d733b1668"
+"digest": "3e709e6119d1f51e54884e9a4c5bffe6326129187996c368ae2010e1a2a98ede"
 },
 "sw-shorts-192208256": {
 "id": "gid://shopify/Product/15310214857008",
@@ -2344,11 +2344,11 @@
 "title": "מכנסי כדורסל גולדן סטייט ווריורס כחול כהה מהדורת עיר 2021",
 "before": "<p>מכנסי הכדורסל של גולדן סטייט ווריורס במהדורת העיר, בצבע כחול כהה, בגרסת אוהד.</p><ul>\n<li>גרסת אוהד</li>\n<li>מידות S עד XL. טבלת המידות מופיעה בעמוד</li>\n</ul>",
 "body": {
-"he": "<div dir=\"rtl\">\n<p>גולדן סטייט ווריורס: מכנסי כדורסל בצבע כחול כהה במהדורת העיר 2021.</p>\n<p>גרסת אוהד. גולדן סטייט ווריורס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות גולדן סטייט ווריורס עם המספרים 11 (קליי תומפסון), 30 (סטפן קרי) ו־30 (סטפן קרי). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
-"en": "<p>Golden State Warriors: basketball shorts in dark blue, City Edition 2021.</p>\n<p>Fan version. Golden State Warriors play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Golden State Warriors jerseys numbered 11 (Klay Thompson), 30 (Stephen Curry) and 30 (Stephen Curry) in design. Together they get the set price in the cart.</li>\n</ul>",
-"ar": "<p>غولدن ستايت ووريرز: شورت كرة سلة باللون الأزرق الداكن بإصدار المدينة 2021.</p>\n<p>نسخة المشجعين. يلعب غولدن ستايت ووريرز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان غولدن ستايت ووريرز بالأرقام 11 (كلاي طومسون)، 30 (ستيفن كاري) و30 (ستيفن كاري). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
+"he": "<div dir=\"rtl\">\n<p>גולדן סטייט ווריורס: מכנסי כדורסל בצבע כחול כהה במהדורת העיר 2021.</p>\n<p>גרסת אוהד. גולדן סטייט ווריורס משחקת ב־NBA.</p>\n<ul>\n<li>מידות: S עד XXL. טבלת המידות מופיעה בעמוד.</li>\n<li>מתאימים בעיצוב לגופיות גולדן סטייט ווריורס עם המספרים 11 (קליי תומפסון) ו־30 (סטפן קרי). יחד מקבלים בסל את מחיר הסט.</li>\n</ul>\n</div>",
+"en": "<p>Golden State Warriors: basketball shorts in dark blue, City Edition 2021.</p>\n<p>Fan version. Golden State Warriors play in the NBA.</p>\n<ul>\n<li>Sizes: S to XXL. The size chart is on this page.</li>\n<li>They match the Golden State Warriors jerseys numbered 11 (Klay Thompson) and 30 (Stephen Curry) in design. Together they get the set price in the cart.</li>\n</ul>",
+"ar": "<p>غولدن ستايت ووريرز: شورت كرة سلة باللون الأزرق الداكن بإصدار المدينة 2021.</p>\n<p>نسخة المشجعين. يلعب غولدن ستايت ووريرز في NBA.</p>\n<ul>\n<li>المقاسات: من S إلى XXL. جدول المقاسات في هذه الصفحة.</li>\n<li>يتطابق تصميمه مع قمصان غولدن ستايت ووريرز بالأرقام 11 (كلاي طومسون) و30 (ستيفن كاري). معًا يحصلان على سعر الطقم في السلة.</li>\n</ul>"
 },
-"digest": "75cc0ba0d5ded51a324b9c8e48e08adcae8da58c26fc583e45af989135f6bd58"
+"digest": "06b77ce88eadee6d818aa626b424467f6cd5c693c7082b1d3458b57067aaee6d"
 },
 "sw-shorts-112616724": {
 "id": "gid://shopify/Product/15310204928304",

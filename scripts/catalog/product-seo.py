@@ -481,6 +481,7 @@ def build_one(p, BYID, OLD):
                     if qf['number']:
                         pl = names(qf, lang)[1]
                         nums.append(qf['number'] + (f' ({pl})' if pl else ''))
+                nums = list(dict.fromkeys(nums))  # two jerseys with the same number and player: name it once
                 lst = join_list(nums, lang)
                 bullets.append({'he': (f'מתאימים בעיצוב לגופיות {team} עם המספרים {lst}' if len(nums) > 1 else f'מתאימים בעיצוב לגופיית {team} עם המספר {lst}' if nums else f'מתאימים בעיצוב לגופייה של {team}') + '. יחד מקבלים בסל את מחיר הסט',
                                 'en': (f'They match the {team} jerseys numbered {lst}' if len(nums) > 1 else f'They match the {team} jersey with number {lst}' if nums else f'They match a {team} jersey') + ' in design. Together they get the set price in the cart',
