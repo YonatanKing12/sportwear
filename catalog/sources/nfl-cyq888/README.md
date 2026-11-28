@@ -95,3 +95,14 @@ The OpenAI credit ran out on 2026-10-04 while the renders were being made: 101 p
   gets children, and it needs its own translations.
 - A GraphQL document is limited to 16,384 characters: pass long values (metafields, menus) as variables.
 - `publicationUpdate` takes products only; collections go on the Online Store with `publishablePublish`.
+
+## 2026-11-28: 109 drafts from the owner's image tool
+
+The owner ran our prompt file (the 118 picks above) with his own image tool, which created **109 products as DRAFT**
+with a front and a back image each and held 9 (`status.json`, `held_2026_11_28`). `scripts/catalog/nfl-drafts.py`
+gave them the live products' data: titles, texts and SEO in he/en/ar (SEO title with the player), tags, filter,
+counterpart and Google metafields, the size option `מידה`, SKUs, ₪139 adults S–XXL and ₪89 kids S–XL, 5 per size.
+They stay DRAFT and unpublished until the owner activates them. Record: `catalog/published/nfl-new-2026-11-28.json`.
+
+At activation: set ACTIVE and publish to the Online Store and Google & YouTube, then `nfl-drafts.py live-links <work>`
+(the 40 live products whose counterpart is a new draft), `collection-order.py`, and the filters' re-index.
