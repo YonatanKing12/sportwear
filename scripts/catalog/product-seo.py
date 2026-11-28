@@ -210,6 +210,7 @@ def parse(p):
             fallback = True
         kit = kit or r['kit']; colors += r['colors']; styles += r['styles']; years += r['years']
     detail = ', '.join(details)
+    styles = list(dict.fromkeys(styles))  # 'רטרו הדפס | הדפס אדום ושחור' names the print twice
     if not player:
         mf = json.loads(p['pl']['value']) if p.get('pl') else []
         tags = mf or tag(p, 'player:')
@@ -626,6 +627,10 @@ def build(products_path, plan_path):
         if len(hs) > 1:
             for h in hs:
                 plan[h]['handle'] = nh + '-' + h.rsplit('-', 1)[1]
+    try:
+        written = {h: v['after'] for h, v in json.load(open(RECORD))['seo_titles']['done'].items()}
+    except FileNotFoundError:
+        written = {}
     seo_count = {}
     for x in plan.values():
         if x.get('seo'):
@@ -637,6 +642,8 @@ def build(products_path, plan_path):
             x['digest'] = {'body_html': digest(x['body']['he'])}
             if x.get('seo') and seo_count[x['seo']['he']] > 1:
                 x['seo'] = None  # two look-alikes would share one SEO title: keep their unique product titles
+                if h in written:  # already live: it keeps its title, and the look-alike stays without one
+                    x['seo'] = written[h]
             if x.get('seo'):
                 x['digest']['meta_title'] = digest(x['seo']['he'])
         x.pop('fields', None) if False else None
