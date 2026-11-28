@@ -162,8 +162,15 @@ px wide (up to ~16 px under the hem) that a flood cut keeps as a light rim on a 
 with `flood 4 1`; three real photos on a grey backdrop, Memphis, Utah and Houston, with `grey 160 1`). Which mode each
 card used, its colour, its mark and its source product are in `collector-cards.json`. The NFL team pages show their
 card on the night-field banner `sw-col-hoodies.jpg`, set as `sportwear.banner` on `nfl`, `nfl-jerseys` and
-`nfl-jerseys-kids` (a team page falls back to its league's banner). The Saints, Buccaneers, Titans and Commanders have
-no card until their first jerseys come.
+`nfl-jerseys-kids` (a team page falls back to its league's banner).
+
+The Saints, Buccaneers, Titans and Commanders got their cards on 2026-11-28, when their first jerseys went live: 174
+cards in all. They come from the Saints' black, the Buccaneers' red, the Titans' navy and the Commanders' burgundy
+shirts. Their studio photos are served as JPEG. On them, `auto` keeps the white between the sleeves and the body,
+because the shadow cuts it off from the border. After `auto`, those background pieces and the light edge pixels
+next to them were removed. The Titans were cut at 200 to keep the silver shoulder yokes whole. The details are in
+`collector-cards.json` (`_note_2026_11_28`). The NFL menu's team strip (`snippets/guided-navigation.liquid`) is a
+fixed list of six teams with crest art, not these cards.
 
 ## Product page story band (removed)
 

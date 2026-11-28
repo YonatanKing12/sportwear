@@ -1939,7 +1939,56 @@
       "source_photo": "https://cdn.shopify.com/s/files/1/0999/6746/7824/files/wolverhampton-wanderers-home-jersey-2026-27.png",
       "cut": "recut-card.py auto 160 1",
       "added": "2026-10-04"
+    },
+    {
+      "collection": "new-orleans-saints",
+      "kind": "team",
+      "mark": "NO",
+      "color": "#D3BC8D",
+      "file": "sw-card-new-orleans-saints.png",
+      "media_id": "gid://shopify/MediaImage/46536379629872",
+      "source_product": "new-orleans-saints-alvin-kamara-41-black-jersey",
+      "source_photo": "https://cdn.shopify.com/s/files/1/0999/6746/7824/files/new-orleans-saints-41-black-174508308-22.png",
+      "cut": "recut-card.py auto 160 1, then background pockets removed",
+      "added": "2026-11-28"
+    },
+    {
+      "collection": "tampa-bay-buccaneers",
+      "kind": "team",
+      "mark": "TB",
+      "color": "#D50A0A",
+      "file": "sw-card-tampa-bay-buccaneers.png",
+      "media_id": "gid://shopify/MediaImage/46536379662640",
+      "source_product": "tampa-bay-buccaneers-baker-mayfield-6-red-jersey",
+      "source_photo": "https://cdn.shopify.com/s/files/1/0999/6746/7824/files/tampa-bay-buccaneers-6-red-157086280-15.png",
+      "cut": "recut-card.py auto 160 1, then background pockets removed",
+      "added": "2026-11-28"
+    },
+    {
+      "collection": "tennessee-titans",
+      "kind": "team",
+      "mark": "TEN",
+      "color": "#4B92DB",
+      "file": "sw-card-tennessee-titans.png",
+      "media_id": "gid://shopify/MediaImage/46536379695408",
+      "source_product": "tennessee-titans-cam-ward-1-navy-jersey",
+      "source_photo": "https://cdn.shopify.com/s/files/1/0999/6746/7824/files/tennessee-titans-1-navy-178840915-08.png",
+      "cut": "recut-card.py auto 200 1, then background pockets removed",
+      "added": "2026-11-28"
+    },
+    {
+      "collection": "washington-commanders",
+      "kind": "team",
+      "mark": "WAS",
+      "color": "#8C1D2C",
+      "file": "sw-card-washington-commanders.png",
+      "media_id": "gid://shopify/MediaImage/46536379728176",
+      "source_product": "washington-commanders-jayden-daniels-5-burgundy-jersey-kids",
+      "source_photo": "https://cdn.shopify.com/s/files/1/0999/6746/7824/files/washington-commanders-5-maroon-213772889-05-kids.png",
+      "cut": "recut-card.py auto 160 1, then background pockets removed and the white sleeve stripes trimmed 5 px at the edge",
+      "added": "2026-11-28"
     }
   ],
-  "_note_2026_10_04": "Every other team page got a card on 2026-10-04 (the owner chose 'a colour and a card for every team'): 136 collections, each from the first jersey of the team's page (a few swapped for the team's best-known shirt: France navy home, Inter Miami pink home, the Raiders black and the Bears navy). Cut with scripts/images/recut-card.py: 'auto' for coloured studio renders (removes their grey shadow rim), 'flood' for white and white-striped jerseys, 'grey' for the three photos on a grey backdrop (Memphis, Utah, Houston); 900 px PNGs. The colour and the mark are set per team (the mark is the team's usual short code). The NFL team pages show their card on the night-field banner, which is set on the nfl, nfl-jerseys and nfl-jerseys-kids collections. The four NFL teams with no jersey yet (Saints, Buccaneers, Titans, Commanders) have no card until their jerseys come."
+  "_note_2026_10_04": "Every other team page got a card on 2026-10-04 (the owner chose 'a colour and a card for every team'): 136 collections, each from the first jersey of the team's page (a few swapped for the team's best-known shirt: France navy home, Inter Miami pink home, the Raiders black and the Bears navy). Cut with scripts/images/recut-card.py: 'auto' for coloured studio renders (removes their grey shadow rim), 'flood' for white and white-striped jerseys, 'grey' for the three photos on a grey backdrop (Memphis, Utah, Houston); 900 px PNGs. The colour and the mark are set per team (the mark is the team's usual short code). The NFL team pages show their card on the night-field banner, which is set on the nfl, nfl-jerseys and nfl-jerseys-kids collections. The four NFL teams with no jersey then (Saints, Buccaneers, Titans, Commanders) got theirs on 2026-11-28.",
+  "_note_2026_11_28": "The Saints, Buccaneers, Titans and Commanders got their cards on 2026-11-28, when their first jerseys went ACTIVE (owner: 'כן'). Each from the team's best-known shirt on its page: the Saints' black, the Buccaneers' red, the Titans' navy, the Commanders' burgundy (the kids' shirt: the adult burgundy on the page is the throwback). Colours follow the other NFL cards: a colour that glows on the dark card (the Saints' gold on their black shirt, the Titans' light blue on navy, a brightened burgundy for the Commanders). These studio photos are served as JPEG and 'auto' left the white between the sleeves and the body (the grey shadow cuts it off from the border, so flood never reaches it and auto keeps it as flat white): after auto, low-chroma pieces no darker than the background minus 6 that touch the outside below 38% of the height were removed, and light grey edge pixels within 30 px of them. The Titans used cut 200, which keeps the silver shoulder yokes whole. Checked on a dark background at 200%."
 }
