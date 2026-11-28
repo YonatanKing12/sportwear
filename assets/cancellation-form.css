@@ -1,0 +1,59 @@
+/*
+ * Cancellation form (sections/cancellation-form.liquid). A plain asset loaded by the section, so the
+ * styles apply as soon as the file is saved, without waiting for the theme's compiled stylesheet.
+ * Logical properties only; the layout mirrors in right-to-left languages.
+ */
+.cancellation-form__inner {
+  display: grid;
+  gap: var(--space-5);
+  max-inline-size: 760px;
+  margin-inline: auto;
+}
+
+.cancellation-form__header {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.cancellation-form__text {
+  color: var(--color-muted);
+}
+
+.cancellation-form__note {
+  margin-block-end: var(--space-4);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.cancellation-form__fields {
+  display: grid;
+  /* Inputs of a row line up even when only one of the two fields has a hint. */
+  align-items: end;
+  gap: var(--space-5) var(--space-4);
+}
+
+.cancellation-form__fields .field__input,
+.cancellation-form__fields .field__textarea {
+  min-block-size: 48px;
+}
+
+.cancellation-form__submit {
+  inline-size: 100%;
+  min-block-size: 52px;
+  margin-block-start: var(--space-6);
+}
+
+@media screen and (min-width: 750px) {
+  .cancellation-form__fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cancellation-form__field--full {
+    grid-column: 1 / -1;
+  }
+
+  .cancellation-form__submit {
+    inline-size: auto;
+    min-inline-size: 240px;
+  }
+}
