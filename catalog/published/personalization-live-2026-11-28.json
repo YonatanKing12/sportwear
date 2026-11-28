@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-28",
+  "task": "Owner (28.11): \"כן תעלה את הדפסת השם והמספר לאתר החי\" — put the football name-and-number printing on the live theme.",
+  "finding": "Nothing to port. The name-and-number printing is already in the live theme's saved state AND on the public storefront. The live theme (gid://shopify/OnlineStoreTheme/190791844144, role MAIN, 'SportWear — Navigation & Card Polish QA 2026-11-27') carries every personalization file of commit 795a282 (2026-11-06), plus later improvements. It reached the live theme through the themes built on the store outside git between 7.11 and 27.11 ('SportWear — Personalization QA 2026-11-26', 190742724912, has the same files), and repo main received it with the live-theme sync 983b1a9. CLAUDE.md's line 'This update is implemented in unpublished preview 189466116400, not the live theme' is out of date.",
+  "no_theme_write": "No theme_bash edit and no theme_commit were made: the live files already equal repo main, so a save would have been a no-op. No theme was published.",
+  "sources_checked": {
+    "design_note": "design/personalization-2026-11-06.md",
+    "git": {
+      "personalization_commit": "795a282 (2026-11-06) Add paid name and number personalization for football shirts only — in main's history",
+      "later_commits_touching_its_files": {
+        "983b1a9 (27.11, sync main with the live theme)": "snippets/product-buy-buttons.liquid (express checkout removed for the cart disclosure review), assets/product-info.js (sticky-buy observer), locales; added snippets/sw-merchandise-count.liquid",
+        "other": "locale commits (shipping wording, sizes, returns, cancellation, footer) do not touch the personalization keys"
+      },
+      "older_branch": "origin/codex/name-printing (3f36540, 4e4d400): the name-only version of 29.9–7.11, superseded"
+    },
+    "themes_compared_md5": {
+      "repo_main": {
+        "snippets/product-buy-buttons.liquid": "c9ad1dbf945390a14527951900f61405",
+        "snippets/product-sticky-buy.liquid": "ef6f3cd53a1af24681f2f41ab9e95234",
+        "assets/product-info.js": "8decc5ffa180e1e1c6cf57ec1cd44516",
+        "assets/cart.js": "a2bf9b8235377aead6c1a933f3352725",
+        "snippets/cart-items.liquid": "535a87f55afee5a2568d644577c407c4",
+        "snippets/sw-merchandise-count.liquid": "0d1b81028017e4cad48050a9acfa871c",
+        "config/settings_schema.json": "9c6d741ebfb6d469b1962d4fc8f75f72",
+        "locales/he.default.json": "6bb1bcae42970a1ca56203040f5cebed",
+        "locales/en.json": "8faab09984ff6d8b08c4926e6baca40c",
+        "locales/ar.json": "30caf646330e27408634cb3557635c6f"
+      },
+      "live_190791844144": "identical md5 for all ten files above; config/settings_data.json, locales/en.default.schema.json, locales/he.schema.json and templates/product.json differ only in formatting/comment header: their parsed JSON (jq -S -c) has the same md5 as the repo's",
+      "live_settings": {
+        "personalization_variant_id": "67877546656048",
+        "personalization_number_enabled": true
+      },
+      "preview_189466116400": {
+        "same_as_live": [
+          "snippets/product-sticky-buy.liquid",
+          "assets/cart.js",
+          "snippets/cart-items.liquid",
+          "config/settings_schema.json",
+          "settings personalization_variant_id / personalization_number_enabled"
+        ],
+        "equals_795a282_but_older_than_live": [
+          "snippets/product-buy-buttons.liquid (f2e1da0a…)",
+          "assets/product-info.js (d306dad7…)"
+        ],
+        "missing_in_preview": ["snippets/sw-merchandise-count.liquid (live's cart count leaves the printing lines out)"]
+      }
+    }
+  },
+  "left_out_of_the_preview": [
+    {
+      "file": "snippets/product-buy-buttons.liquid",
+      "what": "The preview still renders Shopify's dynamic checkout (buy it now) on non-eligible products. Live replaced it on purpose ('Route product purchases through cart disclosure review, not express buy-now'). Not personalization; not brought back."
+    },
+    {
+      "file": "assets/product-info.js",
+      "what": "The preview's sticky buy bar shows on phones whenever the main buy buttons are off screen, gallery included (IntersectionObserver rootMargin -88px, from the 6.11 editorial redesign a270daf). Live uses the observer that shows the bar only after the buy buttons scroll above the screen (rootMargin 100000px, first in 6761b22). Not personalization; not brought back. Flag for the coordinator if the phone behaviour of the redesign was meant to stay."
+    },
+    {
+      "file": "everything else in the preview",
+      "what": "The preview is the 6.11 editorial redesign (editorial-hero, product-story, older header, cart, locales). None of it was taken."
+    }
+  ],
+  "store_side": {
+    "checked_with": "Admin API read-only (graphql_query) and the public storefront (curl https://sportwear.co.il)",
+    "shop": "sfgzdp-1m.myshopify.com",
+    "product": {
+      "id": "gid://shopify/Product/15316377993520",
+      "title": "הדפסת שם אישי בגב",
+      "status": "UNLISTED",
+      "productType": "שירות הדפסה",
+      "tags": ["exclude:catalog", "sportwear:personalization"],
+      "online_store": "published",
+      "translations_en_ar": "none registered"
+    },
+    "variant": {
+      "id": "gid://shopify/ProductVariant/67877546656048",
+      "title": "הדפסת שם",
+      "sku": "SW-PRINT-NAME-35",
+      "price": "35.00",
+      "compareAtPrice": null,
+      "inventory_tracked": false,
+      "requiresShipping": false,
+      "availableForSale": true
+    },
+    "price_unchanged": true,
+    "gaps_reported_not_changed": [
+      "The service product has no en/ar translation, so the cart and checkout show its Hebrew title 'הדפסת שם אישי בגב' to English and Arabic buyers. Registering translations is a store-content change for the coordinator to approve. Suggested: en 'Name and number printing on the back', ar 'طباعة الاسم والرقم على الظهر'.",
+      "The title says name only ('שם אישי') and the variant title is 'הדפסת שם', although the service now covers name and/or number. The theme hides the variant title in the cart, but the order and checkout keep the product title. A rename (e.g. 'הדפסת שם ומספר בגב') is store data: the owner's call; the price stays ₪35."
+    ]
+  },
+  "public_storefront_check": {
+    "theme_served": "190791844144 (role main), from Shopify.theme on each page",
+    "fieldset_data-personalization": {
+      "/products/porto-away-purple-jersey-26-27 (Football Jersey, he)": "present, with name and number inputs, addon 67877546656048, price 3500",
+      "/products/al-nassr-home-kit-2026-27-kids (Football Kit, he)": "present",
+      "/en/products/porto-away-purple-jersey-26-27": "present: properties 'Name to print' / 'Number to print'",
+      "/ar/products/argentina-home-kit-2026-kids": "present: properties 'الاسم للطباعة' / 'الرقم للطباعة'",
+      "/products/sw-jerseys-244984876 (NBA Basketball Jersey)": "absent (correct)"
+    },
+    "anonymous_cart_tests": {
+      "note": "Cart AJAX on the public storefront with a throwaway cookie jar, the same payload assets/product-info.js sends. No checkout or order. Carts emptied after.",
+      "adult_jersey_qty2_name_COHEN_number_07": "2 lines: shirt 67854674559280 ×2 at ₪139 (only _sw_print_reference), printing ×2 at ₪35 with parent_relationship.parent_key = the shirt line key and properties שם להדפסה=COHEN, מספר להדפסה=07 (leading zero kept); total ₪348",
+      "cart_page_render": "the printing line renders as cart-item--print-addon with 'שם להדפסה: COHEN', 'מספר להדפסה: 07', ₪70 (₪35 each), no quantity controls; the header bubble counts 2 (shirts only)",
+      "remove_shirt": "change.js quantity 0 on the shirt line → cart empty (Shopify removed the child)",
+      "kids_kit_with_arabic_name": "₪99 + ₪35 = ₪134, child linked to the kit"
+    }
+  },
+  "qa": {
+    "theme_validate": "snippets/product-buy-buttons.liquid, product-sticky-buy.liquid, cart-items.liquid, sw-merchandise-count.liquid: valid (one existing warning: unused checkout_hidden in product-buy-buttons, left since the express-checkout removal)",
+    "theme_check": "7 errors, 4 warnings, all pre-existing (featured-collection schema translations ×2, content-size-table ×4, sw-cart-disclosure doc type); none in personalization files",
+    "format_check": "prettier: personalization snippets, product-info.js, cart.js and i18n/personalization.*.json pass",
+    "i18n_parts": "i18n/personalization.{he,en,ar}.json (7 keys each) and personalization.schema.{en,he}.json (2 keys each) equal the values in locales/*; the name-only keys products.personalization.* used by the same form are in locales in he/en/ar. Nothing added, npm run i18n not run",
+    "screenshots_theme_190791844144": {
+      "he_mobile_football_jersey": "'שם ומספר בהתאמה אישית' box under the sizes with the checkbox 'הוספת שם ו/או מספר ב־₪35 לכל יחידה', RTL, above 'בחירת מידה'",
+      "he_mobile_football_kit": "same box on the kids kit",
+      "he_mobile_nba_jersey": "no printing box",
+      "en_desktop_football_jersey": "'Custom name and number' / 'Add a name and/or number for ₪35 per item', LTR",
+      "ar_mobile_football_kit": "'اسم ورقم مخصصان' / 'أضف اسمًا أو رقمًا مقابل ₪35 لكل قطعة', RTL"
+    },
+    "a11y_by_code": "fieldset + legend; the checkbox (20×20) sits in a label row of at least 44px (--touch-target), so the hit area passes 24px/44px; text inputs are 48px high with visible labels, aria-describedby to the role=alert error paragraph; invalid field gets aria-invalid and focus (size sheet closes first); global :focus-visible 2px outline; number input dir=ltr inputmode=numeric. Opened-state screenshots and keyboard runs need a browser: see the test plan",
+    "not_verified_here": "the opened fields' layout and the error messages in a real browser (theme_screenshot cannot click); the checkout page itself"
+  },
+  "test_plan_after_publish": [
+    "1. he, phone (390px): open /products/porto-away-purple-jersey-26-27. The box 'שם ומספר בהתאמה אישית' shows under the sizes. Tab to the checkbox with the keyboard, Space ticks it: the name and number fields appear and get focus outlines; the total line reads 'מחיר לפריט עם הדפסה: ₪174'.",
+    "2. Tick, leave both fields empty, press add: the error 'יש להזין שם או מספר להדפסה.' (personalization_combined.required) appears, the name field is focused and announced (role=alert). Type 11 letters: rejected with 'יש להזין שם להדפסה, עד 10 תווים.'. Type 'A1': rejected (letters only). Type number 'ab' (the field takes at most 2 characters): rejected with 'יש להזין מספר של ספרה אחת או שתיים (0–99).'. Arabic digits '٠٧' become '07'.",
+    "3. Choose size M, name COHEN, number 07, quantity 2, add. The drawer shows the shirt ×2 at ₪278 and under it the printing line ₪70 (₪35 each) with 'שם להדפסה: COHEN' and 'מספר להדפסה: 07', no quantity stepper on the printing line. The bag count is 2.",
+    "4. In the drawer raise the shirt to 3: the printing line follows to 3 (₪105). Lower to 1: printing 1.",
+    "5. Remove the shirt: the printing line disappears with it; the cart is empty.",
+    "6. Add the same size twice with different names: two separate shirt+printing pairs. Add the same shirt without printing: a third plain line with no printing.",
+    "7. Untick the box after typing: the fields hide and are not sent; the cart gets the shirt only at ₪139.",
+    "8. Name only, then number only: each adds one printing unit at ₪35 (never two).",
+    "9. en desktop (/en/...): labels 'Name to print' / 'Number to print', LTR. ar phone (/ar/products/argentina-home-kit-2026-kids): RTL, Arabic labels, kids kit ₪99 + ₪35 = ₪134.",
+    "10. NBA (/products/sw-jerseys-244984876), NFL jersey, shorts and hoodies: no printing box.",
+    "11. A sold-out size: the checkbox is disabled; choosing an available size restores it with the typed text.",
+    "12. Go to checkout (stop before paying): two lines, the printing line with its name/number properties visible and the _ properties hidden; total = shirts + ₪35 per printed shirt. Do not place an order.",
+    "13. Clear the test cart afterward."
+  ],
+  "follow_ups_for_coordinator": [
+    "Update CLAUDE.md: the name-and-number printing is live in 190791844144 (published 28.11), not only in preview 189466116400; the live theme table row is also out of date.",
+    "Decide on en/ar translations and a name+number title for the service product (store data, see store_side.gaps_reported_not_changed).",
+    "Optional cleanup: unused 'checkout_hidden' assign in snippets/product-buy-buttons.liquid (theme-check warning)."
+  ]
+}
