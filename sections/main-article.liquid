@@ -18,6 +18,12 @@
     assign image_preload = true
   endunless
 
+  # Image alt texts are stored in Hebrew: in other languages the cover is decorative (the h1 names it).
+  assign article_image_alt = ''
+  if request.locale.primary
+    assign article_image_alt = article.image.alt | default: ''
+  endif
+
   assign show_meta = false
   if section.settings.show_date or section.settings.show_author
     assign show_meta = true
@@ -61,6 +67,8 @@
             loading: image_loading,
             fetchpriority: image_priority,
             preload: image_preload,
+            quality: 70,
+            alt: article_image_alt,
             class: 'main-article__image'
           -%}
         </div>

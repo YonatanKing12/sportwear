@@ -1,8 +1,13 @@
 # Share image (link previews)
 
 What WhatsApp, Facebook, Telegram and iMessage show when someone shares a link to the store: the SW
-logo, the tagline and three shirts from the store (Barcelona home 26/27, Lakers #23 gold, Real Madrid
-home 26/27) on the Night Match background, with the lime accent.
+logo, the tagline and three shirts from the store. Since 2026-11-28 the background is the night photo
+`sw-v3-share-1.jpg` from the site-image pack (Real Madrid home 26/27, Maccabi Haifa home 26/27 and
+Lakers #23 purple on a rail by a floodlit pitch), with the copy on its calm left side in every
+language; made with `node scripts/images/share-image.mjs --photo <sw-v3-share-1.jpg>`, saved at JPEG
+quality 80 (about 100 KB each) and uploaded over the same three files (fileUpdate with
+originalSource, so the file ids stay). Before that: three cut-out shirts (Barcelona home 26/27, Lakers
+#23 gold, Real Madrid home 26/27) on the Night Match background, with the lime accent.
 
 | File | Language | Alt text (in Content → Files) |
 | --- | --- | --- |

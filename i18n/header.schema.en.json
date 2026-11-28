@@ -74,6 +74,17 @@
             "collection": {
               "label": "Category of the menu link",
               "info": "Choose the category that the top-level menu link leads to, for example Football jerseys."
+            },
+            "preset": {
+              "label": "Built-in text",
+              "info": "Already translated into every store language. Text you type in the fields below replaces it.",
+              "options": {
+                "none": "None",
+                "football": "Football",
+                "basketball": "Basketball",
+                "nfl": "NFL",
+                "kids": "Kids"
+              }
             }
           }
         }

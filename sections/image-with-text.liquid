@@ -2,29 +2,63 @@
   assign scheme_class = 'color-' | append: section.settings.color_scheme.id
   assign image = section.settings.image
 
+  # Built-in copy, already translated: "Built-in text" picks the set; text typed in a setting wins.
+  case section.settings.copy
+    when 'printing'
+      assign default_badge = 'home.image_with_text.printing.badge' | t
+      assign default_eyebrow = 'home.image_with_text.printing.eyebrow' | t
+      assign default_heading = 'home.image_with_text.printing.heading' | t
+      assign default_text = 'home.image_with_text.printing.text' | t
+      assign default_button = 'home.image_with_text.printing.button_label' | t
+    when 'set'
+      assign default_badge = 'home.image_with_text.set.badge' | t
+      assign default_eyebrow = 'home.image_with_text.set.eyebrow' | t
+      assign default_heading = 'home.image_with_text.set.heading' | t
+      assign default_text = 'home.image_with_text.set.text' | t
+      assign default_button = 'home.image_with_text.set.button_label' | t
+    when 'team'
+      assign default_badge = 'home.image_with_text.team.badge' | t
+      assign default_eyebrow = 'home.image_with_text.team.eyebrow' | t
+      assign default_heading = 'home.image_with_text.team.heading' | t
+      assign default_text = 'home.image_with_text.team.text' | t
+      assign default_button = 'home.image_with_text.team.button_label' | t
+    when 'about'
+      assign default_badge = 'home.image_with_text.about.badge' | t
+      assign default_eyebrow = 'home.image_with_text.about.eyebrow' | t
+      assign default_heading = 'home.image_with_text.about.heading' | t
+      assign default_text = 'home.image_with_text.about.text' | t
+      assign default_button = 'home.image_with_text.about.button_label' | t
+    else
+      assign default_badge = 'home.image_with_text.badge' | t
+      assign default_eyebrow = 'home.image_with_text.eyebrow' | t
+      assign default_heading = 'home.image_with_text.heading' | t
+      assign default_text = 'home.image_with_text.text' | t
+      assign default_button = 'home.image_with_text.button_label' | t
+  endcase
+
   assign badge = section.settings.badge | escape
   if badge == blank
-    assign badge = 'home.image_with_text.badge' | t
+    assign badge = default_badge
   endif
 
   assign eyebrow = section.settings.eyebrow | escape
   if eyebrow == blank
-    assign eyebrow = 'home.image_with_text.eyebrow' | t
+    assign eyebrow = default_eyebrow
   endif
 
   assign heading = section.settings.heading | escape
   if heading == blank
-    assign heading = 'home.image_with_text.heading' | t
+    assign heading = default_heading
   endif
 
   assign text = section.settings.text
   if text == blank
-    assign text = 'home.image_with_text.text' | t | prepend: '<p>' | append: '</p>'
+    assign text = default_text | prepend: '<p>' | append: '</p>'
   endif
 
   assign button_label = section.settings.button_label | escape
   if button_label == blank
-    assign button_label = 'home.image_with_text.button_label' | t
+    assign button_label = default_button
   endif
   assign button_link = section.settings.button_link | default: routes.all_products_collection_url
 
@@ -51,6 +85,8 @@
             sizes: image_sizes,
             widths: '375, 550, 750, 1100, 1500',
             loading: image_loading,
+            quality: 70,
+            alt: '',
             class: 'image-with-text__image'
           -%}
         {%- else -%}
@@ -266,6 +302,35 @@
         {
           "value": "last",
           "label": "t:sections.image_with_text.settings.image_position.options.last"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "copy",
+      "label": "t:sections.image_with_text.settings.copy.label",
+      "info": "t:sections.image_with_text.settings.copy.info",
+      "default": "kids",
+      "options": [
+        {
+          "value": "kids",
+          "label": "t:sections.image_with_text.settings.copy.options.kids"
+        },
+        {
+          "value": "printing",
+          "label": "t:sections.image_with_text.settings.copy.options.printing"
+        },
+        {
+          "value": "set",
+          "label": "t:sections.image_with_text.settings.copy.options.set"
+        },
+        {
+          "value": "team",
+          "label": "t:sections.image_with_text.settings.copy.options.team"
+        },
+        {
+          "value": "about",
+          "label": "t:sections.image_with_text.settings.copy.options.about"
         }
       ]
     },

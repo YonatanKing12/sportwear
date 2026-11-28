@@ -14,7 +14,8 @@
   "Hide empty categories" leaves links to collections without products out of the menu, the mega
   panels and the drawer on the storefront; the theme editor always shows the whole menu.
   Blocks: "Mega menu promo" shows a promo card in the mega panel of the menu item that links to its
-  collection, in place of the featured products.
+  collection, in place of the featured products (in the guided panels, under the panel's title; in
+  the kids panel, after the tiles). "Built-in text" fills the card with translated copy.
   assets/header.js (<sw-header>) keeps --header-height up to date, hides the header while scrolling
   down when "Sticky header" is "When scrolling up", and runs the mega menu (hover intent, one panel
   at a time, Escape, outside clicks, closing when the header hides).
@@ -460,6 +461,35 @@
           "type": "image_picker",
           "id": "image",
           "label": "t:settings.image"
+        },
+        {
+          "type": "select",
+          "id": "preset",
+          "label": "t:sections.header.blocks.mega_promo.settings.preset.label",
+          "info": "t:sections.header.blocks.mega_promo.settings.preset.info",
+          "default": "none",
+          "options": [
+            {
+              "value": "none",
+              "label": "t:sections.header.blocks.mega_promo.settings.preset.options.none"
+            },
+            {
+              "value": "football",
+              "label": "t:sections.header.blocks.mega_promo.settings.preset.options.football"
+            },
+            {
+              "value": "basketball",
+              "label": "t:sections.header.blocks.mega_promo.settings.preset.options.basketball"
+            },
+            {
+              "value": "nfl",
+              "label": "t:sections.header.blocks.mega_promo.settings.preset.options.nfl"
+            },
+            {
+              "value": "kids",
+              "label": "t:sections.header.blocks.mega_promo.settings.preset.options.kids"
+            }
+          ]
         },
         {
           "type": "text",

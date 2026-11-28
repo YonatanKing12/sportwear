@@ -1,0 +1,32 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "color_scheme": "scheme-day",
+        "content_width": "narrow",
+        "heading_size": "large",
+        "show_title": true,
+        "padding_top": 36,
+        "padding_bottom": 48
+      }
+    },
+    "about_photo": {
+      "type": "image-with-text",
+      "settings": {
+        "color_scheme": "scheme-night",
+        "bordered": false,
+        "image_position": "first",
+        "copy": "about",
+        "image": "shopify://shop_images/sw-v3-about-1.jpg",
+        "image_fit": "cover",
+        "show_badge": false,
+        "show_eyebrow": true,
+        "button_link": "shopify://collections/all",
+        "padding_top": 0,
+        "padding_bottom": 48
+      }
+    }
+  },
+  "order": ["main", "about_photo"]
+}

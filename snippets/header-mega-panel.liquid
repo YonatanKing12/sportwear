@@ -7,6 +7,8 @@
     under it and a "View all" link to the sub-link's own page when it has more;
   - end: the header's "Mega menu promo" block for this collection, or 3 of the collection's first
     products in its own sort order, one per team.
+  Guided panels (football, basketball, NFL: snippets/guided-navigation) have no end column: their
+  promo card sits under the title. The kids panel (snippets/sw-kids-menu) puts it after the tiles.
   Every image is lazy, so nothing inside a closed panel is fetched.
 
   @param {link} link - The top-level menu link
@@ -60,11 +62,106 @@
   assign tiles_label_id = 'HeaderMegaTiles-' | append: link_index
   assign products_label_id = 'HeaderMegaProducts-' | append: link_index
 -%}
+{%- liquid
+  # The "Mega menu promo" card for this menu item: built-in copy ("Built-in text"), each field typed
+  # in the block wins. Shown in the end column of a regular panel, under the title of a guided panel
+  # and after the tiles of the kids panel.
+  if promo
+    case promo.settings.preset
+      when 'football'
+        assign promo_default_eyebrow = 'header.mega.promos.football.eyebrow' | t
+        assign promo_default_heading = 'header.mega.promos.football.heading' | t
+        assign promo_default_text = 'header.mega.promos.football.text' | t
+        assign promo_default_label = 'header.mega.promos.football.button_label' | t
+      when 'basketball'
+        assign promo_default_eyebrow = 'header.mega.promos.basketball.eyebrow' | t
+        assign promo_default_heading = 'header.mega.promos.basketball.heading' | t
+        assign promo_default_text = 'header.mega.promos.basketball.text' | t
+        assign promo_default_label = 'header.mega.promos.basketball.button_label' | t
+      when 'nfl'
+        assign promo_default_eyebrow = 'header.mega.promos.nfl.eyebrow' | t
+        assign promo_default_heading = 'header.mega.promos.nfl.heading' | t
+        assign promo_default_text = 'header.mega.promos.nfl.text' | t
+        assign promo_default_label = 'header.mega.promos.nfl.button_label' | t
+      when 'kids'
+        assign promo_default_eyebrow = 'header.mega.promos.kids.eyebrow' | t
+        assign promo_default_heading = 'header.mega.promos.kids.heading' | t
+        assign promo_default_text = 'header.mega.promos.kids.text' | t
+        assign promo_default_label = 'header.mega.promos.kids.button_label' | t
+      else
+        assign promo_default_eyebrow = ''
+        assign promo_default_heading = ''
+        assign promo_default_text = ''
+        assign promo_default_label = 'header.mega.promo_button' | t
+    endcase
+
+    assign promo_image = promo.settings.image
+    assign promo_eyebrow = promo.settings.eyebrow | escape
+    if promo_eyebrow == blank
+      assign promo_eyebrow = promo_default_eyebrow
+    endif
+    assign promo_heading = promo.settings.heading | escape
+    if promo_heading == blank
+      assign promo_heading = promo_default_heading
+    endif
+    assign promo_text = promo.settings.text | escape
+    if promo_text == blank
+      assign promo_text = promo_default_text
+    endif
+    assign promo_label = promo.settings.button_label | escape
+    if promo_label == blank
+      assign promo_label = promo_default_label
+    endif
+    assign promo_scheme = 'scheme-accent'
+    if promo_image != blank
+      assign promo_scheme = 'scheme-night'
+    endif
+  endif
+-%}
+{%- capture promo_card -%}
+  {%- if promo -%}
+    <div class="header-mega-promo color-{{ promo_scheme }}{% if promo_image != blank %} header-mega-promo--image{% endif %}">
+      {%- if promo_image != blank -%}
+        {%- comment -%} Decorative: the card's own text says what it leads to. {%- endcomment -%}
+        {%- render 'image',
+          image: promo_image,
+          sizes: '(min-width: 1400px) 300px, 264px',
+          widths: '264, 300, 440, 600, 900',
+          quality: 70,
+          alt: '',
+          class: 'header-mega-promo__image'
+        -%}
+      {%- endif -%}
+      <div class="header-mega-promo__content">
+        {%- if promo_eyebrow != blank -%}
+          <p class="header-mega-promo__eyebrow">{{ promo_eyebrow }}</p>
+        {%- endif -%}
+        {%- if promo_heading != blank -%}
+          <p class="header-mega-promo__heading display-s">{{ promo_heading }}</p>
+        {%- endif -%}
+        {%- if promo_text != blank -%}
+          <p class="header-mega-promo__text">{{ promo_text }}</p>
+        {%- endif -%}
+        {%- if promo.settings.link != blank -%}
+          <a class="header-mega-promo__link" href="{{ promo.settings.link }}">
+            <span>{{ promo_label }}</span>
+            {%- render 'icon', name: 'arrow-forward', size: 18 -%}
+          </a>
+        {%- endif -%}
+      </div>
+    </div>
+  {%- endif -%}
+{%- endcapture -%}
 {%- capture guide_kind -%}{%- render 'guided-collection-key', handle: parent.handle -%}{%- endcapture -%}
 {%- assign guide_kind = guide_kind | strip -%}
 {%- if guide_kind == 'kids' -%}
   <div class="header-mega color-{{ panel_scheme }}">
-    <div class="page-width sw-kids-menu-shell">{%- render 'sw-kids-menu', surface: 'desktop' -%}</div>
+    <div class="page-width sw-kids-menu-shell{% if promo %} header-mega__kids--promo{% endif %}">
+      {%- render 'sw-kids-menu', surface: 'desktop' -%}
+      {%- if promo -%}
+        <div class="header-mega__kids-promo" {{ promo.shopify_attributes }}>{{ promo_card }}</div>
+      {%- endif -%}
+    </div>
   </div>
 {%- elsif guide_kind != blank -%}
   <div class="header-mega color-{{ panel_scheme }}">
@@ -72,6 +169,9 @@
       <div class="header-mega__intro">
         <p class="header-mega__title display-s">{{ link.title | escape }}</p>
         <p>{{ 'navigation.guide.menu_intro' | t }}</p>
+        {%- if promo -%}
+          <div class="header-mega__intro-promo" {{ promo.shopify_attributes }}>{{ promo_card }}</div>
+        {%- endif -%}
       </div>
       <div class="header-mega__main">{% render 'guided-navigation', kind: guide_kind, mode: 'menu' %}</div>
     </div>
@@ -188,46 +288,7 @@
 
       {%- case aside -%}
         {%- when 'promo' -%}
-          {%- liquid
-            assign promo_image = promo.settings.image
-            assign promo_label = promo.settings.button_label | escape
-            if promo_label == blank
-              assign promo_label = 'header.mega.promo_button' | t
-            endif
-            assign promo_scheme = 'scheme-accent'
-            if promo_image != blank
-              assign promo_scheme = 'scheme-night'
-            endif
-          -%}
-          <div class="header-mega__aside" {{ promo.shopify_attributes }}>
-            <div class="header-mega-promo color-{{ promo_scheme }}{% if promo_image != blank %} header-mega-promo--image{% endif %}">
-              {%- if promo_image != blank -%}
-                {%- render 'image',
-                  image: promo_image,
-                  sizes: '(min-width: 1200px) 300px, 220px',
-                  widths: '220, 300, 440, 600, 900',
-                  class: 'header-mega-promo__image'
-                -%}
-              {%- endif -%}
-              <div class="header-mega-promo__content">
-                {%- if promo.settings.eyebrow != blank -%}
-                  <p class="header-mega-promo__eyebrow">{{ promo.settings.eyebrow | escape }}</p>
-                {%- endif -%}
-                {%- if promo.settings.heading != blank -%}
-                  <p class="header-mega-promo__heading display-s">{{ promo.settings.heading | escape }}</p>
-                {%- endif -%}
-                {%- if promo.settings.text != blank -%}
-                  <p class="header-mega-promo__text">{{ promo.settings.text | escape }}</p>
-                {%- endif -%}
-                {%- if promo.settings.link != blank -%}
-                  <a class="header-mega-promo__link" href="{{ promo.settings.link }}">
-                    <span>{{ promo_label }}</span>
-                    {%- render 'icon', name: 'arrow-forward', size: 18 -%}
-                  </a>
-                {%- endif -%}
-              </div>
-            </div>
-          </div>
+          <div class="header-mega__aside" {{ promo.shopify_attributes }}>{{ promo_card }}</div>
         {%- when 'products' -%}
           <div class="header-mega__aside">
             <p class="header-mega__label" id="{{ products_label_id }}">{{ 'header.mega.featured' | t }}</p>
@@ -575,6 +636,44 @@
   @media (hover: hover) and (prefers-reduced-motion: no-preference) {
     .header-mega-product:hover .header-mega-product__image {
       scale: 1.05;
+    }
+  }
+
+  /* The promo card in a guided panel (under the title) and in the kids panel (after the tiles) */
+  .header-mega__intro-promo {
+    margin-block-start: var(--space-6);
+
+    & .header-mega-promo {
+      aspect-ratio: 3 / 4;
+      min-block-size: 0;
+      block-size: auto;
+      max-block-size: 360px;
+      padding: var(--space-5);
+    }
+  }
+
+  .header-mega__kids--promo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 264px;
+    align-items: stretch;
+    gap: var(--space-8);
+
+    @media screen and (min-width: 1400px) {
+      grid-template-columns: minmax(0, 1fr) 300px;
+    }
+  }
+
+  .header-mega__kids-promo {
+    min-inline-size: 0;
+
+    & .header-mega-promo {
+      min-block-size: 100%;
+      max-block-size: none;
+      padding: var(--space-5);
+    }
+
+    & .header-mega-promo__image {
+      object-position: 50% 15%;
     }
   }
 

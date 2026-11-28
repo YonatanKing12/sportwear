@@ -42,24 +42,6 @@
         "desktop_height": "3x1"
       }
     },
-    "hero": {
-      "type": "hero",
-      "settings": {
-        "color_scheme": "scheme-night",
-        "layout": "image",
-        "season": "26/27",
-        "padding_top": 16,
-        "padding_bottom": 16,
-        "heading_tag": "h1",
-        "image": "shopify://shop_images/sw-v2-hero.jpg",
-        "image_mobile": "shopify://shop_images/sw-v2-hero-mobile.jpg",
-        "mirror_ltr": false,
-        "overlay_opacity": 55,
-        "height": "large",
-        "image_ltr": "shopify://shop_images/sw-v2-hero-ltr.jpg"
-      },
-      "disabled": true
-    },
     "our_picks": {
       "type": "featured-collection",
       "settings": {
@@ -168,62 +150,6 @@
         "padding_bottom": 12
       }
     },
-    "collection_links": {
-      "type": "collection-links",
-      "blocks": {
-        "premier_league": {
-          "type": "link",
-          "settings": {
-            "collection": "premier-league",
-            "featured": true
-          }
-        },
-        "la_liga": {
-          "type": "link",
-          "settings": {
-            "collection": "la-liga"
-          }
-        },
-        "israeli_premier_league": {
-          "type": "link",
-          "settings": {
-            "collection": "israeli-premier-league"
-          }
-        },
-        "nba": {
-          "type": "link",
-          "settings": {
-            "collection": "nba"
-          }
-        },
-        "euroleague": {
-          "type": "link",
-          "settings": {
-            "collection": "euroleague"
-          }
-        },
-        "serie_a": {
-          "type": "link",
-          "settings": {
-            "collection": "serie-a"
-          }
-        }
-      },
-      "block_order": [
-        "premier_league",
-        "la_liga",
-        "israeli_premier_league",
-        "nba",
-        "euroleague",
-        "serie_a"
-      ],
-      "settings": {
-        "color_scheme": "scheme-day",
-        "padding_top": 36,
-        "padding_bottom": 8
-      },
-      "disabled": true
-    },
     "featured_collection": {
       "type": "featured-collection",
       "settings": {
@@ -291,80 +217,64 @@
     "lifestyle": {
       "type": "lifestyle-gallery",
       "blocks": {
-        "look_sporting": {
+        "look_maccabi_tel_aviv": {
           "type": "photo",
           "settings": {
-            "image": "shopify://shop_images/sw-look-sporting-herzliya-promenade-45.jpg",
-            "product": "sporting-cp-home-jersey-2026-27"
+            "image": "shopify://shop_images/sw-v3-look-maccabi-tel-aviv-1.jpg",
+            "product": "maccabi-tel-aviv-home-yellow-jersey-26-27"
           }
         },
-        "look_bulls": {
+        "look_hapoel_tel_aviv": {
           "type": "photo",
           "settings": {
-            "image": "shopify://shop_images/sw-look-bulls-court-kfar-saba-45.jpg",
-            "product": "sw-jerseys-96896163"
+            "image": "shopify://shop_images/sw-v3-look-hapoel-tel-aviv-1.jpg",
+            "product": "hapoel-tel-aviv-home-red-jersey-26-27"
           }
         },
-        "look_napoli": {
+        "look_boston_celtics": {
           "type": "photo",
           "settings": {
-            "image": "shopify://shop_images/sw-look-napoli-seaside-45.jpg",
-            "product": "sw-football-250582309"
-          }
-        },
-        "look_roma": {
-          "type": "photo",
-          "settings": {
-            "image": "shopify://shop_images/sw-look-roma-bakery-coffee-45.jpg",
-            "product": "sw-football-252374837"
-          }
-        },
-        "look_hornets": {
-          "type": "photo",
-          "settings": {
-            "image": "shopify://shop_images/sw-look-hornets-shorts-skatepark-45.jpg",
-            "product": "sw-shorts-162704069"
-          }
-        },
-        "look_knicks": {
-          "type": "photo",
-          "settings": {
-            "image": "shopify://shop_images/sw-look-knicks-court-smile-45.jpg",
-            "product": "sw-jerseys-244984876"
-          }
-        },
-        "look_torino": {
-          "type": "photo",
-          "settings": {
-            "image": "shopify://shop_images/sw-look-torino-yarkon-park-45.jpg",
-            "product": "torino-home-jersey-2026-27"
-          }
-        },
-        "look_celtics": {
-          "type": "photo",
-          "settings": {
-            "image": "shopify://shop_images/sw-look-celtics-ramat-gan-45.jpg",
+            "image": "shopify://shop_images/sw-v3-look-boston-celtics-1.jpg",
             "product": "sw-jerseys-97381444"
           }
         },
-        "look_porto": {
+        "look_argentina": {
           "type": "photo",
           "settings": {
-            "image": "shopify://shop_images/sw-look-porto-haifa-terrace-45.jpg",
-            "product": "porto-home-jersey-2026-27"
+            "image": "shopify://shop_images/sw-v3-look-argentina-1.jpg",
+            "product": "argentina-home-jersey-2026"
+          }
+        },
+        "look_lakers_set": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/sw-v3-look-lakers-set-1.jpg",
+            "product": "los-angeles-lakers-77-luka-doncic-yellow-2025-jersey"
+          }
+        },
+        "look_brazil": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/sw-v3-look-brazil-1.jpg",
+            "product": "brazil-home-jersey-2026"
+          }
+        },
+        "look_manchester_united": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/sw-v3-look-manchester-united-1.jpg",
+            "product": "manchester-united-home-jersey-2026-27"
           }
         }
       },
       "block_order": [
-        "look_sporting",
-        "look_bulls",
-        "look_napoli",
-        "look_roma",
-        "look_hornets",
-        "look_knicks",
-        "look_torino",
-        "look_celtics",
-        "look_porto"
+        "look_maccabi_tel_aviv",
+        "look_hapoel_tel_aviv",
+        "look_boston_celtics",
+        "look_argentina",
+        "look_lakers_set",
+        "look_brazil",
+        "look_manchester_united"
       ],
       "settings": {
         "color_scheme": "scheme-soft",
@@ -372,8 +282,7 @@
         "show_button": true,
         "padding_top": 48,
         "padding_bottom": 48
-      },
-      "disabled": true
+      }
     },
     "national_teams": {
       "type": "featured-collection",
@@ -715,147 +624,6 @@
       },
       "disabled": true
     },
-    "teams": {
-      "type": "collection-circles",
-      "blocks": {
-        "real_madrid": {
-          "type": "collection",
-          "settings": {
-            "collection": "real-madrid"
-          }
-        },
-        "barcelona": {
-          "type": "collection",
-          "settings": {
-            "collection": "barcelona"
-          }
-        },
-        "manchester_united": {
-          "type": "collection",
-          "settings": {
-            "collection": "manchester-united"
-          }
-        },
-        "manchester_city": {
-          "type": "collection",
-          "settings": {
-            "collection": "manchester-city"
-          }
-        },
-        "arsenal": {
-          "type": "collection",
-          "settings": {
-            "collection": "arsenal"
-          }
-        },
-        "chelsea": {
-          "type": "collection",
-          "settings": {
-            "collection": "chelsea"
-          }
-        },
-        "paris_saint_germain": {
-          "type": "collection",
-          "settings": {
-            "collection": "paris-saint-germain"
-          }
-        },
-        "bayern_munich": {
-          "type": "collection",
-          "settings": {
-            "collection": "bayern-munich"
-          }
-        },
-        "ac_milan": {
-          "type": "collection",
-          "settings": {
-            "collection": "ac-milan"
-          }
-        },
-        "inter_milan": {
-          "type": "collection",
-          "settings": {
-            "collection": "inter-milan"
-          }
-        },
-        "juventus": {
-          "type": "collection",
-          "settings": {
-            "collection": "juventus"
-          }
-        },
-        "maccabi_haifa": {
-          "type": "collection",
-          "settings": {
-            "collection": "maccabi-haifa"
-          }
-        },
-        "hapoel_tel_aviv": {
-          "type": "collection",
-          "settings": {
-            "collection": "hapoel-tel-aviv"
-          }
-        },
-        "los_angeles_lakers": {
-          "type": "collection",
-          "settings": {
-            "collection": "los-angeles-lakers"
-          }
-        },
-        "chicago_bulls": {
-          "type": "collection",
-          "settings": {
-            "collection": "chicago-bulls"
-          }
-        },
-        "golden_state_warriors": {
-          "type": "collection",
-          "settings": {
-            "collection": "golden-state-warriors"
-          }
-        },
-        "boston_celtics": {
-          "type": "collection",
-          "settings": {
-            "collection": "boston-celtics"
-          }
-        },
-        "miami_heat": {
-          "type": "collection",
-          "settings": {
-            "collection": "miami-heat"
-          }
-        }
-      },
-      "block_order": [
-        "real_madrid",
-        "barcelona",
-        "manchester_united",
-        "manchester_city",
-        "arsenal",
-        "chelsea",
-        "paris_saint_germain",
-        "bayern_munich",
-        "ac_milan",
-        "inter_milan",
-        "juventus",
-        "maccabi_haifa",
-        "hapoel_tel_aviv",
-        "los_angeles_lakers",
-        "chicago_bulls",
-        "golden_state_warriors",
-        "boston_celtics",
-        "miami_heat"
-      ],
-      "settings": {
-        "color_scheme": "scheme-day",
-        "copy": "teams",
-        "show_count": true,
-        "padding_top": 40,
-        "padding_bottom": 40
-      },
-      "disabled": true
-    },
     "nfl": {
       "type": "featured-collection",
       "settings": {
@@ -958,7 +726,9 @@
         "color_scheme": "scheme-night",
         "discount_code": "WELCOME15",
         "padding_top": 40,
-        "padding_bottom": 40
+        "padding_bottom": 40,
+        "background_image": "shopify://shop_images/sw-v3-newsletter-bg-1.jpg",
+        "overlay_opacity": 75
       }
     },
     "real_video": {
@@ -969,6 +739,54 @@
         "video_3": "shopify://files/videos/SportWear-Madrid-Burgundy.mp4",
         "video_4": "shopify://files/videos/SportWear-France-Fabric.mp4"
       }
+    },
+    "promo_printing": {
+      "type": "image-with-text",
+      "settings": {
+        "color_scheme": "scheme-night",
+        "bordered": false,
+        "image_position": "first",
+        "copy": "printing",
+        "image": "shopify://shop_images/sw-v3-promo-printing-1.jpg",
+        "image_fit": "cover",
+        "show_badge": true,
+        "show_eyebrow": true,
+        "button_link": "shopify://collections/football",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "promo_set": {
+      "type": "image-with-text",
+      "settings": {
+        "color_scheme": "scheme-accent",
+        "bordered": false,
+        "image_position": "last",
+        "copy": "set",
+        "image": "shopify://shop_images/sw-v3-promo-set-1.jpg",
+        "image_fit": "cover",
+        "show_badge": true,
+        "show_eyebrow": true,
+        "button_link": "shopify://collections/basketball-shorts",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "promo_kids": {
+      "type": "image-with-text",
+      "settings": {
+        "color_scheme": "scheme-night",
+        "bordered": false,
+        "image_position": "first",
+        "copy": "kids",
+        "image": "shopify://shop_images/sw-v3-promo-kids-1.jpg",
+        "image_fit": "cover",
+        "show_badge": true,
+        "show_eyebrow": true,
+        "button_link": "shopify://collections/kids",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
     }
   },
   "order": [
@@ -976,24 +794,24 @@
     "trust_strip",
     "category_tiles",
     "featured_collection",
+    "promo_printing",
     "real_video",
     "nba",
+    "promo_set",
+    "promo_kids",
     "kids",
+    "lifestyle",
     "faq",
     "welcome_offer",
     "cta_band",
-    "hero",
-    "collection_links",
     "new_arrivals",
     "stars",
     "city_edition",
     "leagues",
     "retro",
-    "lifestyle",
     "shorts",
     "national_teams",
     "special_editions",
-    "teams",
     "nfl",
     "hoodies",
     "our_picks"

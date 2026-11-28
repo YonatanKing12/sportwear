@@ -315,6 +315,17 @@
         },
         "button_link": {
           "info": "Leave empty to link to all products."
+        },
+        "copy": {
+          "label": "Built-in text",
+          "info": "Already translated into every store language. Text you type in the fields below replaces it.",
+          "options": {
+            "kids": "Kids sizes",
+            "printing": "Name and number printing",
+            "set": "Jersey and shorts set",
+            "team": "Team orders",
+            "about": "About SportWear"
+          }
         }
       }
     },

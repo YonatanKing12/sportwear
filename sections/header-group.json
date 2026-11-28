@@ -21,6 +21,45 @@
     },
     "header": {
       "type": "header",
+      "blocks": {
+        "promo_football": {
+          "type": "mega_promo",
+          "settings": {
+            "collection": "football",
+            "image": "shopify://shop_images/sw-v3-menu-football-1.jpg",
+            "preset": "football",
+            "link": "shopify://collections/season-2026-27"
+          }
+        },
+        "promo_basketball": {
+          "type": "mega_promo",
+          "settings": {
+            "collection": "basketball",
+            "image": "shopify://shop_images/sw-v3-menu-basketball-1.jpg",
+            "preset": "basketball",
+            "link": "shopify://collections/basketball-jerseys"
+          }
+        },
+        "promo_nfl": {
+          "type": "mega_promo",
+          "settings": {
+            "collection": "nfl",
+            "image": "shopify://shop_images/sw-v3-menu-nfl-1.jpg",
+            "preset": "nfl",
+            "link": "shopify://collections/nfl-jerseys"
+          }
+        },
+        "promo_kids": {
+          "type": "mega_promo",
+          "settings": {
+            "collection": "kids",
+            "image": "shopify://shop_images/sw-v3-menu-kids-1.jpg",
+            "preset": "kids",
+            "link": "shopify://collections/kids-football"
+          }
+        }
+      },
+      "block_order": ["promo_football", "promo_basketball", "promo_nfl", "promo_kids"],
       "settings": {
         "color_scheme": "scheme-night",
         "menu": "main-menu",

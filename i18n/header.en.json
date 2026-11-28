@@ -35,6 +35,32 @@
       "product_count": {
         "one": "{{ count }} product",
         "other": "{{ count }} products"
+      },
+      "promos": {
+        "football": {
+          "eyebrow": "Football 26/27",
+          "heading": "This season's new kits",
+          "text": "Clubs from every league, national teams and the Israeli league.",
+          "button_label": "Shop this season"
+        },
+        "basketball": {
+          "eyebrow": "NBA",
+          "heading": "Jerseys of the stars",
+          "text": "Make it a set with the matching shorts: ₪229 for jersey and shorts.",
+          "button_label": "Shop basketball jerseys"
+        },
+        "nfl": {
+          "eyebrow": "NFL",
+          "heading": "NFL jerseys",
+          "text": "The league's teams and stars, for adults and kids.",
+          "button_label": "Shop NFL jerseys"
+        },
+        "kids": {
+          "eyebrow": "Kids",
+          "heading": "Shirt and shorts sets",
+          "text": "Kids' football kits in sizes by age.",
+          "button_label": "Shop kids' football"
+        }
       }
     },
     "account": {
