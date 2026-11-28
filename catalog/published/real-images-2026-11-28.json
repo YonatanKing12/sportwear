@@ -1,0 +1,120 @@
+{
+  "_note": "Real-look images v2 (2026-11-28): the 9 READY files of the v2 pack (catalog/published/site-images-v2-brief-2026-11-28.json), uploaded by the owner's GPT tool to Content > Files, wired into the home page. Only templates/index.json changes; no Liquid, CSS or locale file. Prepared as themeFilesUpsert vars for the coordinator; NOT written to the live theme by this job. The 6 WAITING rows (couch hero x3, promo kids-messi, promo printing-ronaldo, look promenade-mbappe) wait for the owner's printed-back photos and are not wired.",
+  "live_theme": "gid://shopify/OnlineStoreTheme/190791844144 (MAIN)",
+  "base": "live templates/index.json read via Admin API at 2026-11-28 ~17:35 UTC and again before commit: checksumMd5 2e6fc07616aeef9e34f764b8ffc0d03d, updatedAt 2026-11-28T14:58:59Z, body (without Shopify's comment header) byte-identical to repo HEAD; the change was made on that copy",
+  "after_md5": "fad4cf3d411116ae817ebf4405243a9f (repo templates/index.json = upsert body)",
+  "hero_slideshow": {
+    "street (slide 1, LCP, copy 'street', unchanged links)": {
+      "image": [
+        "sw-v3-hero-a-rtl-1b.jpg",
+        "sw-real-hero-avdija-rtl-1.jpg (gid://shopify/MediaImage/46539106189616, 3840x1280)"
+      ],
+      "image_ltr": [
+        "sw-v3-hero-a-ltr-1b.jpg",
+        "sw-real-hero-avdija-ltr-1.jpg (46541312852272)"
+      ],
+      "image_mobile": [
+        "sw-v3-hero-a-mobile-1b.jpg",
+        "sw-real-hero-avdija-mobile-1.jpg (46541315473712, 1080x1350)"
+      ],
+      "mobile_text_start": [
+        70,
+        55
+      ]
+    },
+    "family (slide 2, copy 'football', unchanged links)": {
+      "image": [
+        "sw-v3-hero-c-rtl-1b.jpg",
+        "sw-real-hero-derby-rtl-1.jpg (46541318291760)"
+      ],
+      "image_ltr": [
+        "sw-v3-hero-c-ltr-1b.jpg",
+        "sw-real-hero-derby-ltr-1.jpg (46541422002480)"
+      ],
+      "image_mobile": [
+        "sw-v3-hero-c-mobile-1b.jpg",
+        "sw-real-hero-derby-mobile-1.jpg (46541422494000)"
+      ],
+      "mobile_text_start": [
+        55,
+        55
+      ]
+    },
+    "block_ids": "kept as street / family (the brief's 'avdija' / 'derby' names would only rename blocks); copy and buttons unchanged: slide 1 stays the generic h1 'הקבוצה שלכם. הסטייל שלכם.' with football + NBA buttons, slide 2 'חולצות כדורגל' fits the derby",
+    "sides": "checked on full-size files: rtl files have the people on the left (avdija 13-38% of the width, derby 9-31%), ltr files on the right (avdija 65-90%, derby 69-91%); text_side auto puts the copy on the start side, so the people are opposite the text in he/ar and en. ltr files are re-renders, not mirrors: AVDIJA 8, Amy GROUP / CARGO / BYD, שלמה SIXT and RTMI read correctly in both (crops compared with refs/sheets/hero-derby.jpg)",
+    "contrast": "white headline over the photo plus the section's scrim (overlay 55%), 1440x480 band, text box 4-44% of the width on the text side, 18-82% of the height: 99.5th-percentile 18.6-19.4:1, worst pixel 17.5:1 (avdija rtl/ltr, derby rtl/ltr). Phones (390px, text from 55% down, content scrim): 17.5-18.4:1. All far above 4.5:1; the night photos are dark on the text side.",
+    "phone_layout": "Text start 55% for both: on the 390px phone the derby copy starts at 268px with the people's feet at about 231px (the scrim begins 56px above the heading, so the shoes get at most about 24% scrim); slide 1's copy is bottom-aligned to the tallest slide (slide 2's buttons wrap to two rows), heading at 332px, feet at about 225px. The photo's own empty ground now carries the copy; hero height on a 390px phone 524px he / 544px en (was 533-544px with the v3 photos). A lower start (50) would put the scrim over the derby fans' legs. A theme change to crop the phone photo's foot was tried and dropped: at these copy heights the slide is taller than the photo anyway, so it changed nothing.",
+    "focal_points": "Not set: the Admin API has no focal point on files (FileUpdateInput: id, alt, originalSource, previewImageSource, filename, referencesToAdd/Remove), only admin's Files editor does. None is needed: on computers the band is 3:1 like the files (1440-2560 wide: no crop), and when the copy makes it taller the theme's fallback crop (rtl 25% 15%, ltr 75% 15%) keeps the people's side; phone photos show at their own 4:5 shape. If the owner sets one, the theme applies it (desktop from 750px, phone below).",
+    "performance": "Unchanged setup (sections/hero-slideshow.liquid untouched): quality 70, phone widths 540/750/900, one preload per screen from <head>, slide 2 deferred. CDN bytes at quality 70 (WebP): phone LCP photo 750w 29.7 KB (was 69.3 KB with sw-v3-hero-a-mobile-1b), 900w 40.6 KB (was 87.8 KB); desktop 1500w 35.3 KB rtl / 33.5 KB ltr (was 35.3 KB); derby phone 750w 28.6 KB."
+  },
+  "lifestyle (Fan style / הלוק של האוהדים)": {
+    "slot": "the brief's 'fans-look' slot: templates/index.json > lifestyle (lifestyle-gallery), one photo block per image linked to the product in its row; the section takes up to 12 blocks, now 10",
+    "added_first_in_order": [
+      {
+        "block": "real_3x3_avdija",
+        "image": "sw-real-look-3x3-avdija-tatum-1.jpg (46541422919984)",
+        "product": "portland-trail-blazers-8-deni-avdija-black-jersey (gid://shopify/Product/15456365805872, ACTIVE)"
+      },
+      {
+        "block": "real_balcony_israel",
+        "image": "sw-real-look-balcony-israel-1.jpg (46541423575344)",
+        "product": "israel-home-jersey-2026 (15309468172592, ACTIVE)"
+      },
+      {
+        "block": "real_stairwell_beitar",
+        "image": "sw-real-look-stairwell-beitar-1.jpg (46541424230704)",
+        "product": "beitar-jerusalem-away-yellow-black-stripe-jersey-26-27 (15456374292784, ACTIVE)"
+      }
+    ],
+    "kept_after_them": "the seven v3 looks (maccabi, hapoel, celtics, argentina, lakers set, brazil, man united), unchanged",
+    "garments": "compared with refs/sheets: Beitar away (yellow pinstripe, black cuffs, Israeli flag, A.B MORENO back sponsor, XG / Toup sleeves), Israel home blue, AVDIJA 8 black and TATUM 0 white with gold match the store photos",
+    "beitar_note": "batch 2 left sw-v3-look-beitar-jerusalem-1.jpg unwired pending the owner's decision on a Beitar photo; this v2 stairwell photo is the brief's READY row for that, so it is wired. Drop the block if the owner still wants no Beitar look."
+  },
+  "alt_texts": {
+    "theme": "hero and lifestyle photos are decorative in the theme (alt=''): the slide copy and the product tag name what is shown; alt texts live on the files",
+    "he": "already on all 9 files (fileUpdate by the upload), equal to the brief's alt_he",
+    "en_ar": "prepared, not run: translationsRegister on each MediaImage, key alt, digests read 2026-11-28 (no en/ar translation existed). Vars: <scratchpad>/real-live/translations-alt-*.vars.json, mutation translations-register.graphql, runner run-translations.sh"
+  },
+  "deliverables": {
+    "folder": "/tmp/claude-0/-home-user/89cc30f3-3583-5284-a103-3143ce040977/scratchpad/real-live",
+    "upsert": "upsert.graphql + upsert-index.vars.json (themeFilesUpsert, templates/index.json, themeId 190791844144)",
+    "backup": "backup-templates-index.json.live (live file as read, with Shopify's header) and restore-index.vars.json (themeFilesUpsert of the pre-change body)",
+    "translations": "translations-register.graphql, translations-alt-*.vars.json (9), run-translations.sh"
+  },
+  "hard_limits": "people seen from behind or side-on, none styled after a real athlete; the player names appear only as print on store shirts. No 'original', 'official' or 'licensed' anywhere in this change (template settings carry only file names and handles).",
+  "verification": {
+    "render": "Mock render: the live home page HTML (he, en, ar) with the hero file names, --hero-text-start and three extra look cards swapped in, served by Playwright at https://sportwear.co.il/ so the live CSS and JS run; 390x844 @2x and 1440x900. Hero slide 1 picks sw-real-hero-avdija-mobile-1.jpg on the phone, -rtl-1 on he/ar computers, -ltr-1 on en. Screenshots: /home/user/deliverables/sportwear/site-images/screenshots-2026-11-28-real-mock/ (hero-A/C-{he,en,ar}-{mobile,desktop}.png, looks-*.png; the look cards' product tags in the mock are copies of the Maccabi card, the live page shows each linked product).",
+    "theme_check": "7 errors, 4 warnings, the same pre-existing ones; none in templates/index.json",
+    "json": "25 sections (Shopify's limit), lifestyle 10 blocks (max 12), mobile_text_start 55 on the setting's step of 5 within 40-80"
+  },
+  "lighthouse_home_mobile_before": {
+    "method": "Lighthouse 13.6, mobile, simulated throttling, performance + accessibility, 5 runs, from this sandbox through the proxy, on the live home before this change",
+    "perf_runs": [
+      81,
+      76,
+      86,
+      83,
+      78
+    ],
+    "median_perf": 81,
+    "lcp_runs": [
+      1.85,
+      2.5,
+      2.75,
+      2.76,
+      2.56
+    ],
+    "median_lcp": 2.56,
+    "tbt_runs": [
+      746,
+      852,
+      402,
+      488,
+      747
+    ],
+    "median_tbt": 747,
+    "cls": 0,
+    "accessibility": 100,
+    "reports": "/home/user/deliverables/sportwear/site-images/lighthouse-2026-11-28-real/before/"
+  }
+}

@@ -6,22 +6,22 @@
         "street": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/sw-v3-hero-a-rtl-1b.jpg",
-            "image_ltr": "shopify://shop_images/sw-v3-hero-a-ltr-1b.jpg",
-            "image_mobile": "shopify://shop_images/sw-v3-hero-a-mobile-1b.jpg",
+            "image": "shopify://shop_images/sw-real-hero-avdija-rtl-1.jpg",
+            "image_ltr": "shopify://shop_images/sw-real-hero-avdija-ltr-1.jpg",
+            "image_mobile": "shopify://shop_images/sw-real-hero-avdija-mobile-1.jpg",
             "copy": "street",
             "button_link": "shopify://collections/football",
             "secondary_button_link": "shopify://collections/basketball",
             "text_side": "auto",
-            "mobile_text_start": 70
+            "mobile_text_start": 55
           }
         },
         "family": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/sw-v3-hero-c-rtl-1b.jpg",
-            "image_ltr": "shopify://shop_images/sw-v3-hero-c-ltr-1b.jpg",
-            "image_mobile": "shopify://shop_images/sw-v3-hero-c-mobile-1b.jpg",
+            "image": "shopify://shop_images/sw-real-hero-derby-rtl-1.jpg",
+            "image_ltr": "shopify://shop_images/sw-real-hero-derby-ltr-1.jpg",
+            "image_mobile": "shopify://shop_images/sw-real-hero-derby-mobile-1.jpg",
             "copy": "football",
             "button_link": "shopify://collections/football",
             "secondary_button_link": "shopify://collections/basketball",
@@ -265,9 +265,33 @@
             "image": "shopify://shop_images/sw-v3-look-manchester-united-1.jpg",
             "product": "manchester-united-home-jersey-2026-27"
           }
+        },
+        "real_3x3_avdija": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/sw-real-look-3x3-avdija-tatum-1.jpg",
+            "product": "portland-trail-blazers-8-deni-avdija-black-jersey"
+          }
+        },
+        "real_balcony_israel": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/sw-real-look-balcony-israel-1.jpg",
+            "product": "israel-home-jersey-2026"
+          }
+        },
+        "real_stairwell_beitar": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/sw-real-look-stairwell-beitar-1.jpg",
+            "product": "beitar-jerusalem-away-yellow-black-stripe-jersey-26-27"
+          }
         }
       },
       "block_order": [
+        "real_3x3_avdija",
+        "real_balcony_israel",
+        "real_stairwell_beitar",
         "look_maccabi_tel_aviv",
         "look_hapoel_tel_aviv",
         "look_boston_celtics",
