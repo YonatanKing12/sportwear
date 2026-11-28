@@ -998,7 +998,7 @@
       "returns": {
         "label": "Returns and exchanges",
         "ours": "45 days",
-        "ours_note": "From the day your order arrives, sealed in its original packaging",
+        "ours_note": "From the day your order arrives, returned the way you received it",
         "theirs": "14 days, mostly",
         "theirs_note": "And some take no returns at all"
       },
@@ -1052,5 +1052,25 @@
     "review_heading": "Review order details",
     "review_link": "Review order details",
     "acknowledgment": "I have read the item details and the information about shipping from abroad, item condition and defects."
+  },
+  "cancellation": {
+    "heading": "Cancellation form",
+    "text": "Fill in your details and send the form. We'll confirm by email that we've received your cancellation notice.",
+    "form": {
+      "name": "Full name",
+      "phone": "Phone",
+      "email": "Email",
+      "order_number": "Order number",
+      "order_number_hint": "You'll find it in your order confirmation email.",
+      "items": "What to cancel",
+      "items_hint": "The product name, size and quantity of each item. Cancelling the whole order? Write \"whole order\".",
+      "reason": "Reason for cancelling (optional)",
+      "confirm": "I want to cancel this transaction as detailed above.",
+      "confirm_value": "Yes",
+      "confirm_error": "Tick the box to send your cancellation notice.",
+      "submit": "Send cancellation notice",
+      "success": "Your cancellation notice has been sent. We'll confirm receipt by email and get back to you with the next steps.",
+      "request_type": "Order cancellation"
+    }
   }
 }

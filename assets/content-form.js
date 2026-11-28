@@ -97,7 +97,10 @@ class ValidatedForm extends HTMLElement {
   /** @param {HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement} control */
   #messageFor(control) {
     const { validity } = control;
-    if (validity.valueMissing) return this.dataset.errorRequired ?? control.validationMessage;
+    if (validity.valueMissing) {
+      // A control can carry its own message (e.g. a required confirmation checkbox).
+      return control.dataset.errorRequired ?? this.dataset.errorRequired ?? control.validationMessage;
+    }
     if (validity.typeMismatch && control.type === 'email') return this.dataset.errorEmail ?? control.validationMessage;
     return this.dataset.errorInvalid ?? control.validationMessage;
   }
