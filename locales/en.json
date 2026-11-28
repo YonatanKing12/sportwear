@@ -1168,5 +1168,9 @@
       "success": "Your cancellation notice has been sent. We'll confirm receipt by email and get back to you with the next steps.",
       "request_type": "Order cancellation"
     }
+  },
+  "search_hints": {
+    "inexact": "No exact match for \"⁨{{ terms }}⁩\". These are the closest results.",
+    "categories": "Matching categories"
   }
 }

@@ -37,9 +37,9 @@
     if source == 'predictive'
       assign terms = predictive_search.terms
       assign queries = predictive_search.resources.queries
-      assign collections = predictive_search.resources.collections
+      assign found_collections = predictive_search.resources.collections
       assign products = predictive_search.resources.products
-      assign shown_collections = collections.size | at_most: 6
+      assign shown_collections = found_collections.size | at_most: 6
       assign shown_products = products.size | at_most: 6
       assign shown_queries = queries.size | at_most: 4
     else
@@ -48,12 +48,44 @@
       assign shown_products = search.results_count | at_most: 6
     endif
 
-    # Category chips, rendered once here and printed below. Predictive: its collection matches.
-    # Search page: main-menu links (any level) whose title contains a query word of 2+ letters,
-    # without links to empty collections and without repeats.
+    # The team or player page most of the first products belong to (snippets/search-signals.liquid)
+    # comes first in every language, and a note says when no product holds a word of the query.
+    capture search_exact
+      render 'search-signals', terms: terms, products: products, get: 'exact'
+    endcapture
+    capture search_categories
+      render 'search-signals', terms: terms, products: products, get: 'categories'
+    endcapture
+    assign search_categories = search_categories | strip | split: ','
+
+    # Category chips, rendered once here and printed below: those team and player pages first. Then,
+    # predictive: its collection matches. Search page: main-menu links (any level) whose title contains
+    # a query word of 2+ letters, without links to empty collections and without repeats.
     capture collection_chips
+      assign seen_urls = '|'
+      for handle in search_categories
+        assign category = collections[handle]
+        assign seen_urls = seen_urls | append: category.url | append: '|'
+        assign shown_collections = shown_collections | plus: 1
+        echo '<a id="PredictiveSearchOption-category-'
+        echo category.id
+        echo '" class="chip predictive-search__option predictive-search__chip" href="'
+        echo category.url
+        echo '" role="option" aria-selected="false" tabindex="-1" data-search-category>'
+        echo category.title | escape
+        echo '</a>'
+      endfor
       if source == 'predictive'
-        for collection in collections limit: 6
+        assign shown_collections = search_categories.size
+        for collection in found_collections
+          assign url_key = '|' | append: collection.url | append: '|'
+          if seen_urls contains url_key
+            continue
+          endif
+          if shown_collections >= 6
+            break
+          endif
+          assign shown_collections = shown_collections | plus: 1
           echo '<a id="PredictiveSearchOption-collection-'
           echo collection.id
           echo '" class="chip predictive-search__option predictive-search__chip" href="'
@@ -71,7 +103,6 @@
             assign menu_links = menu_links | concat: level_two.links
           endfor
         endfor
-        assign seen_urls = '|'
         for link in menu_links
           if shown_collections >= 6
             break
@@ -113,11 +144,18 @@
   <div class="predictive-search" data-predictive-search>
     <div hidden data-predictive-search-announcement>
       {%- if result_count > 0 -%}
+        {%- if shown_products > 0 and search_exact == blank -%}
+          {{ 'search_hints.inexact' | t: terms: terms }}
+        {% endif -%}
         {{- 'predictive_search.results_count' | t: count: result_count -}}
       {%- else -%}
         {{- 'predictive_search.no_results' | t: terms: terms -}}
       {%- endif -%}
     </div>
+
+    {%- if shown_products > 0 and search_exact == blank -%}
+      <p class="predictive-search__inexact" data-search-inexact>{{ 'search_hints.inexact' | t: terms: terms }}</p>
+    {%- endif -%}
 
     {%- if result_count == 0 -%}
       <div class="predictive-search__empty">

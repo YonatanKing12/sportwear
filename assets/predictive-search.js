@@ -32,15 +32,20 @@ const GERSHAYIM = new RegExp(`(${HEBREW_LETTER})(?:"|\\u201C|\\u201D|''|\\u2019\
 /** An apostrophe, a curly single quote or a backtick after a Hebrew letter: geresh (׳). */
 const GERESH = new RegExp(`(${HEBREW_LETTER})['\\u2018\\u2019\`]`, 'g');
 
+/** Hebrew niqqud and cantillation marks, Arabic harakat and the tatweel: product titles have none. */
+const VOWEL_MARKS = /[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7\u064B-\u065F\u0670\u0640]/g;
+
 /**
- * Cleans up a search query: trims it, collapses runs of spaces, and writes the Hebrew geresh and
- * gershayim the way product titles do ("לוס אנג׳לס", "ארה״ב"), because phone keyboards type ' and ".
- * Latin and Arabic text is left alone.
+ * Cleans up a search query: trims it, collapses runs of spaces, drops vowel marks (niqqud, harakat,
+ * tatweel), and writes the Hebrew geresh and gershayim the way product titles do ("לוס אנג׳לס",
+ * "ארה״ב"), because phone keyboards type ' and ". Other Latin and Arabic text is left alone: other
+ * spellings and nicknames ("ברסה", "barca") are product tags (catalog/search/aliases.json).
  * @param {string} value
  * @returns {string}
  */
 export function normalizeSearchQuery(value) {
   return String(value ?? '')
+    .replace(VOWEL_MARKS, '')
     .replace(/\s+/g, ' ')
     .trim()
     .replace(GERSHAYIM, '$1״')

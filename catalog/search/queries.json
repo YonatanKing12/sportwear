@@ -1,0 +1,893 @@
+{
+  "_note": "Search test set (2026-11-28). Each query runs on /, /en and /ar, as header suggestions and as the full search page (type=product). 'expect' lists clauses: a product is relevant when it carries every tag of any one clause ('type:<productType>' is the product type). An empty 'expect' means the store carries nothing for it, so 0 results is the right answer. 'collection' is the team or category page a good search shows first. Run: python3 scripts/search/measure.py.",
+  "version": "2026-11-28",
+  "queries": [
+    {
+      "id": "barcelona-1",
+      "q": "ברצלונה",
+      "concept": "barcelona",
+      "kind": "club",
+      "expect": [["team:barcelona"]],
+      "good_top5": "Barcelona 26/27 adult shirts (home, away, third, fourth), then the kids kits; the barcelona team page as the first category",
+      "collection": "barcelona"
+    },
+    {
+      "id": "barcelona-2",
+      "q": "barcelona",
+      "concept": "barcelona",
+      "kind": "club",
+      "expect": [["team:barcelona"]],
+      "good_top5": "Barcelona 26/27 adult shirts (home, away, third, fourth), then the kids kits; the barcelona team page as the first category",
+      "collection": "barcelona"
+    },
+    {
+      "id": "barcelona-3",
+      "q": "برشلونة",
+      "concept": "barcelona",
+      "kind": "club",
+      "expect": [["team:barcelona"]],
+      "good_top5": "Barcelona 26/27 adult shirts (home, away, third, fourth), then the kids kits; the barcelona team page as the first category",
+      "collection": "barcelona"
+    },
+    {
+      "id": "barcelona-4",
+      "q": "ברסה",
+      "concept": "barcelona",
+      "kind": "club",
+      "expect": [["team:barcelona"]],
+      "good_top5": "Barcelona 26/27 adult shirts (home, away, third, fourth), then the kids kits; the barcelona team page as the first category",
+      "collection": "barcelona"
+    },
+    {
+      "id": "barcelona-5",
+      "q": "בארסה",
+      "concept": "barcelona",
+      "kind": "club",
+      "expect": [["team:barcelona"]],
+      "good_top5": "Barcelona 26/27 adult shirts (home, away, third, fourth), then the kids kits; the barcelona team page as the first category",
+      "collection": "barcelona"
+    },
+    {
+      "id": "barcelona-6",
+      "q": "barca",
+      "concept": "barcelona",
+      "kind": "club",
+      "expect": [["team:barcelona"]],
+      "good_top5": "Barcelona 26/27 adult shirts (home, away, third, fourth), then the kids kits; the barcelona team page as the first category",
+      "collection": "barcelona"
+    },
+    {
+      "id": "barcelona-7",
+      "q": "barselona",
+      "concept": "barcelona",
+      "kind": "club",
+      "expect": [["team:barcelona"]],
+      "good_top5": "Barcelona 26/27 adult shirts (home, away, third, fourth), then the kids kits; the barcelona team page as the first category",
+      "collection": "barcelona"
+    },
+    {
+      "id": "barcelona-8",
+      "q": "ברצלונה 26/27",
+      "concept": "barcelona",
+      "kind": "club",
+      "expect": [["team:barcelona"]],
+      "good_top5": "Barcelona 26/27 adult shirts (home, away, third, fourth), then the kids kits; the barcelona team page as the first category",
+      "collection": "barcelona"
+    },
+    {
+      "id": "real-madrid-1",
+      "q": "ריאל מדריד",
+      "concept": "real-madrid",
+      "kind": "club",
+      "expect": [["team:real-madrid"]],
+      "good_top5": "Real Madrid 26/27 shirts (home, away, third), then kids kits; the real-madrid team page",
+      "collection": "real-madrid"
+    },
+    {
+      "id": "real-madrid-2",
+      "q": "ריאל",
+      "concept": "real-madrid",
+      "kind": "club",
+      "expect": [["team:real-madrid"]],
+      "good_top5": "Real Madrid 26/27 shirts (home, away, third), then kids kits; the real-madrid team page",
+      "collection": "real-madrid"
+    },
+    {
+      "id": "real-madrid-3",
+      "q": "real madrid",
+      "concept": "real-madrid",
+      "kind": "club",
+      "expect": [["team:real-madrid"]],
+      "good_top5": "Real Madrid 26/27 shirts (home, away, third), then kids kits; the real-madrid team page",
+      "collection": "real-madrid"
+    },
+    {
+      "id": "real-madrid-4",
+      "q": "real",
+      "concept": "real-madrid",
+      "kind": "club",
+      "expect": [["team:real-madrid"]],
+      "good_top5": "Real Madrid 26/27 shirts (home, away, third), then kids kits; the real-madrid team page",
+      "collection": "real-madrid"
+    },
+    {
+      "id": "real-madrid-5",
+      "q": "ريال مدريد",
+      "concept": "real-madrid",
+      "kind": "club",
+      "expect": [["team:real-madrid"]],
+      "good_top5": "Real Madrid 26/27 shirts (home, away, third), then kids kits; the real-madrid team page",
+      "collection": "real-madrid"
+    },
+    {
+      "id": "man-utd-1",
+      "q": "מנצ׳סטר יונייטד",
+      "concept": "manchester-united",
+      "kind": "club",
+      "expect": [["team:manchester-united"]],
+      "good_top5": "Manchester United shirts and kids kits; the manchester-united team page",
+      "collection": "manchester-united"
+    },
+    {
+      "id": "man-utd-2",
+      "q": "מנצסטר יונייטד",
+      "concept": "manchester-united",
+      "kind": "club",
+      "expect": [["team:manchester-united"]],
+      "good_top5": "Manchester United shirts and kids kits; the manchester-united team page",
+      "collection": "manchester-united"
+    },
+    {
+      "id": "man-utd-3",
+      "q": "יונייטד",
+      "concept": "manchester-united",
+      "kind": "club",
+      "expect": [["team:manchester-united"]],
+      "good_top5": "Manchester United shirts and kids kits; the manchester-united team page",
+      "collection": "manchester-united"
+    },
+    {
+      "id": "man-utd-4",
+      "q": "man utd",
+      "concept": "manchester-united",
+      "kind": "club",
+      "expect": [["team:manchester-united"]],
+      "good_top5": "Manchester United shirts and kids kits; the manchester-united team page",
+      "collection": "manchester-united"
+    },
+    {
+      "id": "man-utd-5",
+      "q": "manchester united",
+      "concept": "manchester-united",
+      "kind": "club",
+      "expect": [["team:manchester-united"]],
+      "good_top5": "Manchester United shirts and kids kits; the manchester-united team page",
+      "collection": "manchester-united"
+    },
+    {
+      "id": "man-utd-6",
+      "q": "مانشستر يونايتد",
+      "concept": "manchester-united",
+      "kind": "club",
+      "expect": [["team:manchester-united"]],
+      "good_top5": "Manchester United shirts and kids kits; the manchester-united team page",
+      "collection": "manchester-united"
+    },
+    {
+      "id": "liverpool-1",
+      "q": "ליברפול",
+      "concept": "liverpool",
+      "kind": "club-not-stocked",
+      "expect": [],
+      "good_top5": "Nothing: the store has no Liverpool product. A clear 'no results' (with categories to browse) beats unrelated shirts"
+    },
+    {
+      "id": "liverpool-2",
+      "q": "liverpool",
+      "concept": "liverpool",
+      "kind": "club-not-stocked",
+      "expect": [],
+      "good_top5": "Nothing: the store has no Liverpool product. A clear 'no results' (with categories to browse) beats unrelated shirts"
+    },
+    {
+      "id": "liverpool-3",
+      "q": "ליבר",
+      "concept": "liverpool",
+      "kind": "club-not-stocked",
+      "expect": [],
+      "good_top5": "Nothing: the store has no Liverpool product. A clear 'no results' (with categories to browse) beats unrelated shirts"
+    },
+    {
+      "id": "maccabi-haifa-1",
+      "q": "מכבי חיפה",
+      "concept": "maccabi-haifa",
+      "kind": "club",
+      "expect": [["team:maccabi-haifa"]],
+      "good_top5": "Maccabi Haifa 26/27 home and away",
+      "collection": "maccabi-haifa"
+    },
+    {
+      "id": "maccabi-haifa-2",
+      "q": "maccabi haifa",
+      "concept": "maccabi-haifa",
+      "kind": "club",
+      "expect": [["team:maccabi-haifa"]],
+      "good_top5": "Maccabi Haifa 26/27 home and away",
+      "collection": "maccabi-haifa"
+    },
+    {
+      "id": "hapoel-ta-1",
+      "q": "הפועל ת״א",
+      "concept": "hapoel-tel-aviv",
+      "kind": "club",
+      "expect": [["team:hapoel-tel-aviv"]],
+      "good_top5": "Hapoel Tel Aviv shirts",
+      "collection": "hapoel-tel-aviv"
+    },
+    {
+      "id": "hapoel-ta-2",
+      "q": "הפועל תל אביב",
+      "concept": "hapoel-tel-aviv",
+      "kind": "club",
+      "expect": [["team:hapoel-tel-aviv"]],
+      "good_top5": "Hapoel Tel Aviv shirts",
+      "collection": "hapoel-tel-aviv"
+    },
+    {
+      "id": "hapoel-ta-3",
+      "q": "hapoel tel aviv",
+      "concept": "hapoel-tel-aviv",
+      "kind": "club",
+      "expect": [["team:hapoel-tel-aviv"]],
+      "good_top5": "Hapoel Tel Aviv shirts",
+      "collection": "hapoel-tel-aviv"
+    },
+    {
+      "id": "beitar-1",
+      "q": "בית״ר",
+      "concept": "beitar-jerusalem",
+      "kind": "club",
+      "expect": [["team:beitar-jerusalem"]],
+      "good_top5": "Beitar Jerusalem shirts (current season first)",
+      "collection": "beitar-jerusalem"
+    },
+    {
+      "id": "beitar-2",
+      "q": "ביתר",
+      "concept": "beitar-jerusalem",
+      "kind": "club",
+      "expect": [["team:beitar-jerusalem"]],
+      "good_top5": "Beitar Jerusalem shirts (current season first)",
+      "collection": "beitar-jerusalem"
+    },
+    {
+      "id": "beitar-3",
+      "q": "beitar",
+      "concept": "beitar-jerusalem",
+      "kind": "club",
+      "expect": [["team:beitar-jerusalem"]],
+      "good_top5": "Beitar Jerusalem shirts (current season first)",
+      "collection": "beitar-jerusalem"
+    },
+    {
+      "id": "maccabi-ta-1",
+      "q": "מכבי תל אביב",
+      "concept": "maccabi-tel-aviv",
+      "kind": "club",
+      "expect": [["team:maccabi-tel-aviv"]],
+      "good_top5": "Maccabi Tel Aviv shirts",
+      "collection": "maccabi-tel-aviv"
+    },
+    {
+      "id": "maccabi-ta-2",
+      "q": "maccabi tel aviv",
+      "concept": "maccabi-tel-aviv",
+      "kind": "club",
+      "expect": [["team:maccabi-tel-aviv"]],
+      "good_top5": "Maccabi Tel Aviv shirts",
+      "collection": "maccabi-tel-aviv"
+    },
+    {
+      "id": "israel-1",
+      "q": "נבחרת ישראל",
+      "concept": "israel",
+      "kind": "national",
+      "expect": [["team:israel"]],
+      "good_top5": "Israel national team home and away 2026",
+      "collection": "israel"
+    },
+    {
+      "id": "israel-2",
+      "q": "israel",
+      "concept": "israel",
+      "kind": "national",
+      "expect": [["team:israel"]],
+      "good_top5": "Israel national team home and away 2026",
+      "collection": "israel"
+    },
+    {
+      "id": "argentina-1",
+      "q": "ארגנטינה",
+      "concept": "argentina",
+      "kind": "national",
+      "expect": [["team:argentina"]],
+      "good_top5": "Argentina 2026 home and away, then the kids kits",
+      "collection": "argentina"
+    },
+    {
+      "id": "argentina-2",
+      "q": "argentina",
+      "concept": "argentina",
+      "kind": "national",
+      "expect": [["team:argentina"]],
+      "good_top5": "Argentina 2026 home and away, then the kids kits",
+      "collection": "argentina"
+    },
+    {
+      "id": "argentina-3",
+      "q": "الأرجنتين",
+      "concept": "argentina",
+      "kind": "national",
+      "expect": [["team:argentina"]],
+      "good_top5": "Argentina 2026 home and away, then the kids kits",
+      "collection": "argentina"
+    },
+    {
+      "id": "lakers-1",
+      "q": "לייקרס",
+      "concept": "los-angeles-lakers",
+      "kind": "club",
+      "expect": [["team:los-angeles-lakers"]],
+      "good_top5": "Lakers jerseys (LeBron, Luka, Kobe…); the los-angeles-lakers team page",
+      "collection": "los-angeles-lakers"
+    },
+    {
+      "id": "lakers-2",
+      "q": "lakers",
+      "concept": "los-angeles-lakers",
+      "kind": "club",
+      "expect": [["team:los-angeles-lakers"]],
+      "good_top5": "Lakers jerseys (LeBron, Luka, Kobe…); the los-angeles-lakers team page",
+      "collection": "los-angeles-lakers"
+    },
+    {
+      "id": "lakers-3",
+      "q": "ليكرز",
+      "concept": "los-angeles-lakers",
+      "kind": "club",
+      "expect": [["team:los-angeles-lakers"]],
+      "good_top5": "Lakers jerseys (LeBron, Luka, Kobe…); the los-angeles-lakers team page",
+      "collection": "los-angeles-lakers"
+    },
+    {
+      "id": "bulls-1",
+      "q": "שיקגו בולס",
+      "concept": "chicago-bulls",
+      "kind": "club",
+      "expect": [["team:chicago-bulls"]],
+      "good_top5": "Chicago Bulls jerseys; the team page",
+      "collection": "chicago-bulls"
+    },
+    {
+      "id": "bulls-2",
+      "q": "chicago bulls",
+      "concept": "chicago-bulls",
+      "kind": "club",
+      "expect": [["team:chicago-bulls"]],
+      "good_top5": "Chicago Bulls jerseys; the team page",
+      "collection": "chicago-bulls"
+    },
+    {
+      "id": "psg-1",
+      "q": "פריז",
+      "concept": "paris-saint-germain",
+      "kind": "club",
+      "expect": [["team:paris-saint-germain"]],
+      "good_top5": "Paris Saint-Germain shirts",
+      "collection": "paris-saint-germain"
+    },
+    {
+      "id": "psg-2",
+      "q": "psg",
+      "concept": "paris-saint-germain",
+      "kind": "club",
+      "expect": [["team:paris-saint-germain"]],
+      "good_top5": "Paris Saint-Germain shirts",
+      "collection": "paris-saint-germain"
+    },
+    {
+      "id": "bayern-1",
+      "q": "באיירן",
+      "concept": "bayern-munich",
+      "kind": "club",
+      "expect": [["team:bayern-munich"]],
+      "good_top5": "Bayern Munich shirts",
+      "collection": "bayern-munich"
+    },
+    {
+      "id": "bayern-2",
+      "q": "bayern",
+      "concept": "bayern-munich",
+      "kind": "club",
+      "expect": [["team:bayern-munich"]],
+      "good_top5": "Bayern Munich shirts",
+      "collection": "bayern-munich"
+    },
+    {
+      "id": "man-city-1",
+      "q": "מנצ׳סטר סיטי",
+      "concept": "manchester-city",
+      "kind": "club",
+      "expect": [["team:manchester-city"]],
+      "good_top5": "Manchester City shirts",
+      "collection": "manchester-city"
+    },
+    {
+      "id": "man-city-2",
+      "q": "man city",
+      "concept": "manchester-city",
+      "kind": "club",
+      "expect": [["team:manchester-city"]],
+      "good_top5": "Manchester City shirts",
+      "collection": "manchester-city"
+    },
+    {
+      "id": "milan-1",
+      "q": "מילאן",
+      "concept": "milan",
+      "kind": "club",
+      "expect": [["team:ac-milan"], ["team:inter-milan"]],
+      "good_top5": "AC Milan first, then Inter",
+      "collection": "ac-milan"
+    },
+    {
+      "id": "milan-2",
+      "q": "milan",
+      "concept": "milan",
+      "kind": "club",
+      "expect": [["team:ac-milan"], ["team:inter-milan"]],
+      "good_top5": "AC Milan first, then Inter",
+      "collection": "ac-milan"
+    },
+    {
+      "id": "warriors-1",
+      "q": "גולדן סטייט",
+      "concept": "golden-state-warriors",
+      "kind": "club",
+      "expect": [["team:golden-state-warriors"]],
+      "good_top5": "Golden State Warriors jerseys (Curry first)",
+      "collection": "golden-state-warriors"
+    },
+    {
+      "id": "warriors-2",
+      "q": "warriors",
+      "concept": "golden-state-warriors",
+      "kind": "club",
+      "expect": [["team:golden-state-warriors"]],
+      "good_top5": "Golden State Warriors jerseys",
+      "collection": "golden-state-warriors"
+    },
+    {
+      "id": "messi-1",
+      "q": "מסי",
+      "concept": "messi",
+      "kind": "player-via-team",
+      "expect": [["team:argentina"], ["team:inter-miami"]],
+      "good_top5": "Argentina 2026 and Inter Miami shirts",
+      "note": "The store has no Messi-named product. Name and number printing makes the Argentina and Inter Miami shirts the right answer"
+    },
+    {
+      "id": "messi-2",
+      "q": "messi",
+      "concept": "messi",
+      "kind": "player-via-team",
+      "expect": [["team:argentina"], ["team:inter-miami"]],
+      "good_top5": "Argentina 2026 and Inter Miami shirts",
+      "note": "The store has no Messi-named product. Name and number printing makes the Argentina and Inter Miami shirts the right answer"
+    },
+    {
+      "id": "messi-3",
+      "q": "ميسي",
+      "concept": "messi",
+      "kind": "player-via-team",
+      "expect": [["team:argentina"], ["team:inter-miami"]],
+      "good_top5": "Argentina 2026 and Inter Miami shirts",
+      "note": "The store has no Messi-named product. Name and number printing makes the Argentina and Inter Miami shirts the right answer"
+    },
+    {
+      "id": "ronaldo-1",
+      "q": "רונאלדו",
+      "concept": "ronaldo",
+      "kind": "player-via-team",
+      "expect": [["team:portugal"], ["team:al-nassr"]],
+      "good_top5": "Portugal and Al Nassr shirts",
+      "note": "No Ronaldo-named product; his teams plus name printing"
+    },
+    {
+      "id": "ronaldo-2",
+      "q": "ronaldo",
+      "concept": "ronaldo",
+      "kind": "player-via-team",
+      "expect": [["team:portugal"], ["team:al-nassr"]],
+      "good_top5": "Portugal and Al Nassr shirts",
+      "note": "No Ronaldo-named product; his teams plus name printing"
+    },
+    {
+      "id": "mbappe-1",
+      "q": "אמבפה",
+      "concept": "mbappe",
+      "kind": "player-via-team",
+      "expect": [["team:france"], ["team:real-madrid"]],
+      "good_top5": "France and Real Madrid shirts",
+      "note": "No Mbappé-named product; his teams plus name printing"
+    },
+    {
+      "id": "mbappe-2",
+      "q": "mbappe",
+      "concept": "mbappe",
+      "kind": "player-via-team",
+      "expect": [["team:france"], ["team:real-madrid"]],
+      "good_top5": "France and Real Madrid shirts",
+      "note": "No Mbappé-named product; his teams plus name printing"
+    },
+    {
+      "id": "lebron-1",
+      "q": "לברון",
+      "concept": "lebron-james",
+      "kind": "player",
+      "expect": [["player:lebron-james"]],
+      "good_top5": "LeBron James jerseys (Lakers first)",
+      "collection": "lebron-james"
+    },
+    {
+      "id": "lebron-2",
+      "q": "lebron",
+      "concept": "lebron-james",
+      "kind": "player",
+      "expect": [["player:lebron-james"]],
+      "good_top5": "LeBron James jerseys (Lakers first)",
+      "collection": "lebron-james"
+    },
+    {
+      "id": "lebron-3",
+      "q": "ليبرون",
+      "concept": "lebron-james",
+      "kind": "player",
+      "expect": [["player:lebron-james"]],
+      "good_top5": "LeBron James jerseys (Lakers first)",
+      "collection": "lebron-james"
+    },
+    {
+      "id": "curry-1",
+      "q": "קרי",
+      "concept": "stephen-curry",
+      "kind": "player",
+      "expect": [["player:stephen-curry"]],
+      "good_top5": "Stephen Curry jerseys",
+      "collection": "stephen-curry"
+    },
+    {
+      "id": "curry-2",
+      "q": "curry",
+      "concept": "stephen-curry",
+      "kind": "player",
+      "expect": [["player:stephen-curry"]],
+      "good_top5": "Stephen Curry jerseys",
+      "collection": "stephen-curry"
+    },
+    {
+      "id": "jordan-1",
+      "q": "ג׳ורדן",
+      "concept": "michael-jordan",
+      "kind": "player",
+      "expect": [["player:michael-jordan"]],
+      "good_top5": "Michael Jordan jerseys (Bulls 23 first)",
+      "collection": "michael-jordan"
+    },
+    {
+      "id": "jordan-2",
+      "q": "jordan",
+      "concept": "michael-jordan",
+      "kind": "player",
+      "expect": [["player:michael-jordan"]],
+      "good_top5": "Michael Jordan jerseys (Bulls 23 first)",
+      "collection": "michael-jordan"
+    },
+    {
+      "id": "avdija-1",
+      "q": "אבדיה",
+      "concept": "deni-avdija",
+      "kind": "player",
+      "expect": [["player:deni-avdija"]],
+      "good_top5": "The two Deni Avdija #8 Portland jerseys (white, black)"
+    },
+    {
+      "id": "avdija-2",
+      "q": "avdija",
+      "concept": "deni-avdija",
+      "kind": "player",
+      "expect": [["player:deni-avdija"]],
+      "good_top5": "The two Deni Avdija #8 Portland jerseys (white, black)"
+    },
+    {
+      "id": "avdija-3",
+      "q": "deni",
+      "concept": "deni-avdija",
+      "kind": "player",
+      "expect": [["player:deni-avdija"]],
+      "good_top5": "The two Deni Avdija #8 Portland jerseys (white, black)"
+    },
+    {
+      "id": "avdija-4",
+      "q": "דני אבדיה",
+      "concept": "deni-avdija",
+      "kind": "player",
+      "expect": [["player:deni-avdija"]],
+      "good_top5": "The two Deni Avdija #8 Portland jerseys (white, black)"
+    },
+    {
+      "id": "kobe-1",
+      "q": "קובי",
+      "concept": "kobe-bryant",
+      "kind": "player",
+      "expect": [["player:kobe-bryant"]],
+      "good_top5": "Kobe Bryant jerseys",
+      "collection": "kobe-bryant"
+    },
+    {
+      "id": "kobe-2",
+      "q": "kobe",
+      "concept": "kobe-bryant",
+      "kind": "player",
+      "expect": [["player:kobe-bryant"]],
+      "good_top5": "Kobe Bryant jerseys",
+      "collection": "kobe-bryant"
+    },
+    {
+      "id": "football-shirt-1",
+      "q": "חולצת כדורגל",
+      "concept": "football-shirt",
+      "kind": "category",
+      "expect": [["type:Football Jersey"], ["type:Football Kit"]],
+      "good_top5": "Football shirts (current season, big clubs first); the football page",
+      "collection": "football"
+    },
+    {
+      "id": "football-shirt-2",
+      "q": "football shirt",
+      "concept": "football-shirt",
+      "kind": "category",
+      "expect": [["type:Football Jersey"], ["type:Football Kit"]],
+      "good_top5": "Football shirts (current season, big clubs first); the football page",
+      "collection": "football"
+    },
+    {
+      "id": "football-shirt-3",
+      "q": "قميص كرة قدم",
+      "concept": "football-shirt",
+      "kind": "category",
+      "expect": [["type:Football Jersey"], ["type:Football Kit"]],
+      "good_top5": "Football shirts (current season, big clubs first); the football page",
+      "collection": "football"
+    },
+    {
+      "id": "basketball-jersey-1",
+      "q": "גופיית כדורסל",
+      "concept": "basketball-jersey",
+      "kind": "category",
+      "expect": [["type:Basketball Jersey"]],
+      "good_top5": "Basketball jerseys; the basketball-jerseys page",
+      "collection": "basketball-jerseys"
+    },
+    {
+      "id": "basketball-jersey-2",
+      "q": "basketball jersey",
+      "concept": "basketball-jersey",
+      "kind": "category",
+      "expect": [["type:Basketball Jersey"]],
+      "good_top5": "Basketball jerseys; the basketball-jerseys page",
+      "collection": "basketball-jerseys"
+    },
+    {
+      "id": "shorts-1",
+      "q": "מכנסיים",
+      "concept": "shorts",
+      "kind": "category",
+      "expect": [["type:Basketball Shorts"]],
+      "good_top5": "Basketball shorts; the basketball-shorts page",
+      "collection": "basketball-shorts"
+    },
+    {
+      "id": "shorts-2",
+      "q": "shorts",
+      "concept": "shorts",
+      "kind": "category",
+      "expect": [["type:Basketball Shorts"]],
+      "good_top5": "Basketball shorts; the basketball-shorts page",
+      "collection": "basketball-shorts"
+    },
+    {
+      "id": "shorts-3",
+      "q": "شورت",
+      "concept": "shorts",
+      "kind": "category",
+      "expect": [["type:Basketball Shorts"]],
+      "good_top5": "Basketball shorts; the basketball-shorts page",
+      "collection": "basketball-shorts"
+    },
+    {
+      "id": "kids-1",
+      "q": "ילדים",
+      "concept": "kids",
+      "kind": "category",
+      "expect": [["audience:kids"]],
+      "good_top5": "Kids products (football kits, kids jerseys); the kids page",
+      "collection": "kids"
+    },
+    {
+      "id": "kids-2",
+      "q": "kids",
+      "concept": "kids",
+      "kind": "category",
+      "expect": [["audience:kids"]],
+      "good_top5": "Kids products (football kits, kids jerseys); the kids page",
+      "collection": "kids"
+    },
+    {
+      "id": "kids-3",
+      "q": "أطفال",
+      "concept": "kids",
+      "kind": "category",
+      "expect": [["audience:kids"]],
+      "good_top5": "Kids products (football kits, kids jerseys); the kids page",
+      "collection": "kids"
+    },
+    {
+      "id": "nfl-1",
+      "q": "פוטבול",
+      "concept": "nfl",
+      "kind": "category",
+      "expect": [["sport:american-football"]],
+      "good_top5": "NFL jerseys; the nfl page",
+      "collection": "nfl"
+    },
+    {
+      "id": "nfl-2",
+      "q": "nfl",
+      "concept": "nfl",
+      "kind": "category",
+      "expect": [["sport:american-football"]],
+      "good_top5": "NFL jerseys; the nfl page",
+      "collection": "nfl"
+    },
+    {
+      "id": "hoodie-1",
+      "q": "קפוצ׳ון",
+      "concept": "hoodie",
+      "kind": "category",
+      "expect": [["type:Hoodie"]],
+      "good_top5": "NFL hoodies (activated on 2026-11-28 during this round); the nfl-hoodies page",
+      "collection": "nfl-hoodies"
+    },
+    {
+      "id": "hoodie-2",
+      "q": "hoodie",
+      "concept": "hoodie",
+      "kind": "category",
+      "expect": [["type:Hoodie"]],
+      "good_top5": "NFL hoodies (activated on 2026-11-28 during this round); the nfl-hoodies page",
+      "collection": "nfl-hoodies"
+    },
+    {
+      "id": "retro-1",
+      "q": "רטרו",
+      "concept": "retro",
+      "kind": "category",
+      "expect": [["style:retro"]],
+      "good_top5": "Retro jerseys; the retro page",
+      "collection": "retro"
+    },
+    {
+      "id": "retro-2",
+      "q": "retro",
+      "concept": "retro",
+      "kind": "category",
+      "expect": [["style:retro"]],
+      "good_top5": "Retro jerseys; the retro page",
+      "collection": "retro"
+    },
+    {
+      "id": "season-1",
+      "q": "עונה 26/27",
+      "concept": "season-2026-27",
+      "kind": "category",
+      "expect": [["season:2026-27"]],
+      "good_top5": "26/27 football shirts",
+      "collection": "season-2026-27"
+    },
+    {
+      "id": "season-2",
+      "q": "26/27",
+      "concept": "season-2026-27",
+      "kind": "category",
+      "expect": [["season:2026-27"]],
+      "good_top5": "26/27 football shirts",
+      "collection": "season-2026-27"
+    },
+    {
+      "id": "city-1",
+      "q": "מהדורת עיר",
+      "concept": "city-edition",
+      "kind": "category",
+      "expect": [["style:city-edition"]],
+      "good_top5": "City Edition jerseys",
+      "collection": "city-edition"
+    },
+    {
+      "id": "city-2",
+      "q": "city edition",
+      "concept": "city-edition",
+      "kind": "category",
+      "expect": [["style:city-edition"]],
+      "good_top5": "City Edition jerseys",
+      "collection": "city-edition"
+    },
+    {
+      "id": "combo-1",
+      "q": "ברצלונה ילדים",
+      "concept": "barcelona-kids",
+      "kind": "combination",
+      "expect": [["team:barcelona", "audience:kids"]],
+      "good_top5": "The Barcelona kids kits (home, away, third)"
+    },
+    {
+      "id": "combo-2",
+      "q": "barcelona kids",
+      "concept": "barcelona-kids",
+      "kind": "combination",
+      "expect": [["team:barcelona", "audience:kids"]],
+      "good_top5": "The Barcelona kids kits"
+    },
+    {
+      "id": "combo-3",
+      "q": "lakers kids",
+      "concept": "lakers-kids",
+      "kind": "combination",
+      "expect": [["team:los-angeles-lakers", "audience:kids"]],
+      "good_top5": "Lakers kids jerseys"
+    },
+    {
+      "id": "combo-4",
+      "q": "לייקרס ילדים",
+      "concept": "lakers-kids",
+      "kind": "combination",
+      "expect": [["team:los-angeles-lakers", "audience:kids"]],
+      "good_top5": "Lakers kids jerseys"
+    },
+    {
+      "id": "combo-5",
+      "q": "חולצה של מסי",
+      "concept": "messi",
+      "kind": "player-via-team",
+      "expect": [["team:argentina"], ["team:inter-miami"]],
+      "good_top5": "Argentina and Inter Miami shirts",
+      "note": "The store has no Messi-named product. Name and number printing makes the Argentina and Inter Miami shirts the right answer"
+    },
+    {
+      "id": "combo-6",
+      "q": "ריאל מדריד בית",
+      "concept": "real-madrid-home",
+      "kind": "combination",
+      "expect": [["team:real-madrid", "kit:home"]],
+      "good_top5": "Real Madrid home 26/27, then the home kids kit"
+    },
+    {
+      "id": "combo-7",
+      "q": "גופיית לברון",
+      "concept": "lebron-james",
+      "kind": "combination",
+      "expect": [["player:lebron-james"]],
+      "good_top5": "LeBron James jerseys"
+    }
+  ]
+}

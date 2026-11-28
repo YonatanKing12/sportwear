@@ -30,6 +30,13 @@
   font-size: var(--text-md);
 }
 
+/* "No exact match": the products below are Shopify's nearest results (snippets/search-signals.liquid). */
+.predictive-search__inexact {
+  color: var(--color-muted);
+  font-size: var(--text-md);
+  overflow-wrap: anywhere;
+}
+
 .predictive-search__listbox {
   display: grid;
   gap: var(--space-5);

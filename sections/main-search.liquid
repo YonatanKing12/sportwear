@@ -161,6 +161,38 @@
               {{- results_label -}}
             </p>
           {%- endif -%}
+
+          {%- if show_results and paginate.current_page == 1 and page_products > 0 -%}
+            {%- comment -%}
+              The team or player page most of the first products belong to, and a note when no product
+              holds a word of the query (snippets/search-signals.liquid).
+            {%- endcomment -%}
+            {%- liquid
+              capture search_exact
+                render 'search-signals', terms: terms, products: search.results, get: 'exact'
+              endcapture
+              capture search_categories
+                render 'search-signals', terms: terms, products: search.results, get: 'categories'
+              endcapture
+              assign search_categories = search_categories | strip | split: ','
+            -%}
+            {%- if search_categories.size > 0 -%}
+              <nav class="search-header__categories" aria-label="{{ 'search_hints.categories' | t }}">
+                <ul class="search-suggestions__list" role="list">
+                  {%- for handle in search_categories -%}
+                    <li>
+                      <a class="chip" href="{{ collections[handle].url }}" data-search-category>
+                        {{- collections[handle].title | escape -}}
+                      </a>
+                    </li>
+                  {%- endfor -%}
+                </ul>
+              </nav>
+            {%- endif -%}
+            {%- if search_exact == blank -%}
+              <p class="search-header__note" data-search-inexact>{{ 'search_hints.inexact' | t: terms: terms }}</p>
+            {%- endif -%}
+          {%- endif -%}
         </header>
 
         {%- if show_results -%}
@@ -381,6 +413,12 @@
     font-size: var(--text-md);
     font-weight: 700;
     font-variant-numeric: tabular-nums;
+  }
+
+  .search-header__note {
+    color: var(--color-muted);
+    font-size: var(--text-md);
+    overflow-wrap: anywhere;
   }
 
   .search-other {

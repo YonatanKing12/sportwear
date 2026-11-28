@@ -1,0 +1,68 @@
+{
+  "_note": "Search keywords on top of catalog/classification.json (2026-11-28). scripts/search/keyword-tags.py adds, as plain product tags, the classification keywords of each product's team, player, league, type, audience and style (products added after the classification run lack them) plus the extra spellings below. It only adds tags, one per spelling handle, and never touches titles, prices, stock, status or namespaced tags. Storefront search matches tags in every language, so these make a Hebrew, English or Arabic query find the same products. 'star_teams': footballers the store has no named shirt of; their names go on the shirts of their current club and national team, which name and number printing turns into their shirt. Keep it to real current teams.",
+  "version": "2026-11-28",
+  "teams": {
+    "barcelona": ["ברסה", "בארסה", "barselona", "برشلونه"],
+    "real-madrid": ["real"],
+    "manchester-united": ["man utd", "man u", "יונייטד", "מנצסטר יונייטד", "اليونايتد"],
+    "manchester-city": ["סיטי", "מנצסטר סיטי"],
+    "paris-saint-germain": ["פריז", "פ.ס.ז׳", "פסז"],
+    "bayern-munich": ["באיירן", "ביירן"],
+    "juventus": ["יובה"],
+    "atletico-madrid": ["atleti", "אתלטיקו"],
+    "tottenham-hotspur": ["spurs", "ספרס"],
+    "beitar-jerusalem": ["ביתר", "בית״ר", "beitar", "beitar jerusalem", "بيتار القدس", "بيتار"],
+    "maccabi-tel-aviv": ["maccabi tel aviv", "מכבי ת״א", "מכבי תא", "مكابي تل أبيب"],
+    "hapoel-tel-aviv": ["הפועל ת״א", "הפועל תא"],
+    "maccabi-netanya": ["maccabi netanya", "مكابي نتانيا"],
+    "hapoel-beer-sheva": ["hapoel beer sheva", "הפועל ב״ש", "هبوعيل بئر السبع"],
+    "hapoel-haifa": ["hapoel haifa", "هبوعيل حيفا"],
+    "golden-state-warriors": ["גולדן סטייט", "ווריורס"],
+    "chicago-bulls": ["בולס"],
+    "los-angeles-lakers": ["לייקרס", "lakers"],
+    "portland-trail-blazers": ["פורטלנד", "בלייזרס"]
+  },
+  "players": {
+    "deni-avdija": ["דני", "אבדיה", "دني أفدييا"],
+    "luka-doncic": ["לוקה", "דונצ׳יץ׳"]
+  },
+  "star_teams": {
+    "messi": {
+      "teams": ["argentina", "inter-miami"],
+      "keywords": ["messi", "מסי", "ميسي"]
+    },
+    "ronaldo": {
+      "teams": ["portugal", "al-nassr"],
+      "keywords": ["ronaldo", "cr7", "רונאלדו", "رونالدو"]
+    },
+    "mbappe": {
+      "teams": ["france", "real-madrid"],
+      "keywords": ["mbappe", "אמבפה", "مبابي"]
+    },
+    "yamal": {
+      "teams": ["barcelona", "spain"],
+      "keywords": ["yamal", "ימאל", "يامال"]
+    },
+    "haaland": {
+      "teams": ["manchester-city"],
+      "keywords": ["haaland", "הולאנד", "هالاند"]
+    },
+    "neymar": {
+      "teams": ["santos", "brazil"],
+      "keywords": ["neymar", "ניימאר", "نيمار"]
+    },
+    "vinicius": {
+      "teams": ["real-madrid", "brazil"],
+      "keywords": ["vinicius", "ויניסיוס", "فينيسيوس"]
+    },
+    "kane": {
+      "teams": ["bayern-munich", "england"],
+      "keywords": ["harry kane", "הארי קיין", "هاري كين"]
+    }
+  },
+  "product_types": {
+    "Football Jersey": ["كرة قدم"],
+    "Football Kit": ["كرة قدم"]
+  },
+  "audiences": {}
+}

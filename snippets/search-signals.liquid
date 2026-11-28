@@ -1,0 +1,95 @@
+{%- doc -%}
+  Reads the first six products of a search and prints one of two signals, for the header suggestions
+  (sections/predictive-search.liquid) and the search page (sections/main-search.liquid):
+
+  - get: 'exact' prints "true" when at least one of them holds a word of the query in its title, type,
+    vendor or tags. Shopify's search also returns near misses (typo tolerance), so "liverpool", which
+    the store doesn't carry, still brings shirts of other clubs; without "true" the page says those are
+    only the closest results. Arabic alef forms, taa marbuta and alef maqsura are compared loosely.
+  - get: 'categories' prints the handles, comma separated, of the player and team pages (player:<slug>,
+    team:<slug> tags; the slug is the collection's handle) that two thirds of those products share,
+    players first, leaving out collections without products. Tags read the same in every language, so
+    "barca", "ברסה" and "برشلونة" all lead to the Barcelona page. Only products that hold a query
+    word count, so near misses suggest no category.
+
+  @param {string} terms - the search terms
+  @param {product[]} products - search results or predictive-search products, in order
+  @param {string} get - 'exact' or 'categories'
+
+  @example
+  {% capture search_exact %}{% render 'search-signals', terms: terms, products: products, get: 'exact' %}{% endcapture %}
+{%- enddoc -%}
+{%- liquid
+  assign query = terms | downcase | replace: 'أ', 'ا' | replace: 'إ', 'ا' | replace: 'آ', 'ا' | replace: 'ة', 'ه' | replace: 'ى', 'ي'
+  assign words = query | split: ' '
+  assign shown = 0
+  assign exact = false
+  assign all_tags = ''
+  assign players = ''
+  assign teams = ''
+  for product in products limit: 6
+    if product.object_type != blank and product.object_type != 'product'
+      continue
+    endif
+    assign shown = shown | plus: 1
+    assign haystack = product.tags | join: ' ' | append: ' ' | append: product.title | append: ' ' | append: product.type | append: ' ' | append: product.vendor
+    assign haystack = haystack | downcase | replace: 'أ', 'ا' | replace: 'إ', 'ا' | replace: 'آ', 'ا' | replace: 'ة', 'ه' | replace: 'ى', 'ي'
+    assign literal = false
+    for word in words
+      if word.size > 1 and haystack contains word
+        assign literal = true
+        assign exact = true
+        break
+      endif
+    endfor
+    # Only products that hold a query word vote for a category: near misses suggest none.
+    if get == 'categories' and literal
+      for tag in product.tags
+        assign tag_prefix = tag | split: ':' | first
+        if tag_prefix == 'player' or tag_prefix == 'team'
+          assign all_tags = all_tags | append: '[' | append: tag | append: ']'
+          assign listed = ',' | append: tag | append: ','
+          if tag_prefix == 'player'
+            unless players contains listed
+              assign players = players | append: ',' | append: tag | append: ','
+            endunless
+          else
+            unless teams contains listed
+              assign teams = teams | append: ',' | append: tag | append: ','
+            endunless
+          endif
+        endif
+      endfor
+    endif
+  endfor
+
+  if get == 'exact'
+    if exact
+      echo 'true'
+    endif
+  else
+    assign needed = shown | times: 2 | plus: 2 | divided_by: 3
+    if needed < 2
+      assign needed = 2
+    endif
+    assign candidates = players | append: teams | split: ','
+    assign printed = 0
+    for candidate in candidates
+      if candidate == blank or printed >= 2
+        continue
+      endif
+      assign marker = '[' | append: candidate | append: ']'
+      assign seen = all_tags | append: 'end' | split: marker | size | minus: 1
+      if seen >= needed
+        assign handle = candidate | split: ':' | last
+        if collections[handle].all_products_count > 0
+          if printed > 0
+            echo ','
+          endif
+          echo handle
+          assign printed = printed | plus: 1
+        endif
+      endif
+    endfor
+  endif
+-%}
