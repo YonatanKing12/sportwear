@@ -102,7 +102,7 @@
               assign tile_image = tile.featured_image
             endif
             # A layered banner (snippets/collection-banner-layered.liquid): its banner is the atmosphere alone, so
-            # the tile draws the phone atmosphere with the phone shirts layer on top (both 4:3, cropped alike).
+            # the tile draws the phone atmosphere with the phone shirts layer on top (both 16:9, cropped alike).
             assign tile_layer = tile.metafields.sportwear.banner_layer_mobile.value
             if tile_layer != blank
               assign tile_image = tile.metafields.sportwear.banner_mobile.value | default: tile_image

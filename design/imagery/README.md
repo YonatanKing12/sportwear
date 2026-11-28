@@ -249,18 +249,23 @@ built in layers so the shirts stay exact and the name stays real text in he/en/a
 (`snippets/collection-banner-layered.liquid`, drawn by `sections/main-collection.liquid` when the collection has
 `sportwear.banner_layer`; section setting "Layered banner"):
 
-- **Atmosphere** in `sportwear.banner` (3072 × 614) and `banner_mobile` (1440 × 1080, 4:3): no shirts, no text.
+- **Atmosphere** in `sportwear.banner` (3072 × 614) and `banner_mobile` (1440 × 810, 16:9): no shirts, no text.
   For now code-made (`design/imagery/layered-mock/atmosphere-placeholder.py`); the AI ones from the prompt pack
   (`atmosphere-prompts.md` / `.csv` with the deliverables) replace them as a straight file swap.
-- **The name, very large**, behind the shirts: three staggered rows on computers, one big word on phones (rows
-  when the name has more than 11 characters). Decorative: `aria-hidden`, drawn from a data attribute.
+- **The name, very large**, behind the shirts: three staggered rows, the middle one filled, readable around the
+  shirts. Decorative: `aria-hidden`, drawn from a data attribute.
 - **The shirts** in `sportwear.banner_layer` / `banner_layer_mobile`: `kit-lineup.py --layers` (transparent PNG,
-  shadows included, no floor). On phones they end at 76% of the height, so the scrim under the title never greys
+  shadows included, no floor). On phones they end at 74% of the height, so the scrim under the title never greys
   a shirt.
 - **The readable h1 and count** in front, over a scrim in the start corner (computers) or along the foot (phones).
   Contrast measured at 5.3:1 or more (`layered-mock/contrast.py`).
 
+**Phones show products on the first screen** (owner, 28.11: "צריך להשאיר רק מה שחשוב"): the layered banner is
+16:9 (about 200 px at 390 px wide), the collection description moved under the products on every screen size,
+and the gaps above the grid are tighter on phones. At 390 × 844 the first row of cards starts at about 490 px.
+A plain banner on phones grows with a long name instead of clipping it.
+
 Team and player pages that borrow their league's banner get the atmosphere alone with their own collector card.
 The empty cart's category tiles draw the phone atmosphere with the phone shirts on top.
-`scripts/images/layered-banners.py` uploads the files, sets the metafields (keeping the before-values) and rolls
-back. Record: `catalog/published/layered-banners-2026-11-28.json`.
+`scripts/images/layered-banners.py` uploads the files, sets the metafields (keeping the before-values), prunes
+replaced files and rolls back. Record: `catalog/published/layered-banners-2026-11-28.json`.

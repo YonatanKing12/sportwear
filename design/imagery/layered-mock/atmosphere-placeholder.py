@@ -8,7 +8,7 @@ these files one for one: same size, same name.
 
 Usage:
   python3 design/imagery/layered-mock/atmosphere-placeholder.py <out_dir> [names...]
-Writes <out_dir>/<name>-atmo-desktop.jpg (3072 x 614) and -mobile.jpg (1440 x 1080).
+Writes <out_dir>/<name>-atmo-desktop.jpg (3072 x 614) and -mobile.jpg (1440 x 810).
 """
 import json
 import math
@@ -20,9 +20,9 @@ from PIL import Image, ImageFilter
 
 REPO = Path(__file__).resolve().parents[3]
 CFG = json.loads((REPO / 'design/imagery/kit-lineups.json').read_text())
-SIZES = {'desktop': (3072, 614), 'mobile': (1440, 1080)}
+SIZES = {'desktop': (3072, 614), 'mobile': (1440, 810)}
 # where the floor's horizon sits, as a fraction of the height
-HORIZON = {'desktop': 0.56, 'mobile': 0.5}
+HORIZON = {'desktop': 0.56, 'mobile': 0.54}
 
 
 def rgb(h):

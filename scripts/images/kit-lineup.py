@@ -24,7 +24,7 @@ Usage:
             -mobile.png, the lineup alone on a transparent background (shirts and their shadows, no floor), and
             <name>-bg-desktop.jpg / -mobile.jpg, the background alone without the floor. The theme stacks
             background, the giant title, then the shirts, and draws its own scrim under the readable title.
-            The phone layer is taller (4:3, LAYERED below) so the giant title has room above the shirts.
+            The phone layer is 16:9 (LAYERED below), arranged for the giant word and the title on the floor.
             An AI atmosphere picture of the same size can replace the -bg file; the shirts stay ours.
 
 Needs curl (downloads through the environment's proxy), Pillow, numpy and OpenCV (for recut-card.py).
@@ -48,16 +48,17 @@ FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 # The title area on the live collection page (the longest titles, measured with Playwright on 2026-11-28), as
 # fractions of the banner: x0, y0, x1, y1. The start side is the right in Hebrew and Arabic, the left in English.
 # The layered version (--layers): its own sizes and arrangements. The desktop file keeps the banner's 5:1, with
-# the shirts a little smaller so the giant title rows show around them; the phone file is 4:3 (the phone banner
-# grows from 12:5), three shirts ending at 76% of the height: the giant word runs behind their tops and the
-# readable title sits on the floor below them, so its scrim never greys a shirt.
+# the shirts a little smaller so the giant title rows show around them; the phone file is 16:9 (about 200 px
+# tall on a phone, so the first row of products shows on the first screen; owner 28.11), three shirts ending at
+# 74% of the height: the giant word runs behind their tops and the readable title sits on the floor below them,
+# so its scrim never greys a shirt.
 # A config's "layered": {"output": ..., "layouts": ...} overrides these.
 LAYERED = {
-    'output': {'desktop': [3072, 614], 'mobile': [1440, 1080]},
+    'output': {'desktop': [3072, 614], 'mobile': [1440, 810]},
     'layouts': {
         'desktop': {'front_height': 0.8, 'decay': 0.86, 'bottom': 0.99, 'rise': 0.07, 'step': 0.1, 'tilt': 5,
                     'shade': 0.09},
-        'mobile': {'front_height': 0.58, 'decay': 0.74, 'bottom': 0.76, 'rise': 0.1, 'step': 0.27, 'tilt': 6,
+        'mobile': {'front_height': 0.62, 'decay': 0.8, 'bottom': 0.74, 'rise': 0.08, 'step': 0.22, 'tilt': 6,
                    'shade': 0.1},
     },
 }

@@ -5,16 +5,16 @@
   scripts/images/kit-lineup.py --layers), a scrim under the readable title, then the h1 and the product count.
   Nothing is drawn over the shirts, so their crests and sponsors stay exact.
   The giant name is decoration: aria-hidden, and drawn from a data attribute by CSS, so the page text carries
-  the name once (the h1). Computers show three staggered rows of it; phones one big word, or the rows when the
-  name is too long to be big on one line. Latin names get tight tracking; Hebrew and Arabic never get letter
-  spacing. On load the rows slide in and the shirts rise into place (transform only, so nothing waits to be
+  the name once (the h1). Three staggered rows of it, the middle one filled, readable around the shirts (on the
+  short phone banner a single big word would hide behind them). Latin names get tight tracking; Hebrew and
+  Arabic never get letter spacing. On load the rows slide in and the shirts rise into place (transform only, so nothing waits to be
   painted); nothing moves under prefers-reduced-motion.
 
   @param {collection} collection - The collection
   @param {image} banner - Atmosphere picture, computers
-  @param {image} [banner_mobile] - Atmosphere picture, phones (4:3); defaults to banner
+  @param {image} [banner_mobile] - Atmosphere picture, phones (16:9); defaults to banner
   @param {image} banner_layer - Shirts layer, computers (5:1, transparent)
-  @param {image} banner_layer_mobile - Shirts layer, phones (4:3, transparent)
+  @param {image} banner_layer_mobile - Shirts layer, phones (16:9, transparent)
   @param {string} [loading] - 'lazy' or 'eager'
   @param {string} [fetchpriority] - 'auto' or 'high'
   @param {boolean} [preload] - Preload the phone atmosphere picture (the page's LCP image)
@@ -28,24 +28,16 @@
   assign layered_mobile_bg = banner_mobile | default: banner
   assign layered_desktop_sizes = 'min(100vw - 64px, ' | append: settings.page_width | append: 'px)'
   assign giant_title = collection.title | strip
-  assign giant_chars = giant_title | size
   # Latin (and any script with letter case) gets tight tracking; Hebrew and Arabic have no case.
   assign giant_lower = giant_title | downcase
   assign giant_cased = false
   if giant_lower != giant_title
     assign giant_cased = true
   endif
-  # Phones: one big word for a short name, staggered rows for a long one.
-  assign giant_mobile = 'word'
-  if giant_chars > 11
-    assign giant_mobile = 'rows'
-  endif
 -%}
 <div
   class="collection-banner collection-banner--layered color-scheme-night"
-  data-giant-mobile="{{ giant_mobile }}"
   data-giant-cased="{{ giant_cased }}"
-  style="--giant-chars: {{ giant_chars }};"
 >
   <div class="collection-banner__media">
     {%- render 'picture-art-direction',
@@ -97,20 +89,19 @@
 
 {% stylesheet %}
   /*
-    Layered banner. Stack: atmosphere 0, giant name 1, shirts 2, scrim 3, text 4. Phones: a 4:3 banner, the
-    giant word behind the shirts' tops, the readable title and count on one line on the floor under the shirts,
-    with a scrim only along the foot (the shirts end at 76% of the height, so it never greys a shirt).
+    Layered banner. Stack: atmosphere 0, giant name 1, shirts 2, scrim 3, text 4. Phones: a 16:9 banner (about
+    200 px, so the first row of products shows on the first screen), the giant word behind the shirts' tops, the
+    readable title and count on one line on the floor under the shirts, with a scrim only along the foot (the
+    shirts end at 74% of the height, so it never greys a shirt).
     Computers: 5:1, three rows of the name, the title in the start side's lower corner over a corner scrim.
   */
   /* doubled class: these override .collection-banner (sections/main-collection.liquid) whatever the order */
   .collection-banner.collection-banner--layered {
     --giant-size: 40cqb;
-    --giant-word-height: 0.4;
-    --giant-char-w: 0.46;
     --giant-dir: 1;
     --banner-crop-mobile: 50% 50%;
     container-type: size;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 16 / 9;
     min-block-size: 0;
 
     @media screen and (min-width: 750px) {
@@ -119,7 +110,7 @@
     }
 
     @media screen and (max-width: 749px) {
-      --giant-size: 18cqb;
+      --giant-size: 24cqb;
     }
 
     .collection-banner__media {
@@ -139,8 +130,8 @@
       background: linear-gradient(
         to top,
         color-mix(in srgb, var(--color-background) 92%, transparent),
-        color-mix(in srgb, var(--color-background) 70%, transparent) 14%,
-        transparent 30%
+        color-mix(in srgb, var(--color-background) 70%, transparent) 16%,
+        transparent 32%
       );
 
       @media screen and (min-width: 750px) {
@@ -166,13 +157,13 @@
         align-items: flex-end;
         justify-content: space-between;
         gap: var(--space-1) var(--space-3);
-        padding-block: var(--space-3);
+        padding-block: var(--space-2);
       }
     }
 
     .collection-banner__title {
       @media screen and (max-width: 749px) {
-        font-size: var(--display-m);
+        font-size: var(--display-s);
       }
     }
 
@@ -206,15 +197,6 @@
   [dir='rtl'] .collection-banner--layered {
     --scrim-x: 100%;
     --giant-dir: -1;
-  }
-
-  /* Hebrew (Karantina) runs narrower than Anton, Arabic (Changa) wider. */
-  :lang(he) .collection-banner--layered[data-giant-cased='false'] {
-    --giant-char-w: 0.36;
-  }
-
-  :lang(ar) .collection-banner--layered[data-giant-cased='false'] {
-    --giant-char-w: 0.56;
   }
 
   .collection-banner__layer {
@@ -300,36 +282,7 @@
   }
 
   @media screen and (max-width: 749px) {
-    .collection-banner--layered[data-giant-mobile='word'] {
-      .collection-banner__giant {
-        font-size: min(
-          calc(var(--giant-word-height) * 100cqb),
-          calc(94cqi / (var(--giant-chars, 8) * var(--giant-char-w)))
-        );
-        line-height: 0.86;
-        padding-block-start: 2cqb;
-      }
-
-      .collection-banner__giant-row--1,
-      .collection-banner__giant-row--3,
-      .collection-banner__giant-word:not(:first-child) {
-        display: none;
-      }
-
-      .collection-banner__giant-row--2 .collection-banner__giant-word::before {
-        background: linear-gradient(to bottom, rgb(255 255 255 / 0.96) 8%, rgb(255 255 255 / 0.12) 96%);
-        -webkit-background-clip: text;
-        background-clip: text;
-      }
-    }
-
-    /* Karantina and Changa sit low in their em box: pull the word up so it rises above the shirts */
-    .collection-banner--layered[data-giant-mobile='word'][data-giant-cased='false'] .collection-banner__giant {
-      padding-block-start: 0;
-      margin-block-start: -0.12em;
-    }
-
-    .collection-banner--layered[data-giant-mobile='rows'] .collection-banner__giant {
+    .collection-banner__giant {
       padding-block-start: 2cqb;
     }
   }

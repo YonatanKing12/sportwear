@@ -1,7 +1,7 @@
 {%- comment -%}
-  Collection page: heading (the page's h1), optional image banner, description and chips menu, then
-  storefront filtering (sidebar on desktop, drawer on small screens), sorting, the product grid and
-  pagination. Works without JavaScript; assets/facets.js (<sw-facets>) updates results in place
+  Collection page: heading (the page's h1), optional image banner and chips menu, then storefront
+  filtering (sidebar on desktop, drawer on small screens), sorting, the product grid and pagination,
+  then the collection's description. Works without JavaScript; assets/facets.js (<sw-facets>) updates results in place
   through the Section Rendering API.
   Chips: the "Related collections menu" setting, or, when it is blank, chips built from the
   main-menu around this collection ("All" first, then its sub-categories or its sister categories).
@@ -353,30 +353,6 @@
                 </p>
               {%- endif -%}
             {%- endif -%}
-
-            {%- if section.settings.show_description and collection.description != blank -%}
-              {%- assign description_length = collection.description | strip_html | size -%}
-              <sw-read-more class="read-more{% if description_length > 240 %} read-more--collapsed{% endif %}">
-                <div
-                  id="CollectionDescription-{{ section.id }}"
-                  class="collection-header__description rte read-more__content"
-                >
-                  {{ collection.description }}
-                </div>
-                {%- if description_length > 240 -%}
-                  <button
-                    type="button"
-                    class="read-more__toggle js-only"
-                    aria-expanded="false"
-                    aria-controls="CollectionDescription-{{ section.id }}"
-                    data-label-more="{{ 'collections.read_more' | t }}"
-                    data-label-less="{{ 'collections.read_less' | t }}"
-                  >
-                    {{- 'collections.read_more' | t -}}
-                  </button>
-                {%- endif -%}
-              </sw-read-more>
-            {%- endif -%}
           </header>
 
           {%- if guide_kind == 'football' and section.settings.guided_browse != false -%}
@@ -571,6 +547,35 @@
             {%- render 'facets-empty', title: empty_title, text: empty_text, heading_tag: 'h2' -%}
           {%- endif -%}
         </sw-facets>
+        {%- comment -%}
+          The description comes after the products (owner 28.11: the first screen on a phone shows products), so
+          the text stays on the page for search engines and for readers who scroll.
+        {%- endcomment -%}
+        {%- if section.settings.show_description and collection.description != blank -%}
+          <div class="collection-footer">
+            {%- assign description_length = collection.description | strip_html | size -%}
+            <sw-read-more class="read-more{% if description_length > 240 %} read-more--collapsed{% endif %}">
+              <div
+                id="CollectionDescription-{{ section.id }}"
+                class="collection-header__description rte read-more__content"
+              >
+                {{ collection.description }}
+              </div>
+              {%- if description_length > 240 -%}
+                <button
+                  type="button"
+                  class="read-more__toggle js-only"
+                  aria-expanded="false"
+                  aria-controls="CollectionDescription-{{ section.id }}"
+                  data-label-more="{{ 'collections.read_more' | t }}"
+                  data-label-less="{{ 'collections.read_less' | t }}"
+                >
+                  {{- 'collections.read_more' | t -}}
+                </button>
+              {%- endif -%}
+            </sw-read-more>
+          </div>
+        {%- endif -%}
       </div>
     </div>
   {%- endpaginate -%}
@@ -607,6 +612,24 @@
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-3);
     margin-block-end: var(--space-6);
+
+    /* phones: the first row of products on the first screen (owner 28.11) */
+    @media screen and (max-width: 749px) {
+      margin-block-end: var(--space-3);
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    .section.main-collection {
+      padding-block-start: var(--space-3);
+    }
+  }
+
+  /* The description, after the products */
+  .collection-footer {
+    margin-block-start: var(--space-10);
+    padding-block-start: var(--space-6);
+    border-block-start: 1px solid var(--color-border);
   }
 
   /* Banner: the picture under a dark gradient, the title and count at its foot (scheme-night text). */
@@ -671,6 +694,15 @@
 
   .collection-banner:not(.collection-banner--team) {
     --banner-crop-mobile: 20% 50%;
+  }
+
+  /* Phones: a plain banner grows with a long name (Arabic "منتخب الولايات المتحدة لكرة السلة" ran over its top)
+     instead of clipping it; short names keep the 12:5 height. */
+  @media screen and (max-width: 749px) {
+    .collection-banner:not(.collection-banner--team, .collection-banner--layered) {
+      aspect-ratio: auto;
+      min-block-size: calc((100vw - 40px) * 5 / 12);
+    }
   }
 
   [dir='rtl'] .collection-banner:not(.collection-banner--team) {
@@ -864,6 +896,10 @@
 
   .collection-subnav {
     margin-block-end: var(--space-6);
+
+    @media screen and (max-width: 749px) {
+      margin-block-end: var(--space-3);
+    }
   }
 
   /* Edge-to-edge chip scroller aligned with the page gutter. Two classes, so the padding wins over

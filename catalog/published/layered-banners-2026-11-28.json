@@ -752,5 +752,254 @@
     "2. python3 scripts/images/layered-banners.py set <state.json> --token-file <token.json> --names la-liga ; check /collections/la-liga in he/en/ar on phone and desktop; then the same without --names for all 19 banners (26 collections). It records the before-values in the state file first.",
     "3. Screenshots and Lighthouse after (5 runs, same page); LCP median must stay within +0.3 s of the before median.",
     "Rollback: python3 scripts/images/layered-banners.py rollback <state.json> --token-file <token.json> (puts back the before-values above, deletes the metafields that had none); the theme branch is inert without banner_layer, or turn off 'Layered banner' in the collection section."
-  ]
+  ],
+  "lighthouse_after": {
+    "page": "https://sportwear.co.il/collections/la-liga",
+    "when": "2026-11-28, after the coordinator's upsert and set (4:3 phone banner)",
+    "method": "same as before: Lighthouse 13, mobile, simulated throttling, 5 runs",
+    "runs": [
+      {
+        "score": 71,
+        "lcp_ms": 4154,
+        "fcp_ms": 1341,
+        "cls": 0,
+        "tbt_ms": 570
+      },
+      {
+        "score": 73,
+        "lcp_ms": 2800,
+        "fcp_ms": 1481,
+        "cls": 0,
+        "tbt_ms": 938
+      },
+      {
+        "score": 69,
+        "lcp_ms": 3815,
+        "fcp_ms": 1504,
+        "cls": 0,
+        "tbt_ms": 784
+      },
+      {
+        "score": 79,
+        "lcp_ms": 3260,
+        "fcp_ms": 1528,
+        "cls": 0,
+        "tbt_ms": 496
+      },
+      {
+        "score": 79,
+        "lcp_ms": 2894,
+        "fcp_ms": 1415,
+        "cls": 0,
+        "tbt_ms": 574
+      }
+    ],
+    "median_lcp_ms": 3260,
+    "median_score": 73,
+    "vs_before": "median LCP 3260 ms vs 3446 ms before (-186 ms; the gate was +300 ms at most): pass. LCP element still img.collection-banner__image (the phone atmosphere)."
+  },
+  "phone_first_screen": {
+    "request": "owner 28.11, on La Liga on his phone: no products on the first screen ('צריך להשאיר רק מה שחשוב'). Goal: at 390x844 at least the top half of the first two cards on the first screen.",
+    "changes": [
+      "layered banner on phones 16:9 (197 px at 390 px) instead of 4:3 (263 px); new 16:9 phone files for all 19 banners (shirts end at 74%, title at display-s on the floor)",
+      "phones show the giant name as the three staggered rows (a single word hid behind the shirts on the short banner)",
+      "the collection description moved under the products on every screen size (one place in the markup, still in the page for search engines); one h1 per page",
+      "phones: section top padding 12 px, 12 px under the banner and under the chips",
+      "phones: a plain (non-layered) banner grows with a long title instead of clipping it (Arabic usa-basketball ran over its top)"
+    ],
+    "check": "the live page with the repo's CSS injected, the description moved and the 16:9 files swapped in (scratchpad phone-sim.mjs), 390x844 at 2x, he/en/ar; contrast with layered-mock/contrast.py",
+    "results": [
+      {
+        "page": "la-liga-he-phone",
+        "banner_px": [
+          161,
+          197
+        ],
+        "grid_top_px": 494,
+        "first_card_px": [
+          494,
+          766
+        ],
+        "top_half_visible": true,
+        "h1_count": 1
+      },
+      {
+        "page": "la-liga-en-phone",
+        "banner_px": [
+          161,
+          197
+        ],
+        "grid_top_px": 494,
+        "first_card_px": [
+          494,
+          766
+        ],
+        "top_half_visible": true,
+        "h1_count": 1
+      },
+      {
+        "page": "la-liga-ar-phone",
+        "banner_px": [
+          161,
+          197
+        ],
+        "grid_top_px": 494,
+        "first_card_px": [
+          494,
+          766
+        ],
+        "top_half_visible": true,
+        "h1_count": 1
+      },
+      {
+        "page": "nba-he-phone",
+        "banner_px": [
+          161,
+          197
+        ],
+        "grid_top_px": 494,
+        "first_card_px": [
+          494,
+          820
+        ],
+        "top_half_visible": true,
+        "h1_count": 1
+      },
+      {
+        "page": "nba-en-phone",
+        "banner_px": [
+          161,
+          197
+        ],
+        "grid_top_px": 494,
+        "first_card_px": [
+          494,
+          815
+        ],
+        "top_half_visible": true,
+        "h1_count": 1
+      },
+      {
+        "page": "nba-ar-phone",
+        "banner_px": [
+          161,
+          197
+        ],
+        "grid_top_px": 494,
+        "first_card_px": [
+          494,
+          799
+        ],
+        "top_half_visible": true,
+        "h1_count": 1
+      },
+      {
+        "page": "real-madrid-he-phone",
+        "banner_px": [
+          161,
+          190
+        ],
+        "grid_top_px": 487,
+        "first_card_px": [
+          487,
+          759
+        ],
+        "top_half_visible": true,
+        "h1_count": 1
+      },
+      {
+        "page": "real-madrid-en-phone",
+        "banner_px": [
+          161,
+          190
+        ],
+        "grid_top_px": 487,
+        "first_card_px": [
+          487,
+          776
+        ],
+        "top_half_visible": true,
+        "h1_count": 1
+      },
+      {
+        "page": "real-madrid-ar-phone",
+        "banner_px": [
+          161,
+          190
+        ],
+        "grid_top_px": 487,
+        "first_card_px": [
+          487,
+          759
+        ],
+        "top_half_visible": true,
+        "h1_count": 1
+      },
+      {
+        "page": "usa-basketball-he-phone",
+        "banner_px": [
+          161,
+          150
+        ],
+        "grid_top_px": 447,
+        "first_card_px": [
+          447,
+          740
+        ],
+        "top_half_visible": true,
+        "h1_count": 1
+      },
+      {
+        "page": "usa-basketball-en-phone",
+        "banner_px": [
+          161,
+          150
+        ],
+        "grid_top_px": 447,
+        "first_card_px": [
+          447,
+          752
+        ],
+        "top_half_visible": true,
+        "h1_count": 1
+      },
+      {
+        "page": "usa-basketball-ar-phone",
+        "banner_px": [
+          161,
+          150
+        ],
+        "grid_top_px": 447,
+        "first_card_px": [
+          447,
+          752
+        ],
+        "top_half_visible": true,
+        "h1_count": 1
+      }
+    ],
+    "contrast": [
+      "la-liga-he-phone  title 12.7:1  count 14.6:1",
+      "la-liga-en-phone  title 13.8:1  count 14.5:1",
+      "la-liga-ar-phone  title 11.1:1  count 14.5:1",
+      "nba-he-phone  title 13.9:1  count 14.9:1",
+      "nba-en-phone  title 14.7:1  count 14.8:1",
+      "nba-ar-phone  title 14.6:1  count 14.8:1",
+      "real-madrid-he-phone  title 9.1:1  count 13.7:1",
+      "real-madrid-en-phone  title 6.2:1  count 13.4:1",
+      "real-madrid-ar-phone  title 5.9:1  count 13.7:1",
+      "usa-basketball-he-phone  title 8.8:1  count 16.3:1",
+      "usa-basketball-en-phone  title 8.4:1  count 16.4:1",
+      "usa-basketball-ar-phone  title 8.7:1  count 16.4:1",
+      "worst 5.92:1"
+    ],
+    "before": "La Liga he: banner 263 px, description 130 px above the chips, grid at 740 px (below the fold)",
+    "files_uploaded": "38 new phone files (atmo-mobile and shirts-mobile, 1440x810) in the state file; the 38 4:3 ones they replace are in replaced_files",
+    "to_finish": [
+      "1. themeFilesUpsert: scratchpad layered-live/upsert-phone-1.vars.json (snippet, cart-empty, two schema locales), then upsert-phone-2.vars.json (main-collection). Expected md5: collection-banner-layered b346b46d7899ba58892b0f1db9a9943c, cart-empty 9973b225a662561897efdda1aa48685b, en.default.schema df1980c6df1d316d75849cf2cda36345, he.schema cf8bab4d4d7dd2f0f775d92ebfc98a9b, main-collection bc97cd73188b84a597d454f08807a25a.",
+      "2. Right after: python3 scripts/images/layered-banners.py set catalog/published/layered-banners-2026-11-28.state.json --token-file <token.json> (points banner_mobile and banner_layer_mobile at the 16:9 files; desktop ids unchanged; before-values stay the first run's).",
+      "3. python3 scripts/images/layered-banners.py prune <same state> --token-file <token.json> (deletes the 38 replaced 4:3 files once nothing points at them).",
+      "Between 1 and 2 the phone banner shows the 4:3 files cropped to 16:9 (cover): a minute at most."
+    ]
+  }
 }

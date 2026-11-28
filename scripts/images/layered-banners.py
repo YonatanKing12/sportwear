@@ -4,9 +4,9 @@ Each banner of design/imagery/kit-lineups.json has four files, made by scripts/i
 (the shirts) and design/imagery/layered-mock/atmosphere-placeholder.py (a code-made atmosphere, until the
 AI ones from the prompt pack replace it):
   <name>-atmo-desktop.jpg  -> sportwear.banner             (3072 x 614)
-  <name>-atmo-mobile.jpg   -> sportwear.banner_mobile      (1440 x 1080)
+  <name>-atmo-mobile.jpg   -> sportwear.banner_mobile      (1440 x 810)
   <name>-shirts-desktop.png -> sportwear.banner_layer      (3072 x 614, transparent)
-  <name>-shirts-mobile.png  -> sportwear.banner_layer_mobile (1440 x 1080, transparent)
+  <name>-shirts-mobile.png  -> sportwear.banner_layer_mobile (1440 x 810, transparent)
 and goes on every collection the banner lists ("collections").
 
 Steps (each one writes <state>, a JSON file, and reads it back on the next run):
@@ -14,6 +14,7 @@ Steps (each one writes <state>, a JSON file, and reads it back on the next run):
            (sw-layered-<name>-<part>) and waits until each is ready. Invisible on the storefront.
   set      reads every target collection's four metafields first (the before-values, kept in <state>), then sets
            them. Visible at once: the theme draws the layered banner.
+  prune    deletes the files a re-upload replaced (state "replaced_files"), once no collection points at them.
   rollback puts the before-values back (deletes the metafields that had none).
 
   python3 scripts/images/layered-banners.py upload <assets_dir> <state.json> --token-file <token.json> [--names a,b]
@@ -245,9 +246,32 @@ def rollback(admin, state):
     print('rolled back', len(sets), 'set,', len(deletes), 'deleted')
 
 
+def prune(admin, state):
+    """Deletes the files a re-upload replaced, once no target collection's metafield points at them."""
+    check_shop(admin)
+    old = state.get('replaced_files', [])
+    if not old:
+        print('nothing to prune')
+        return
+    used = {v for vals in read_values(admin, state['collections'].values()).values() for v in vals.values() if v}
+    still = [i for i in old if i in used]
+    if still:
+        raise SystemExit(f'{len(still)} replaced files are still in use: run set first')
+    res = admin('''mutation($ids: [ID!]!) { fileDelete(fileIds: $ids) { deletedFileIds userErrors { field message } } }''',
+                {'ids': old})['fileDelete']
+    if res['userErrors']:
+        raise SystemExit(res['userErrors'])
+    state.setdefault('deleted_files', [])
+    if isinstance(state['deleted_files'], dict):
+        state['deleted_files'] = state['deleted_files'].get('ids', [])
+    state['deleted_files'] += res['deletedFileIds']
+    state['replaced_files'] = [i for i in old if i not in res['deletedFileIds']]
+    print('deleted', len(res['deletedFileIds']), 'replaced files')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('step', choices=['upload', 'set', 'rollback'])
+    ap.add_argument('step', choices=['upload', 'set', 'prune', 'rollback'])
     ap.add_argument('paths', nargs='+', help='upload: <assets_dir> <state.json>; set/rollback: <state.json>')
     ap.add_argument('--token-file', required=True)
     ap.add_argument('--parts', default='bg,layer')
@@ -263,6 +287,8 @@ def main():
         state = upload(admin, args.paths[0], state, names, parts, [k for k in args.keys.split(',') if k])
     elif args.step == 'set':
         state = set_values(admin, state, names, parts)
+    elif args.step == 'prune':
+        prune(admin, state)
     else:
         rollback(admin, state)
     state_path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + '\n')
