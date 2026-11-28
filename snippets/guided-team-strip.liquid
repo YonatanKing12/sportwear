@@ -82,10 +82,20 @@
   {% if kind == 'players' %}
     <span class="guided-nav__player-mark" aria-hidden="true">NBA</span>
   {% else %}
-    {% assign crest_asset = 'team-crest-' | append: handle | append: '.png' %}
+    {%- liquid
+      # The crest files are 500px; shown at 29 to 56px. The CDN resizes theme assets with &width.
+      assign crest_asset = 'team-crest-' | append: handle | append: '.png'
+      assign crest_url = crest_asset | asset_url
+      if crest_url contains '?'
+        assign crest_url = crest_url | append: '&width='
+      else
+        assign crest_url = crest_url | append: '?width='
+      endif
+    -%}
     <img
       class="guided-nav__team-image"
-      src="{{ crest_asset | asset_url }}"
+      src="{{ crest_url }}144"
+      srcset="{{ crest_url }}72 1x, {{ crest_url }}144 2x, {{ crest_url }}168 3x"
       width="72"
       height="72"
       alt=""

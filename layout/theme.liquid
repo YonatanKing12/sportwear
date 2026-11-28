@@ -17,10 +17,21 @@
     {%- comment -%}
       Components that re-render through the Section Rendering API load their CSS up front: Shopify only
       ships {% stylesheet %} CSS for files rendered on the initial page.
+      The cart drawer (a closed <dialog>) and the search suggestions are hidden at load, so their CSS
+      loads without blocking the first paint (media="print" swapped to "all" once loaded, <noscript>
+      fallback). Plain <link> tags, not stylesheet_tag: Shopify sends every stylesheet_tag as a preload
+      Link header, which would still fetch them first. Only the cart page shows cart.css above the
+      fold, so it blocks there.
     {%- endcomment -%}
-    {{ 'cart.css' | asset_url | stylesheet_tag }}
+    {%- if template.name == 'cart' %}
+      {{ 'cart.css' | asset_url | stylesheet_tag }}
+    {%- else %}
+      <link rel="stylesheet" href="{{ 'cart.css' | asset_url }}" media="print" onload="this.media='all'">
+      <noscript><link rel="stylesheet" href="{{ 'cart.css' | asset_url }}"></noscript>
+    {%- endif %}
     {%- if settings.predictive_search %}
-      {{ 'predictive-search.css' | asset_url | stylesheet_tag }}
+      <link rel="stylesheet" href="{{ 'predictive-search.css' | asset_url }}" media="print" onload="this.media='all'">
+      <noscript><link rel="stylesheet" href="{{ 'predictive-search.css' | asset_url }}"></noscript>
     {%- endif %}
     {%- case template.name %}
       {%- when 'collection', 'search', 'list-collections' %}

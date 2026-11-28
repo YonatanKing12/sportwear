@@ -446,12 +446,22 @@
                     {%- for product in collection.products -%}
                       {%- liquid
                         assign card_loading = 'lazy'
+                        assign card_priority = 'auto'
                         if paginate.current_page == 1 and forloop.index <= 4
                           assign card_loading = 'eager'
                         endif
+                        # The first row on phones holds the page's LCP image.
+                        if paginate.current_page == 1 and forloop.index <= cols_mobile
+                          assign card_priority = 'high'
+                        endif
                       -%}
                       <li class="product-grid__item">
-                        {%- render 'product-card', product: product, sizes: card_sizes, loading: card_loading -%}
+                        {%- render 'product-card',
+                          product: product,
+                          sizes: card_sizes,
+                          loading: card_loading,
+                          fetchpriority: card_priority
+                        -%}
                       </li>
                     {%- endfor -%}
                   </ul>

@@ -6,6 +6,7 @@
   @param {product} product - The product; blank renders a placeholder card (theme editor only)
   @param {string} [sizes] - sizes attribute for the image (default fits a 2/3/4-column grid)
   @param {string} [loading] - 'lazy' (default) or 'eager' for cards in the first row of the page
+  @param {string} [fetchpriority] - 'auto' (default) or 'high' for the cards that hold the page's LCP image
   @param {string} [heading_tag] - 'h3' (default) or 'h2'
   @param {string} [class] - Extra classes on the card
 
@@ -16,6 +17,7 @@
   assign card_sizes = sizes | default: '(min-width: 990px) calc((min(100vw, 1440px) - 64px) / 4), (min-width: 750px) calc((100vw - 64px) / 3), calc((100vw - 52px) / 2)'
   assign card_heading = heading_tag | default: 'h3'
   assign card_loading = loading | default: 'lazy'
+  assign card_priority = fetchpriority | default: 'auto'
 
   # Keep the full Shopify title on the product page. Omit only the white-trim note in cards.
   assign card_title = product.title
@@ -110,6 +112,7 @@
         sizes: card_sizes,
         widths: '240, 360, 480, 720, 960',
         loading: card_loading,
+        fetchpriority: card_priority,
         alt: '',
         class: 'product-card__image'
       -%}
