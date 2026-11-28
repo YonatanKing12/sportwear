@@ -2251,10 +2251,8 @@
   }
  },
  "activation_blockers": [
-  "NFL-062 (new-orleans-saints-drew-brees-9-white-jersey): Nike swoosh drawn as a plain black stripe on both sleeves; render again or accept.",
-  "Owner's go-ahead to activate (status ACTIVE, publish to Online Store and Google & YouTube, as the 191).",
-  "At activation: nfl-drafts.py live-links (40 reverse counterparts), collection-order.py fetch/plan/apply/check for the manual collections (nfl, nfl-jerseys, nfl-jerseys-kids, team pages), and the Search & Discovery filters re-index (filter metafields were written while the products were drafts).",
-  "Washington Commanders: only 3 jerseys now (adult 5 black, 5 burgundy throwback, kids 5 burgundy); 6 of its 9 picks are held."
+  "Done on 2026-11-28 except NFL-062 (kept DRAFT: new render or owner's acceptance).",
+  "Collector cards missing on the Saints, Buccaneers, Titans and Commanders team collections (owner's images needed)."
  ],
  "products": [
   {
@@ -35146,6 +35144,4124 @@
       "after": "חולצת פוטבול בולטימור רייבנס דריק הנרי מספר 22 סגול – ילדים (גב)"
      }
     ]
+   }
+  }
+ },
+ "activation": {
+  "_note": "Owner's approval, relayed by the coordinator (28.11): 'מאשר להפעיל. שים לב שלא צריך רק להפעיל אלא גם לסווג כמו שצריך לקבוצות וכדומה'. The coordinator ran `nfl-drafts.py activate <work> NFL-062` itself (this session's permission check refused the call): 108 ACTIVE and on the Online Store and Google & YouTube (as the 191; not Point of Sale). NFL-062 (new-orleans-saints-drew-brees-9-white-jersey, 15458041299248) stays DRAFT and unpublished (its sleeve swoosh, image_check). Then, here: live-links, collection order, filter re-index, storefront checks.",
+  "activated": {
+   "miami-dolphins-dan-marino-13-white-jersey": {
+    "row": "NFL-001",
+    "id": "gid://shopify/Product/15458063778096",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "las-vegas-raiders-ashton-jeanty-2-black-jersey": {
+    "row": "NFL-002",
+    "id": "gid://shopify/Product/15458064236848",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "las-vegas-raiders-bo-jackson-34-black-jersey": {
+    "row": "NFL-003",
+    "id": "gid://shopify/Product/15458064564528",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "baltimore-ravens-lamar-jackson-8-black-jersey": {
+    "row": "NFL-004",
+    "id": "gid://shopify/Product/15458064892208",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "baltimore-ravens-zay-flowers-4-white-jersey": {
+    "row": "NFL-005",
+    "id": "gid://shopify/Product/15458065285424",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "chicago-bears-caleb-williams-18-navy-jersey": {
+    "row": "NFL-006",
+    "id": "gid://shopify/Product/15458065580336",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "chicago-bears-caleb-williams-18-orange-jersey": {
+    "row": "NFL-007",
+    "id": "gid://shopify/Product/15458118631728",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "chicago-bears-walter-payton-34-navy-jersey": {
+    "row": "NFL-008",
+    "id": "gid://shopify/Product/15458119123248",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "chicago-bears-rome-odunze-15-navy-jersey": {
+    "row": "NFL-009",
+    "id": "gid://shopify/Product/15458148385072",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "chicago-bears-rome-odunze-15-white-jersey": {
+    "row": "NFL-010",
+    "id": "gid://shopify/Product/15458148581680",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "chicago-bears-colston-loveland-84-navy-jersey": {
+    "row": "NFL-011",
+    "id": "gid://shopify/Product/15458148778288",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "chicago-bears-luther-burden-iii-10-navy-jersey": {
+    "row": "NFL-012",
+    "id": "gid://shopify/Product/15458149105968",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "los-angeles-rams-puka-nacua-12-blue-jersey": {
+    "row": "NFL-013",
+    "id": "gid://shopify/Product/15458153922864",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "los-angeles-rams-puka-nacua-12-white-jersey": {
+    "row": "NFL-014",
+    "id": "gid://shopify/Product/15458154217776",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "los-angeles-rams-puka-nacua-12-blue-throwback-jersey": {
+    "row": "NFL-015",
+    "id": "gid://shopify/Product/15458154545456",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "los-angeles-rams-matthew-stafford-9-blue-jersey": {
+    "row": "NFL-016",
+    "id": "gid://shopify/Product/15458092679472",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "los-angeles-rams-matthew-stafford-9-white-jersey": {
+    "row": "NFL-017",
+    "id": "gid://shopify/Product/15458093170992",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "los-angeles-rams-aaron-donald-99-blue-jersey": {
+    "row": "NFL-018",
+    "id": "gid://shopify/Product/15458093695280",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-york-jets-garrett-wilson-5-green-jersey": {
+    "row": "NFL-019",
+    "id": "gid://shopify/Product/15458160902448",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-york-jets-garrett-wilson-5-white-jersey": {
+    "row": "NFL-020",
+    "id": "gid://shopify/Product/15458125742384",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-york-jets-garrett-wilson-5-black-jersey": {
+    "row": "NFL-021",
+    "id": "gid://shopify/Product/15458126102832",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "carolina-panthers-bryce-young-9-black-jersey": {
+    "row": "NFL-022",
+    "id": "gid://shopify/Product/15458126561584",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "carolina-panthers-bryce-young-9-light-blue-jersey": {
+    "row": "NFL-023",
+    "id": "gid://shopify/Product/15458126954800",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "carolina-panthers-tetairoa-mcmillan-4-white-jersey": {
+    "row": "NFL-024",
+    "id": "gid://shopify/Product/15458127413552",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "denver-broncos-bo-nix-10-white-jersey": {
+    "row": "NFL-025",
+    "id": "gid://shopify/Product/15458127970608",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "denver-broncos-bo-nix-10-navy-jersey": {
+    "row": "NFL-026",
+    "id": "gid://shopify/Product/15458161099056",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "denver-broncos-patrick-surtain-ii-2-orange-jersey": {
+    "row": "NFL-027",
+    "id": "gid://shopify/Product/15458161361200",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "denver-broncos-jaylen-waddle-17-orange-jersey": {
+    "row": "NFL-028",
+    "id": "gid://shopify/Product/15458161623344",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "denver-broncos-courtland-sutton-14-orange-jersey": {
+    "row": "NFL-029",
+    "id": "gid://shopify/Product/15458161885488",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "denver-broncos-john-elway-7-orange-jersey": {
+    "row": "NFL-030",
+    "id": "gid://shopify/Product/15458162147632",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "washington-commanders-jayden-daniels-5-black-jersey": {
+    "row": "NFL-033",
+    "id": "gid://shopify/Product/15458052407600",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "washington-commanders-jayden-daniels-5-burgundy-throwback-jersey": {
+    "row": "NFL-034",
+    "id": "gid://shopify/Product/15458052768048",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "jacksonville-jaguars-trevor-lawrence-16-aqua-jersey": {
+    "row": "NFL-038",
+    "id": "gid://shopify/Product/15458157527344",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "cleveland-browns-myles-garrett-95-brown-jersey": {
+    "row": "NFL-040",
+    "id": "gid://shopify/Product/15458078425392",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "cleveland-browns-myles-garrett-95-white-jersey": {
+    "row": "NFL-041",
+    "id": "gid://shopify/Product/15458078720304",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "cleveland-browns-shedeur-sanders-12-brown-jersey": {
+    "row": "NFL-042",
+    "id": "gid://shopify/Product/15458168209712",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "cleveland-browns-shedeur-sanders-12-white-jersey": {
+    "row": "NFL-043",
+    "id": "gid://shopify/Product/15458157822256",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "cleveland-browns-quinshon-judkins-10-brown-jersey": {
+    "row": "NFL-044",
+    "id": "gid://shopify/Product/15458158149936",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tampa-bay-buccaneers-baker-mayfield-6-red-jersey": {
+    "row": "NFL-045",
+    "id": "gid://shopify/Product/15458120401200",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tampa-bay-buccaneers-baker-mayfield-6-white-jersey": {
+    "row": "NFL-046",
+    "id": "gid://shopify/Product/15458091630896",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tampa-bay-buccaneers-baker-mayfield-6-orange-throwback-jersey": {
+    "row": "NFL-047",
+    "id": "gid://shopify/Product/15458091991344",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tampa-bay-buccaneers-emeka-egbuka-2-red-jersey": {
+    "row": "NFL-048",
+    "id": "gid://shopify/Product/15458111029552",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tampa-bay-buccaneers-tom-brady-12-red-jersey": {
+    "row": "NFL-049",
+    "id": "gid://shopify/Product/15458111324464",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey": {
+    "row": "NFL-050",
+    "id": "gid://shopify/Product/15458128036144",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tampa-bay-buccaneers-mike-evans-13-red-jersey": {
+    "row": "NFL-051",
+    "id": "gid://shopify/Product/15458127610160",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-york-giants-malik-nabers-1-blue-jersey": {
+    "row": "NFL-052",
+    "id": "gid://shopify/Product/15458143338800",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-york-giants-malik-nabers-1-blue-throwback-jersey": {
+    "row": "NFL-053",
+    "id": "gid://shopify/Product/15458143076656",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-york-giants-jaxson-dart-6-blue-jersey": {
+    "row": "NFL-054",
+    "id": "gid://shopify/Product/15458158018864",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-york-giants-jaxson-dart-6-white-jersey": {
+    "row": "NFL-055",
+    "id": "gid://shopify/Product/15458158281008",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-york-giants-abdul-carter-51-blue-jersey": {
+    "row": "NFL-056",
+    "id": "gid://shopify/Product/15458168439088",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-york-giants-cam-skattebo-44-blue-jersey": {
+    "row": "NFL-057",
+    "id": "gid://shopify/Product/15458168635696",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-orleans-saints-alvin-kamara-41-black-jersey": {
+    "row": "NFL-058",
+    "id": "gid://shopify/Product/15458187772208",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-orleans-saints-alvin-kamara-41-white-jersey": {
+    "row": "NFL-059",
+    "id": "gid://shopify/Product/15458188001584",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-orleans-saints-chris-olave-12-black-jersey": {
+    "row": "NFL-060",
+    "id": "gid://shopify/Product/15458187837744",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-orleans-saints-drew-brees-9-black-jersey": {
+    "row": "NFL-061",
+    "id": "gid://shopify/Product/15458037530928",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-orleans-saints-tyler-shough-6-black-jersey": {
+    "row": "NFL-063",
+    "id": "gid://shopify/Product/15458071642416",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "arizona-cardinals-marvin-harrison-jr-18-red-jersey": {
+    "row": "NFL-064",
+    "id": "gid://shopify/Product/15458053030192",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "arizona-cardinals-marvin-harrison-jr-18-white-jersey": {
+    "row": "NFL-065",
+    "id": "gid://shopify/Product/15458084094256",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "arizona-cardinals-marvin-harrison-jr-18-black-jersey": {
+    "row": "NFL-066",
+    "id": "gid://shopify/Product/15458096120112",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "arizona-cardinals-kyler-murray-1-red-jersey": {
+    "row": "NFL-067",
+    "id": "gid://shopify/Product/15458189508912",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tennessee-titans-cam-ward-1-navy-jersey": {
+    "row": "NFL-068",
+    "id": "gid://shopify/Product/15458096546096",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tennessee-titans-cam-ward-1-light-blue-jersey": {
+    "row": "NFL-069",
+    "id": "gid://shopify/Product/15458189312304",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tennessee-titans-cam-ward-1-white-jersey": {
+    "row": "NFL-070",
+    "id": "gid://shopify/Product/15458115813680",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tennessee-titans-jeffery-simmons-98-light-blue-jersey": {
+    "row": "NFL-071",
+    "id": "gid://shopify/Product/15458137538864",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "seattle-seahawks-sam-darnold-14-neon-green-jersey": {
+    "row": "NFL-072",
+    "id": "gid://shopify/Product/15458138063152",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "seattle-seahawks-jaxon-smith-njigba-11-navy-jersey": {
+    "row": "NFL-073",
+    "id": "gid://shopify/Product/15458152022320",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "seattle-seahawks-jaxon-smith-njigba-11-white-jersey": {
+    "row": "NFL-074",
+    "id": "gid://shopify/Product/15458152218928",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "seattle-seahawks-jaxon-smith-njigba-11-neon-green-jersey": {
+    "row": "NFL-075",
+    "id": "gid://shopify/Product/15458163982640",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "seattle-seahawks-kenneth-walker-iii-9-navy-jersey": {
+    "row": "NFL-076",
+    "id": "gid://shopify/Product/15458164310320",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "seattle-seahawks-devon-witherspoon-21-navy-jersey": {
+    "row": "NFL-077",
+    "id": "gid://shopify/Product/15458180006192",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "seattle-seahawks-cooper-kupp-10-navy-jersey": {
+    "row": "NFL-078",
+    "id": "gid://shopify/Product/15458180202800",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "philadelphia-eagles-jalen-hurts-1-green-throwback-jersey-kids": {
+    "row": "NFL-079",
+    "id": "gid://shopify/Product/15458189377840",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "philadelphia-eagles-saquon-barkley-26-midnight-green-jersey-kids": {
+    "row": "NFL-080",
+    "id": "gid://shopify/Product/15458189541680",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "philadelphia-eagles-saquon-barkley-26-white-jersey-kids": {
+    "row": "NFL-081",
+    "id": "gid://shopify/Product/15458199732528",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "chicago-bears-caleb-williams-18-white-jersey-kids": {
+    "row": "NFL-082",
+    "id": "gid://shopify/Product/15458199830832",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "chicago-bears-walter-payton-34-navy-jersey-kids": {
+    "row": "NFL-083",
+    "id": "gid://shopify/Product/15458199994672",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "miami-dolphins-devon-achane-28-aqua-jersey-kids": {
+    "row": "NFL-084",
+    "id": "gid://shopify/Product/15458200158512",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "kansas-city-chiefs-patrick-mahomes-15-red-jersey-kids": {
+    "row": "NFL-085",
+    "id": "gid://shopify/Product/15458200322352",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "kansas-city-chiefs-patrick-mahomes-15-white-jersey-kids": {
+    "row": "NFL-086",
+    "id": "gid://shopify/Product/15458200453424",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "kansas-city-chiefs-travis-kelce-87-red-jersey-kids": {
+    "row": "NFL-087",
+    "id": "gid://shopify/Product/15458189345072",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-york-giants-malik-nabers-1-blue-jersey-kids": {
+    "row": "NFL-089",
+    "id": "gid://shopify/Product/15458152120624",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-york-giants-malik-nabers-1-white-jersey-kids": {
+    "row": "NFL-090",
+    "id": "gid://shopify/Product/15458151924016",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-orleans-saints-alvin-kamara-41-black-jersey-kids": {
+    "row": "NFL-091",
+    "id": "gid://shopify/Product/15458117550384",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-orleans-saints-alvin-kamara-41-white-jersey-kids": {
+    "row": "NFL-092",
+    "id": "gid://shopify/Product/15458046804272",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "new-orleans-saints-chris-olave-12-black-jersey-kids": {
+    "row": "NFL-093",
+    "id": "gid://shopify/Product/15458117878064",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "denver-broncos-bo-nix-10-orange-jersey-kids": {
+    "row": "NFL-094",
+    "id": "gid://shopify/Product/15458047066416",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "denver-broncos-bo-nix-10-white-jersey-kids": {
+    "row": "NFL-095",
+    "id": "gid://shopify/Product/15458067153200",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "denver-broncos-patrick-surtain-ii-2-orange-jersey-kids": {
+    "row": "NFL-096",
+    "id": "gid://shopify/Product/15458067579184",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tennessee-titans-cam-ward-1-light-blue-throwback-jersey-kids": {
+    "row": "NFL-097",
+    "id": "gid://shopify/Product/15458082619696",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tampa-bay-buccaneers-tom-brady-12-red-jersey-kids": {
+    "row": "NFL-098",
+    "id": "gid://shopify/Product/15458118402352",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey-kids": {
+    "row": "NFL-099",
+    "id": "gid://shopify/Product/15458097398064",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "tampa-bay-buccaneers-baker-mayfield-6-red-jersey-kids": {
+    "row": "NFL-100",
+    "id": "gid://shopify/Product/15458097856816",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "san-francisco-49ers-brock-purdy-13-red-jersey-kids": {
+    "row": "NFL-101",
+    "id": "gid://shopify/Product/15458141897008",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "san-francisco-49ers-christian-mccaffrey-23-red-jersey-kids": {
+    "row": "NFL-102",
+    "id": "gid://shopify/Product/15458142159152",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "san-francisco-49ers-george-kittle-85-red-jersey-kids": {
+    "row": "NFL-103",
+    "id": "gid://shopify/Product/15458157560112",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "san-francisco-49ers-joe-montana-16-red-jersey-kids": {
+    "row": "NFL-104",
+    "id": "gid://shopify/Product/15458157855024",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "dallas-cowboys-ceedee-lamb-88-white-jersey-kids": {
+    "row": "NFL-105",
+    "id": "gid://shopify/Product/15458170798384",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "dallas-cowboys-dak-prescott-4-white-jersey-kids": {
+    "row": "NFL-106",
+    "id": "gid://shopify/Product/15458171093296",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "pittsburgh-steelers-tj-watt-90-black-jersey-kids": {
+    "row": "NFL-107",
+    "id": "gid://shopify/Product/15458183708976",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "pittsburgh-steelers-tj-watt-90-white-jersey-kids": {
+    "row": "NFL-108",
+    "id": "gid://shopify/Product/15458184167728",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "jacksonville-jaguars-travis-hunter-12-aqua-jersey-kids": {
+    "row": "NFL-109",
+    "id": "gid://shopify/Product/15458191409456",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "washington-commanders-jayden-daniels-5-burgundy-jersey-kids": {
+    "row": "NFL-110",
+    "id": "gid://shopify/Product/15458191311152",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "indianapolis-colts-jonathan-taylor-28-blue-jersey-kids": {
+    "row": "NFL-113",
+    "id": "gid://shopify/Product/15458190917936",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "houston-texans-cj-stroud-7-navy-jersey-kids": {
+    "row": "NFL-114",
+    "id": "gid://shopify/Product/15458190983472",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "cincinnati-bengals-joe-burrow-9-orange-jersey-kids": {
+    "row": "NFL-115",
+    "id": "gid://shopify/Product/15458195669296",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "cincinnati-bengals-jamarr-chase-1-black-jersey-kids": {
+    "row": "NFL-116",
+    "id": "gid://shopify/Product/15458195702064",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "green-bay-packers-jordan-love-10-white-jersey-kids": {
+    "row": "NFL-117",
+    "id": "gid://shopify/Product/15458195767600",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   },
+   "baltimore-ravens-derrick-henry-22-purple-jersey-kids": {
+    "row": "NFL-118",
+    "id": "gid://shopify/Product/15458201764144",
+    "before": {
+     "status": "DRAFT",
+     "published_on": []
+    },
+    "after": {
+     "status": "ACTIVE",
+     "published_on": [
+      "Google & YouTube",
+      "Online Store"
+     ]
+    }
+   }
+  },
+  "kept_draft": {
+   "NFL-062": {
+    "id": "gid://shopify/Product/15458041299248",
+    "handle": "new-orleans-saints-drew-brees-9-white-jersey",
+    "why": "image_check mismatch (swoosh drawn as a stripe on both sleeves); no adult/kids pair, so nothing links to it"
+   }
+  },
+  "live_links": {
+   "_note": "metafieldsSet sportwear.counterpart on the live side of the 40 pairs, after activation. Before: none of the 40 had a counterpart. Read back both ways: 40 of 40 live -> new, 60 of 60 new -> partner.",
+   "before": {
+    "gid://shopify/Product/15332211130672": {
+     "handle": "arizona-cardinals-marvin-harrison-jr-18-red-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332206805296": {
+     "handle": "baltimore-ravens-derrick-henry-22-purple-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332209721648": {
+     "handle": "carolina-panthers-bryce-young-9-black-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332210901296": {
+     "handle": "chicago-bears-caleb-williams-18-navy-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332204577072": {
+     "handle": "chicago-bears-caleb-williams-18-white-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332207591728": {
+     "handle": "cincinnati-bengals-jamarr-chase-1-black-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332206870832": {
+     "handle": "cincinnati-bengals-joe-burrow-9-orange-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332211589424": {
+     "handle": "cleveland-browns-myles-garrett-95-brown-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332211360048": {
+     "handle": "cleveland-browns-shedeur-sanders-12-brown-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332193599792": {
+     "handle": "dallas-cowboys-ceedee-lamb-88-white-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332194189616": {
+     "handle": "dallas-cowboys-dak-prescott-4-white-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332210540848": {
+     "handle": "denver-broncos-bo-nix-10-orange-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332193730864": {
+     "handle": "green-bay-packers-jordan-love-10-white-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332203135280": {
+     "handle": "houston-texans-cj-stroud-7-navy-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332203921712": {
+     "handle": "indianapolis-colts-jonathan-taylor-28-blue-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332210966832": {
+     "handle": "jacksonville-jaguars-travis-hunter-12-aqua-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332211196208": {
+     "handle": "jacksonville-jaguars-trevor-lawrence-16-aqua-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332193927472": {
+     "handle": "kansas-city-chiefs-patrick-mahomes-15-red-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332194386224": {
+     "handle": "kansas-city-chiefs-patrick-mahomes-15-white-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332194713904": {
+     "handle": "kansas-city-chiefs-travis-kelce-87-red-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332206838064": {
+     "handle": "las-vegas-raiders-ashton-jeanty-2-black-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332210311472": {
+     "handle": "los-angeles-rams-matthew-stafford-9-blue-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332209819952": {
+     "handle": "los-angeles-rams-puka-nacua-12-blue-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332210049328": {
+     "handle": "los-angeles-rams-puka-nacua-12-white-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332203987248": {
+     "handle": "miami-dolphins-devon-achane-28-aqua-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332209590576": {
+     "handle": "new-york-giants-jaxson-dart-6-blue-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332209230128": {
+     "handle": "new-york-giants-malik-nabers-1-white-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332209328432": {
+     "handle": "new-york-jets-garrett-wilson-5-green-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332209557808": {
+     "handle": "new-york-jets-garrett-wilson-5-white-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332194418992": {
+     "handle": "philadelphia-eagles-jalen-hurts-1-green-throwback-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332194877744": {
+     "handle": "philadelphia-eagles-saquon-barkley-26-midnight-green-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332195139888": {
+     "handle": "philadelphia-eagles-saquon-barkley-26-white-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332209000752": {
+     "handle": "pittsburgh-steelers-tj-watt-90-black-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332209131824": {
+     "handle": "pittsburgh-steelers-tj-watt-90-white-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332193763632": {
+     "handle": "san-francisco-49ers-brock-purdy-13-red-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332194451760": {
+     "handle": "san-francisco-49ers-christian-mccaffrey-23-red-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332195107120": {
+     "handle": "san-francisco-49ers-george-kittle-85-red-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332197794096": {
+     "handle": "san-francisco-49ers-joe-montana-16-red-jersey",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332208640304": {
+     "handle": "seattle-seahawks-jaxon-smith-njigba-11-navy-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    },
+    "gid://shopify/Product/15332208869680": {
+     "handle": "seattle-seahawks-jaxon-smith-njigba-11-neon-green-jersey-kids",
+     "status": "ACTIVE",
+     "counterpart": null
+    }
+   },
+   "set": [
+    {
+     "live_handle": "arizona-cardinals-marvin-harrison-jr-18-red-jersey-kids",
+     "live_id": "gid://shopify/Product/15332211130672",
+     "new_handle": "arizona-cardinals-marvin-harrison-jr-18-red-jersey",
+     "new_id": "gid://shopify/Product/15458053030192"
+    },
+    {
+     "live_handle": "baltimore-ravens-derrick-henry-22-purple-jersey",
+     "live_id": "gid://shopify/Product/15332206805296",
+     "new_handle": "baltimore-ravens-derrick-henry-22-purple-jersey-kids",
+     "new_id": "gid://shopify/Product/15458201764144"
+    },
+    {
+     "live_handle": "carolina-panthers-bryce-young-9-black-jersey-kids",
+     "live_id": "gid://shopify/Product/15332209721648",
+     "new_handle": "carolina-panthers-bryce-young-9-black-jersey",
+     "new_id": "gid://shopify/Product/15458126561584"
+    },
+    {
+     "live_handle": "chicago-bears-caleb-williams-18-navy-jersey-kids",
+     "live_id": "gid://shopify/Product/15332210901296",
+     "new_handle": "chicago-bears-caleb-williams-18-navy-jersey",
+     "new_id": "gid://shopify/Product/15458065580336"
+    },
+    {
+     "live_handle": "chicago-bears-caleb-williams-18-white-jersey",
+     "live_id": "gid://shopify/Product/15332204577072",
+     "new_handle": "chicago-bears-caleb-williams-18-white-jersey-kids",
+     "new_id": "gid://shopify/Product/15458199830832"
+    },
+    {
+     "live_handle": "cincinnati-bengals-jamarr-chase-1-black-jersey",
+     "live_id": "gid://shopify/Product/15332207591728",
+     "new_handle": "cincinnati-bengals-jamarr-chase-1-black-jersey-kids",
+     "new_id": "gid://shopify/Product/15458195702064"
+    },
+    {
+     "live_handle": "cincinnati-bengals-joe-burrow-9-orange-jersey",
+     "live_id": "gid://shopify/Product/15332206870832",
+     "new_handle": "cincinnati-bengals-joe-burrow-9-orange-jersey-kids",
+     "new_id": "gid://shopify/Product/15458195669296"
+    },
+    {
+     "live_handle": "cleveland-browns-myles-garrett-95-brown-jersey-kids",
+     "live_id": "gid://shopify/Product/15332211589424",
+     "new_handle": "cleveland-browns-myles-garrett-95-brown-jersey",
+     "new_id": "gid://shopify/Product/15458078425392"
+    },
+    {
+     "live_handle": "cleveland-browns-shedeur-sanders-12-brown-jersey-kids",
+     "live_id": "gid://shopify/Product/15332211360048",
+     "new_handle": "cleveland-browns-shedeur-sanders-12-brown-jersey",
+     "new_id": "gid://shopify/Product/15458168209712"
+    },
+    {
+     "live_handle": "dallas-cowboys-ceedee-lamb-88-white-jersey",
+     "live_id": "gid://shopify/Product/15332193599792",
+     "new_handle": "dallas-cowboys-ceedee-lamb-88-white-jersey-kids",
+     "new_id": "gid://shopify/Product/15458170798384"
+    },
+    {
+     "live_handle": "dallas-cowboys-dak-prescott-4-white-jersey",
+     "live_id": "gid://shopify/Product/15332194189616",
+     "new_handle": "dallas-cowboys-dak-prescott-4-white-jersey-kids",
+     "new_id": "gid://shopify/Product/15458171093296"
+    },
+    {
+     "live_handle": "denver-broncos-bo-nix-10-orange-jersey",
+     "live_id": "gid://shopify/Product/15332210540848",
+     "new_handle": "denver-broncos-bo-nix-10-orange-jersey-kids",
+     "new_id": "gid://shopify/Product/15458047066416"
+    },
+    {
+     "live_handle": "green-bay-packers-jordan-love-10-white-jersey",
+     "live_id": "gid://shopify/Product/15332193730864",
+     "new_handle": "green-bay-packers-jordan-love-10-white-jersey-kids",
+     "new_id": "gid://shopify/Product/15458195767600"
+    },
+    {
+     "live_handle": "houston-texans-cj-stroud-7-navy-jersey",
+     "live_id": "gid://shopify/Product/15332203135280",
+     "new_handle": "houston-texans-cj-stroud-7-navy-jersey-kids",
+     "new_id": "gid://shopify/Product/15458190983472"
+    },
+    {
+     "live_handle": "indianapolis-colts-jonathan-taylor-28-blue-jersey",
+     "live_id": "gid://shopify/Product/15332203921712",
+     "new_handle": "indianapolis-colts-jonathan-taylor-28-blue-jersey-kids",
+     "new_id": "gid://shopify/Product/15458190917936"
+    },
+    {
+     "live_handle": "jacksonville-jaguars-travis-hunter-12-aqua-jersey",
+     "live_id": "gid://shopify/Product/15332210966832",
+     "new_handle": "jacksonville-jaguars-travis-hunter-12-aqua-jersey-kids",
+     "new_id": "gid://shopify/Product/15458191409456"
+    },
+    {
+     "live_handle": "jacksonville-jaguars-trevor-lawrence-16-aqua-jersey-kids",
+     "live_id": "gid://shopify/Product/15332211196208",
+     "new_handle": "jacksonville-jaguars-trevor-lawrence-16-aqua-jersey",
+     "new_id": "gid://shopify/Product/15458157527344"
+    },
+    {
+     "live_handle": "kansas-city-chiefs-patrick-mahomes-15-red-jersey",
+     "live_id": "gid://shopify/Product/15332193927472",
+     "new_handle": "kansas-city-chiefs-patrick-mahomes-15-red-jersey-kids",
+     "new_id": "gid://shopify/Product/15458200322352"
+    },
+    {
+     "live_handle": "kansas-city-chiefs-patrick-mahomes-15-white-jersey",
+     "live_id": "gid://shopify/Product/15332194386224",
+     "new_handle": "kansas-city-chiefs-patrick-mahomes-15-white-jersey-kids",
+     "new_id": "gid://shopify/Product/15458200453424"
+    },
+    {
+     "live_handle": "kansas-city-chiefs-travis-kelce-87-red-jersey",
+     "live_id": "gid://shopify/Product/15332194713904",
+     "new_handle": "kansas-city-chiefs-travis-kelce-87-red-jersey-kids",
+     "new_id": "gid://shopify/Product/15458189345072"
+    },
+    {
+     "live_handle": "las-vegas-raiders-ashton-jeanty-2-black-jersey-kids",
+     "live_id": "gid://shopify/Product/15332206838064",
+     "new_handle": "las-vegas-raiders-ashton-jeanty-2-black-jersey",
+     "new_id": "gid://shopify/Product/15458064236848"
+    },
+    {
+     "live_handle": "los-angeles-rams-matthew-stafford-9-blue-jersey-kids",
+     "live_id": "gid://shopify/Product/15332210311472",
+     "new_handle": "los-angeles-rams-matthew-stafford-9-blue-jersey",
+     "new_id": "gid://shopify/Product/15458092679472"
+    },
+    {
+     "live_handle": "los-angeles-rams-puka-nacua-12-blue-jersey-kids",
+     "live_id": "gid://shopify/Product/15332209819952",
+     "new_handle": "los-angeles-rams-puka-nacua-12-blue-jersey",
+     "new_id": "gid://shopify/Product/15458153922864"
+    },
+    {
+     "live_handle": "los-angeles-rams-puka-nacua-12-white-jersey-kids",
+     "live_id": "gid://shopify/Product/15332210049328",
+     "new_handle": "los-angeles-rams-puka-nacua-12-white-jersey",
+     "new_id": "gid://shopify/Product/15458154217776"
+    },
+    {
+     "live_handle": "miami-dolphins-devon-achane-28-aqua-jersey",
+     "live_id": "gid://shopify/Product/15332203987248",
+     "new_handle": "miami-dolphins-devon-achane-28-aqua-jersey-kids",
+     "new_id": "gid://shopify/Product/15458200158512"
+    },
+    {
+     "live_handle": "new-york-giants-jaxson-dart-6-blue-jersey-kids",
+     "live_id": "gid://shopify/Product/15332209590576",
+     "new_handle": "new-york-giants-jaxson-dart-6-blue-jersey",
+     "new_id": "gid://shopify/Product/15458158018864"
+    },
+    {
+     "live_handle": "new-york-giants-malik-nabers-1-white-jersey",
+     "live_id": "gid://shopify/Product/15332209230128",
+     "new_handle": "new-york-giants-malik-nabers-1-white-jersey-kids",
+     "new_id": "gid://shopify/Product/15458151924016"
+    },
+    {
+     "live_handle": "new-york-jets-garrett-wilson-5-green-jersey-kids",
+     "live_id": "gid://shopify/Product/15332209328432",
+     "new_handle": "new-york-jets-garrett-wilson-5-green-jersey",
+     "new_id": "gid://shopify/Product/15458160902448"
+    },
+    {
+     "live_handle": "new-york-jets-garrett-wilson-5-white-jersey-kids",
+     "live_id": "gid://shopify/Product/15332209557808",
+     "new_handle": "new-york-jets-garrett-wilson-5-white-jersey",
+     "new_id": "gid://shopify/Product/15458125742384"
+    },
+    {
+     "live_handle": "philadelphia-eagles-jalen-hurts-1-green-throwback-jersey",
+     "live_id": "gid://shopify/Product/15332194418992",
+     "new_handle": "philadelphia-eagles-jalen-hurts-1-green-throwback-jersey-kids",
+     "new_id": "gid://shopify/Product/15458189377840"
+    },
+    {
+     "live_handle": "philadelphia-eagles-saquon-barkley-26-midnight-green-jersey",
+     "live_id": "gid://shopify/Product/15332194877744",
+     "new_handle": "philadelphia-eagles-saquon-barkley-26-midnight-green-jersey-kids",
+     "new_id": "gid://shopify/Product/15458189541680"
+    },
+    {
+     "live_handle": "philadelphia-eagles-saquon-barkley-26-white-jersey",
+     "live_id": "gid://shopify/Product/15332195139888",
+     "new_handle": "philadelphia-eagles-saquon-barkley-26-white-jersey-kids",
+     "new_id": "gid://shopify/Product/15458199732528"
+    },
+    {
+     "live_handle": "pittsburgh-steelers-tj-watt-90-black-jersey",
+     "live_id": "gid://shopify/Product/15332209000752",
+     "new_handle": "pittsburgh-steelers-tj-watt-90-black-jersey-kids",
+     "new_id": "gid://shopify/Product/15458183708976"
+    },
+    {
+     "live_handle": "pittsburgh-steelers-tj-watt-90-white-jersey",
+     "live_id": "gid://shopify/Product/15332209131824",
+     "new_handle": "pittsburgh-steelers-tj-watt-90-white-jersey-kids",
+     "new_id": "gid://shopify/Product/15458184167728"
+    },
+    {
+     "live_handle": "san-francisco-49ers-brock-purdy-13-red-jersey",
+     "live_id": "gid://shopify/Product/15332193763632",
+     "new_handle": "san-francisco-49ers-brock-purdy-13-red-jersey-kids",
+     "new_id": "gid://shopify/Product/15458141897008"
+    },
+    {
+     "live_handle": "san-francisco-49ers-christian-mccaffrey-23-red-jersey",
+     "live_id": "gid://shopify/Product/15332194451760",
+     "new_handle": "san-francisco-49ers-christian-mccaffrey-23-red-jersey-kids",
+     "new_id": "gid://shopify/Product/15458142159152"
+    },
+    {
+     "live_handle": "san-francisco-49ers-george-kittle-85-red-jersey",
+     "live_id": "gid://shopify/Product/15332195107120",
+     "new_handle": "san-francisco-49ers-george-kittle-85-red-jersey-kids",
+     "new_id": "gid://shopify/Product/15458157560112"
+    },
+    {
+     "live_handle": "san-francisco-49ers-joe-montana-16-red-jersey",
+     "live_id": "gid://shopify/Product/15332197794096",
+     "new_handle": "san-francisco-49ers-joe-montana-16-red-jersey-kids",
+     "new_id": "gid://shopify/Product/15458157855024"
+    },
+    {
+     "live_handle": "seattle-seahawks-jaxon-smith-njigba-11-navy-jersey-kids",
+     "live_id": "gid://shopify/Product/15332208640304",
+     "new_handle": "seattle-seahawks-jaxon-smith-njigba-11-navy-jersey",
+     "new_id": "gid://shopify/Product/15458152022320"
+    },
+    {
+     "live_handle": "seattle-seahawks-jaxon-smith-njigba-11-neon-green-jersey-kids",
+     "live_id": "gid://shopify/Product/15332208869680",
+     "new_handle": "seattle-seahawks-jaxon-smith-njigba-11-neon-green-jersey",
+     "new_id": "gid://shopify/Product/15458163982640"
+    }
+   ]
+  },
+  "collections": {
+   "_note": "The NFL collections are SMART collections sorted by hand (sortOrder MANUAL), not manual collections: membership follows the tags (nothing can be added by hand), only the order is set. Expected memberships were computed from every collection's rules and read back per product (Product.collections): 108 of 108 as expected, the same set as the live 191: new, best-sellers, nfl, nfl-jerseys, the team page, and for kids also kids and nfl-jerseys-kids. No NFL player collections exist (the player collections are basketball), and retro requires sport:basketball, so NFL throwbacks are in no retro collection, as before.",
+   "memberships": {
+    "NFL-001": {
+     "handle": "miami-dolphins-dan-marino-13-white-jersey",
+     "collections": [
+      "best-sellers",
+      "miami-dolphins",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-002": {
+     "handle": "las-vegas-raiders-ashton-jeanty-2-black-jersey",
+     "collections": [
+      "best-sellers",
+      "las-vegas-raiders",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-003": {
+     "handle": "las-vegas-raiders-bo-jackson-34-black-jersey",
+     "collections": [
+      "best-sellers",
+      "las-vegas-raiders",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-004": {
+     "handle": "baltimore-ravens-lamar-jackson-8-black-jersey",
+     "collections": [
+      "baltimore-ravens",
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-005": {
+     "handle": "baltimore-ravens-zay-flowers-4-white-jersey",
+     "collections": [
+      "baltimore-ravens",
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-006": {
+     "handle": "chicago-bears-caleb-williams-18-navy-jersey",
+     "collections": [
+      "best-sellers",
+      "chicago-bears",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-007": {
+     "handle": "chicago-bears-caleb-williams-18-orange-jersey",
+     "collections": [
+      "best-sellers",
+      "chicago-bears",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-008": {
+     "handle": "chicago-bears-walter-payton-34-navy-jersey",
+     "collections": [
+      "best-sellers",
+      "chicago-bears",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-009": {
+     "handle": "chicago-bears-rome-odunze-15-navy-jersey",
+     "collections": [
+      "best-sellers",
+      "chicago-bears",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-010": {
+     "handle": "chicago-bears-rome-odunze-15-white-jersey",
+     "collections": [
+      "best-sellers",
+      "chicago-bears",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-011": {
+     "handle": "chicago-bears-colston-loveland-84-navy-jersey",
+     "collections": [
+      "best-sellers",
+      "chicago-bears",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-012": {
+     "handle": "chicago-bears-luther-burden-iii-10-navy-jersey",
+     "collections": [
+      "best-sellers",
+      "chicago-bears",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-013": {
+     "handle": "los-angeles-rams-puka-nacua-12-blue-jersey",
+     "collections": [
+      "best-sellers",
+      "los-angeles-rams",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-014": {
+     "handle": "los-angeles-rams-puka-nacua-12-white-jersey",
+     "collections": [
+      "best-sellers",
+      "los-angeles-rams",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-015": {
+     "handle": "los-angeles-rams-puka-nacua-12-blue-throwback-jersey",
+     "collections": [
+      "best-sellers",
+      "los-angeles-rams",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-016": {
+     "handle": "los-angeles-rams-matthew-stafford-9-blue-jersey",
+     "collections": [
+      "best-sellers",
+      "los-angeles-rams",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-017": {
+     "handle": "los-angeles-rams-matthew-stafford-9-white-jersey",
+     "collections": [
+      "best-sellers",
+      "los-angeles-rams",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-018": {
+     "handle": "los-angeles-rams-aaron-donald-99-blue-jersey",
+     "collections": [
+      "best-sellers",
+      "los-angeles-rams",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-019": {
+     "handle": "new-york-jets-garrett-wilson-5-green-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-york-jets",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-020": {
+     "handle": "new-york-jets-garrett-wilson-5-white-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-york-jets",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-021": {
+     "handle": "new-york-jets-garrett-wilson-5-black-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-york-jets",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-022": {
+     "handle": "carolina-panthers-bryce-young-9-black-jersey",
+     "collections": [
+      "best-sellers",
+      "carolina-panthers",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-023": {
+     "handle": "carolina-panthers-bryce-young-9-light-blue-jersey",
+     "collections": [
+      "best-sellers",
+      "carolina-panthers",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-024": {
+     "handle": "carolina-panthers-tetairoa-mcmillan-4-white-jersey",
+     "collections": [
+      "best-sellers",
+      "carolina-panthers",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-025": {
+     "handle": "denver-broncos-bo-nix-10-white-jersey",
+     "collections": [
+      "best-sellers",
+      "denver-broncos",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-026": {
+     "handle": "denver-broncos-bo-nix-10-navy-jersey",
+     "collections": [
+      "best-sellers",
+      "denver-broncos",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-027": {
+     "handle": "denver-broncos-patrick-surtain-ii-2-orange-jersey",
+     "collections": [
+      "best-sellers",
+      "denver-broncos",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-028": {
+     "handle": "denver-broncos-jaylen-waddle-17-orange-jersey",
+     "collections": [
+      "best-sellers",
+      "denver-broncos",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-029": {
+     "handle": "denver-broncos-courtland-sutton-14-orange-jersey",
+     "collections": [
+      "best-sellers",
+      "denver-broncos",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-030": {
+     "handle": "denver-broncos-john-elway-7-orange-jersey",
+     "collections": [
+      "best-sellers",
+      "denver-broncos",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-033": {
+     "handle": "washington-commanders-jayden-daniels-5-black-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "washington-commanders"
+     ]
+    },
+    "NFL-034": {
+     "handle": "washington-commanders-jayden-daniels-5-burgundy-throwback-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "washington-commanders"
+     ]
+    },
+    "NFL-038": {
+     "handle": "jacksonville-jaguars-trevor-lawrence-16-aqua-jersey",
+     "collections": [
+      "best-sellers",
+      "jacksonville-jaguars",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-040": {
+     "handle": "cleveland-browns-myles-garrett-95-brown-jersey",
+     "collections": [
+      "best-sellers",
+      "cleveland-browns",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-041": {
+     "handle": "cleveland-browns-myles-garrett-95-white-jersey",
+     "collections": [
+      "best-sellers",
+      "cleveland-browns",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-042": {
+     "handle": "cleveland-browns-shedeur-sanders-12-brown-jersey",
+     "collections": [
+      "best-sellers",
+      "cleveland-browns",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-043": {
+     "handle": "cleveland-browns-shedeur-sanders-12-white-jersey",
+     "collections": [
+      "best-sellers",
+      "cleveland-browns",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-044": {
+     "handle": "cleveland-browns-quinshon-judkins-10-brown-jersey",
+     "collections": [
+      "best-sellers",
+      "cleveland-browns",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-045": {
+     "handle": "tampa-bay-buccaneers-baker-mayfield-6-red-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "tampa-bay-buccaneers"
+     ]
+    },
+    "NFL-046": {
+     "handle": "tampa-bay-buccaneers-baker-mayfield-6-white-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "tampa-bay-buccaneers"
+     ]
+    },
+    "NFL-047": {
+     "handle": "tampa-bay-buccaneers-baker-mayfield-6-orange-throwback-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "tampa-bay-buccaneers"
+     ]
+    },
+    "NFL-048": {
+     "handle": "tampa-bay-buccaneers-emeka-egbuka-2-red-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "tampa-bay-buccaneers"
+     ]
+    },
+    "NFL-049": {
+     "handle": "tampa-bay-buccaneers-tom-brady-12-red-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "tampa-bay-buccaneers"
+     ]
+    },
+    "NFL-050": {
+     "handle": "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "tampa-bay-buccaneers"
+     ]
+    },
+    "NFL-051": {
+     "handle": "tampa-bay-buccaneers-mike-evans-13-red-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "tampa-bay-buccaneers"
+     ]
+    },
+    "NFL-052": {
+     "handle": "new-york-giants-malik-nabers-1-blue-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-york-giants",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-053": {
+     "handle": "new-york-giants-malik-nabers-1-blue-throwback-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-york-giants",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-054": {
+     "handle": "new-york-giants-jaxson-dart-6-blue-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-york-giants",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-055": {
+     "handle": "new-york-giants-jaxson-dart-6-white-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-york-giants",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-056": {
+     "handle": "new-york-giants-abdul-carter-51-blue-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-york-giants",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-057": {
+     "handle": "new-york-giants-cam-skattebo-44-blue-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-york-giants",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-058": {
+     "handle": "new-orleans-saints-alvin-kamara-41-black-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-orleans-saints",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-059": {
+     "handle": "new-orleans-saints-alvin-kamara-41-white-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-orleans-saints",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-060": {
+     "handle": "new-orleans-saints-chris-olave-12-black-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-orleans-saints",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-061": {
+     "handle": "new-orleans-saints-drew-brees-9-black-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-orleans-saints",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-063": {
+     "handle": "new-orleans-saints-tyler-shough-6-black-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "new-orleans-saints",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-064": {
+     "handle": "arizona-cardinals-marvin-harrison-jr-18-red-jersey",
+     "collections": [
+      "arizona-cardinals",
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-065": {
+     "handle": "arizona-cardinals-marvin-harrison-jr-18-white-jersey",
+     "collections": [
+      "arizona-cardinals",
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-066": {
+     "handle": "arizona-cardinals-marvin-harrison-jr-18-black-jersey",
+     "collections": [
+      "arizona-cardinals",
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-067": {
+     "handle": "arizona-cardinals-kyler-murray-1-red-jersey",
+     "collections": [
+      "arizona-cardinals",
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys"
+     ]
+    },
+    "NFL-068": {
+     "handle": "tennessee-titans-cam-ward-1-navy-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "tennessee-titans"
+     ]
+    },
+    "NFL-069": {
+     "handle": "tennessee-titans-cam-ward-1-light-blue-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "tennessee-titans"
+     ]
+    },
+    "NFL-070": {
+     "handle": "tennessee-titans-cam-ward-1-white-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "tennessee-titans"
+     ]
+    },
+    "NFL-071": {
+     "handle": "tennessee-titans-jeffery-simmons-98-light-blue-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "tennessee-titans"
+     ]
+    },
+    "NFL-072": {
+     "handle": "seattle-seahawks-sam-darnold-14-neon-green-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "seattle-seahawks"
+     ]
+    },
+    "NFL-073": {
+     "handle": "seattle-seahawks-jaxon-smith-njigba-11-navy-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "seattle-seahawks"
+     ]
+    },
+    "NFL-074": {
+     "handle": "seattle-seahawks-jaxon-smith-njigba-11-white-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "seattle-seahawks"
+     ]
+    },
+    "NFL-075": {
+     "handle": "seattle-seahawks-jaxon-smith-njigba-11-neon-green-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "seattle-seahawks"
+     ]
+    },
+    "NFL-076": {
+     "handle": "seattle-seahawks-kenneth-walker-iii-9-navy-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "seattle-seahawks"
+     ]
+    },
+    "NFL-077": {
+     "handle": "seattle-seahawks-devon-witherspoon-21-navy-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "seattle-seahawks"
+     ]
+    },
+    "NFL-078": {
+     "handle": "seattle-seahawks-cooper-kupp-10-navy-jersey",
+     "collections": [
+      "best-sellers",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "seattle-seahawks"
+     ]
+    },
+    "NFL-079": {
+     "handle": "philadelphia-eagles-jalen-hurts-1-green-throwback-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "philadelphia-eagles"
+     ]
+    },
+    "NFL-080": {
+     "handle": "philadelphia-eagles-saquon-barkley-26-midnight-green-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "philadelphia-eagles"
+     ]
+    },
+    "NFL-081": {
+     "handle": "philadelphia-eagles-saquon-barkley-26-white-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "philadelphia-eagles"
+     ]
+    },
+    "NFL-082": {
+     "handle": "chicago-bears-caleb-williams-18-white-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "chicago-bears",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-083": {
+     "handle": "chicago-bears-walter-payton-34-navy-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "chicago-bears",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-084": {
+     "handle": "miami-dolphins-devon-achane-28-aqua-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "miami-dolphins",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-085": {
+     "handle": "kansas-city-chiefs-patrick-mahomes-15-red-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kansas-city-chiefs",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-086": {
+     "handle": "kansas-city-chiefs-patrick-mahomes-15-white-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kansas-city-chiefs",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-087": {
+     "handle": "kansas-city-chiefs-travis-kelce-87-red-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kansas-city-chiefs",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-089": {
+     "handle": "new-york-giants-malik-nabers-1-blue-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "new-york-giants",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-090": {
+     "handle": "new-york-giants-malik-nabers-1-white-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "new-york-giants",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-091": {
+     "handle": "new-orleans-saints-alvin-kamara-41-black-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "new-orleans-saints",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-092": {
+     "handle": "new-orleans-saints-alvin-kamara-41-white-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "new-orleans-saints",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-093": {
+     "handle": "new-orleans-saints-chris-olave-12-black-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "new-orleans-saints",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-094": {
+     "handle": "denver-broncos-bo-nix-10-orange-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "denver-broncos",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-095": {
+     "handle": "denver-broncos-bo-nix-10-white-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "denver-broncos",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-096": {
+     "handle": "denver-broncos-patrick-surtain-ii-2-orange-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "denver-broncos",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-097": {
+     "handle": "tennessee-titans-cam-ward-1-light-blue-throwback-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "tennessee-titans"
+     ]
+    },
+    "NFL-098": {
+     "handle": "tampa-bay-buccaneers-tom-brady-12-red-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "tampa-bay-buccaneers"
+     ]
+    },
+    "NFL-099": {
+     "handle": "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "tampa-bay-buccaneers"
+     ]
+    },
+    "NFL-100": {
+     "handle": "tampa-bay-buccaneers-baker-mayfield-6-red-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "tampa-bay-buccaneers"
+     ]
+    },
+    "NFL-101": {
+     "handle": "san-francisco-49ers-brock-purdy-13-red-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "san-francisco-49ers"
+     ]
+    },
+    "NFL-102": {
+     "handle": "san-francisco-49ers-christian-mccaffrey-23-red-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "san-francisco-49ers"
+     ]
+    },
+    "NFL-103": {
+     "handle": "san-francisco-49ers-george-kittle-85-red-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "san-francisco-49ers"
+     ]
+    },
+    "NFL-104": {
+     "handle": "san-francisco-49ers-joe-montana-16-red-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "san-francisco-49ers"
+     ]
+    },
+    "NFL-105": {
+     "handle": "dallas-cowboys-ceedee-lamb-88-white-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "dallas-cowboys",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-106": {
+     "handle": "dallas-cowboys-dak-prescott-4-white-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "dallas-cowboys",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-107": {
+     "handle": "pittsburgh-steelers-tj-watt-90-black-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "pittsburgh-steelers"
+     ]
+    },
+    "NFL-108": {
+     "handle": "pittsburgh-steelers-tj-watt-90-white-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "pittsburgh-steelers"
+     ]
+    },
+    "NFL-109": {
+     "handle": "jacksonville-jaguars-travis-hunter-12-aqua-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "jacksonville-jaguars",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-110": {
+     "handle": "washington-commanders-jayden-daniels-5-burgundy-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids",
+      "washington-commanders"
+     ]
+    },
+    "NFL-113": {
+     "handle": "indianapolis-colts-jonathan-taylor-28-blue-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "indianapolis-colts",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-114": {
+     "handle": "houston-texans-cj-stroud-7-navy-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "houston-texans",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-115": {
+     "handle": "cincinnati-bengals-joe-burrow-9-orange-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "cincinnati-bengals",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-116": {
+     "handle": "cincinnati-bengals-jamarr-chase-1-black-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "cincinnati-bengals",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-117": {
+     "handle": "green-bay-packers-jordan-love-10-white-jersey-kids",
+     "collections": [
+      "best-sellers",
+      "green-bay-packers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    },
+    "NFL-118": {
+     "handle": "baltimore-ravens-derrick-henry-22-purple-jersey-kids",
+     "collections": [
+      "baltimore-ravens",
+      "best-sellers",
+      "kids",
+      "new",
+      "nfl",
+      "nfl-jerseys",
+      "nfl-jerseys-kids"
+     ]
+    }
+   },
+   "storefront_counts_after": {
+    "nfl": 299,
+    "nfl-jerseys": 299,
+    "nfl-jerseys-kids": 89,
+    "new-orleans-saints": 8,
+    "tampa-bay-buccaneers": 10,
+    "tennessee-titans": 5,
+    "washington-commanders": 3
+   },
+   "order": {
+    "_note": "scripts/catalog/collection-order.py fetch/plan, then collectionReorderProducts for the NFL collections only (another agent works on others), each job waited for. collection-order.py now ranks the 28.11 jerseys from status.json (picks order, stars first). tampa-bay-buccaneers came out with its two first jerseys at the end; it was set again with absolute positions (tampa_fix). check afterwards: nfl, nfl-jerseys, nfl-jerseys-kids and all 32 team pages in order.",
+    "applied": {
+     "nfl": {
+      "id": "gid://shopify/Collection/513263272240",
+      "moves": 288,
+      "jobs": [
+       "gid://shopify/Job/9bb5e949-730f-461d-bc48-9f588d7fd4ee",
+       "gid://shopify/Job/4a248315-c141-4d65-b948-37cf71e4f6b5"
+      ]
+     },
+     "nfl-jerseys": {
+      "id": "gid://shopify/Collection/513263305008",
+      "moves": 288,
+      "jobs": [
+       "gid://shopify/Job/1408dd89-3285-404a-a7bc-c389b0705716",
+       "gid://shopify/Job/5fef8e6f-626a-4e0b-be00-99b9c5dbef0d"
+      ]
+     },
+     "nfl-jerseys-kids": {
+      "id": "gid://shopify/Collection/513263337776",
+      "moves": 89,
+      "jobs": [
+       "gid://shopify/Job/4b76aba9-7269-4395-a271-8b2bb512b27a"
+      ]
+     },
+     "arizona-cardinals": {
+      "id": "gid://shopify/Collection/513263370544",
+      "moves": 5,
+      "jobs": [
+       "gid://shopify/Job/70c75e22-700a-4dbe-9a71-745f8b8d6057"
+      ]
+     },
+     "baltimore-ravens": {
+      "id": "gid://shopify/Collection/513263436080",
+      "moves": 11,
+      "jobs": [
+       "gid://shopify/Job/ce669f5f-6828-4267-83fa-fa2babbb1530"
+      ]
+     },
+     "carolina-panthers": {
+      "id": "gid://shopify/Collection/513263501616",
+      "moves": 6,
+      "jobs": [
+       "gid://shopify/Job/8379b093-1704-458d-999f-e0cba8f8fa64"
+      ]
+     },
+     "chicago-bears": {
+      "id": "gid://shopify/Collection/513263534384",
+      "moves": 11,
+      "jobs": [
+       "gid://shopify/Job/5feb0e48-7c31-4283-a646-2ade5113b785"
+      ]
+     },
+     "cleveland-browns": {
+      "id": "gid://shopify/Collection/513263599920",
+      "moves": 7,
+      "jobs": [
+       "gid://shopify/Job/43e783a4-92be-4dd4-8190-c9595395da6b"
+      ]
+     },
+     "dallas-cowboys": {
+      "id": "gid://shopify/Collection/513263632688",
+      "moves": 3,
+      "jobs": [
+       "gid://shopify/Job/410f3479-1617-475d-9452-fe91ebb8fbab"
+      ]
+     },
+     "denver-broncos": {
+      "id": "gid://shopify/Collection/513263665456",
+      "moves": 10,
+      "jobs": [
+       "gid://shopify/Job/ced70fd1-c038-48b7-8410-6aa42772e7a6"
+      ]
+     },
+     "green-bay-packers": {
+      "id": "gid://shopify/Collection/513263730992",
+      "moves": 2,
+      "jobs": [
+       "gid://shopify/Job/980057db-31b3-4a4f-bbad-d9a30e0d779b"
+      ]
+     },
+     "houston-texans": {
+      "id": "gid://shopify/Collection/513263763760",
+      "moves": 3,
+      "jobs": [
+       "gid://shopify/Job/975c4bfc-61f4-4ce0-a55d-d27406461cc4"
+      ]
+     },
+     "indianapolis-colts": {
+      "id": "gid://shopify/Collection/513263796528",
+      "moves": 2,
+      "jobs": [
+       "gid://shopify/Job/e689d923-39d2-46bb-83ac-f5e0f9a0d595"
+      ]
+     },
+     "jacksonville-jaguars": {
+      "id": "gid://shopify/Collection/513263829296",
+      "moves": 3,
+      "jobs": [
+       "gid://shopify/Job/0a77d768-61e0-4006-a992-ca6e55cd6421"
+      ]
+     },
+     "las-vegas-raiders": {
+      "id": "gid://shopify/Collection/513263894832",
+      "moves": 10,
+      "jobs": [
+       "gid://shopify/Job/7c99dd5c-7f3f-491c-a69a-18959e6955d8"
+      ]
+     },
+     "los-angeles-rams": {
+      "id": "gid://shopify/Collection/513263960368",
+      "moves": 9,
+      "jobs": [
+       "gid://shopify/Job/673432db-debd-4c70-b155-3dfaf667addb"
+      ]
+     },
+     "miami-dolphins": {
+      "id": "gid://shopify/Collection/513263993136",
+      "moves": 7,
+      "jobs": [
+       "gid://shopify/Job/9c002012-f8a0-4c7e-910e-bb15a07a9e93"
+      ]
+     },
+     "new-york-giants": {
+      "id": "gid://shopify/Collection/513264189744",
+      "moves": 11,
+      "jobs": [
+       "gid://shopify/Job/da8454b9-ea62-4b9d-8281-ee7b1729133c"
+      ]
+     },
+     "new-york-jets": {
+      "id": "gid://shopify/Collection/513264222512",
+      "moves": 7,
+      "jobs": [
+       "gid://shopify/Job/df21d3c2-ce39-418c-9e7c-ee8aed39dcd6"
+      ]
+     },
+     "pittsburgh-steelers": {
+      "id": "gid://shopify/Collection/513264288048",
+      "moves": 3,
+      "jobs": [
+       "gid://shopify/Job/1be03b78-7682-41dc-b6c4-87ebcf80dc5e"
+      ]
+     },
+     "seattle-seahawks": {
+      "id": "gid://shopify/Collection/513264353584",
+      "moves": 10,
+      "jobs": [
+       "gid://shopify/Job/400b00ea-1540-4be7-a2cd-8ec6a155a3ed"
+      ]
+     },
+     "tampa-bay-buccaneers": {
+      "id": "gid://shopify/Collection/513264386352",
+      "moves": 8,
+      "jobs": [
+       "gid://shopify/Job/96f586dd-af3c-4693-9701-c0b4578a7ab9"
+      ]
+     },
+     "tennessee-titans": {
+      "id": "gid://shopify/Collection/513264419120",
+      "moves": 5,
+      "jobs": [
+       "gid://shopify/Job/d1e72286-612e-439d-9cf3-b8a0f572deee"
+      ]
+     }
+    },
+    "tampa_fix": {
+     "want": [
+      "חולצת פוטבול טמפה ביי באקנירס בייקר מייפילד מספר 6 אדום",
+      "חולצת פוטבול טמפה ביי באקנירס בייקר מייפילד מספר 6 לבן",
+      "חולצת פוטבול טמפה ביי באקנירס בייקר מייפילד מספר 6 כתום רטרו",
+      "חולצת פוטבול טמפה ביי באקנירס אמקה אגבוקה מספר 2 אדום",
+      "חולצת פוטבול טמפה ביי באקנירס טום בריידי מספר 12 אדום",
+      "חולצת פוטבול טמפה ביי באקנירס טום בריידי מספר 12 כתום רטרו",
+      "חולצת פוטבול טמפה ביי באקנירס מייק אוונס מספר 13 אדום",
+      "חולצת פוטבול טמפה ביי באקנירס טום בריידי מספר 12 אדום – ילדים",
+      "חולצת פוטבול טמפה ביי באקנירס טום בריידי מספר 12 כתום רטרו – ילדים",
+      "חולצת פוטבול טמפה ביי באקנירס בייקר מייפילד מספר 6 אדום – ילדים"
+     ],
+     "moves": [
+      {
+       "id": "gid://shopify/Product/15458120401200",
+       "newPosition": "0"
+      },
+      {
+       "id": "gid://shopify/Product/15458091630896",
+       "newPosition": "1"
+      },
+      {
+       "id": "gid://shopify/Product/15458091991344",
+       "newPosition": "2"
+      },
+      {
+       "id": "gid://shopify/Product/15458111029552",
+       "newPosition": "3"
+      },
+      {
+       "id": "gid://shopify/Product/15458111324464",
+       "newPosition": "4"
+      },
+      {
+       "id": "gid://shopify/Product/15458128036144",
+       "newPosition": "5"
+      },
+      {
+       "id": "gid://shopify/Product/15458127610160",
+       "newPosition": "6"
+      },
+      {
+       "id": "gid://shopify/Product/15458118402352",
+       "newPosition": "7"
+      },
+      {
+       "id": "gid://shopify/Product/15458097398064",
+       "newPosition": "8"
+      },
+      {
+       "id": "gid://shopify/Product/15458097856816",
+       "newPosition": "9"
+      }
+     ]
+    },
+    "not_touched": "kids (also holds the NFL kids jerseys) and other non-NFL collections are reported NOT in order by check; left to the agent working on them."
+   },
+   "collector_cards_missing": {
+    "_note": "sportwear.card_image, card_color and card_mark are not set on these 4 team collections (the other 28 have all three). Not invented: they need the owner's images.",
+    "collections": {
+     "new-orleans-saints": "gid://shopify/Collection/513264156976",
+     "tampa-bay-buccaneers": "gid://shopify/Collection/513264386352",
+     "tennessee-titans": "gid://shopify/Collection/513264419120",
+     "washington-commanders": "gid://shopify/Collection/513264451888"
+    }
+   },
+   "menu": "No change needed: main-menu > NFL > חולצות NFL already lists all 32 team pages (Saints, Buccaneers, Titans and Commanders included); חולצות NFL לילדים and the footer link were already there."
+  },
+  "filters": {
+   "_note": "Re-index: tagsAdd then tagsRemove 'sw-reindex' on the 108 (aliased, 25 a request); none of the 108 keeps the tag. productsCount(tag:sw-reindex) read 1,094 afterwards: those are basketball products of another agent's run in progress, not ours. Storefront /collections/nfl-jerseys with filter.p.m.sportwear.* in he, /en and /ar: product handles found (page 1).",
+   "checks": {
+    "/ team_handle=washington-commanders": [
+     "washington-commanders-jayden-daniels-5-black-jersey",
+     "washington-commanders-jayden-daniels-5-burgundy-jersey-kids",
+     "washington-commanders-jayden-daniels-5-burgundy-throwback-jersey"
+    ],
+    "/ team_handle=tampa-bay-buccaneers": [
+     "tampa-bay-buccaneers-baker-mayfield-6-orange-throwback-jersey",
+     "tampa-bay-buccaneers-baker-mayfield-6-red-jersey",
+     "tampa-bay-buccaneers-baker-mayfield-6-red-jersey-kids",
+     "tampa-bay-buccaneers-baker-mayfield-6-white-jersey",
+     "tampa-bay-buccaneers-emeka-egbuka-2-red-jersey",
+     "tampa-bay-buccaneers-mike-evans-13-red-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey-kids",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey-kids"
+    ],
+    "/ player=tom-brady": [
+     "new-england-patriots-tom-brady-12-navy-jersey",
+     "new-england-patriots-tom-brady-12-navy-jersey-kids",
+     "new-england-patriots-tom-brady-12-red-throwback-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey-kids",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey-kids"
+    ],
+    "/ player=alvin-kamara": [
+     "new-orleans-saints-alvin-kamara-41-black-jersey",
+     "new-orleans-saints-alvin-kamara-41-black-jersey-kids",
+     "new-orleans-saints-alvin-kamara-41-white-jersey",
+     "new-orleans-saints-alvin-kamara-41-white-jersey-kids"
+    ],
+    "/ audience=kids": [
+     "baltimore-ravens-lamar-jackson-8-purple-jersey-kids",
+     "buffalo-bills-josh-allen-17-blue-jersey-kids",
+     "chicago-bears-caleb-williams-18-navy-jersey-kids",
+     "cincinnati-bengals-joe-burrow-9-black-jersey-kids",
+     "dallas-cowboys-ceedee-lamb-88-white-jersey-kids",
+     "denver-broncos-bo-nix-10-orange-jersey-kids",
+     "detroit-lions-amon-ra-st-brown-14-blue-jersey-kids",
+     "green-bay-packers-jordan-love-10-green-jersey-kids",
+     "houston-texans-cj-stroud-7-navy-jersey-kids",
+     "kansas-city-chiefs-patrick-mahomes-15-red-jersey-kids",
+     "las-vegas-raiders-ashton-jeanty-2-black-jersey-kids",
+     "los-angeles-chargers-justin-herbert-10-powder-blue-jersey-kids",
+     "los-angeles-rams-puka-nacua-12-blue-jersey-kids",
+     "miami-dolphins-devon-achane-28-aqua-jersey-kids",
+     "minnesota-vikings-justin-jefferson-18-purple-jersey-kids",
+     "new-england-patriots-drake-maye-10-navy-jersey-kids",
+     "new-york-giants-malik-nabers-1-blue-jersey-kids",
+     "new-york-jets-garrett-wilson-5-green-jersey-kids",
+     "philadelphia-eagles-jalen-hurts-1-midnight-green-jersey-kids",
+     "pittsburgh-steelers-tj-watt-90-black-jersey-kids",
+     "san-francisco-49ers-brock-purdy-13-red-jersey-kids",
+     "seattle-seahawks-jaxon-smith-njigba-11-navy-jersey-kids",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey-kids",
+     "washington-commanders-jayden-daniels-5-burgundy-jersey-kids"
+    ],
+    "/en team_handle=washington-commanders": [
+     "washington-commanders-jayden-daniels-5-black-jersey",
+     "washington-commanders-jayden-daniels-5-burgundy-jersey-kids",
+     "washington-commanders-jayden-daniels-5-burgundy-throwback-jersey"
+    ],
+    "/en team_handle=tampa-bay-buccaneers": [
+     "tampa-bay-buccaneers-baker-mayfield-6-orange-throwback-jersey",
+     "tampa-bay-buccaneers-baker-mayfield-6-red-jersey",
+     "tampa-bay-buccaneers-baker-mayfield-6-red-jersey-kids",
+     "tampa-bay-buccaneers-baker-mayfield-6-white-jersey",
+     "tampa-bay-buccaneers-emeka-egbuka-2-red-jersey",
+     "tampa-bay-buccaneers-mike-evans-13-red-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey-kids",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey-kids"
+    ],
+    "/en player=tom-brady": [
+     "new-england-patriots-tom-brady-12-navy-jersey",
+     "new-england-patriots-tom-brady-12-navy-jersey-kids",
+     "new-england-patriots-tom-brady-12-red-throwback-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey-kids",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey-kids"
+    ],
+    "/en player=alvin-kamara": [
+     "new-orleans-saints-alvin-kamara-41-black-jersey",
+     "new-orleans-saints-alvin-kamara-41-black-jersey-kids",
+     "new-orleans-saints-alvin-kamara-41-white-jersey",
+     "new-orleans-saints-alvin-kamara-41-white-jersey-kids"
+    ],
+    "/en audience=kids": [
+     "baltimore-ravens-lamar-jackson-8-purple-jersey-kids",
+     "buffalo-bills-josh-allen-17-blue-jersey-kids",
+     "chicago-bears-caleb-williams-18-navy-jersey-kids",
+     "cincinnati-bengals-joe-burrow-9-black-jersey-kids",
+     "dallas-cowboys-ceedee-lamb-88-white-jersey-kids",
+     "denver-broncos-bo-nix-10-orange-jersey-kids",
+     "detroit-lions-amon-ra-st-brown-14-blue-jersey-kids",
+     "green-bay-packers-jordan-love-10-green-jersey-kids",
+     "houston-texans-cj-stroud-7-navy-jersey-kids",
+     "kansas-city-chiefs-patrick-mahomes-15-red-jersey-kids",
+     "las-vegas-raiders-ashton-jeanty-2-black-jersey-kids",
+     "los-angeles-chargers-justin-herbert-10-powder-blue-jersey-kids",
+     "los-angeles-rams-puka-nacua-12-blue-jersey-kids",
+     "miami-dolphins-devon-achane-28-aqua-jersey-kids",
+     "minnesota-vikings-justin-jefferson-18-purple-jersey-kids",
+     "new-england-patriots-drake-maye-10-navy-jersey-kids",
+     "new-york-giants-malik-nabers-1-blue-jersey-kids",
+     "new-york-jets-garrett-wilson-5-green-jersey-kids",
+     "philadelphia-eagles-jalen-hurts-1-midnight-green-jersey-kids",
+     "pittsburgh-steelers-tj-watt-90-black-jersey-kids",
+     "san-francisco-49ers-brock-purdy-13-red-jersey-kids",
+     "seattle-seahawks-jaxon-smith-njigba-11-navy-jersey-kids",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey-kids",
+     "washington-commanders-jayden-daniels-5-burgundy-jersey-kids"
+    ],
+    "/ar team_handle=washington-commanders": [
+     "washington-commanders-jayden-daniels-5-black-jersey",
+     "washington-commanders-jayden-daniels-5-burgundy-jersey-kids",
+     "washington-commanders-jayden-daniels-5-burgundy-throwback-jersey"
+    ],
+    "/ar team_handle=tampa-bay-buccaneers": [
+     "tampa-bay-buccaneers-baker-mayfield-6-orange-throwback-jersey",
+     "tampa-bay-buccaneers-baker-mayfield-6-red-jersey",
+     "tampa-bay-buccaneers-baker-mayfield-6-red-jersey-kids",
+     "tampa-bay-buccaneers-baker-mayfield-6-white-jersey",
+     "tampa-bay-buccaneers-emeka-egbuka-2-red-jersey",
+     "tampa-bay-buccaneers-mike-evans-13-red-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey-kids",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey-kids"
+    ],
+    "/ar player=tom-brady": [
+     "new-england-patriots-tom-brady-12-navy-jersey",
+     "new-england-patriots-tom-brady-12-navy-jersey-kids",
+     "new-england-patriots-tom-brady-12-red-throwback-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey-kids",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey-kids"
+    ],
+    "/ar player=alvin-kamara": [
+     "new-orleans-saints-alvin-kamara-41-black-jersey",
+     "new-orleans-saints-alvin-kamara-41-black-jersey-kids",
+     "new-orleans-saints-alvin-kamara-41-white-jersey",
+     "new-orleans-saints-alvin-kamara-41-white-jersey-kids"
+    ],
+    "/ar audience=kids": [
+     "baltimore-ravens-lamar-jackson-8-purple-jersey-kids",
+     "buffalo-bills-josh-allen-17-blue-jersey-kids",
+     "chicago-bears-caleb-williams-18-navy-jersey-kids",
+     "cincinnati-bengals-joe-burrow-9-black-jersey-kids",
+     "dallas-cowboys-ceedee-lamb-88-white-jersey-kids",
+     "denver-broncos-bo-nix-10-orange-jersey-kids",
+     "detroit-lions-amon-ra-st-brown-14-blue-jersey-kids",
+     "green-bay-packers-jordan-love-10-green-jersey-kids",
+     "houston-texans-cj-stroud-7-navy-jersey-kids",
+     "kansas-city-chiefs-patrick-mahomes-15-red-jersey-kids",
+     "las-vegas-raiders-ashton-jeanty-2-black-jersey-kids",
+     "los-angeles-chargers-justin-herbert-10-powder-blue-jersey-kids",
+     "los-angeles-rams-puka-nacua-12-blue-jersey-kids",
+     "miami-dolphins-devon-achane-28-aqua-jersey-kids",
+     "minnesota-vikings-justin-jefferson-18-purple-jersey-kids",
+     "new-england-patriots-drake-maye-10-navy-jersey-kids",
+     "new-york-giants-malik-nabers-1-blue-jersey-kids",
+     "new-york-jets-garrett-wilson-5-green-jersey-kids",
+     "philadelphia-eagles-jalen-hurts-1-midnight-green-jersey-kids",
+     "pittsburgh-steelers-tj-watt-90-black-jersey-kids",
+     "san-francisco-49ers-brock-purdy-13-red-jersey-kids",
+     "seattle-seahawks-jaxon-smith-njigba-11-navy-jersey-kids",
+     "tampa-bay-buccaneers-tom-brady-12-red-jersey-kids",
+     "washington-commanders-jayden-daniels-5-burgundy-jersey-kids"
+    ]
+   },
+   "kids_total": "audience=kids lists 89 over 4 pages (24+24+24+17), = nfl-jerseys-kids"
+  },
+  "storefront_checks": {
+   "_note": "Product pages and /products/<handle>.js on /, /en, /ar: status, h1 and <title> (with the player), price, sizes, all sizes available, images, adults/kids toggle link. Team pages for Saints and Commanders.",
+   "results": {
+    "NFL-001/": {
+     "status": 200,
+     "h1": "חולצת פוטבול מיאמי דולפינס דן מרינו מספר 13 לבן",
+     "title_tag": "חולצת פוטבול מיאמי דולפינס דן מרינו מספר 13 לבן – SportWear",
+     "price": [
+      139.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": null
+    },
+    "NFL-001/en": {
+     "status": 200,
+     "h1": "Miami Dolphins Dan Marino #13 NFL Jersey –⁠ White",
+     "title_tag": "Miami Dolphins Dan Marino #13 NFL Jersey – White – SportWear",
+     "price": [
+      139.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": null
+    },
+    "NFL-001/ar": {
+     "status": 200,
+     "h1": "قميص كرة القدم الأمريكية ميامي دولفينز دان مارينو رقم 13 أبيض",
+     "title_tag": "قميص كرة القدم الأمريكية ميامي دولفينز دان مارينو رقم 13 أبيض – SportWear",
+     "price": [
+      139.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": null
+    },
+    "NFL-045/": {
+     "status": 200,
+     "h1": "חולצת פוטבול טמפה ביי באקנירס בייקר מייפילד מספר 6 אדום",
+     "title_tag": "חולצת פוטבול טמפה ביי באקנירס בייקר מייפילד מספר 6 אדום – SportWear",
+     "price": [
+      139.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": "/products/tampa-bay-buccaneers-baker-mayfield-6-red-jersey-kids"
+    },
+    "NFL-045/en": {
+     "status": 200,
+     "h1": "Tampa Bay Buccaneers Baker Mayfield #6 NFL Jersey –⁠ Red",
+     "title_tag": "Tampa Bay Buccaneers Baker Mayfield #6 NFL Jersey – Red – SportWear",
+     "price": [
+      139.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": "/en/products/tampa-bay-buccaneers-baker-mayfield-6-red-jersey-kids"
+    },
+    "NFL-045/ar": {
+     "status": 200,
+     "h1": "قميص كرة القدم الأمريكية تامبا باي بوكانيرز بيكر مايفيلد رقم 6 أحمر",
+     "title_tag": "قميص كرة القدم الأمريكية تامبا باي بوكانيرز بيكر مايفيلد رقم 6 أحمر – SportWear",
+     "price": [
+      139.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": "/ar/products/tampa-bay-buccaneers-baker-mayfield-6-red-jersey-kids"
+    },
+    "NFL-068/": {
+     "status": 200,
+     "h1": "חולצת פוטבול טנסי טייטאנס קאם וורד מספר 1 כחול כהה",
+     "title_tag": "חולצת פוטבול טנסי טייטאנס קאם וורד מספר 1 כחול כהה – SportWear",
+     "price": [
+      139.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": null
+    },
+    "NFL-068/en": {
+     "status": 200,
+     "h1": "Tennessee Titans Cam Ward #1 NFL Jersey –⁠ Navy",
+     "title_tag": "Tennessee Titans Cam Ward #1 NFL Jersey – Navy – SportWear",
+     "price": [
+      139.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": null
+    },
+    "NFL-068/ar": {
+     "status": 200,
+     "h1": "قميص كرة القدم الأمريكية تينيسي تايتنز كام وارد رقم 1 كحلي",
+     "title_tag": "قميص كرة القدم الأمريكية تينيسي تايتنز كام وارد رقم 1 كحلي – SportWear",
+     "price": [
+      139.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": null
+    },
+    "NFL-079/": {
+     "status": 200,
+     "h1": "חולצת פוטבול פילדלפיה איגלס ג׳יילן הרטס מספר 1 ירוק רטרו –⁠ ילדים",
+     "title_tag": "חולצת פוטבול פילדלפיה איגלס ג׳יילן הרטס מספר 1 ירוק רטרו – ילדים – SportWear",
+     "price": [
+      89.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": "/products/philadelphia-eagles-jalen-hurts-1-green-throwback-jersey"
+    },
+    "NFL-079/en": {
+     "status": 200,
+     "h1": "Philadelphia Eagles Jalen Hurts #1 NFL Jersey –⁠ Green Throwback –⁠ Kids",
+     "title_tag": "Philadelphia Eagles Jalen Hurts #1 NFL Jersey – Green Throwback – Kids – SportWear",
+     "price": [
+      89.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": "/en/products/philadelphia-eagles-jalen-hurts-1-green-throwback-jersey"
+    },
+    "NFL-079/ar": {
+     "status": 200,
+     "h1": "قميص كرة القدم الأمريكية فيلادلفيا إيغلز جالين هيرتس رقم 1 أخضر ريترو –⁠ أطفال",
+     "title_tag": "قميص كرة القدم الأمريكية فيلادلفيا إيغلز جالين هيرتس رقم 1 أخضر ريترو – أطفال – SportWear",
+     "price": [
+      89.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": "/ar/products/philadelphia-eagles-jalen-hurts-1-green-throwback-jersey"
+    },
+    "NFL-110/": {
+     "status": 200,
+     "h1": "חולצת פוטבול וושינגטון קומנדרס ג׳יידן דניאלס מספר 5 בורדו –⁠ ילדים",
+     "title_tag": "חולצת פוטבול וושינגטון קומנדרס ג׳יידן דניאלס מספר 5 בורדו – ילדים – SportWear",
+     "price": [
+      89.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": null
+    },
+    "NFL-110/en": {
+     "status": 200,
+     "h1": "Washington Commanders Jayden Daniels #5 NFL Jersey –⁠ Burgundy –⁠ Kids",
+     "title_tag": "Washington Commanders Jayden Daniels #5 NFL Jersey – Burgundy – Kids – SportWear",
+     "price": [
+      89.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": null
+    },
+    "NFL-110/ar": {
+     "status": 200,
+     "h1": "قميص كرة القدم الأمريكية واشنطن كوماندرز جايدن دانيلز رقم 5 عنابي –⁠ أطفال",
+     "title_tag": "قميص كرة القدم الأمريكية واشنطن كوماندرز جايدن دانيلز رقم 5 عنابي – أطفال – SportWear",
+     "price": [
+      89.0
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "available": true,
+     "images": 2,
+     "toggle_to": null
+    },
+    "live philadelphia-eagles-jalen-hurts-1-green-throwback-jersey toggle": "/products/philadelphia-eagles-jalen-hurts-1-green-throwback-jersey-kids",
+    "collection new-orleans-saints/": {
+     "status": 200,
+     "h1": "ניו אורלינס סיינטס",
+     "products": [
+      "new-orleans-saints-alvin-kamara-41-black-jersey",
+      "new-orleans-saints-alvin-kamara-41-white-jersey",
+      "new-orleans-saints-chris-olave-12-black-jersey",
+      "new-orleans-saints-drew-brees-9-black-jersey",
+      "new-orleans-saints-tyler-shough-6-black-jersey",
+      "new-orleans-saints-alvin-kamara-41-black-jersey-kids",
+      "new-orleans-saints-alvin-kamara-41-white-jersey-kids",
+      "new-orleans-saints-chris-olave-12-black-jersey-kids",
+      "kansas-city-chiefs-patrick-mahomes-15-red-jersey",
+      "dallas-cowboys-ceedee-lamb-88-white-jersey",
+      "philadelphia-eagles-jalen-hurts-1-midnight-green-jersey",
+      "san-francisco-49ers-brock-purdy-13-red-jersey",
+      "pittsburgh-steelers-tj-watt-90-black-jersey",
+      "green-bay-packers-jordan-love-10-green-jersey",
+      "new-england-patriots-drake-maye-10-navy-jersey",
+      "buffalo-bills-josh-allen-17-blue-jersey",
+      "baltimore-ravens-lamar-jackson-8-purple-jersey",
+      "detroit-lions-amon-ra-st-brown-14-blue-jersey",
+      "baltimore-ravens-derrick-henry-22-purple-jersey-kids",
+      "kansas-city-chiefs-patrick-mahomes-15-white-jersey-kids",
+      "miami-dolphins-devon-achane-28-aqua-jersey-kids",
+      "chicago-bears-walter-payton-34-navy-jersey-kids",
+      "philadelphia-eagles-saquon-barkley-26-white-jersey-kids",
+      "green-bay-packers-jordan-love-10-white-jersey-kids",
+      "cincinnati-bengals-jamarr-chase-1-black-jersey-kids",
+      "jacksonville-jaguars-travis-hunter-12-aqua-jersey-kids",
+      "washington-commanders-jayden-daniels-5-burgundy-jersey-kids",
+      "houston-texans-cj-stroud-7-navy-jersey-kids"
+     ]
+    },
+    "collection new-orleans-saints/en": {
+     "status": 200,
+     "h1": "New Orleans Saints",
+     "products": [
+      "new-orleans-saints-alvin-kamara-41-black-jersey",
+      "new-orleans-saints-alvin-kamara-41-white-jersey",
+      "new-orleans-saints-chris-olave-12-black-jersey",
+      "new-orleans-saints-drew-brees-9-black-jersey",
+      "new-orleans-saints-tyler-shough-6-black-jersey",
+      "new-orleans-saints-alvin-kamara-41-black-jersey-kids",
+      "new-orleans-saints-alvin-kamara-41-white-jersey-kids",
+      "new-orleans-saints-chris-olave-12-black-jersey-kids",
+      "kansas-city-chiefs-patrick-mahomes-15-red-jersey",
+      "dallas-cowboys-ceedee-lamb-88-white-jersey",
+      "philadelphia-eagles-jalen-hurts-1-midnight-green-jersey",
+      "san-francisco-49ers-brock-purdy-13-red-jersey",
+      "pittsburgh-steelers-tj-watt-90-black-jersey",
+      "green-bay-packers-jordan-love-10-green-jersey",
+      "new-england-patriots-drake-maye-10-navy-jersey",
+      "buffalo-bills-josh-allen-17-blue-jersey",
+      "baltimore-ravens-lamar-jackson-8-purple-jersey",
+      "detroit-lions-amon-ra-st-brown-14-blue-jersey",
+      "baltimore-ravens-derrick-henry-22-purple-jersey-kids",
+      "kansas-city-chiefs-patrick-mahomes-15-white-jersey-kids",
+      "miami-dolphins-devon-achane-28-aqua-jersey-kids",
+      "chicago-bears-walter-payton-34-navy-jersey-kids",
+      "philadelphia-eagles-saquon-barkley-26-white-jersey-kids",
+      "green-bay-packers-jordan-love-10-white-jersey-kids",
+      "cincinnati-bengals-jamarr-chase-1-black-jersey-kids",
+      "jacksonville-jaguars-travis-hunter-12-aqua-jersey-kids",
+      "washington-commanders-jayden-daniels-5-burgundy-jersey-kids",
+      "houston-texans-cj-stroud-7-navy-jersey-kids"
+     ]
+    },
+    "collection new-orleans-saints/ar": {
+     "status": 200,
+     "h1": "نيو أورلينز سينتس",
+     "products": [
+      "new-orleans-saints-alvin-kamara-41-black-jersey",
+      "new-orleans-saints-alvin-kamara-41-white-jersey",
+      "new-orleans-saints-chris-olave-12-black-jersey",
+      "new-orleans-saints-drew-brees-9-black-jersey",
+      "new-orleans-saints-tyler-shough-6-black-jersey",
+      "new-orleans-saints-alvin-kamara-41-black-jersey-kids",
+      "new-orleans-saints-alvin-kamara-41-white-jersey-kids",
+      "new-orleans-saints-chris-olave-12-black-jersey-kids",
+      "kansas-city-chiefs-patrick-mahomes-15-red-jersey",
+      "dallas-cowboys-ceedee-lamb-88-white-jersey",
+      "philadelphia-eagles-jalen-hurts-1-midnight-green-jersey",
+      "san-francisco-49ers-brock-purdy-13-red-jersey",
+      "pittsburgh-steelers-tj-watt-90-black-jersey",
+      "green-bay-packers-jordan-love-10-green-jersey",
+      "new-england-patriots-drake-maye-10-navy-jersey",
+      "buffalo-bills-josh-allen-17-blue-jersey",
+      "baltimore-ravens-lamar-jackson-8-purple-jersey",
+      "detroit-lions-amon-ra-st-brown-14-blue-jersey",
+      "baltimore-ravens-derrick-henry-22-purple-jersey-kids",
+      "kansas-city-chiefs-patrick-mahomes-15-white-jersey-kids",
+      "miami-dolphins-devon-achane-28-aqua-jersey-kids",
+      "chicago-bears-walter-payton-34-navy-jersey-kids",
+      "philadelphia-eagles-saquon-barkley-26-white-jersey-kids",
+      "green-bay-packers-jordan-love-10-white-jersey-kids",
+      "cincinnati-bengals-jamarr-chase-1-black-jersey-kids",
+      "jacksonville-jaguars-travis-hunter-12-aqua-jersey-kids",
+      "washington-commanders-jayden-daniels-5-burgundy-jersey-kids",
+      "houston-texans-cj-stroud-7-navy-jersey-kids"
+     ]
+    },
+    "collection washington-commanders/": {
+     "status": 200,
+     "h1": "וושינגטון קומנדרס",
+     "products": [
+      "washington-commanders-jayden-daniels-5-black-jersey",
+      "washington-commanders-jayden-daniels-5-burgundy-throwback-jersey",
+      "washington-commanders-jayden-daniels-5-burgundy-jersey-kids",
+      "kansas-city-chiefs-patrick-mahomes-15-red-jersey",
+      "dallas-cowboys-ceedee-lamb-88-white-jersey",
+      "philadelphia-eagles-jalen-hurts-1-midnight-green-jersey",
+      "san-francisco-49ers-brock-purdy-13-red-jersey",
+      "pittsburgh-steelers-tj-watt-90-black-jersey",
+      "green-bay-packers-jordan-love-10-green-jersey",
+      "new-england-patriots-drake-maye-10-navy-jersey",
+      "buffalo-bills-josh-allen-17-blue-jersey",
+      "baltimore-ravens-lamar-jackson-8-purple-jersey",
+      "detroit-lions-amon-ra-st-brown-14-blue-jersey",
+      "baltimore-ravens-derrick-henry-22-purple-jersey-kids",
+      "kansas-city-chiefs-patrick-mahomes-15-white-jersey-kids",
+      "miami-dolphins-devon-achane-28-aqua-jersey-kids",
+      "chicago-bears-walter-payton-34-navy-jersey-kids",
+      "philadelphia-eagles-saquon-barkley-26-white-jersey-kids",
+      "green-bay-packers-jordan-love-10-white-jersey-kids",
+      "cincinnati-bengals-jamarr-chase-1-black-jersey-kids",
+      "jacksonville-jaguars-travis-hunter-12-aqua-jersey-kids",
+      "houston-texans-cj-stroud-7-navy-jersey-kids"
+     ]
+    },
+    "collection washington-commanders/en": {
+     "status": 200,
+     "h1": "Washington Commanders",
+     "products": [
+      "washington-commanders-jayden-daniels-5-black-jersey",
+      "washington-commanders-jayden-daniels-5-burgundy-throwback-jersey",
+      "washington-commanders-jayden-daniels-5-burgundy-jersey-kids",
+      "kansas-city-chiefs-patrick-mahomes-15-red-jersey",
+      "dallas-cowboys-ceedee-lamb-88-white-jersey",
+      "philadelphia-eagles-jalen-hurts-1-midnight-green-jersey",
+      "san-francisco-49ers-brock-purdy-13-red-jersey",
+      "pittsburgh-steelers-tj-watt-90-black-jersey",
+      "green-bay-packers-jordan-love-10-green-jersey",
+      "new-england-patriots-drake-maye-10-navy-jersey",
+      "buffalo-bills-josh-allen-17-blue-jersey",
+      "baltimore-ravens-lamar-jackson-8-purple-jersey",
+      "detroit-lions-amon-ra-st-brown-14-blue-jersey",
+      "baltimore-ravens-derrick-henry-22-purple-jersey-kids",
+      "kansas-city-chiefs-patrick-mahomes-15-white-jersey-kids",
+      "miami-dolphins-devon-achane-28-aqua-jersey-kids",
+      "chicago-bears-walter-payton-34-navy-jersey-kids",
+      "philadelphia-eagles-saquon-barkley-26-white-jersey-kids",
+      "green-bay-packers-jordan-love-10-white-jersey-kids",
+      "cincinnati-bengals-jamarr-chase-1-black-jersey-kids",
+      "jacksonville-jaguars-travis-hunter-12-aqua-jersey-kids",
+      "houston-texans-cj-stroud-7-navy-jersey-kids"
+     ]
+    },
+    "collection washington-commanders/ar": {
+     "status": 200,
+     "h1": "واشنطن كوماندرز",
+     "products": [
+      "washington-commanders-jayden-daniels-5-black-jersey",
+      "washington-commanders-jayden-daniels-5-burgundy-throwback-jersey",
+      "washington-commanders-jayden-daniels-5-burgundy-jersey-kids",
+      "kansas-city-chiefs-patrick-mahomes-15-red-jersey",
+      "dallas-cowboys-ceedee-lamb-88-white-jersey",
+      "philadelphia-eagles-jalen-hurts-1-midnight-green-jersey",
+      "san-francisco-49ers-brock-purdy-13-red-jersey",
+      "pittsburgh-steelers-tj-watt-90-black-jersey",
+      "green-bay-packers-jordan-love-10-green-jersey",
+      "new-england-patriots-drake-maye-10-navy-jersey",
+      "buffalo-bills-josh-allen-17-blue-jersey",
+      "baltimore-ravens-lamar-jackson-8-purple-jersey",
+      "detroit-lions-amon-ra-st-brown-14-blue-jersey",
+      "baltimore-ravens-derrick-henry-22-purple-jersey-kids",
+      "kansas-city-chiefs-patrick-mahomes-15-white-jersey-kids",
+      "miami-dolphins-devon-achane-28-aqua-jersey-kids",
+      "chicago-bears-walter-payton-34-navy-jersey-kids",
+      "philadelphia-eagles-saquon-barkley-26-white-jersey-kids",
+      "green-bay-packers-jordan-love-10-white-jersey-kids",
+      "cincinnati-bengals-jamarr-chase-1-black-jersey-kids",
+      "jacksonville-jaguars-travis-hunter-12-aqua-jersey-kids",
+      "houston-texans-cj-stroud-7-navy-jersey-kids"
+     ]
+    }
    }
   }
  }

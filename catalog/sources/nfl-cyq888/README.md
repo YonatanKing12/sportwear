@@ -102,7 +102,8 @@ The owner ran our prompt file (the 118 picks above) with his own image tool, whi
 with a front and a back image each and held 9 (`status.json`, `held_2026_11_28`). `scripts/catalog/nfl-drafts.py`
 gave them the live products' data: titles with the player's name (as `player-names.py` gave the 191 the same day), texts and SEO descriptions in he/en/ar, tags, filter,
 counterpart and Google metafields, the size option `מידה`, SKUs, ₪139 adults S–XXL and ₪89 kids S–XL, 5 per size.
-They stay DRAFT and unpublished until the owner activates them. Record: `catalog/published/nfl-new-2026-11-28.json`.
+The owner approved activation the same day: 108 are ACTIVE on the Online Store and Google & YouTube; NFL-062 (Saints 9 white, its sleeve swoosh drawn as a stripe) stays DRAFT. Record: `catalog/published/nfl-new-2026-11-28.json` (activation).
 
-At activation: set ACTIVE and publish to the Online Store and Google & YouTube, then `nfl-drafts.py live-links <work>`
-(the 40 live products whose counterpart is a new draft), `collection-order.py`, and the filters' re-index.
+Done at activation: `nfl-drafts.py live-links` (the 40 live products linked back), `collection-order.py` on the NFL collections
+(smart collections sorted by hand: only the order is set), the filters' re-index. The Saints, Buccaneers, Titans and
+Commanders team pages have no collector card yet (`sportwear.card_image`, `card_color`, `card_mark`).

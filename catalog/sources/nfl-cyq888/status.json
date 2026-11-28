@@ -1,16 +1,14 @@
 {
-  "_note": "Where each of the 309 picks (picks.json) stands. created: in Shopify, ACTIVE on the Online Store since 2026-10-04 (its file is catalog/published/<handle>.json). draft: created on 2026-11-28 as DRAFT by the owner's image tool from the prompt file (row NFL-xxx), then given the live products' data (catalog/published/nfl-new-2026-11-28.json); waits for the owner's activation. held: no product; the owner's image QA of 2026-11-28 held it (held_2026_11_28), or, before that, the October studio QA (issue, render_note). local_fix: the October render was mended with scripts/images/retouch.py. See README.md.",
+  "_note": "Where each of the 309 picks (picks.json) stands. created: in Shopify, ACTIVE on the Online Store (since 2026-10-04, or since 2026-11-28 with 'activated') (its file is catalog/published/<handle>.json). draft: created on 2026-11-28 as DRAFT by the owner's image tool from the prompt file (row NFL-xxx), then given the live products' data (catalog/published/nfl-new-2026-11-28.json); waits for the owner's activation. held: no product; the owner's image QA of 2026-11-28 held it (held_2026_11_28), or, before that, the October studio QA (issue, render_note). local_fix: the October render was mended with scripts/images/retouch.py. See README.md.",
   "updated": "2026-11-28",
   "counts": {
     "picks": 309,
-    "created": 191,
-    "draft": 109,
+    "created": 299,
+    "draft": 1,
     "held": 9,
     "not rendered yet": 0,
-    "created_adult": 139,
-    "created_kids": 52,
-    "draft_adult": 72,
-    "draft_kids": 37
+    "created_adult": 210,
+    "created_kids": 89
   },
   "picks": [
     {
@@ -370,7 +368,7 @@
       "handle": "miami-dolphins-dan-marino-13-white-jersey",
       "audience": "adult",
       "team": "miami-dolphins",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458063778096",
       "row": "NFL-001",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -383,7 +381,8 @@
         "view": "both",
         "issue": "Shoulder TV numbers missing: the supplier jersey has aqua 13 numbers with an orange outline on both shoulder tops (orange/aqua edges show on the shoulders in the front and back photos); both renders show plain white shoulders.",
         "render_note": "Add the 13 TV numbers on both shoulders in the front and back views: aqua with an orange outline, same block font as the chest number (as on miami-dolphins-28-white-149341557-07). Keep everything else unchanged."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "miami-dolphins-28-teal-149341557-09",
@@ -414,7 +413,7 @@
       "handle": "las-vegas-raiders-ashton-jeanty-2-black-jersey",
       "audience": "adult",
       "team": "las-vegas-raiders",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458064236848",
       "row": "NFL-002",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -427,7 +426,8 @@
         "view": "front",
         "issue": "Front sleeves are wrong: the left sleeve has an invented flat silver diagonal stripe (the side-on swoosh turned into a stripe) plus a 2, and the right sleeve is blank. The jersey has a white Nike swoosh and a silver 2 on both sleeves, as the supplier back photo and the back render show.",
         "render_note": "On the front view give both sleeves the same trim as the back view: a small white Nike swoosh near the shoulder and a silver 2 sleeve number below it. Remove the silver diagonal stripe; the jersey has no sleeve stripe."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "las-vegas-raiders-2-white-149440630-10",
@@ -475,7 +475,7 @@
       "handle": "las-vegas-raiders-bo-jackson-34-black-jersey",
       "audience": "adult",
       "team": "las-vegas-raiders",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458064564528",
       "row": "NFL-003",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -488,7 +488,8 @@
         "view": "both",
         "issue": "Chest, back and sleeve numbers and the name JACKSON are rendered almost white; on the supplier jersey they are metallic silver-grey (clearly darker than the white NFL shield).",
         "render_note": "Render every number (34 on chest, back and both sleeves) and the name JACKSON in the Raiders' metallic silver-grey exactly as in the supplier photo, not white; keep everything else as it is."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "cincinnati-bengals-9-black-149773411-08",
@@ -567,7 +568,7 @@
       "handle": "baltimore-ravens-lamar-jackson-8-black-jersey",
       "audience": "adult",
       "team": "baltimore-ravens",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458064892208",
       "row": "NFL-004",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -580,7 +581,8 @@
         "view": "front",
         "issue": "Neck-tape text is changed: the render reads 'DARKNESS THERE IS NOTHING MORE'; the supplier tape reads 'DARKNESS THERE AND NOTHING MORE' (a small stacked AND).",
         "render_note": "The purple neck-tape text must read DARKNESS THERE AND NOTHING MORE, with the small stacked word AND between THERE and NOTHING as on the supplier jersey; never write IS."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "baltimore-ravens-22-purple-149773646-11",
@@ -619,7 +621,7 @@
       "handle": "baltimore-ravens-zay-flowers-4-white-jersey",
       "audience": "adult",
       "team": "baltimore-ravens",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458065285424",
       "row": "NFL-005",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -632,7 +634,8 @@
         "view": "front",
         "issue": "Neck tape reads 'PLA¥ LIKE A RAVEN': the Y has a stroke through it (the hanger wire crossing that letter in the supplier photo), and a thin hanger-wire line also crosses the inside of the neck above the size tag.",
         "render_note": "Spell the neck tape cleanly as PLAY LIKE A RAVEN with a normal Y (no line through it), and leave out every trace of the hanger wire inside the neck; keep the rest as it is."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "baltimore-ravens-52-purple-149773646-28",
@@ -1148,7 +1151,7 @@
       "handle": "chicago-bears-caleb-williams-18-navy-jersey",
       "audience": "adult",
       "team": "chicago-bears",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458065580336",
       "row": "NFL-006",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1156,7 +1159,8 @@
         "front": "chicago-bears-18-navy-150457315-37.png",
         "back": "chicago-bears-18-navy-150457315-37__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/44161b6c/99c9967a.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "chicago-bears-18-white-150457315-38",
@@ -1171,7 +1175,7 @@
       "handle": "chicago-bears-caleb-williams-18-orange-jersey",
       "audience": "adult",
       "team": "chicago-bears",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458118631728",
       "row": "NFL-007",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1179,14 +1183,15 @@
         "front": "chicago-bears-18-orange-150457315-36.png",
         "back": "chicago-bears-18-orange-150457315-36__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/cdeb1a71/e18d81ea.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "chicago-bears-34-navy-150457315-32",
       "handle": "chicago-bears-walter-payton-34-navy-jersey",
       "audience": "adult",
       "team": "chicago-bears",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458119123248",
       "row": "NFL-008",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1194,14 +1199,15 @@
         "front": "chicago-bears-34-navy-150457315-32.png",
         "back": "chicago-bears-34-navy-150457315-32__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/b7c064b2/e24726c2.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "chicago-bears-15-navy-150457315-35",
       "handle": "chicago-bears-rome-odunze-15-navy-jersey",
       "audience": "adult",
       "team": "chicago-bears",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458148385072",
       "row": "NFL-009",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1209,14 +1215,15 @@
         "front": "chicago-bears-15-navy-150457315-35.png",
         "back": "chicago-bears-15-navy-150457315-35__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/d42451ed/61791964.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "chicago-bears-15-white-150457315-33",
       "handle": "chicago-bears-rome-odunze-15-white-jersey",
       "audience": "adult",
       "team": "chicago-bears",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458148581680",
       "row": "NFL-010",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1224,14 +1231,15 @@
         "front": "chicago-bears-15-white-150457315-33.png",
         "back": "chicago-bears-15-white-150457315-33__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/d259dcd2/c69c97af.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "chicago-bears-84-navy-150457315-20",
       "handle": "chicago-bears-colston-loveland-84-navy-jersey",
       "audience": "adult",
       "team": "chicago-bears",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458148778288",
       "row": "NFL-011",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1239,14 +1247,15 @@
         "front": "chicago-bears-84-navy-150457315-20.png",
         "back": "chicago-bears-84-navy-150457315-20__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/12cb66de/a79190c1.jpg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "chicago-bears-10-navy-150457315-14",
       "handle": "chicago-bears-luther-burden-iii-10-navy-jersey",
       "audience": "adult",
       "team": "chicago-bears",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458149105968",
       "row": "NFL-012",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1254,14 +1263,15 @@
         "front": "chicago-bears-10-navy-150457315-14.png",
         "back": "chicago-bears-10-navy-150457315-14__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/663c207f/9a792190.jpg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "los-angeles-rams-12-royal-blue-150856861-25",
       "handle": "los-angeles-rams-puka-nacua-12-blue-jersey",
       "audience": "adult",
       "team": "los-angeles-rams",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458153922864",
       "row": "NFL-013",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1269,14 +1279,15 @@
         "front": "los-angeles-rams-12-royal-blue-150856861-25.png",
         "back": "los-angeles-rams-12-royal-blue-150856861-25__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/7773944f/e2d72cbd.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "los-angeles-rams-12-white-150856861-17",
       "handle": "los-angeles-rams-puka-nacua-12-white-jersey",
       "audience": "adult",
       "team": "los-angeles-rams",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458154217776",
       "row": "NFL-014",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1284,14 +1295,15 @@
         "front": "los-angeles-rams-12-white-150856861-17.png",
         "back": "los-angeles-rams-12-white-150856861-17__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/d2347a5fc5/95265663.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "los-angeles-rams-12-royal-blue-150856861-19",
       "handle": "los-angeles-rams-puka-nacua-12-blue-throwback-jersey",
       "audience": "adult",
       "team": "los-angeles-rams",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458154545456",
       "row": "NFL-015",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1299,14 +1311,15 @@
         "front": "los-angeles-rams-12-royal-blue-150856861-19.png",
         "back": "los-angeles-rams-12-royal-blue-150856861-19__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/22a58017a8/90db227e.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "los-angeles-rams-9-royal-blue-150856861-27",
       "handle": "los-angeles-rams-matthew-stafford-9-blue-jersey",
       "audience": "adult",
       "team": "los-angeles-rams",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458092679472",
       "row": "NFL-016",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1314,14 +1327,15 @@
         "front": "los-angeles-rams-9-royal-blue-150856861-27.png",
         "back": "los-angeles-rams-9-royal-blue-150856861-27__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/6801e381/c50b27f3.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "los-angeles-rams-9-white-150856861-18",
       "handle": "los-angeles-rams-matthew-stafford-9-white-jersey",
       "audience": "adult",
       "team": "los-angeles-rams",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458093170992",
       "row": "NFL-017",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1329,14 +1343,15 @@
         "front": "los-angeles-rams-9-white-150856861-18.png",
         "back": "los-angeles-rams-9-white-150856861-18__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/5801d5829f/77f4a966.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "los-angeles-rams-99-royal-blue-150856861-33",
       "handle": "los-angeles-rams-aaron-donald-99-blue-jersey",
       "audience": "adult",
       "team": "los-angeles-rams",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458093695280",
       "row": "NFL-018",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1344,14 +1359,15 @@
         "front": "los-angeles-rams-99-royal-blue-150856861-33.png",
         "back": "los-angeles-rams-99-royal-blue-150856861-33__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/cd5db9c6/6ee3fb38.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-jets-5-green-151347506-07",
       "handle": "new-york-jets-garrett-wilson-5-green-jersey",
       "audience": "adult",
       "team": "new-york-jets",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458160902448",
       "row": "NFL-019",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1359,14 +1375,15 @@
         "front": "new-york-jets-5-green-151347506-07.png",
         "back": "new-york-jets-5-green-151347506-07__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/bd9d09d7/e3d7c99d.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-jets-5-white-151347506-04",
       "handle": "new-york-jets-garrett-wilson-5-white-jersey",
       "audience": "adult",
       "team": "new-york-jets",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458125742384",
       "row": "NFL-020",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1374,14 +1391,15 @@
         "front": "new-york-jets-5-white-151347506-04.png",
         "back": "new-york-jets-5-white-151347506-04__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/6d0ff631/20655944.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-jets-5-black-151347506-06",
       "handle": "new-york-jets-garrett-wilson-5-black-jersey",
       "audience": "adult",
       "team": "new-york-jets",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458126102832",
       "row": "NFL-021",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1389,7 +1407,8 @@
         "front": "new-york-jets-5-black-151347506-06.png",
         "back": "new-york-jets-5-black-151347506-06__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/30a279be/88843e92.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-jets-20-green-151347506-11",
@@ -1412,7 +1431,7 @@
       "handle": "carolina-panthers-bryce-young-9-black-jersey",
       "audience": "adult",
       "team": "carolina-panthers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458126561584",
       "row": "NFL-022",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1420,14 +1439,15 @@
         "front": "carolina-panthers-9-black-151347842-11.png",
         "back": "carolina-panthers-9-black-151347842-11__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/85608c15/2434875e.png"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "carolina-panthers-9-light-blue-151347842-09",
       "handle": "carolina-panthers-bryce-young-9-light-blue-jersey",
       "audience": "adult",
       "team": "carolina-panthers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458126954800",
       "row": "NFL-023",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1435,7 +1455,8 @@
         "front": "carolina-panthers-9-light-blue-151347842-09.png",
         "back": "carolina-panthers-9-light-blue-151347842-09__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/fb02bffa/e35ba62e.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "carolina-panthers-4-black-151347842-02",
@@ -1450,7 +1471,7 @@
       "handle": "carolina-panthers-tetairoa-mcmillan-4-white-jersey",
       "audience": "adult",
       "team": "carolina-panthers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458127413552",
       "row": "NFL-024",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1458,7 +1479,8 @@
         "front": "carolina-panthers-4-white-151347842-01.png",
         "back": "carolina-panthers-4-white-151347842-01__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/79971e5d/2c8fbb6c.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "denver-broncos-10-orange-152030829-25",
@@ -1473,7 +1495,7 @@
       "handle": "denver-broncos-bo-nix-10-white-jersey",
       "audience": "adult",
       "team": "denver-broncos",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458127970608",
       "row": "NFL-025",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1481,14 +1503,15 @@
         "front": "denver-broncos-10-white-152030829-23.png",
         "back": "denver-broncos-10-white-152030829-23__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/a73cfbe0/d62ce16f.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "denver-broncos-10-navy-152030829-24",
       "handle": "denver-broncos-bo-nix-10-navy-jersey",
       "audience": "adult",
       "team": "denver-broncos",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458161099056",
       "row": "NFL-026",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1496,14 +1519,15 @@
         "front": "denver-broncos-10-navy-152030829-24.png",
         "back": "denver-broncos-10-navy-152030829-24__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/7a9747de/aa663cb5.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "denver-broncos-2-orange-152030829-18",
       "handle": "denver-broncos-patrick-surtain-ii-2-orange-jersey",
       "audience": "adult",
       "team": "denver-broncos",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458161361200",
       "row": "NFL-027",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1511,7 +1535,8 @@
         "front": "denver-broncos-2-orange-152030829-18.png",
         "back": "denver-broncos-2-orange-152030829-18__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/dbeb4816/77471ef8.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "denver-broncos-2-white-152030829-19",
@@ -1526,7 +1551,7 @@
       "handle": "denver-broncos-jaylen-waddle-17-orange-jersey",
       "audience": "adult",
       "team": "denver-broncos",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458161623344",
       "row": "NFL-028",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1534,14 +1559,15 @@
         "front": "denver-broncos-17-orange-152030829-03.png",
         "back": "denver-broncos-17-orange-152030829-03__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/c5c8605a7a/846c9fcc.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "denver-broncos-14-orange-152030829-15",
       "handle": "denver-broncos-courtland-sutton-14-orange-jersey",
       "audience": "adult",
       "team": "denver-broncos",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458161885488",
       "row": "NFL-029",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1549,14 +1575,15 @@
         "front": "denver-broncos-14-orange-152030829-15.png",
         "back": "denver-broncos-14-orange-152030829-15__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/f890bbe9/012b10f0.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "denver-broncos-7-orange-152030829-20",
       "handle": "denver-broncos-john-elway-7-orange-jersey",
       "audience": "adult",
       "team": "denver-broncos",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458162147632",
       "row": "NFL-030",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1564,7 +1591,8 @@
         "front": "denver-broncos-7-orange-152030829-20.png",
         "back": "denver-broncos-7-orange-152030829-20__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/e5a1e83b/c43b12e3.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "washington-commanders-5-maroon-152717856-15",
@@ -1589,7 +1617,7 @@
       "handle": "washington-commanders-jayden-daniels-5-black-jersey",
       "audience": "adult",
       "team": "washington-commanders",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458052407600",
       "row": "NFL-033",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1597,14 +1625,15 @@
         "front": "washington-commanders-5-black-152717856-06.png",
         "back": "washington-commanders-5-black-152717856-06__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/e5c1ccf0e9/18e4f4be.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "washington-commanders-5-maroon-152717856-07",
       "handle": "washington-commanders-jayden-daniels-5-burgundy-throwback-jersey",
       "audience": "adult",
       "team": "washington-commanders",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458052768048",
       "row": "NFL-034",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1612,7 +1641,8 @@
         "front": "washington-commanders-5-maroon-152717856-07.png",
         "back": "washington-commanders-5-maroon-152717856-07__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/015e70f588/9b75adef.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "washington-commanders-17-maroon-152717856-11",
@@ -1658,7 +1688,7 @@
       "handle": "jacksonville-jaguars-trevor-lawrence-16-aqua-jersey",
       "audience": "adult",
       "team": "jacksonville-jaguars",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458157527344",
       "row": "NFL-038",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1666,7 +1696,8 @@
         "front": "jacksonville-jaguars-16-teal-153058478-08.png",
         "back": "jacksonville-jaguars-16-teal-153058478-08__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/94f77601/7a199eae.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "jacksonville-jaguars-16-black-153058478-07",
@@ -1682,7 +1713,7 @@
       "handle": "cleveland-browns-myles-garrett-95-brown-jersey",
       "audience": "adult",
       "team": "cleveland-browns",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458078425392",
       "row": "NFL-040",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1690,14 +1721,15 @@
         "front": "cleveland-browns-95-brown-153267479-20.png",
         "back": "cleveland-browns-95-brown-153267479-20__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/56cc25df/b8b3bd70.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "cleveland-browns-95-white-153267479-08",
       "handle": "cleveland-browns-myles-garrett-95-white-jersey",
       "audience": "adult",
       "team": "cleveland-browns",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458078720304",
       "row": "NFL-041",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1705,14 +1737,15 @@
         "front": "cleveland-browns-95-white-153267479-08.png",
         "back": "cleveland-browns-95-white-153267479-08__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/d89611a31a/2c20bd17.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "cleveland-browns-12-brown-153267479-16",
       "handle": "cleveland-browns-shedeur-sanders-12-brown-jersey",
       "audience": "adult",
       "team": "cleveland-browns",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458168209712",
       "row": "NFL-042",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1720,14 +1753,15 @@
         "front": "cleveland-browns-12-brown-153267479-16.png",
         "back": "cleveland-browns-12-brown-153267479-16__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/5204928e/e792ba01.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "cleveland-browns-12-white-153267479-18",
       "handle": "cleveland-browns-shedeur-sanders-12-white-jersey",
       "audience": "adult",
       "team": "cleveland-browns",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458157822256",
       "row": "NFL-043",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1735,14 +1769,15 @@
         "front": "cleveland-browns-12-white-153267479-18.png",
         "back": "cleveland-browns-12-white-153267479-18__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/53751500/4b39d51b.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "cleveland-browns-10-brown-153267479-17",
       "handle": "cleveland-browns-quinshon-judkins-10-brown-jersey",
       "audience": "adult",
       "team": "cleveland-browns",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458158149936",
       "row": "NFL-044",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1750,14 +1785,15 @@
         "front": "cleveland-browns-10-brown-153267479-17.png",
         "back": "cleveland-browns-10-brown-153267479-17__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/8bcd8f9d/7f7e3137.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tampa-bay-buccaneers-6-red-157086280-15",
       "handle": "tampa-bay-buccaneers-baker-mayfield-6-red-jersey",
       "audience": "adult",
       "team": "tampa-bay-buccaneers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458120401200",
       "row": "NFL-045",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1765,14 +1801,15 @@
         "front": "tampa-bay-buccaneers-6-red-157086280-15.png",
         "back": "tampa-bay-buccaneers-6-red-157086280-15__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/f3d06cbd/c43420cb.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tampa-bay-buccaneers-6-white-157086280-12",
       "handle": "tampa-bay-buccaneers-baker-mayfield-6-white-jersey",
       "audience": "adult",
       "team": "tampa-bay-buccaneers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458091630896",
       "row": "NFL-046",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1780,14 +1817,15 @@
         "front": "tampa-bay-buccaneers-6-white-157086280-12.png",
         "back": "tampa-bay-buccaneers-6-white-157086280-12__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/6ba8a67d/72873643.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tampa-bay-buccaneers-6-orange-157086280-11",
       "handle": "tampa-bay-buccaneers-baker-mayfield-6-orange-throwback-jersey",
       "audience": "adult",
       "team": "tampa-bay-buccaneers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458091991344",
       "row": "NFL-047",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1795,14 +1833,15 @@
         "front": "tampa-bay-buccaneers-6-orange-157086280-11.png",
         "back": "tampa-bay-buccaneers-6-orange-157086280-11__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/ff58f9d9/e86cc53c.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tampa-bay-buccaneers-2-red-157086280-05",
       "handle": "tampa-bay-buccaneers-emeka-egbuka-2-red-jersey",
       "audience": "adult",
       "team": "tampa-bay-buccaneers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458111029552",
       "row": "NFL-048",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1810,14 +1849,15 @@
         "front": "tampa-bay-buccaneers-2-red-157086280-05.png",
         "back": "tampa-bay-buccaneers-2-red-157086280-05__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/a7687415/5ed78d0e.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tampa-bay-buccaneers-12-red-157086280-18",
       "handle": "tampa-bay-buccaneers-tom-brady-12-red-jersey",
       "audience": "adult",
       "team": "tampa-bay-buccaneers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458111324464",
       "row": "NFL-049",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1825,14 +1865,15 @@
         "front": "tampa-bay-buccaneers-12-red-157086280-18.png",
         "back": "tampa-bay-buccaneers-12-red-157086280-18__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/2c608d0d/6e91a810.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tampa-bay-buccaneers-12-orange-157086280-13",
       "handle": "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey",
       "audience": "adult",
       "team": "tampa-bay-buccaneers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458128036144",
       "row": "NFL-050",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1840,14 +1881,15 @@
         "front": "tampa-bay-buccaneers-12-orange-157086280-13.png",
         "back": "tampa-bay-buccaneers-12-orange-157086280-13__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/838712ee/511b54a1.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tampa-bay-buccaneers-13-red-157086280-17",
       "handle": "tampa-bay-buccaneers-mike-evans-13-red-jersey",
       "audience": "adult",
       "team": "tampa-bay-buccaneers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458127610160",
       "row": "NFL-051",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1855,14 +1897,15 @@
         "front": "tampa-bay-buccaneers-13-red-157086280-17.png",
         "back": "tampa-bay-buccaneers-13-red-157086280-17__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/8064ed91/7d2375e4.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-giants-1-royal-blue-157132868-21",
       "handle": "new-york-giants-malik-nabers-1-blue-jersey",
       "audience": "adult",
       "team": "new-york-giants",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458143338800",
       "row": "NFL-052",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1870,7 +1913,8 @@
         "front": "new-york-giants-1-royal-blue-157132868-21.png",
         "back": "new-york-giants-1-royal-blue-157132868-21__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/0db91de9/bf26b005.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-giants-1-white-157132868-20",
@@ -1885,7 +1929,7 @@
       "handle": "new-york-giants-malik-nabers-1-blue-throwback-jersey",
       "audience": "adult",
       "team": "new-york-giants",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458143076656",
       "row": "NFL-053",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1893,14 +1937,15 @@
         "front": "new-york-giants-1-royal-blue-157132868-19.png",
         "back": "new-york-giants-1-royal-blue-157132868-19__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/7d6ef712/230f89a6.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-giants-6-royal-blue-157132868-16",
       "handle": "new-york-giants-jaxson-dart-6-blue-jersey",
       "audience": "adult",
       "team": "new-york-giants",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458158018864",
       "row": "NFL-054",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1908,14 +1953,15 @@
         "front": "new-york-giants-6-royal-blue-157132868-16.png",
         "back": "new-york-giants-6-royal-blue-157132868-16__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/93ca795d/e7665066.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-giants-6-white-157132868-11",
       "handle": "new-york-giants-jaxson-dart-6-white-jersey",
       "audience": "adult",
       "team": "new-york-giants",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458158281008",
       "row": "NFL-055",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1923,14 +1969,15 @@
         "front": "new-york-giants-6-white-157132868-11.png",
         "back": "new-york-giants-6-white-157132868-11__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/fcfba410/132abb73.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-giants-51-royal-blue-157132868-15",
       "handle": "new-york-giants-abdul-carter-51-blue-jersey",
       "audience": "adult",
       "team": "new-york-giants",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458168439088",
       "row": "NFL-056",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1938,14 +1985,15 @@
         "front": "new-york-giants-51-royal-blue-157132868-15.png",
         "back": "new-york-giants-51-royal-blue-157132868-15__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/f782a96c/4c433cf4.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-giants-44-royal-blue-157132868-09",
       "handle": "new-york-giants-cam-skattebo-44-blue-jersey",
       "audience": "adult",
       "team": "new-york-giants",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458168635696",
       "row": "NFL-057",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1953,7 +2001,8 @@
         "front": "new-york-giants-44-royal-blue-157132868-09.png",
         "back": "new-york-giants-44-royal-blue-157132868-09__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/703a4817/e63f77f6.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-giants-56-red-157132868-22",
@@ -1968,7 +2017,7 @@
       "handle": "new-orleans-saints-alvin-kamara-41-black-jersey",
       "audience": "adult",
       "team": "new-orleans-saints",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458187772208",
       "row": "NFL-058",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1976,14 +2025,15 @@
         "front": "new-orleans-saints-41-black-174508308-22.png",
         "back": "new-orleans-saints-41-black-174508308-22__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/c98e176f/23994007.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-orleans-saints-41-white-174508308-21",
       "handle": "new-orleans-saints-alvin-kamara-41-white-jersey",
       "audience": "adult",
       "team": "new-orleans-saints",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458188001584",
       "row": "NFL-059",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -1991,14 +2041,15 @@
         "front": "new-orleans-saints-41-white-174508308-21.png",
         "back": "new-orleans-saints-41-white-174508308-21__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/216c0f1d/e2d695d5.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-orleans-saints-12-black-174508308-29",
       "handle": "new-orleans-saints-chris-olave-12-black-jersey",
       "audience": "adult",
       "team": "new-orleans-saints",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458187837744",
       "row": "NFL-060",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2006,14 +2057,15 @@
         "front": "new-orleans-saints-12-black-174508308-29.png",
         "back": "new-orleans-saints-12-black-174508308-29__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/fd38f844/2d283530.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-orleans-saints-9-black-174508308-32",
       "handle": "new-orleans-saints-drew-brees-9-black-jersey",
       "audience": "adult",
       "team": "new-orleans-saints",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458037530928",
       "row": "NFL-061",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2021,7 +2073,8 @@
         "front": "new-orleans-saints-9-black-174508308-32.png",
         "back": "new-orleans-saints-9-black-174508308-32__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/933107fd/e7e20dc0.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-orleans-saints-9-white-174508308-31",
@@ -2043,7 +2096,7 @@
       "handle": "new-orleans-saints-tyler-shough-6-black-jersey",
       "audience": "adult",
       "team": "new-orleans-saints",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458071642416",
       "row": "NFL-063",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2051,14 +2104,15 @@
         "front": "new-orleans-saints-6-black-174508308-04.png",
         "back": "new-orleans-saints-6-black-174508308-04__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/ebaac937/8699e276.jpg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "arizona-cardinals-18-red-174508419-08",
       "handle": "arizona-cardinals-marvin-harrison-jr-18-red-jersey",
       "audience": "adult",
       "team": "arizona-cardinals",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458053030192",
       "row": "NFL-064",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2066,14 +2120,15 @@
         "front": "arizona-cardinals-18-red-174508419-08.png",
         "back": "arizona-cardinals-18-red-174508419-08__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/f19be855/afa7d291.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "arizona-cardinals-18-white-174508419-07",
       "handle": "arizona-cardinals-marvin-harrison-jr-18-white-jersey",
       "audience": "adult",
       "team": "arizona-cardinals",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458084094256",
       "row": "NFL-065",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2081,14 +2136,15 @@
         "front": "arizona-cardinals-18-white-174508419-07.png",
         "back": "arizona-cardinals-18-white-174508419-07__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/f476b25e/26fbb7e6.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "arizona-cardinals-18-black-174508419-04",
       "handle": "arizona-cardinals-marvin-harrison-jr-18-black-jersey",
       "audience": "adult",
       "team": "arizona-cardinals",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458096120112",
       "row": "NFL-066",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2096,14 +2152,15 @@
         "front": "arizona-cardinals-18-black-174508419-04.png",
         "back": "arizona-cardinals-18-black-174508419-04__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/8b7f0f8e/2e9b49a1.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "arizona-cardinals-1-red-174508419-09",
       "handle": "arizona-cardinals-kyler-murray-1-red-jersey",
       "audience": "adult",
       "team": "arizona-cardinals",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458189508912",
       "row": "NFL-067",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2111,14 +2168,15 @@
         "front": "arizona-cardinals-1-red-174508419-09.png",
         "back": "arizona-cardinals-1-red-174508419-09__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/e47cc26c/2cdae0ea.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tennessee-titans-1-navy-178840915-08",
       "handle": "tennessee-titans-cam-ward-1-navy-jersey",
       "audience": "adult",
       "team": "tennessee-titans",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458096546096",
       "row": "NFL-068",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2126,14 +2184,15 @@
         "front": "tennessee-titans-1-navy-178840915-08.png",
         "back": "tennessee-titans-1-navy-178840915-08__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/2a9ddf2c/9867c79f.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tennessee-titans-1-light-blue-178840915-05",
       "handle": "tennessee-titans-cam-ward-1-light-blue-jersey",
       "audience": "adult",
       "team": "tennessee-titans",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458189312304",
       "row": "NFL-069",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2141,14 +2200,15 @@
         "front": "tennessee-titans-1-light-blue-178840915-05.png",
         "back": "tennessee-titans-1-light-blue-178840915-05__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/1094b1de4d/bb427f2d.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tennessee-titans-1-white-178840915-06",
       "handle": "tennessee-titans-cam-ward-1-white-jersey",
       "audience": "adult",
       "team": "tennessee-titans",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458115813680",
       "row": "NFL-070",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2156,14 +2216,15 @@
         "front": "tennessee-titans-1-white-178840915-06.png",
         "back": "tennessee-titans-1-white-178840915-06__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/6d760f4874/a3bba6fe.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tennessee-titans-98-light-blue-178840915-03",
       "handle": "tennessee-titans-jeffery-simmons-98-light-blue-jersey",
       "audience": "adult",
       "team": "tennessee-titans",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458137538864",
       "row": "NFL-071",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2171,7 +2232,8 @@
         "front": "tennessee-titans-98-light-blue-178840915-03.png",
         "back": "tennessee-titans-98-light-blue-178840915-03__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/9ddac2accf/5ddb30a6.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "seattle-seahawks-14-navy-218134333-39",
@@ -2194,7 +2256,7 @@
       "handle": "seattle-seahawks-sam-darnold-14-neon-green-jersey",
       "audience": "adult",
       "team": "seattle-seahawks",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458138063152",
       "row": "NFL-072",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2202,14 +2264,15 @@
         "front": "seattle-seahawks-14-green-218134333-11.png",
         "back": "seattle-seahawks-14-green-218134333-11__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/760a6ac7/d917669f.jpg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "seattle-seahawks-11-navy-218134333-43",
       "handle": "seattle-seahawks-jaxon-smith-njigba-11-navy-jersey",
       "audience": "adult",
       "team": "seattle-seahawks",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458152022320",
       "row": "NFL-073",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2217,14 +2280,15 @@
         "front": "seattle-seahawks-11-navy-218134333-43.png",
         "back": "seattle-seahawks-11-navy-218134333-43__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/6212398c/47947064.jpg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "seattle-seahawks-11-white-218134333-35",
       "handle": "seattle-seahawks-jaxon-smith-njigba-11-white-jersey",
       "audience": "adult",
       "team": "seattle-seahawks",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458152218928",
       "row": "NFL-074",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2232,14 +2296,15 @@
         "front": "seattle-seahawks-11-white-218134333-35.png",
         "back": "seattle-seahawks-11-white-218134333-35__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/87045b87/d5ba5ab2.jpg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "seattle-seahawks-11-green-218134333-37",
       "handle": "seattle-seahawks-jaxon-smith-njigba-11-neon-green-jersey",
       "audience": "adult",
       "team": "seattle-seahawks",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458163982640",
       "row": "NFL-075",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2247,14 +2312,15 @@
         "front": "seattle-seahawks-11-green-218134333-37.png",
         "back": "seattle-seahawks-11-green-218134333-37__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/3891ce69/269150ec.jpg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "seattle-seahawks-9-navy-218134333-34",
       "handle": "seattle-seahawks-kenneth-walker-iii-9-navy-jersey",
       "audience": "adult",
       "team": "seattle-seahawks",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458164310320",
       "row": "NFL-076",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2262,14 +2328,15 @@
         "front": "seattle-seahawks-9-navy-218134333-34.png",
         "back": "seattle-seahawks-9-navy-218134333-34__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/5452e145/63833f47.jpg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "seattle-seahawks-21-navy-218134333-17",
       "handle": "seattle-seahawks-devon-witherspoon-21-navy-jersey",
       "audience": "adult",
       "team": "seattle-seahawks",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458180006192",
       "row": "NFL-077",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2277,14 +2344,15 @@
         "front": "seattle-seahawks-21-navy-218134333-17.png",
         "back": "seattle-seahawks-21-navy-218134333-17__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/a104d50e/73e9b518.jpg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "seattle-seahawks-10-navy-218134333-22",
       "handle": "seattle-seahawks-cooper-kupp-10-navy-jersey",
       "audience": "adult",
       "team": "seattle-seahawks",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458180202800",
       "row": "NFL-078",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2292,7 +2360,8 @@
         "front": "seattle-seahawks-10-navy-218134333-22.png",
         "back": "seattle-seahawks-10-navy-218134333-22__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/a9733bde/00485856.jpg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "philadelphia-eagles-1-teal-213771899-04-kids",
@@ -2307,7 +2376,7 @@
       "handle": "philadelphia-eagles-jalen-hurts-1-green-throwback-jersey-kids",
       "audience": "kids",
       "team": "philadelphia-eagles",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458189377840",
       "row": "NFL-079",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2315,14 +2384,15 @@
         "front": "philadelphia-eagles-1-green-213771899-08-kids.png",
         "back": "philadelphia-eagles-1-green-213771899-08-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/98a543cc/2fcf78ed.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "philadelphia-eagles-26-teal-213771899-17-kids",
       "handle": "philadelphia-eagles-saquon-barkley-26-midnight-green-jersey-kids",
       "audience": "kids",
       "team": "philadelphia-eagles",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458189541680",
       "row": "NFL-080",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2330,14 +2400,15 @@
         "front": "philadelphia-eagles-26-teal-213771899-17-kids.png",
         "back": "philadelphia-eagles-26-teal-213771899-17-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/3790e71b/5ba51ff1.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "philadelphia-eagles-26-white-213771899-25-kids",
       "handle": "philadelphia-eagles-saquon-barkley-26-white-jersey-kids",
       "audience": "kids",
       "team": "philadelphia-eagles",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458199732528",
       "row": "NFL-081",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2345,7 +2416,8 @@
         "front": "philadelphia-eagles-26-white-213771899-25-kids.png",
         "back": "philadelphia-eagles-26-white-213771899-25-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/a689f1cc/cb43b93b.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "chicago-bears-18-navy-213771952-07-kids",
@@ -2360,7 +2432,7 @@
       "handle": "chicago-bears-caleb-williams-18-white-jersey-kids",
       "audience": "kids",
       "team": "chicago-bears",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458199830832",
       "row": "NFL-082",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2368,14 +2440,15 @@
         "front": "chicago-bears-18-white-213771952-08-kids.png",
         "back": "chicago-bears-18-white-213771952-08-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/9cc8b409/de3b0d69.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "chicago-bears-34-navy-213771952-06-kids",
       "handle": "chicago-bears-walter-payton-34-navy-jersey-kids",
       "audience": "kids",
       "team": "chicago-bears",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458199994672",
       "row": "NFL-083",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2383,14 +2456,15 @@
         "front": "chicago-bears-34-navy-213771952-06-kids.png",
         "back": "chicago-bears-34-navy-213771952-06-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/da0e5f87/9a762365.jpg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "miami-dolphins-28-teal-213772219-02-kids",
       "handle": "miami-dolphins-devon-achane-28-aqua-jersey-kids",
       "audience": "kids",
       "team": "miami-dolphins",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458200158512",
       "row": "NFL-084",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2398,7 +2472,8 @@
         "front": "miami-dolphins-28-teal-213772219-02-kids.png",
         "back": "miami-dolphins-28-teal-213772219-02-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/2aa3595102/ef3e8a66.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "miami-dolphins-28-white-213772219-01-kids",
@@ -2422,7 +2497,7 @@
       "handle": "kansas-city-chiefs-patrick-mahomes-15-red-jersey-kids",
       "audience": "kids",
       "team": "kansas-city-chiefs",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458200322352",
       "row": "NFL-085",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2430,14 +2505,15 @@
         "front": "kansas-city-chiefs-15-red-213772247-04-kids.png",
         "back": "kansas-city-chiefs-15-red-213772247-04-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/895d0a8a/1d6a4f00.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "kansas-city-chiefs-15-white-213772247-09-kids",
       "handle": "kansas-city-chiefs-patrick-mahomes-15-white-jersey-kids",
       "audience": "kids",
       "team": "kansas-city-chiefs",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458200453424",
       "row": "NFL-086",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2445,14 +2521,15 @@
         "front": "kansas-city-chiefs-15-white-213772247-09-kids.png",
         "back": "kansas-city-chiefs-15-white-213772247-09-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/b2357d6f/392b246c.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "kansas-city-chiefs-87-red-213772247-06-kids",
       "handle": "kansas-city-chiefs-travis-kelce-87-red-jersey-kids",
       "audience": "kids",
       "team": "kansas-city-chiefs",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458189345072",
       "row": "NFL-087",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2460,7 +2537,8 @@
         "front": "kansas-city-chiefs-87-red-213772247-06-kids.png",
         "back": "kansas-city-chiefs-87-red-213772247-06-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/44cdee3a/8ddd1142.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "arizona-cardinals-18-red-213772502-03-kids",
@@ -2484,7 +2562,7 @@
       "handle": "new-york-giants-malik-nabers-1-blue-jersey-kids",
       "audience": "kids",
       "team": "new-york-giants",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458152120624",
       "row": "NFL-089",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2492,14 +2570,15 @@
         "front": "new-york-giants-1-royal-blue-213772521-15-kids.png",
         "back": "new-york-giants-1-royal-blue-213772521-15-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/5079e492/85d7d3ed.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-giants-1-white-213772521-13-kids",
       "handle": "new-york-giants-malik-nabers-1-white-jersey-kids",
       "audience": "kids",
       "team": "new-york-giants",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458151924016",
       "row": "NFL-090",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2507,7 +2586,8 @@
         "front": "new-york-giants-1-white-213772521-13-kids.png",
         "back": "new-york-giants-1-white-213772521-13-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/ccf13f70/1aec1a64.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-york-giants-6-royal-blue-213772521-07-kids",
@@ -2522,7 +2602,7 @@
       "handle": "new-orleans-saints-alvin-kamara-41-black-jersey-kids",
       "audience": "kids",
       "team": "new-orleans-saints",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458117550384",
       "row": "NFL-091",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2530,14 +2610,15 @@
         "front": "new-orleans-saints-41-black-213772543-16-kids.png",
         "back": "new-orleans-saints-41-black-213772543-16-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/bf409156/b8b80590.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-orleans-saints-41-white-213772543-04-kids",
       "handle": "new-orleans-saints-alvin-kamara-41-white-jersey-kids",
       "audience": "kids",
       "team": "new-orleans-saints",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458046804272",
       "row": "NFL-092",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2545,14 +2626,15 @@
         "front": "new-orleans-saints-41-white-213772543-04-kids.png",
         "back": "new-orleans-saints-41-white-213772543-04-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/ea8cf031/fa1e3280.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "new-orleans-saints-12-black-213772543-08-kids",
       "handle": "new-orleans-saints-chris-olave-12-black-jersey-kids",
       "audience": "kids",
       "team": "new-orleans-saints",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458117878064",
       "row": "NFL-093",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2560,14 +2642,15 @@
         "front": "new-orleans-saints-12-black-213772543-08-kids.png",
         "back": "new-orleans-saints-12-black-213772543-08-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/33541d9b/f39179cd.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "denver-broncos-10-orange-213772563-15-kids",
       "handle": "denver-broncos-bo-nix-10-orange-jersey-kids",
       "audience": "kids",
       "team": "denver-broncos",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458047066416",
       "row": "NFL-094",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2575,14 +2658,15 @@
         "front": "denver-broncos-10-orange-213772563-15-kids.png",
         "back": "denver-broncos-10-orange-213772563-15-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/8edc2f9f/a5c7632a.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "denver-broncos-10-white-213772563-10-kids",
       "handle": "denver-broncos-bo-nix-10-white-jersey-kids",
       "audience": "kids",
       "team": "denver-broncos",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458067153200",
       "row": "NFL-095",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2590,14 +2674,15 @@
         "front": "denver-broncos-10-white-213772563-10-kids.png",
         "back": "denver-broncos-10-white-213772563-10-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/11c16583/0f383f95.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "denver-broncos-2-orange-213772563-16-kids",
       "handle": "denver-broncos-patrick-surtain-ii-2-orange-jersey-kids",
       "audience": "kids",
       "team": "denver-broncos",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458067579184",
       "row": "NFL-096",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2605,14 +2690,15 @@
         "front": "denver-broncos-2-orange-213772563-16-kids.png",
         "back": "denver-broncos-2-orange-213772563-16-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/0c71ca6d/4242c0da.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tennessee-titans-1-light-blue-213772629-01-kids",
       "handle": "tennessee-titans-cam-ward-1-light-blue-throwback-jersey-kids",
       "audience": "kids",
       "team": "tennessee-titans",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458082619696",
       "row": "NFL-097",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2620,14 +2706,15 @@
         "front": "tennessee-titans-1-light-blue-213772629-01-kids.png",
         "back": "tennessee-titans-1-light-blue-213772629-01-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/cb796d82/e6805271.jpg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tampa-bay-buccaneers-12-red-213772650-09-kids",
       "handle": "tampa-bay-buccaneers-tom-brady-12-red-jersey-kids",
       "audience": "kids",
       "team": "tampa-bay-buccaneers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458118402352",
       "row": "NFL-098",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2635,14 +2722,15 @@
         "front": "tampa-bay-buccaneers-12-red-213772650-09-kids.png",
         "back": "tampa-bay-buccaneers-12-red-213772650-09-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/33820240/21957447.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tampa-bay-buccaneers-12-orange-213772650-06-kids",
       "handle": "tampa-bay-buccaneers-tom-brady-12-orange-throwback-jersey-kids",
       "audience": "kids",
       "team": "tampa-bay-buccaneers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458097398064",
       "row": "NFL-099",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2650,14 +2738,15 @@
         "front": "tampa-bay-buccaneers-12-orange-213772650-06-kids.png",
         "back": "tampa-bay-buccaneers-12-orange-213772650-06-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/8577e134/5729b835.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "tampa-bay-buccaneers-6-red-213772650-08-kids",
       "handle": "tampa-bay-buccaneers-baker-mayfield-6-red-jersey-kids",
       "audience": "kids",
       "team": "tampa-bay-buccaneers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458097856816",
       "row": "NFL-100",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2665,14 +2754,15 @@
         "front": "tampa-bay-buccaneers-6-red-213772650-08-kids.png",
         "back": "tampa-bay-buccaneers-6-red-213772650-08-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/ebbf47ad/e93ecf50.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "san-francisco-49ers-13-red-213772670-33-kids",
       "handle": "san-francisco-49ers-brock-purdy-13-red-jersey-kids",
       "audience": "kids",
       "team": "san-francisco-49ers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458141897008",
       "row": "NFL-101",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2680,14 +2770,15 @@
         "front": "san-francisco-49ers-13-red-213772670-33-kids.png",
         "back": "san-francisco-49ers-13-red-213772670-33-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/0dbc1dc2/229fd1bc.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "san-francisco-49ers-23-red-213772670-25-kids",
       "handle": "san-francisco-49ers-christian-mccaffrey-23-red-jersey-kids",
       "audience": "kids",
       "team": "san-francisco-49ers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458142159152",
       "row": "NFL-102",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2695,14 +2786,15 @@
         "front": "san-francisco-49ers-23-red-213772670-25-kids.png",
         "back": "san-francisco-49ers-23-red-213772670-25-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/7f0870ea/d1fcbd9a.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "san-francisco-49ers-85-red-213772670-40-kids",
       "handle": "san-francisco-49ers-george-kittle-85-red-jersey-kids",
       "audience": "kids",
       "team": "san-francisco-49ers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458157560112",
       "row": "NFL-103",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2710,14 +2802,15 @@
         "front": "san-francisco-49ers-85-red-213772670-40-kids.png",
         "back": "san-francisco-49ers-85-red-213772670-40-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/1ec830a5/1179e75f.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "san-francisco-49ers-16-red-213772670-26-kids",
       "handle": "san-francisco-49ers-joe-montana-16-red-jersey-kids",
       "audience": "kids",
       "team": "san-francisco-49ers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458157855024",
       "row": "NFL-104",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2725,14 +2818,15 @@
         "front": "san-francisco-49ers-16-red-213772670-26-kids.png",
         "back": "san-francisco-49ers-16-red-213772670-26-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/8e3e07b9/9252d4f5.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "dallas-cowboys-88-white-213772689-09-kids",
       "handle": "dallas-cowboys-ceedee-lamb-88-white-jersey-kids",
       "audience": "kids",
       "team": "dallas-cowboys",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458170798384",
       "row": "NFL-105",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2740,7 +2834,8 @@
         "front": "dallas-cowboys-88-white-213772689-09-kids.png",
         "back": "dallas-cowboys-88-white-213772689-09-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/156de283/57dca0aa.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "dallas-cowboys-88-navy-213772689-10-kids",
@@ -2755,7 +2850,7 @@
       "handle": "dallas-cowboys-dak-prescott-4-white-jersey-kids",
       "audience": "kids",
       "team": "dallas-cowboys",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458171093296",
       "row": "NFL-106",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2763,14 +2858,15 @@
         "front": "dallas-cowboys-4-white-213772689-11-kids.png",
         "back": "dallas-cowboys-4-white-213772689-11-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/9c668482/1b28781b.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "pittsburgh-steelers-90-black-213772704-05-kids",
       "handle": "pittsburgh-steelers-tj-watt-90-black-jersey-kids",
       "audience": "kids",
       "team": "pittsburgh-steelers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458183708976",
       "row": "NFL-107",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2778,14 +2874,15 @@
         "front": "pittsburgh-steelers-90-black-213772704-05-kids.png",
         "back": "pittsburgh-steelers-90-black-213772704-05-kids__back.png",
         "supplier_reference": "https://photo.yupoo.com/nfl-cyq888/90773d83/390137cc.jpeg"
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "pittsburgh-steelers-90-white-213772704-07-kids",
       "handle": "pittsburgh-steelers-tj-watt-90-white-jersey-kids",
       "audience": "kids",
       "team": "pittsburgh-steelers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458184167728",
       "row": "NFL-108",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2798,7 +2895,8 @@
         "view": "front",
         "issue": "Dark bar across the neck at the top of the neck tag: the hanger's bar rendered as part of the jersey (the real black neck tape is higher up and is already there).",
         "render_note": "Remove the bar at the top of the neck tag; the tag hangs on plain white fabric below the black back-neck tape. It is the hanger, not part of the jersey."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "pittsburgh-steelers-4-black-213772704-09-kids",
@@ -2830,7 +2928,7 @@
       "handle": "jacksonville-jaguars-travis-hunter-12-aqua-jersey-kids",
       "audience": "kids",
       "team": "jacksonville-jaguars",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458191409456",
       "row": "NFL-109",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2843,7 +2941,8 @@
         "view": "front",
         "issue": "Purple hanger bar rendered across the neck tag.",
         "render_note": "Remove the purple line crossing the neck tag; inside the neck show only teal fabric, the grey tape and the tag. It is the hanger, not part of the jersey."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "jacksonville-jaguars-16-teal-213772822-03-kids",
@@ -2858,7 +2957,7 @@
       "handle": "washington-commanders-jayden-daniels-5-burgundy-jersey-kids",
       "audience": "kids",
       "team": "washington-commanders",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458191311152",
       "row": "NFL-110",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2871,7 +2970,8 @@
         "view": "back",
         "issue": "Back-collar badge has wrong, garbled text: ring reads 'WASHINGTON' / 'FOOTBALL TEAM', the centre band is unreadable and '1?' replaces the stars.",
         "render_note": "Copy the round badge below the back collar exactly as in the reference: 'WASHINGTON FOOTBALL' around the top and the years around the bottom, inside '19' and the W logo, a band reading 'COMMANDERS', then the stars and '32'. No misspelled, invented or blank text. Do not write 'FOOTBALL TEAM'."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "washington-commanders-5-white-213772889-09-kids",
@@ -2942,7 +3042,7 @@
       "handle": "indianapolis-colts-jonathan-taylor-28-blue-jersey-kids",
       "audience": "kids",
       "team": "indianapolis-colts",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458190917936",
       "row": "NFL-113",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -2955,7 +3055,8 @@
         "view": "both",
         "issue": "Shoulder stripes are white / royal / white; on the supplier jersey they are white / navy / white (the navy middle stripe is missing) on front and back.",
         "render_note": "On both views make each shoulder stripe set white, navy, white: the stripe between the two white stripes is dark navy, not the royal-blue body colour."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "indianapolis-colts-28-white-214161852-06-kids",
@@ -2994,7 +3095,7 @@
       "handle": "houston-texans-cj-stroud-7-navy-jersey-kids",
       "audience": "kids",
       "team": "houston-texans",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458190983472",
       "row": "NFL-114",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -3007,7 +3108,8 @@
         "view": "front",
         "issue": "Sleeve logos on the front are full-colour red/white Texans bulls; on the supplier jersey (and the back render) the sleeve logo is tonal navy with a light-blue outline.",
         "render_note": "Render the sleeve logos as a navy bull head with a thin light-blue outline, with no red or white fill, matching the back view."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "houston-texans-7-white-214161889-01-kids",
@@ -3038,7 +3140,7 @@
       "handle": "cincinnati-bengals-joe-burrow-9-orange-jersey-kids",
       "audience": "kids",
       "team": "cincinnati-bengals",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458195669296",
       "row": "NFL-115",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -3051,14 +3153,15 @@
         "view": "front",
         "issue": "The black 'Paul Brown' script signature on the inner back collar is missing.",
         "render_note": "Add the black 'Paul Brown' script signature, centred on the inner back collar just above the grey neck tape, as in the reference."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "cincinnati-bengals-1-black-214161913-07-kids",
       "handle": "cincinnati-bengals-jamarr-chase-1-black-jersey-kids",
       "audience": "kids",
       "team": "cincinnati-bengals",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458195702064",
       "row": "NFL-116",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -3071,7 +3174,8 @@
         "view": "front",
         "issue": "Purple hanger bar across the neck tag; the tag's logo cell is garbled ('7S-1').",
         "render_note": "Remove the purple line across the neck tag (it is the hanger) and show the tag's NFL shield and Nike swoosh cell as on the other jerseys."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "green-bay-packers-10-green-214161934-22-kids",
@@ -3086,7 +3190,7 @@
       "handle": "green-bay-packers-jordan-love-10-white-jersey-kids",
       "audience": "kids",
       "team": "green-bay-packers",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458195767600",
       "row": "NFL-117",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -3099,7 +3203,8 @@
         "view": "front",
         "issue": "Dark grey bar across the neck at the top of the neck tag: the hanger's bar rendered (the real grey neck tape is higher up and is already there).",
         "render_note": "Remove the bar at the top of the neck tag; plain white fabric runs from the grey back-neck tape down to the tag. It is the hanger, not part of the jersey."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "green-bay-packers-1-green-214161934-06-kids",
@@ -3235,7 +3340,7 @@
       "handle": "baltimore-ravens-derrick-henry-22-purple-jersey-kids",
       "audience": "kids",
       "team": "baltimore-ravens",
-      "status": "draft",
+      "status": "created",
       "product_id": "gid://shopify/Product/15458201764144",
       "row": "NFL-118",
       "created": "2026-11-28, DRAFT, by the owner's image tool (ChatGPT renders from the prompt file); brought to the live standard the same day (catalog/published/nfl-new-2026-11-28.json)",
@@ -3248,7 +3353,8 @@
         "view": "back",
         "issue": "The lavender back-neck panel with the word BALTIMORE inside the collar, clearly visible on the supplier back, is missing.",
         "render_note": "Inside the back collar add the lavender panel with the small dark serif word BALTIMORE, exactly as on the supplier back photo (and as on the other Ravens purple kids renders); keep HENRY, 22 and everything else."
-      }
+      },
+      "activated": "2026-11-28, ACTIVE on the Online Store and Google & YouTube (catalog/published/nfl-new-2026-11-28.json, activation)"
     },
     {
       "render": "baltimore-ravens-14-purple-214162024-02-kids",
