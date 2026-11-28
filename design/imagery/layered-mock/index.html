@@ -1,0 +1,76 @@
+<!doctype html>
+<!--
+  Layered collection banner: a static mock (how to build it: render.mjs in this folder).
+  The banner markup and CSS are the theme's (sections/main-collection.liquid) with the layered variant added:
+  background picture, giant title (aria-hidden, three rows of the name repeated), the shirts layer (transparent
+  PNG), the theme's scrim, then the readable h1 and count.
+  Open as index.html?league=la-liga&lang=he (league: la-liga, premier-league, nba; lang: he, en, ar).
+  render.mjs copies this folder next to the pictures and fonts and takes the screenshots.
+-->
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Layered banner mock</title>
+    <link rel="stylesheet" href="mock.css" />
+    <script src="mock-data.js"></script>
+  </head>
+  <body class="color-scheme-day">
+    <header class="mock-header color-scheme-night">
+      <div class="page-width mock-header__inner">
+        <svg class="mock-header__logo" viewBox="0 0 144.92 120" aria-hidden="true" focusable="false">
+          <path fill="currentColor" d="M0 0L69.28 40V60L17.32 30V40L69.28 70V120L0 80V60L51.96 90V80L0 50Z" />
+          <path
+            fill="currentColor"
+            d="M144.92 0L127.6 10V70L118.94 75V15L101.62 25V85L92.96 90V30L75.64 40V120L144.92 80Z"
+          />
+        </svg>
+      </div>
+    </header>
+
+    <main class="section main-collection">
+      <div class="page-width">
+        <header class="collection-header collection-header--banner">
+          <div class="collection-banner collection-banner--layered color-scheme-night" id="banner">
+            <div class="collection-banner__media">
+              <picture>
+                <source media="(max-width: 749px)" data-src="bg-mobile" />
+                <img
+                  class="collection-banner__image"
+                  data-src="bg-desktop"
+                  alt=""
+                  width="3072"
+                  height="614"
+                  fetchpriority="high"
+                />
+              </picture>
+            </div>
+            <div class="collection-banner__giant" aria-hidden="true"></div>
+            <div class="collection-banner__layer">
+              <picture>
+                <source media="(max-width: 749px)" data-src="shirts-mobile" />
+                <img
+                  class="collection-banner__shirts"
+                  data-src="shirts-desktop"
+                  alt=""
+                  width="3072"
+                  height="614"
+                  fetchpriority="high"
+                />
+              </picture>
+            </div>
+            <div class="collection-banner__content">
+              <h1 class="collection-banner__title display-l"></h1>
+              <p class="collection-banner__count"></p>
+            </div>
+          </div>
+        </header>
+        <div class="mock-chips" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="mock-grid" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      </div>
+    </main>
+    <script src="mock.js"></script>
+  </body>
+</html>

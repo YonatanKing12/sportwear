@@ -20,6 +20,12 @@ Usage:
   --guides  also writes <name>-guides.jpg with the title areas measured on the live store drawn in
   --plain   also writes <name>-plain-desktop.jpg / -mobile.jpg: the background alone, for team pages, which
             borrow their league's banner and draw their own collector card on it
+  --layers  also writes the layered version (design/imagery/layered-mock/): <name>-shirts-desktop.png and
+            -mobile.png, the lineup alone on a transparent background (shirts and their shadows, no floor), and
+            <name>-bg-desktop.jpg / -mobile.jpg, the background alone without the floor. The theme stacks
+            background, the giant title, then the shirts, and draws its own scrim under the readable title.
+            The phone layer is taller (4:3, LAYERED below) so the giant title has room above the shirts.
+            An AI atmosphere picture of the same size can replace the -bg file; the shirts stay ours.
 
 Needs curl (downloads through the environment's proxy), Pillow, numpy and OpenCV (for recut-card.py).
 Downloads and cut-outs are cached in --cache (default ~/.cache/sportwear/kit-lineup).
@@ -41,6 +47,20 @@ FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 
 # The title area on the live collection page (the longest titles, measured with Playwright on 2026-11-28), as
 # fractions of the banner: x0, y0, x1, y1. The start side is the right in Hebrew and Arabic, the left in English.
+# The layered version (--layers): its own sizes and arrangements. The desktop file keeps the banner's 5:1, with
+# the shirts a little smaller so the top of the giant title shows above them; the phone file is 4:3 (the phone
+# banner grows from 12:5), three shirts with room above them for the giant title and below for the readable one.
+# A config's "layered": {"output": ..., "layouts": ...} overrides these.
+LAYERED = {
+    'output': {'desktop': [3072, 614], 'mobile': [1440, 1080]},
+    'layouts': {
+        'desktop': {'front_height': 0.8, 'decay': 0.86, 'bottom': 0.99, 'rise': 0.07, 'step': 0.1, 'tilt': 5,
+                    'shade': 0.09},
+        'mobile': {'front_height': 0.64, 'decay': 0.72, 'bottom': 1.0, 'rise': 0.12, 'step': 0.27, 'tilt': 6,
+                   'shade': 0.1},
+    },
+}
+
 TITLE_ZONES = {
     'desktop': {'rtl': (0.70, 0.55, 0.975, 0.90), 'ltr': (0.025, 0.55, 0.30, 0.90)},
     'mobile': {'rtl': (0.40, 0.42, 0.95, 0.90), 'ltr': (0.05, 0.42, 0.60, 0.90)},
@@ -318,9 +338,16 @@ def paste_clipped(canvas, im, x, y):
     canvas.alpha_composite(layer)
 
 
-def render(cfg, banner, sources, size_name, guides=False, plain=False):
-    w, h = cfg['output'][size_name]
-    lay = dict(cfg['layouts'][size_name], **banner.get('layout', {}).get(size_name, {}))
+def render(cfg, banner, sources, size_name, guides=False, plain=False, layers=False):
+    """The banner as one picture, or with layers=True the pair (shirts RGBA on transparent, background RGB)."""
+    if layers:
+        lcfg = cfg.get('layered', {})
+        w, h = lcfg.get('output', LAYERED['output'])[size_name]
+        lay = dict(lcfg.get('layouts', LAYERED['layouts'])[size_name],
+                   **banner.get('layered_layout', {}).get(size_name, {}))
+    else:
+        w, h = cfg['output'][size_name]
+        lay = dict(cfg['layouts'][size_name], **banner.get('layout', {}).get(size_name, {}))
     pal = cfg['palettes'][banner.get('palette', banner['name'])]
     kits = banner['kits']
     if size_name == 'mobile':
@@ -331,15 +358,24 @@ def render(cfg, banner, sources, size_name, guides=False, plain=False):
     n = len(kits)
     if size_name == 'desktop' and 0 < n <= 4:
         lay['step'] = lay['step'] * (1.15 if n == 4 else 1.35)
-    if size_name == 'mobile' and n == 2:
+    if size_name == 'mobile' and n == 2 and not layers:
         lay['step'], lay['rise'], lay['decay'] = 0.16, 0.12, 0.86
     bg = add_grain(background(w, h, pal), pal.get('grain', 0.05))
-    canvas = Image.fromarray(bg.astype('uint8')).convert('RGBA')
+    if layers:
+        canvas = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    else:
+        canvas = Image.fromarray(bg.astype('uint8')).convert('RGBA')
     placed = list(zip(kits, slots(n, w, h, lay)))
     # the back row first; at the same depth the higher priority comes last, on top
     order = sorted(range(n), key=lambda i: (-placed[i][1]['r'], -i))
     for kit, slot in (placed[i] for i in order):
         place(canvas, sources.cutout(kit), slot, lay, h)
+    if layers:
+        # the same whisper of grain on the shirts as in the flat banner, alpha untouched; no floor and no dim:
+        # the theme's scrim darkens what sits under the readable title
+        rgb = add_grain(np.asarray(canvas.convert('RGB'), dtype=np.float32), 0.015, seed=11).astype('uint8')
+        shirts = Image.merge('RGBA', (*Image.fromarray(rgb).split(), canvas.getchannel('A')))
+        return shirts, Image.fromarray(bg.astype('uint8'))
     out = canvas.convert('RGB')
     # a floor: the lower part darkens, shirts included, so the white title reads over a white shirt too
     # (long titles in Arabic and English run across the phone banner)
@@ -418,6 +454,7 @@ def main():
     ap.add_argument('--sheet', action='store_true')
     ap.add_argument('--guides', action='store_true')
     ap.add_argument('--plain', action='store_true')
+    ap.add_argument('--layers', action='store_true', help='also write the shirts layer (PNG) and the background')
     args = ap.parse_args()
     cfg = json.loads(Path(args.config).read_text())
     banners = list(cfg['banners'])
@@ -442,6 +479,10 @@ def main():
             if args.plain and not b['name'].startswith('team-'):
                 img, _ = render(cfg, b, sources, size_name, plain=True)
                 img.save(out_dir / f"{b['name']}-plain-{size_name}.jpg", quality=q, optimize=True, progressive=True)
+            if args.layers:
+                shirts, bg = render(cfg, b, sources, size_name, layers=True)
+                shirts.save(out_dir / f"{b['name']}-shirts-{size_name}.png", optimize=True)
+                bg.save(out_dir / f"{b['name']}-bg-{size_name}.jpg", quality=q, optimize=True, progressive=True)
         print(b['name'], 'ok')
     if args.sheet:
         contact_sheet(out_dir, [b['name'] for b in banners], out_dir / 'contact-sheet.jpg')
