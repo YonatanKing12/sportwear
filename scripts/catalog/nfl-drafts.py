@@ -12,6 +12,11 @@ Usage: python3 scripts/catalog/nfl-drafts.py <command> <work_dir> [args]
          Google fields of scripts/catalog/google-shopping.py. Never writes to Shopify.
   apply  Sends plan.json, product by product (idempotent: each step checks the product's state first). The
          status stays DRAFT and no publication is added. Live products are never written. Writes <work>/applied.json.
+  names  The player's name in the title, as scripts/catalog/player-names.py put it into the 191 live NFL jerseys
+         on 2026-11-28: right after the team, before 'מספר N' / '#N' / 'رقم N' (he/en/ar titles and the stored alt
+         texts). The SEO title, which only added the player, would now repeat the title: it is cleared and the
+         en/ar meta_title translations removed, as on the live jerseys, so the page title follows the title.
+         Updates plan.json (so check compares with the new values) and writes <work>/names.json.
   check  Fetches the drafts again into <work>/after/ and compares them with the plan; prints the differences.
   live-links  ONLY at activation: writes the counterpart on the live side of each new pair (the live product ->
          the new one). Not run while the new products are drafts, so no live page links to a draft.
@@ -325,7 +330,7 @@ def apply_one(x, log):
         done.append(f'stock {len(qs)}')
     # 6. translations (digests read back from the store, so they match what Shopify keeps)
     d = digests(pid)
-    for k in ('title', 'body_html', 'meta_title', 'meta_description'):
+    for k in x['translations']['en']:
         assert k in d and d[k][1], (pid, k, 'no Hebrew value')
     for loc in ('en', 'ar'):
         t = [{'locale': loc, 'key': k, 'value': v, 'translatableContentDigest': d[k][0]} for k, v in x['translations'][loc].items()]
@@ -354,7 +359,7 @@ def apply_one(x, log):
         if r['mediaUserErrors']:
             raise RuntimeError(json.dumps(r['mediaUserErrors']))
         done.append(f'alt {len(alts)}')
-    log[x['handle']] = {'id': pid, 'steps': done, 'digests': {k: d[k][0] for k in ('title', 'body_html', 'meta_title', 'meta_description')}}
+    log[x['handle']] = {'id': pid, 'steps': done, 'digests': {k: d[k][0] for k in x['translations']['en']}}
 
 
 def cmd_apply(work):
@@ -424,6 +429,8 @@ def cmd_check(work):
             for k, val in x['translations'][loc].items():
                 if k not in t or t[k]['outdated'] or (t[k]['value'] != val and t[k]['value'].replace('\n', '') != val.replace('\n', '')):
                     bad.append(f'{loc} {k}')
+            if 'meta_title' not in x['translations'][loc] and 'meta_title' in t:
+                bad.append(f'{loc} meta_title left')
         media = a['media']['nodes']
         if len(media) != 2 or any(m['status'] != 'READY' for m in media) or media[0]['alt'] != x['alts']['front'] \
                 or media[1]['alt'] != x['alts']['back']:
@@ -434,6 +441,71 @@ def cmd_check(work):
     print(len(plan) - len(problems), 'of', len(plan), 'match the plan')
     for rid, b in problems.items():
         print(rid, plan[rid]['handle'], b)
+
+
+def cmd_names(work):
+    PN = load('player_names', os.path.join(ROOT, 'scripts', 'catalog', 'player-names.py'))
+    path = P(work, 'plan.json')
+    full = json.load(open(path))
+    picks = {NB.build(p, None)['handle']: p for p in json.load(open(os.path.join(SRC, 'picks.json')))['picks']}
+    log = json.load(open(P(work, 'names.json'))) if os.path.exists(P(work, 'names.json')) else {}
+    for rid, x in sorted(full['products'].items()):
+        if x['handle'] in log:
+            continue
+        pick = picks[x['handle']]
+        pl = NB.TAX['players'][x['player']]
+        num, kids = x['number'], x['audience'] == 'kids'
+        cur = gql(FULL, {'id': x['id']})['product']
+        assert cur['status'] == 'DRAFT' and not any(n['isPublished'] for n in cur['resourcePublicationsV2']['nodes'])
+        en = {t['key']: t['value'] for t in cur['en']}
+        ar = {t['key']: t['value'] for t in cur['ar']}
+        new = {'he': PN.insert(cur['title'], pl['he'], num, 'מספר', 'לילדים'),
+               'en': PN.insert(en['title'], pl['en'], num, '#', None),
+               'ar': PN.insert(ar['title'], pl['ar'], num, 'رقم', 'للأطفال')}
+        assert all(new.values()), (rid, new)
+        alts = []
+        for m in cur['media']['nodes']:
+            na = PN.insert(m['alt'], pl['he'], num, 'מספר', 'לילדים')
+            assert na, (rid, m['alt'])
+            if na != m['alt']:
+                alts.append({'id': m['id'], 'before': m['alt'], 'after': na})
+        dig = hashlib.sha256(new['he'].encode()).hexdigest()
+        r = gql('''mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { status } userErrors { field message } } }''',
+                {'p': {'id': x['id'], 'title': new['he'], 'seo': {'title': '', 'description': cur['seo']['description']}}})['productUpdate']
+        if errs(r):
+            raise RuntimeError(json.dumps(errs(r)))
+        assert r['product']['status'] == 'DRAFT'
+        r = gql('''mutation($id: ID!, $t: [TranslationInput!]!) { translationsRegister(resourceId: $id, translations: $t) {
+                   userErrors { field message } } }''', {'id': x['id'], 't': [
+            {'locale': loc, 'key': 'title', 'value': new[loc], 'translatableContentDigest': dig} for loc in ('en', 'ar')]})['translationsRegister']
+        if errs(r):
+            raise RuntimeError(json.dumps(errs(r)))
+        removed = {loc: v['meta_title'] for loc, v in (('en', en), ('ar', ar)) if v.get('meta_title')}
+        if removed:
+            r = gql('''mutation($id: ID!, $l: [String!]!) { translationsRemove(resourceId: $id, translationKeys: ["meta_title"], locales: $l) {
+                       userErrors { field message } } }''', {'id': x['id'], 'l': sorted(removed)})['translationsRemove']
+            if errs(r):
+                raise RuntimeError(json.dumps(errs(r)))
+        if alts:
+            r = gql('''mutation($f: [FileUpdateInput!]!) { fileUpdate(files: $f) { userErrors { field message } } }''',
+                    {'f': [{'id': a['id'], 'alt': a['after']} for a in alts]})['fileUpdate']
+            if errs(r):
+                raise RuntimeError(json.dumps(errs(r)))
+        log[x['handle']] = {'row': rid, 'id': x['id'], 'player': x['player'],
+                            'evidence': f"supplier photo review read \"{pick['name_on_back']} {num}\" on the back (picks.json, review.json); the render's back shows the same name",
+                            'title': {'he': {'before': cur['title'], 'after': new['he']}, 'en': {'before': en['title'], 'after': new['en']},
+                                      'ar': {'before': ar['title'], 'after': new['ar']}},
+                            'seo_title': {'before': cur['seo']['title'], 'after': None}, 'meta_title_removed': removed, 'alts': alts}
+        x['product']['title'] = new['he']
+        x['product']['seo'] = {'title': None, 'description': cur['seo']['description']}
+        for loc in ('en', 'ar'):
+            x['translations'][loc]['title'] = new[loc]
+            x['translations'][loc].pop('meta_title', None)
+        x['alts'] = {'front': new['he'], 'back': new['he'] + ' (גב)'}
+        json.dump(log, open(P(work, 'names.json'), 'w'), ensure_ascii=False, indent=1)
+        json.dump(full, open(path, 'w'), ensure_ascii=False, indent=1)
+        print(rid, new['he'], file=sys.stderr)
+    print(len(log), 'titles with the player')
 
 
 def cmd_live_links(work):
@@ -461,7 +533,7 @@ def main():
     cmd, work = sys.argv[1], os.path.abspath(sys.argv[2])
     os.makedirs(work, exist_ok=True)
     {'map': lambda: cmd_map(work, sys.argv[3], sys.argv[4]), 'fetch': lambda: cmd_fetch(work), 'plan': lambda: cmd_plan(work),
-     'apply': lambda: cmd_apply(work), 'check': lambda: cmd_check(work), 'live-links': lambda: cmd_live_links(work)}.get(
+     'apply': lambda: cmd_apply(work), 'names': lambda: cmd_names(work), 'check': lambda: cmd_check(work), 'live-links': lambda: cmd_live_links(work)}.get(
         cmd, lambda: sys.exit(__doc__))()
 
 
