@@ -1,5 +1,5 @@
 {
-  "_note": "How the main collections are ordered (they are sorted by hand, MANUAL, since 2026-09-28). scripts/catalog/collection-order.py reads this file, the storefront order of each collection and of the nba collection, and writes the moves for collectionReorderProducts. Each collection: adults before kids, jerseys before shorts, then hoodies; inside a group the teams take turns from the most popular (each team's best product first: current season, then home > away > third); in basketball the top teams' four best come first, in the order of the nba page. NFL (american_football_priority): the teams take turns the same way, each team's jerseys in the order of catalog/sources/nfl-cyq888/picks.json (stars first); the nfl collection shows the adult jerseys, then the kids jerseys, then the hoodies. The items in 'demote' wait for the owner's decision and go last (shown, not hidden). football and nba are hand-set (catalog/published/collection-order-2026-09-28.json) and not planned here.",
+  "_note": "How the main collections are ordered (they are sorted by hand, MANUAL, since 2026-09-28). scripts/catalog/collection-order.py reads this file, the storefront order of each collection and of the nba collection, and writes the moves for collectionReorderProducts. Each collection: adults before kids, jerseys before shorts, then hoodies; inside a group the teams take turns from the most popular (each team's best product first: current season, then home > away > third); in basketball the top teams' four best come first, in the order of the nba page. NFL (american_football_priority): the teams take turns the same way, each team's jerseys in the order of catalog/sources/nfl-cyq888/picks.json (stars first); the nfl collection shows the adult jerseys, then the kids jerseys, then the hoodies. The items in 'demote' wait for the owner's decision and go last (shown, not hidden). football and nba were hand-set on 2026-09-28 (catalog/published/collection-order-2026-09-28.json) and are planned here since 2026-11-28 with the same intent (their specs below). Products imported without season:/kit: tags get them from the title for the order. The items in demote are all DRAFT since 2026-09-28 (old handles kept), so the list does nothing until one is shown again.",
   "football_priority": [
     "real-madrid",
     "barcelona",
@@ -18,6 +18,8 @@
     "israel",
     "maccabi-haifa",
     "hapoel-tel-aviv",
+    "maccabi-tel-aviv",
+    "beitar-jerusalem",
     "atletico-madrid",
     "spain",
     "borussia-dortmund",
@@ -83,7 +85,10 @@
     "bournemouth",
     "crystal-palace",
     "brentford",
+    "hapoel-beer-sheva",
     "hapoel-petah-tikva",
+    "maccabi-netanya",
+    "hapoel-haifa",
     "braga",
     "al-hilal",
     "al-ittihad",
@@ -215,6 +220,55 @@
     "sw-football-236063085": "second pink Real Madrid third (the kids third links to real-madrid-third-jersey-2026-27)"
   },
   "collections": {
+    "football": {
+      "id": "gid://shopify/Collection/512840302896",
+      "prefix": null,
+      "to_end": [],
+      "_note": "The football page: the big teams' home, away and third shirts first (top_rounds rounds, in top_teams order: the clubs, then the national teams, as hand-set on 2026-09-28, with Maccabi Tel Aviv and Beitar Jerusalem since 2026-11-28), then every other adult shirt in turns by football_priority, then the kids sets.",
+      "top_teams": [
+        "real-madrid",
+        "barcelona",
+        "manchester-united",
+        "manchester-city",
+        "arsenal",
+        "chelsea",
+        "bayern-munich",
+        "paris-saint-germain",
+        "juventus",
+        "ac-milan",
+        "inter-milan",
+        "atletico-madrid",
+        "borussia-dortmund",
+        "tottenham-hotspur",
+        "napoli",
+        "argentina",
+        "brazil",
+        "portugal",
+        "maccabi-haifa",
+        "hapoel-tel-aviv",
+        "maccabi-tel-aviv",
+        "beitar-jerusalem",
+        "al-nassr",
+        "inter-miami",
+        "as-roma",
+        "benfica",
+        "porto",
+        "spain",
+        "france",
+        "germany",
+        "england",
+        "israel",
+        "newcastle-united",
+        "aston-villa"
+      ],
+      "top_rounds": 3
+    },
+    "nba": {
+      "id": "gid://shopify/Collection/512840827184",
+      "prefix": null,
+      "to_end": [],
+      "_note": "The nba page is also the reference order for basketball everywhere (each team's jerseys in their nba order). The top 18 teams' four best jerseys in turns (as hand-set on 2026-09-28), then the other jerseys in turns by basketball_priority, then shorts, then kids (jerseys, then kids shorts)."
+    },
     "premier-league": {
       "id": "gid://shopify/Collection/512840597808",
       "prefix": null,
@@ -263,7 +317,9 @@
     "kids": {
       "id": "gid://shopify/Collection/512840466736",
       "prefix": null,
-      "to_end": []
+      "to_end": [],
+      "_note": "Kids page (owner 2026-11-28, \"סידור עמוד הילדים\"): the best-known teams first, and the three sports mixed so the first rows show all three. Each sport is its own stream (football sets and kids football shirts by football_priority, NBA kids jerseys by basketball_priority with the top teams first, NFL kids jerseys by american_football_priority), the teams taking turns inside it; the page takes from the streams in the order of mix (two football for each basketball and NFL jersey, about the catalog's share): on a phone every two rows, on a computer every row, show football, NBA and NFL. A stream that runs out is skipped. Then kids basketball shorts, then hoodies.",
+      "mix": ["football", "basketball", "football", "american-football"]
     },
     "season-2026-27": {
       "id": "gid://shopify/Collection/512860094768",
@@ -343,6 +399,7 @@
     "barcelona": "gid://shopify/Collection/512860225840",
     "bayer-leverkusen": "gid://shopify/Collection/512900006192",
     "bayern-munich": "gid://shopify/Collection/512869237040",
+    "beitar-jerusalem": "gid://shopify/Collection/516374069552",
     "belgium": "gid://shopify/Collection/512869859632",
     "benfica": "gid://shopify/Collection/512900464944",
     "besiktas": "gid://shopify/Collection/512900825392",
@@ -419,6 +476,7 @@
     "los-angeles-rams": "gid://shopify/Collection/513263960368",
     "lyon": "gid://shopify/Collection/512900301104",
     "maccabi-haifa": "gid://shopify/Collection/512869433648",
+    "maccabi-tel-aviv": "gid://shopify/Collection/516374102320",
     "manchester-city": "gid://shopify/Collection/512860324144",
     "manchester-united": "gid://shopify/Collection/512869138736",
     "memphis-grizzlies": "gid://shopify/Collection/512861012272",
