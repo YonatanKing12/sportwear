@@ -19,8 +19,15 @@ Answer in Hebrew and address them in the plural (אתם) unless they say otherwi
     `design/personalization-2026-11-06.md`; no patch printing.
 - **Audience:** sports fans. Kids 6–12 (bought by parents), 12–18, 18–26 and 26+ (owner's
   estimate), plus amateur teams ordering in bulk.
-- **Stock and delivery:** stock is held in Israel. Home delivery within up to 10 business days (owner
-  decision, 2026-09-26; it was 3 business days before).
+- **Stock and delivery:** no stock in Israel. Items are dropshipped directly from the supplier abroad to the
+  customer's door (owner, 2026-11-27; the dispatch country varies with stock). Site wording: "נשלח ישירות מהספק
+  בחו״ל"; never claim local stock or parallel import. Home delivery within up to 10 business days (owner
+  decision, 2026-09-26; it was 3 business days before). No local pickup.
+- **Returns (live since 2026-11-28):** 45 days, item back as received (not worn, washed or damaged, tags, original
+  packaging; opened packaging is no reason to refuse), cancellation fee 5% or ₪100 whichever is lower (none for
+  defects, mismatch, late or no delivery, or a sold-out exchange size), refund within 7 business days,
+  cancellation page `/pages/cancel` linked in the footer (law 14ט). Records: `catalog/published/returns-terms-2026-11-28.json`,
+  `policies-2026-11-28.json`. Store policies are written through the Admin API now (app token, not the connector).
 - **Shipping:** free on every order, Israel only (owner decisions, 2026-09-26). Admin's only zone is
   Israel, with one method, "משלוח חינם עד הבית" at ₪0, described "עד 10 ימי עסקים".
 - **Prices:** adult football shirts ₪139, kids sets (shirt + shorts) ₪99, basketball jerseys ₪149,
