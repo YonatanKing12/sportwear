@@ -2019,31 +2019,36 @@
       "he": "אנתוני דייוויס",
       "en": "Anthony Davis",
       "ar": "أنتوني ديفيس",
-      "keywords": ["anthony davis", "أنتوني ديفيس"]
+      "keywords": ["anthony davis", "أنتوني ديفيس"],
+      "match": ["אנתוני דייוויס"]
     },
     "magic-johnson": {
       "he": "מג׳יק ג׳ונסון",
       "en": "Magic Johnson",
       "ar": "ماجيك جونسون",
-      "keywords": ["magic johnson", "ماجيك جونسون"]
+      "keywords": ["magic johnson", "ماجيك جونسون"],
+      "match": ["מג׳יק ג׳ונסון"]
     },
     "shaquille-oneal": {
       "he": "שאקיל אוניל",
       "en": "Shaquille O'Neal",
       "ar": "شاكيل أونيل",
-      "keywords": ["shaquille o'neal", "shaq", "شاكيل أونيل"]
+      "keywords": ["shaquille o'neal", "shaq", "شاكيل أونيل"],
+      "match": ["שאקיל אוניל"]
     },
     "kareem-abdul-jabbar": {
       "he": "קארים עבדול-ג׳באר",
       "en": "Kareem Abdul-Jabbar",
       "ar": "كريم عبد الجبار",
-      "keywords": ["kareem abdul-jabbar", "kareem", "كريم عبد الجبار"]
+      "keywords": ["kareem abdul-jabbar", "kareem", "كريم عبد الجبار"],
+      "match": ["קארים עבדול-ג׳באר"]
     },
     "wilt-chamberlain": {
       "he": "וילט צ׳מברליין",
       "en": "Wilt Chamberlain",
       "ar": "ويلت تشامبرلين",
-      "keywords": ["wilt chamberlain", "ويلت تشامبرلين"]
+      "keywords": ["wilt chamberlain", "ويلت تشامبرلين"],
+      "match": ["וילט צ׳מברליין"]
     },
     "luka-doncic": {
       "he": "לוקה דונצ׳יץ׳",
@@ -2063,19 +2068,22 @@
       "he": "דניס רודמן",
       "en": "Dennis Rodman",
       "ar": "دينيس رودمان",
-      "keywords": ["dennis rodman", "rodman", "دينيس رودمان"]
+      "keywords": ["dennis rodman", "rodman", "دينيس رودمان"],
+      "match": ["דניס רודמן"]
     },
     "scottie-pippen": {
       "he": "סקוטי פיפן",
       "en": "Scottie Pippen",
       "ar": "سكوتي بيبن",
-      "keywords": ["scottie pippen", "pippen", "سكوتي بيبن"]
+      "keywords": ["scottie pippen", "pippen", "سكوتي بيبن"],
+      "match": ["סקוטי פיפן"]
     },
     "derrick-rose": {
       "he": "דריק רוז",
       "en": "Derrick Rose",
       "ar": "ديريك روز",
-      "keywords": ["derrick rose", "ديريك روز"]
+      "keywords": ["derrick rose", "ديريك روز"],
+      "match": ["דריק רוז"]
     },
     "stephen-curry": {
       "he": "סטפן קרי",
@@ -2088,7 +2096,8 @@
       "he": "קליי תומפסון",
       "en": "Klay Thompson",
       "ar": "كلاي طومسون",
-      "keywords": ["klay thompson", "klay", "كلاي طومسون"]
+      "keywords": ["klay thompson", "klay", "كلاي طومسون"],
+      "match": ["קליי תומפסון"]
     },
     "kevin-durant": {
       "he": "קווין דוראנט",
@@ -2101,25 +2110,29 @@
       "he": "ג׳ייסון טייטום",
       "en": "Jayson Tatum",
       "ar": "جايسون تاتوم",
-      "keywords": ["jayson tatum", "tatum", "جايسون تاتوم"]
+      "keywords": ["jayson tatum", "tatum", "جايسون تاتوم"],
+      "match": ["ג׳ייסון טייטום"]
     },
     "jaylen-brown": {
       "he": "ג׳יילן בראון",
       "en": "Jaylen Brown",
       "ar": "جايلن براون",
-      "keywords": ["jaylen brown", "جايلن براون"]
+      "keywords": ["jaylen brown", "جايلن براون"],
+      "match": ["ג׳יילן בראון"]
     },
     "larry-bird": {
       "he": "לארי בירד",
       "en": "Larry Bird",
       "ar": "لاري بيرد",
-      "keywords": ["larry bird", "لاري بيرد"]
+      "keywords": ["larry bird", "لاري بيرد"],
+      "match": ["לארי בירד"]
     },
     "paul-pierce": {
       "he": "פול פירס",
       "en": "Paul Pierce",
       "ar": "بول بيرس",
-      "keywords": ["paul pierce", "بول بيرس"]
+      "keywords": ["paul pierce", "بول بيرس"],
+      "match": ["פול פירס"]
     },
     "allen-iverson": {
       "he": "אלן אייברסון",
@@ -2132,67 +2145,78 @@
       "he": "ג׳ואל אמביד",
       "en": "Joel Embiid",
       "ar": "جويل إمبيد",
-      "keywords": ["joel embiid", "embiid", "جويل إمبيد"]
+      "keywords": ["joel embiid", "embiid", "جويل إمبيد"],
+      "match": ["ג׳ואל אמביד"]
     },
     "tyrese-maxey": {
       "he": "טייריס מקסי",
       "en": "Tyrese Maxey",
       "ar": "تايريس ماكسي",
-      "keywords": ["tyrese maxey", "maxey", "تايريس ماكسي"]
+      "keywords": ["tyrese maxey", "maxey", "تايريس ماكسي"],
+      "match": ["טייריס מקסי"]
     },
     "dwyane-wade": {
       "he": "דוויין וייד",
       "en": "Dwyane Wade",
       "ar": "دواين وايد",
-      "keywords": ["dwyane wade", "wade", "دواين وايد"]
+      "keywords": ["dwyane wade", "wade", "دواين وايد"],
+      "match": ["דוויין וייד"]
     },
     "jimmy-butler": {
       "he": "ג׳ימי באטלר",
       "en": "Jimmy Butler",
       "ar": "جيمي باتلر",
-      "keywords": ["jimmy butler", "butler", "جيمي باتلر"]
+      "keywords": ["jimmy butler", "butler", "جيمي باتلر"],
+      "match": ["ג׳ימי באטלר"]
     },
     "tyler-herro": {
       "he": "טיילר הירו",
       "en": "Tyler Herro",
       "ar": "تايلر هيرو",
-      "keywords": ["tyler herro", "herro", "تايلر هيرو"]
+      "keywords": ["tyler herro", "herro", "تايلر هيرو"],
+      "match": ["טיילר הירו"]
     },
     "dirk-nowitzki": {
       "he": "דירק נוביצקי",
       "en": "Dirk Nowitzki",
       "ar": "ديرك نوفيتسكي",
-      "keywords": ["dirk nowitzki", "dirk", "ديرك نوفيتسكي"]
+      "keywords": ["dirk nowitzki", "dirk", "ديرك نوفيتسكي"],
+      "match": ["דירק נוביצקי"]
     },
     "kyrie-irving": {
       "he": "קיירי אירווינג",
       "en": "Kyrie Irving",
       "ar": "كايري إيرفينغ",
-      "keywords": ["kyrie irving", "kyrie", "كايري إيرفينغ"]
+      "keywords": ["kyrie irving", "kyrie", "كايري إيرفينغ"],
+      "match": ["קיירי אירווינג"]
     },
     "devin-booker": {
       "he": "דווין בוקר",
       "en": "Devin Booker",
       "ar": "ديفين بوكر",
-      "keywords": ["devin booker", "booker", "ديفين بوكر"]
+      "keywords": ["devin booker", "booker", "ديفين بوكر"],
+      "match": ["דווין בוקר"]
     },
     "steve-nash": {
       "he": "סטיב נאש",
       "en": "Steve Nash",
       "ar": "ستيف ناش",
-      "keywords": ["steve nash", "nash", "ستيف ناش"]
+      "keywords": ["steve nash", "nash", "ستيف ناش"],
+      "match": ["סטיב נאש"]
     },
     "charles-barkley": {
       "he": "צ׳ארלס בארקלי",
       "en": "Charles Barkley",
       "ar": "تشارلز باركلي",
-      "keywords": ["charles barkley", "barkley", "تشارلز باركلي"]
+      "keywords": ["charles barkley", "barkley", "تشارلز باركلي"],
+      "match": ["צ׳ארלס בארקלי"]
     },
     "james-harden": {
       "he": "ג׳יימס הארדן",
       "en": "James Harden",
       "ar": "جيمس هاردن",
-      "keywords": ["james harden", "harden", "جيمس هاردن"]
+      "keywords": ["james harden", "harden", "جيمس هاردن"],
+      "match": ["ג׳יימס הארדן"]
     },
     "giannis-antetokounmpo": {
       "he": "יאניס אנטטוקומפו",
@@ -2212,25 +2236,29 @@
       "he": "ג׳ה מוראנט",
       "en": "Ja Morant",
       "ar": "جا مورانت",
-      "keywords": ["ja morant", "morant", "جا مورانت"]
+      "keywords": ["ja morant", "morant", "جا مورانت"],
+      "match": ["ג׳ה מוראנט"]
     },
     "anthony-edwards": {
       "he": "אנתוני אדוארדס",
       "en": "Anthony Edwards",
       "ar": "أنتوني إدواردز",
-      "keywords": ["anthony edwards", "أنتوني إدواردز"]
+      "keywords": ["anthony edwards", "أنتوني إدواردز"],
+      "match": ["אנתוני אדוארדס"]
     },
     "kevin-garnett": {
       "he": "קווין גארנט",
       "en": "Kevin Garnett",
       "ar": "كيفن غارنيت",
-      "keywords": ["kevin garnett", "garnett", "كيفن غارنيت"]
+      "keywords": ["kevin garnett", "garnett", "كيفن غارنيت"],
+      "match": ["קווין גארנט"]
     },
     "victor-wembanyama": {
       "he": "ויקטור וומבניאמה",
       "en": "Victor Wembanyama",
       "ar": "فيكتور ويمبانياما",
-      "keywords": ["victor wembanyama", "wembanyama", "wemby", "فيكتور ويمبانياما"]
+      "keywords": ["victor wembanyama", "wembanyama", "wemby", "فيكتور ويمبانياما"],
+      "match": ["ויקטור וומבניאמה"]
     },
     "tim-duncan": {
       "he": "טים דאנקן",
@@ -2249,37 +2277,43 @@
       "he": "ראסל ווסטברוק",
       "en": "Russell Westbrook",
       "ar": "راسل وستبروك",
-      "keywords": ["russell westbrook", "westbrook", "راسل وستبروك"]
+      "keywords": ["russell westbrook", "westbrook", "راسل وستبروك"],
+      "match": ["ראסל ווסטברוק"]
     },
     "shai-gilgeous-alexander": {
       "he": "שיי גילג׳ס-אלכסנדר",
       "en": "Shai Gilgeous-Alexander",
       "ar": "شاي غيلجيوس ألكسندر",
-      "keywords": ["shai gilgeous-alexander", "sga", "شاي غيلجيوس ألكسندر"]
+      "keywords": ["shai gilgeous-alexander", "sga", "شاي غيلجيوس ألكسندر"],
+      "match": ["שיי גילג׳ס-אלכסנדר"]
     },
     "gary-payton": {
       "he": "גארי פייטון",
       "en": "Gary Payton",
       "ar": "غاري بايتون",
-      "keywords": ["gary payton", "payton", "غاري بايتون"]
+      "keywords": ["gary payton", "payton", "غاري بايتون"],
+      "match": ["גארי פייטון"]
     },
     "shawn-kemp": {
       "he": "שון קמפ",
       "en": "Shawn Kemp",
       "ar": "شون كيمب",
-      "keywords": ["shawn kemp", "kemp", "شون كيمب"]
+      "keywords": ["shawn kemp", "kemp", "شون كيمب"],
+      "match": ["שון קמפ"]
     },
     "ray-allen": {
       "he": "ריי אלן",
       "en": "Ray Allen",
       "ar": "راي آلن",
-      "keywords": ["ray allen", "راي آلن"]
+      "keywords": ["ray allen", "راي آلن"],
+      "match": ["ריי אלן"]
     },
     "tracy-mcgrady": {
       "he": "טרייסי מקגריידי",
       "en": "Tracy McGrady",
       "ar": "تريسي ماكغريدي",
-      "keywords": ["tracy mcgrady", "mcgrady", "تريسي ماكغريدي"]
+      "keywords": ["tracy mcgrady", "mcgrady", "تريسي ماكغريدي"],
+      "match": ["טרייסי מקגריידי"]
     },
     "yao-ming": {
       "he": "יאו מינג",
@@ -2291,55 +2325,64 @@
       "he": "חכים אולג׳ואן",
       "en": "Hakeem Olajuwon",
       "ar": "حكيم أولاجوان",
-      "keywords": ["hakeem olajuwon", "hakeem", "حكيم أولاجوان"]
+      "keywords": ["hakeem olajuwon", "hakeem", "حكيم أولاجوان"],
+      "match": ["חכים אולג׳ואן"]
     },
     "vince-carter": {
       "he": "וינס קרטר",
       "en": "Vince Carter",
       "ar": "فينس كارتر",
-      "keywords": ["vince carter", "فينس كارتر"]
+      "keywords": ["vince carter", "فينس كارتر"],
+      "match": ["וינס קרטר"]
     },
     "kawhi-leonard": {
       "he": "קוואי לנארד",
       "en": "Kawhi Leonard",
       "ar": "كاواي ليونارد",
-      "keywords": ["kawhi leonard", "kawhi", "كاواي ليونارد"]
+      "keywords": ["kawhi leonard", "kawhi", "كاواي ليونارد"],
+      "match": ["קוואי לנארד"]
     },
     "trae-young": {
       "he": "טריי יאנג",
       "en": "Trae Young",
       "ar": "تراي يونغ",
-      "keywords": ["trae young", "trae", "تراي يونغ"]
+      "keywords": ["trae young", "trae", "تراي يونغ"],
+      "match": ["טריי יאנג"]
     },
     "patrick-ewing": {
       "he": "פטריק יואינג",
       "en": "Patrick Ewing",
       "ar": "باتريك يوينغ",
-      "keywords": ["patrick ewing", "ewing", "باتريك يوينغ"]
+      "keywords": ["patrick ewing", "ewing", "باتريك يوينغ"],
+      "match": ["פטריק יואינג"]
     },
     "jalen-brunson": {
       "he": "ג׳יילן ברונסון",
       "en": "Jalen Brunson",
       "ar": "جالين برونسون",
-      "keywords": ["jalen brunson", "brunson", "جالين برونسون"]
+      "keywords": ["jalen brunson", "brunson", "جالين برونسون"],
+      "match": ["ג׳יילן ברונסון"]
     },
     "isiah-thomas": {
       "he": "אייזיה תומאס",
       "en": "Isiah Thomas",
       "ar": "إيزايا توماس",
-      "keywords": ["isiah thomas", "إيزايا توماس"]
+      "keywords": ["isiah thomas", "إيزايا توماس"],
+      "match": ["אייזיה תומאס"]
     },
     "grant-hill": {
       "he": "גרנט היל",
       "en": "Grant Hill",
       "ar": "غرانت هيل",
-      "keywords": ["grant hill", "غرانت هيل"]
+      "keywords": ["grant hill", "غرانت هيل"],
+      "match": ["גרנט היל"]
     },
     "john-stockton": {
       "he": "ג׳ון סטוקטון",
       "en": "John Stockton",
       "ar": "جون ستوكتون",
-      "keywords": ["john stockton", "stockton", "جون ستوكتون"]
+      "keywords": ["john stockton", "stockton", "جون ستوكتون"],
+      "match": ["ג׳ון סטוקטון"]
     },
     "karl-malone": {
       "he": "קרל מלון",
@@ -2351,31 +2394,36 @@
       "he": "דמיאן לילארד",
       "en": "Damian Lillard",
       "ar": "داميان ليلارد",
-      "keywords": ["damian lillard", "lillard", "داميان ليلارد"]
+      "keywords": ["damian lillard", "lillard", "داميان ليلارد"],
+      "match": ["דמיאן לילארד"]
     },
     "lamelo-ball": {
       "he": "למלו בול",
       "en": "LaMelo Ball",
       "ar": "لاميلو بول",
-      "keywords": ["lamelo ball", "lamelo", "لاميلو بول"]
+      "keywords": ["lamelo ball", "lamelo", "لاميلو بول"],
+      "match": ["למלו בול"]
     },
     "reggie-miller": {
       "he": "רג׳י מילר",
       "en": "Reggie Miller",
       "ar": "ريجي ميلر",
-      "keywords": ["reggie miller", "ريجي ميلر"]
+      "keywords": ["reggie miller", "ريجي ميلر"],
+      "match": ["רג׳י מילר"]
     },
     "paul-george": {
       "he": "פול ג׳ורג׳",
       "en": "Paul George",
       "ar": "بول جورج",
-      "keywords": ["paul george", "بول جورج"]
+      "keywords": ["paul george", "بول جورج"],
+      "match": ["פול ג׳ורג׳"]
     },
     "zion-williamson": {
       "he": "זאיון ויליאמסון",
       "en": "Zion Williamson",
       "ar": "زايون ويليامسون",
-      "keywords": ["zion williamson", "zion", "زايون ويليامسون"]
+      "keywords": ["zion williamson", "zion", "زايون ويليامسون"],
+      "match": ["זאיון ויליאמסון"]
     },
     "chris-paul": {
       "he": "כריס פול",
@@ -2402,7 +2450,8 @@
       "he": "פני הארדוויי",
       "en": "Penny Hardaway",
       "ar": "بيني هارداواي",
-      "keywords": ["penny hardaway", "anfernee hardaway", "hardaway", "بيني هارداواي"]
+      "keywords": ["penny hardaway", "anfernee hardaway", "hardaway", "بيني هارداواي"],
+      "match": ["פני הארדוויי"]
     },
     "caitlin-clark": {
       "he": "קייטלין קלארק",
@@ -3285,6 +3334,195 @@
       "ar": "جايدن دانيلز",
       "keywords": ["jayden daniels", "daniels", "جايدن دانيلز"],
       "match": ["ג׳יידן דניאלס"]
+    },
+    "alperen-sengun": {
+      "he": "אלפרן שנגון",
+      "en": "Alperen Şengün",
+      "ar": "ألبيرين شينغون",
+      "keywords": ["alperen sengun", "sengun", "ألبيرين شينغون"],
+      "match": ["אלפרן שנגון"]
+    },
+    "austin-reaves": {
+      "he": "אוסטין ריבס",
+      "en": "Austin Reaves",
+      "ar": "أوستن ريفز",
+      "keywords": ["austin reaves", "أوستن ريفز"],
+      "match": ["אוסטין ריבס"]
+    },
+    "ben-simmons": {
+      "he": "בן סימונס",
+      "en": "Ben Simmons",
+      "ar": "بن سيمونز",
+      "keywords": ["ben simmons", "بن سيمونز"],
+      "match": ["בן סימונס"]
+    },
+    "bill-laimbeer": {
+      "he": "ביל ליימביר",
+      "en": "Bill Laimbeer",
+      "ar": "بيل ليمبير",
+      "keywords": ["bill laimbeer", "بيل ليمبير"],
+      "match": ["ביל ליימביר"]
+    },
+    "brandon-ingram": {
+      "he": "ברנדון אינגרם",
+      "en": "Brandon Ingram",
+      "ar": "براندون إنغرام",
+      "keywords": ["brandon ingram", "براندون إنغرام"],
+      "match": ["ברנדון אינגרם"]
+    },
+    "bronny-james": {
+      "he": "ברוני ג׳יימס",
+      "en": "Bronny James",
+      "ar": "بروني جيمس",
+      "keywords": ["bronny james", "bronny", "بروني جيمس"],
+      "match": ["ברוני ג׳יימס"]
+    },
+    "cade-cunningham": {
+      "he": "קייד קנינגהאם",
+      "en": "Cade Cunningham",
+      "ar": "كيد كانينغهام",
+      "keywords": ["cade cunningham", "كيد كانينغهام"],
+      "match": ["קייד קנינגהאם"]
+    },
+    "carmelo-anthony": {
+      "he": "כרמלו אנתוני",
+      "en": "Carmelo Anthony",
+      "ar": "كارميلو أنتوني",
+      "keywords": ["carmelo anthony", "carmelo", "كارميلو أنتوني"],
+      "match": ["כרמלו אנתוני"]
+    },
+    "chet-holmgren": {
+      "he": "צ׳ט הולמגרן",
+      "en": "Chet Holmgren",
+      "ar": "تشيت هولمغرين",
+      "keywords": ["chet holmgren", "تشيت هولمغرين"],
+      "match": ["צ׳ט הולמגרן"]
+    },
+    "dangelo-russell": {
+      "he": "דאנג׳לו ראסל",
+      "en": "D'Angelo Russell",
+      "ar": "دي أنجيلو راسل",
+      "keywords": ["d'angelo russell", "دي أنجيلو راسل"],
+      "match": ["דאנג׳לו ראסל"]
+    },
+    "darius-garland": {
+      "he": "דריוס גרלנד",
+      "en": "Darius Garland",
+      "ar": "داريوس غارلاند",
+      "keywords": ["darius garland", "داريوس غارلاند"],
+      "match": ["דריוס גרלנד"]
+    },
+    "david-robinson": {
+      "he": "דייוויד רובינסון",
+      "en": "David Robinson",
+      "ar": "ديفيد روبنسون",
+      "keywords": ["david robinson", "ديفيد روبنسون"],
+      "match": ["דייוויד רובינסון"]
+    },
+    "deaaron-fox": {
+      "he": "דה׳ארון פוקס",
+      "en": "De'Aaron Fox",
+      "ar": "دي آرون فوكس",
+      "keywords": ["de'aaron fox", "دي آرون فوكس"],
+      "match": ["דה׳ארון פוקס"]
+    },
+    "demar-derozan": {
+      "he": "דמאר דרוזן",
+      "en": "DeMar DeRozan",
+      "ar": "ديمار ديروزان",
+      "keywords": ["demar derozan", "derozan", "ديمار ديروزان"],
+      "match": ["דמאר דרוזן"]
+    },
+    "dikembe-mutombo": {
+      "he": "דיקמבה מוטומבו",
+      "en": "Dikembe Mutombo",
+      "ar": "ديكيمبي موتومبو",
+      "keywords": ["dikembe mutombo", "mutombo", "ديكيمبي موتومبو"],
+      "match": ["דיקמבה מוטומבו"]
+    },
+    "jalen-duren": {
+      "he": "ג׳יילן דורן",
+      "en": "Jalen Duren",
+      "ar": "جالين دورين",
+      "keywords": ["jalen duren", "جالين دورين"],
+      "match": ["ג׳יילן דורן"]
+    },
+    "jason-williams": {
+      "he": "ג׳ייסון ויליאמס",
+      "en": "Jason Williams",
+      "ar": "جيسون ويليامز",
+      "keywords": ["jason williams", "جيسون ويليامز"],
+      "match": ["ג׳ייסון ויליאמס"]
+    },
+    "jerry-west": {
+      "he": "ג׳רי ווסט",
+      "en": "Jerry West",
+      "ar": "جيري ويست",
+      "keywords": ["jerry west", "جيري ويست"],
+      "match": ["ג׳רי ווסט"]
+    },
+    "john-starks": {
+      "he": "ג׳ון סטארקס",
+      "en": "John Starks",
+      "ar": "جون ستاركس",
+      "keywords": ["john starks", "جون ستاركس"],
+      "match": ["ג׳ון סטארקס"]
+    },
+    "jordan-poole": {
+      "he": "ג׳ורדן פול",
+      "en": "Jordan Poole",
+      "ar": "جوردان بول",
+      "keywords": ["jordan poole", "جوردان بول"],
+      "match": ["ג׳ורדן פול"]
+    },
+    "julius-erving": {
+      "he": "ג׳וליוס ארווינג",
+      "en": "Julius Erving",
+      "ar": "جوليوس إرفينغ",
+      "keywords": ["julius erving", "dr j", "جوليوس إرفينغ"],
+      "match": ["ג׳וליוס ארווינג"]
+    },
+    "karl-anthony-towns": {
+      "he": "קארל-אנתוני טאונס",
+      "en": "Karl-Anthony Towns",
+      "ar": "كارل أنتوني تاونز",
+      "keywords": ["karl-anthony towns", "كارل أنتوني تاونز"],
+      "match": ["קארל-אנתוני טאונס"]
+    },
+    "mike-bibby": {
+      "he": "מייק ביבי",
+      "en": "Mike Bibby",
+      "ar": "مايك بيبي",
+      "keywords": ["mike bibby", "مايك بيبي"],
+      "match": ["מייק ביבי"]
+    },
+    "stephon-marbury": {
+      "he": "סטפון מרבורי",
+      "en": "Stephon Marbury",
+      "ar": "ستيفون ماربوري",
+      "keywords": ["stephon marbury", "ستيفون ماربوري"],
+      "match": ["סטפון מרבורי"]
+    },
+    "tyrese-haliburton": {
+      "he": "טייריס הליברטון",
+      "en": "Tyrese Haliburton",
+      "ar": "تايريس هاليبرتون",
+      "keywords": ["tyrese haliburton", "haliburton", "تايريس هاليبرتون"],
+      "match": ["טייריס הליברטון"]
+    },
+    "vj-edgecombe": {
+      "he": "וי ג׳יי אדג׳קום",
+      "en": "VJ Edgecombe",
+      "ar": "في جيه إدجكومب",
+      "keywords": ["vj edgecombe", "في جيه إدجكومب"],
+      "match": ["וי ג׳יי אדג׳קום"]
+    },
+    "yang-hansen": {
+      "he": "יאנג הנסן",
+      "en": "Yang Hansen",
+      "ar": "يانغ هانسن",
+      "keywords": ["yang hansen", "يانغ هانسن"],
+      "match": ["יאנג הנסן"]
     }
   },
   "player_numbers": {
@@ -3583,8 +3821,8 @@
     },
     "sw-jerseys-125774208": {
       "team": "metropolitans-92",
-      "player": null,
-      "note": "Titled Paris #1, but the photo is a Metropolitans 92 (METS92) #1 jersey, Victor Wembanyama's French club. The title was fixed on 2026-09-27. No player: the club is not in player_numbers."
+      "player": "victor-wembanyama",
+      "note": "Titled Paris #1, but the photo is a Metropolitans 92 (METS92) #1 jersey, Victor Wembanyama's French club. The title was fixed on 2026-09-27. No player: the club is not in player_numbers. 2026-11-28: the supplier album (968-NBA 125774208) is titled '大巴黎92人队1号文班亚马蓝色球衣' (Wembanyama), and Mets 92 #1 is his 2022-23 jersey, so the player is set (catalog/published/player-names-2026-11-28.json)."
     },
     "sw-jerseys-87652346": {
       "team": "paris-saint-germain",
