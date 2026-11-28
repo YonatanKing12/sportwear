@@ -1,0 +1,384 @@
+{
+  "_note": "Site image brief of 2026-11-28 (owner: high-quality, eye-catching images all over the site, no limit; he produces them with his own GPT image tool from a reference image and a prompt). Read-only on the store: nothing in Shopify or the theme was changed. The pack is outside the repo: /home/user/deliverables/sportwear/site-images/ (README.md in Hebrew, prompts.csv, prompts.jsonl, refs/). Once the files are in Content > Files under the listed names, we wire them on an unpublished copy and the owner publishes.",
+  "live_theme": "gid://shopify/OnlineStoreTheme/190791844144 (SportWear — Navigation & Card Polish QA 2026-11-27); its templates, config and image sections match this repo (normalized JSON and file checksums, 2026-11-28)",
+  "art_direction": "'Night Match' documentary night photography: real light sources (pitch floodlights, court lamps, street light, blue hour), charcoal and night-blue palette with jerseys in true colour, one small acid-lime #C6FF3D accent object per frame, ordinary Israelis of mixed backgrounds and ages, everyday Israeli places (cage pitch, wet court, beach, stone alley, kiosk, balcony), no text, logos, flags, real people or real venues in the image",
+  "file_naming": "sw-v3-<slot>-<n>.jpg (no clash with the old sw-v3-s1/s2/s3 files)",
+  "counts": {
+    "prompts": 56,
+    "by_priority": {
+      "1": 9,
+      "2": 21,
+      "3": 26
+    },
+    "by_slot": {
+      "hero": 9,
+      "category-tile": 4,
+      "fans-look": 8,
+      "promo-printing": 1,
+      "promo-set": 1,
+      "promo-kids": 1,
+      "collection-banner": 19,
+      "menu-promo": 4,
+      "article-cover": 4,
+      "cart-empty": 1,
+      "share-image": 1,
+      "team-orders": 1,
+      "about": 1,
+      "newsletter-band": 1
+    },
+    "with_product_reference": 31,
+    "reference_products": 25
+  },
+  "hero_concepts": {
+    "A": "Friday night on the neighbourhood cage pitch: three friends celebrate a goal in Maccabi Haifa, Real Madrid and Barcelona home 26/27",
+    "B": "Court lights after the first rain: a layup on a wet neighbourhood court in Lakers 23 purple, Bulls 23 black and Warriors 30 white",
+    "C": "Family game on the beach at blue hour: dad in the Israel home shirt, kids in Real Madrid and Barcelona kids kits, a lime matkot paddle"
+  },
+  "slots": [
+    {
+      "id": "home.hero",
+      "page": "home",
+      "where": "templates/index.json > hero_slideshow (hero-slideshow) > slide blocks: image, image_ltr, image_mobile (max 5 slides)",
+      "current": {
+        "image": "sw-hero-airy-wide-20261024.png (2172x724)",
+        "image_ltr": null,
+        "image_mobile": "sw-hero-rectangle-mobile-20261024.png (1374x1145)",
+        "color_scheme": "scheme-day",
+        "slides": 1
+      },
+      "role": "first view, the page's h1 over it, LCP image",
+      "render_now": "day scheme in .sw-soft: a rounded card min(100% - 72px, 1200px) at 2.95:1 (min 375px tall); copy 36% wide on the start side; phones: art clamp(320px, 85vw, 520px) tall, copy at the top, buttons under it",
+      "render_target": "night scheme: 100vw wide, height max(clamp(280px, 22vw, 420px), content), about 3.4:1 to 4.6:1 on computers, crop at 25% (rtl) or 75% (ltr) across and 15% down; scrim on the text side to 64%; phones 100vw x clamp(360px, 108vw, 460px), crop 50% 10%, text on a scrim over the lower half; srcset 750-3840 (desktop), 600-1200 (mobile)",
+      "files": "3840x1280 (3:1) rtl and ltr, 1080x1350 (4:5) mobile",
+      "safe_area": "desktop: people in the 38% away from the text (left in he/ar, right in en), heads 12-22% from the top, all detail in the top 65%; mobile: people in the top 45%, lower 55% calm",
+      "change": "yes",
+      "rows": [
+        "P1-HERO-A-RTL",
+        "P1-HERO-A-LTR",
+        "P1-HERO-A-MOB",
+        "P1-HERO-B-RTL",
+        "P1-HERO-B-LTR",
+        "P1-HERO-B-MOB",
+        "P1-HERO-C-RTL",
+        "P1-HERO-C-LTR",
+        "P1-HERO-C-MOB"
+      ],
+      "issue": "live today: in English the headline is drawn on the start (left) side over the people, because there is no image_ltr and the day-scheme copy position ignores text_side"
+    },
+    {
+      "id": "home.category_tiles",
+      "page": "home",
+      "where": "templates/index.json > category_tiles > tile blocks: image (football, basketball-jerseys, kids, nfl)",
+      "current": [
+        "sw-worlds-football-20261023.png",
+        "sw-worlds-basketball-20261023.png",
+        "sw-worlds-kids-20261023.png",
+        "kansas-city-chiefs-patrick-mahomes-15-red-jersey-model-ice-studio.png (product photo)"
+      ],
+      "role": "four category doors under the hero",
+      "render_now": "16:11 on computers (about 330x227 at 1440), 5:4 on phones (2 columns, about 175 wide), cover, anchored at the top (50% 1% / 4%); widths 360-1080; title in a bar below the image",
+      "files": "1760x1210 (16:11)",
+      "safe_area": "people within the central 80% width, heads 8-25% from the top",
+      "change": "yes",
+      "rows": [
+        "P2-TILE-FOOTBALL",
+        "P2-TILE-BASKETBALL",
+        "P2-TILE-KIDS",
+        "P2-TILE-NFL"
+      ]
+    },
+    {
+      "id": "home.lifestyle",
+      "page": "home",
+      "where": "templates/index.json > lifestyle (lifestyle-gallery, disabled) > photo blocks: image + product",
+      "current": "9 photos sw-look-*-45.jpg (960x1200); section disabled",
+      "role": "'the fans' look': people wearing products, each card tagged with its product",
+      "render_now": "4:5 cards, 300px wide on computers, 74vw on phones; widths 300-960; product tag over the bottom of the photo",
+      "files": "1080x1350 (4:5)",
+      "safe_area": "bottom 22% calm for the product tag",
+      "change": "yes (new set, then switch the section on)",
+      "rows": [
+        "P2-LOOK-1",
+        "P2-LOOK-2",
+        "P2-LOOK-3",
+        "P2-LOOK-4",
+        "P2-LOOK-5",
+        "P2-LOOK-6",
+        "P2-LOOK-7",
+        "P2-LOOK-8"
+      ]
+    },
+    {
+      "id": "home.supplier_films",
+      "page": "home",
+      "where": "templates/index.json > real_video (sw-supplier-film): video_1..4; covers are each video's preview_image",
+      "current": "4 Shopify videos with their auto preview frames",
+      "role": "real films of the supplier's shirts (proof of the real product)",
+      "render_now": "4:5 cards, 27vw / 38vw / 58vw",
+      "change": "no: keep real frames (a generated cover would undercut the 'real product' message); optionally pick a better frame",
+      "rows": []
+    },
+    {
+      "id": "home.promos",
+      "page": "home (and product page for printing)",
+      "where": "new 'image-with-text' sections (the section exists in the theme, unused on the live templates)",
+      "current": null,
+      "role": "name and number printing, the jersey + shorts set price, kids",
+      "render_now": "image half of the page width at 4:3 on computers (about 680x510), full width 5:3 on phones; widths 375-1500",
+      "files": "2000x1500 (4:3)",
+      "safe_area": "subject in the middle 80% of the height",
+      "change": "new",
+      "rows": [
+        "P2-PROMO-PRINTING",
+        "P2-PROMO-SET",
+        "P2-PROMO-KIDS"
+      ]
+    },
+    {
+      "id": "collection.banner",
+      "page": "collection pages",
+      "where": "collection metafield sportwear.banner (file reference); team and player pages without one fall back to their league's banner (sections/main-collection.liquid)",
+      "current": {
+        "sw-col-football.jpg": [
+          "football",
+          "season-2026-27"
+        ],
+        "sw-col-basketball.jpg": [
+          "basketball",
+          "basketball-jerseys",
+          "euroleague",
+          "israeli-basketball-league",
+          "usa-basketball",
+          "college-and-wnba"
+        ],
+        "sw-col-shorts.jpg": [
+          "basketball-shorts",
+          "basketball-sets"
+        ],
+        "sw-col-kids.jpg": [
+          "kids",
+          "kids-football"
+        ],
+        "sw-col-kids-basketball.jpg": [
+          "kids-basketball"
+        ],
+        "sw-col-premier-league.jpg": [
+          "premier-league"
+        ],
+        "sw-col-la-liga.jpg": [
+          "la-liga"
+        ],
+        "sw-col-serie-a.jpg": [
+          "serie-a"
+        ],
+        "sw-col-bundesliga.jpg": [
+          "bundesliga"
+        ],
+        "sw-col-ligue-1.jpg": [
+          "ligue-1"
+        ],
+        "sw-col-primeira-liga.jpg": [
+          "primeira-liga"
+        ],
+        "sw-col-israeli-league.jpg": [
+          "israeli-premier-league"
+        ],
+        "sw-col-other-leagues.jpg": [
+          "other-leagues"
+        ],
+        "sw-col-national-teams.jpg": [
+          "national-teams"
+        ],
+        "sw-col-nba.jpg": [
+          "nba",
+          "all-star",
+          "players"
+        ],
+        "sw-col-retro.jpg": [
+          "retro"
+        ],
+        "sw-col-city-edition.jpg": [
+          "city-edition",
+          "special-editions"
+        ],
+        "sw-col-hoodies.jpg": [
+          "nfl",
+          "nfl-jerseys",
+          "nfl-jerseys-kids",
+          "nfl-hoodies",
+          "nfl-hoodies-men",
+          "nfl-hoodies-women",
+          "nfl-hoodies-kids"
+        ]
+      },
+      "role": "collection header with the title (h1) and count; team pages add the jersey cut-out and an outlined team code on the end side",
+      "render_now": "5:1 on computers (1376x275 at 1440, min 240 tall), 12:5 on phones (min 150, team pages auto, min 190); cover, centred; widths 540-2400",
+      "files": "3072x1024 (3:1)",
+      "safe_area": "subject in the middle 60% height x 70% width; left 30%, right 30% and the bottom third calm",
+      "change": "yes (18 files replaced in the night look; 'new' gets a first banner)",
+      "rows": [
+        "P2-BANNER-FOOTBALL",
+        "P2-BANNER-BASKETBALL",
+        "P2-BANNER-NBA",
+        "P2-BANNER-KIDS",
+        "P2-BANNER-NFL",
+        "P2-BANNER-SHORTS",
+        "P3-BANNER-PREMIER-LEAGUE",
+        "P3-BANNER-LA-LIGA",
+        "P3-BANNER-SERIE-A",
+        "P3-BANNER-BUNDESLIGA",
+        "P3-BANNER-LIGUE-1",
+        "P3-BANNER-PRIMEIRA-LIGA",
+        "P3-BANNER-ISRAELI-LEAGUE",
+        "P3-BANNER-OTHER-LEAGUES",
+        "P3-BANNER-NATIONAL-TEAMS",
+        "P3-BANNER-KIDS-BASKETBALL",
+        "P3-BANNER-RETRO",
+        "P3-BANNER-CITY-EDITION",
+        "P3-BANNER-NEW"
+      ]
+    },
+    {
+      "id": "collection.team_cards",
+      "page": "collection, product, home",
+      "where": "collection metafields sportwear.card_image / card_color / card_mark (170 cut-outs)",
+      "current": "sw-card-*.png",
+      "change": "no (product-derived cut-outs)",
+      "rows": []
+    },
+    {
+      "id": "header.mega_promo",
+      "page": "all pages (computer menu)",
+      "where": "sections/header-group.json > header > 'mega_promo' blocks (image, collection, heading, button); none today",
+      "current": null,
+      "render_now": "card 300px wide (264 / 200 on smaller screens), min 280 tall, heading and button over a bottom gradient; widths 220-900",
+      "files": "900x1200 (3:4)",
+      "safe_area": "subject in the top 55%",
+      "change": "new (optional)",
+      "rows": [
+        "P3-MENU-FOOTBALL",
+        "P3-MENU-BASKETBALL",
+        "P3-MENU-KIDS",
+        "P3-MENU-NFL"
+      ]
+    },
+    {
+      "id": "cart.empty",
+      "page": "cart page and drawer",
+      "where": "config/settings_data.json > cart_empty_image",
+      "current": "sw-look-napoli-bench-by-the-court.jpg (1920x1080)",
+      "render_now": "drawer 2:1 (400 wide); cart page 2:1 on phones; computers about 1376 x 400+ with the text over the start side on a gradient (to left in rtl)",
+      "files": "2400x1200 (2:1)",
+      "safe_area": "still life centred in the middle 30% width",
+      "change": "yes",
+      "rows": [
+        "P3-CART-EMPTY"
+      ],
+      "issue": "one picture for both directions: in English the text sits over the man on the left"
+    },
+    {
+      "id": "blog.article_image",
+      "page": "blog and the 4 guides",
+      "where": "article.image (Online Store > Blog posts)",
+      "current": "none on all 4 guides",
+      "render_now": "card 3:2 (up to 470px), article page full image up to 1100 wide; widths up to 2200",
+      "files": "2400x1600 (3:2)",
+      "change": "new",
+      "rows": [
+        "P3-BLOG-SIZE-GUIDE",
+        "P3-BLOG-KITS",
+        "P3-BLOG-GIFT",
+        "P3-BLOG-NFL"
+      ]
+    },
+    {
+      "id": "share.og_image",
+      "page": "every page",
+      "where": "settings.share_image (empty) > falls back to images['sw-share-<locale>.jpg'] (snippets/meta-tags.liquid)",
+      "current": "sw-share-he.jpg, sw-share-en.jpg, sw-share-ar.jpg (1200x630, logo and text baked per language)",
+      "render_now": "og:image at 1200 wide",
+      "files": "2400x1260 plate; we composite logo and line per language",
+      "change": "yes",
+      "rows": [
+        "P3-SHARE"
+      ]
+    },
+    {
+      "id": "page.team_orders",
+      "page": "/pages/team-orders",
+      "where": "templates/page.team-orders.json (team-orders + faq); no image setting in team-orders; add an image-with-text section",
+      "current": null,
+      "files": "2000x1500 (4:3)",
+      "change": "new",
+      "rows": [
+        "P3-TEAM-ORDERS"
+      ]
+    },
+    {
+      "id": "page.about",
+      "page": "/pages/about",
+      "where": "page content (main-page, narrow column); image inserted into the page body in he/en/ar",
+      "current": null,
+      "files": "2400x1350 (16:9)",
+      "change": "new",
+      "rows": [
+        "P3-ABOUT"
+      ]
+    },
+    {
+      "id": "home.welcome_offer",
+      "page": "home",
+      "where": "welcome-offer section: no image setting",
+      "current": null,
+      "files": "2400x800 (3:1)",
+      "change": "optional, needs a section change first",
+      "rows": [
+        "P3-NEWSLETTER-BG"
+      ]
+    },
+    {
+      "id": "404",
+      "page": "404",
+      "where": "sections/main-404.liquid: an SVG shirt ('Offside 404'), no image setting",
+      "change": "no",
+      "rows": []
+    },
+    {
+      "id": "kids_menu",
+      "page": "menu",
+      "where": "snippets/sw-kids-menu.liquid: collection.image, else a product photo",
+      "change": "no",
+      "rows": []
+    },
+    {
+      "id": "list_collections",
+      "page": "/collections",
+      "where": "collection.featured_image, empty on purpose (the mega menu shows collection images as product tiles)",
+      "change": "no",
+      "rows": []
+    },
+    {
+      "id": "cta_band, footer, announcement",
+      "page": "all",
+      "where": "no image settings",
+      "change": "no",
+      "rows": []
+    },
+    {
+      "id": "product_media",
+      "page": "product pages",
+      "where": "product media (studio and on-model photos)",
+      "change": "no (out of this brief)",
+      "rows": []
+    }
+  ],
+  "theme_proposals": [
+    "Hero: honour 'text_side' (or add image_ltr) in the day scheme; today the English headline covers the people",
+    "Hero: a height setting for the night scheme (3:1, 21:9, 16:9); at 22vw (280-420px) a dark photo hero is a thin strip on computers",
+    "Use Shopify's focal point (image.presentation.focal_point) for object-position in the hero, banners, tiles and the cart picture, so the owner can fix a crop without a new file",
+    "Cart: an optional left-to-right picture (or a focal side) for cart_empty_image",
+    "Welcome offer band: an optional background picture setting",
+    "Team orders section: an optional picture (or keep an image-with-text section under it)",
+    "Collection banner: an optional phone banner (metafield sportwear.banner_mobile) for collections whose subject does not survive the 12:5 crop"
+  ]
+}
