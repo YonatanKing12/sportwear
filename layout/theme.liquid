@@ -8,7 +8,7 @@
       <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
     {%- endif %}
 
-    {%- render 'lcp-preload' -%}
+    {%- render 'lcp-preload', page_html: content_for_layout -%}
     {%- render 'meta-tags' -%}
     {%- render 'structured-data' -%}
     {%- render 'fonts' -%}

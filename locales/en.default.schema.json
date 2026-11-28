@@ -1199,6 +1199,10 @@
             "secondary_button_link": {
               "label": "Second button link"
             },
+            "mobile_text_start": {
+              "label": "Text start on phones",
+              "info": "With a phone photo: how far down the photo the text may start, so it sits on open ground below the people's feet. The slide grows below the photo when the text needs more room."
+            },
             "text_side": {
               "label": "Text side",
               "info": "Automatic puts the text at the start of the reading direction (right in Hebrew and Arabic, left in English). Choose a side when the photo's people stand on the other side and the photo can't be mirrored.",

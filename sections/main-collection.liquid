@@ -283,6 +283,7 @@
                       image: banner,
                       sizes: banner_sizes,
                       widths: '540, 720, 960, 1280, 1600, 1920, 2400',
+                      quality: 70,
                       loading: banner_loading,
                       fetchpriority: banner_priority,
                       preload: banner_preload,
@@ -624,16 +625,30 @@
     z-index: -2;
   }
 
+  /* Phones show the middle 80% of a 3:1 banner (12:5). Without a focal point, the crop leans away from
+     the title's side (the end in right-to-left languages, the start in English), so people standing in
+     the middle of the picture keep some room from the title (the NBA banner's player and hoop sat next to
+     it in Hebrew). A focal point set in admin wins: image_tag writes it inline. Team banners keep the
+     centre: their jersey sits at the end side. */
   .collection-banner__image {
-    --object-position: var(--focal-mobile, 50% 50%);
+    --object-position: var(--focal-mobile, var(--banner-crop-mobile, 50% 50%));
     display: block;
     inline-size: 100%;
     block-size: 100%;
     object-fit: cover;
+    object-position: var(--object-position);
 
     @media screen and (min-width: 750px) {
       --object-position: var(--focal-desktop, 50% 50%);
     }
+  }
+
+  .collection-banner:not(.collection-banner--team) {
+    --banner-crop-mobile: 20% 50%;
+  }
+
+  [dir='rtl'] .collection-banner:not(.collection-banner--team) {
+    --banner-crop-mobile: 80% 50%;
   }
 
   .collection-banner__media picture {

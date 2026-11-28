@@ -6,25 +6,27 @@
         "street": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/sw-v3-hero-a-rtl-1.jpg",
-            "image_ltr": "shopify://shop_images/sw-v3-hero-a-ltr-1.jpg",
-            "image_mobile": "shopify://shop_images/sw-v3-hero-a-mobile-1.jpg",
+            "image": "shopify://shop_images/sw-v3-hero-a-rtl-1b.jpg",
+            "image_ltr": "shopify://shop_images/sw-v3-hero-a-ltr-1b.jpg",
+            "image_mobile": "shopify://shop_images/sw-v3-hero-a-mobile-1b.jpg",
             "copy": "street",
             "button_link": "shopify://collections/football",
             "secondary_button_link": "shopify://collections/basketball",
-            "text_side": "auto"
+            "text_side": "auto",
+            "mobile_text_start": 70
           }
         },
         "family": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/sw-v3-hero-c-rtl-1.jpg",
-            "image_ltr": "shopify://shop_images/sw-v3-hero-c-ltr-1.jpg",
-            "image_mobile": "shopify://shop_images/sw-v3-hero-c-mobile-1.jpg",
+            "image": "shopify://shop_images/sw-v3-hero-c-rtl-1b.jpg",
+            "image_ltr": "shopify://shop_images/sw-v3-hero-c-ltr-1b.jpg",
+            "image_mobile": "shopify://shop_images/sw-v3-hero-c-mobile-1b.jpg",
             "copy": "football",
             "button_link": "shopify://collections/football",
             "secondary_button_link": "shopify://collections/basketball",
-            "text_side": "auto"
+            "text_side": "auto",
+            "mobile_text_start": 55
           }
         }
       },
@@ -115,7 +117,7 @@
         "football": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/sw-v3-tile-football-1.jpg",
+            "image": "shopify://shop_images/sw-v3-tile-football-1b.jpg",
             "collection": "football",
             "stroke_color": "#72ad8b"
           }
@@ -123,7 +125,7 @@
         "basketball": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/sw-v3-tile-basketball-1.jpg",
+            "image": "shopify://shop_images/sw-v3-tile-basketball-1b.jpg",
             "collection": "basketball-jerseys",
             "stroke_color": "#e8a05c"
           }
@@ -139,7 +141,7 @@
         "kids": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/sw-v3-tile-kids-1.jpg",
+            "image": "shopify://shop_images/sw-v3-tile-kids-1b.jpg",
             "collection": "kids",
             "stroke_color": "#ac8bd5"
           }
@@ -149,7 +151,7 @@
           "settings": {
             "collection": "nfl",
             "stroke_color": "#8da5a2",
-            "image": "shopify://shop_images/sw-v3-tile-nfl-1.jpg"
+            "image": "shopify://shop_images/sw-v3-tile-nfl-1b.jpg"
           }
         }
       },

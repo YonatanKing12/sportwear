@@ -5,6 +5,14 @@
   gallery_widths and sizes_first), so the preload fetches the same candidate the <img> picks.
   Shopify's srcset leaves out widths above the image's own width; so does this list.
   Only on product pages whose main product section comes first (it holds the LCP image there).
+
+  On other pages a section can ask for its LCP image's preload by writing the <link> tags inside an HTML
+  comment, <!--sw-lcp-preload … sw-lcp-preload-->, in its own markup (sections/hero-slideshow.liquid,
+  sections/main-collection.liquid). The first such comment of the page is copied here. Unlike image_tag's
+  preload (a Link header), these links can carry a media query, so a page with a phone photo and a desktop
+  photo preloads only the one the screen shows.
+
+  @param {string} [page_html] - The rendered template (content_for_layout)
 {%- enddoc -%}
 {%- if request.page_type == 'product' and product != blank -%}
   {%- liquid
@@ -34,4 +42,6 @@
       imagesizes="(min-width: 990px) calc((min(100vw, 1440px) - 112px) * 0.55 - 88px), (min-width: 750px) calc(100vw - 64px), 100vw"
     >
   {%- endif -%}
+{%- elsif page_html contains '<!--sw-lcp-preload' -%}
+  {{- page_html | split: '<!--sw-lcp-preload' | slice: 1 | first | split: 'sw-lcp-preload-->' | first | strip -}}
 {%- endif -%}

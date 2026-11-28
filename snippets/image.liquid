@@ -12,6 +12,7 @@
   @param {string} [alt] - Alt text override; pass '' for decorative images. Defaults to the image alt.
   @param {string} [class] - Classes for the img element
   @param {string} [placeholder] - placeholder_svg_tag name (default 'product-apparel-1')
+  @param {number} [quality] - CDN quality 10-90 at every width (default: Shopify's automatic quality). For grainy photos, where the automatic quality is heavy (the 2026-11 site images: 70)
 
   @example
   {% render 'image', image: product.featured_media.preview_image, sizes: '(min-width: 990px) 25vw, 50vw' %}
@@ -33,17 +34,26 @@
     else
       assign img_alt = alt
     endif
+    assign img_preload = false
     if preload
-      echo image | image_url: width: 1920 | image_tag: widths: img_widths, sizes: img_sizes, loading: img_loading, fetchpriority: img_priority, alt: img_alt, class: img_class, preload: true
+      assign img_preload = true
     elsif deferred
-      capture img_html
-        echo image | image_url: width: 1920 | image_tag: widths: img_widths, sizes: img_sizes, loading: 'lazy', alt: img_alt, class: img_class
-      endcapture
+      assign img_loading = 'lazy'
+      assign img_priority = 'auto'
+    endif
+    capture img_html
+      if quality
+        echo image | image_url: width: 1920, quality: quality | image_tag: widths: img_widths, sizes: img_sizes, loading: img_loading, fetchpriority: img_priority, alt: img_alt, class: img_class, preload: img_preload
+      else
+        echo image | image_url: width: 1920 | image_tag: widths: img_widths, sizes: img_sizes, loading: img_loading, fetchpriority: img_priority, alt: img_alt, class: img_class, preload: img_preload
+      endif
+    endcapture
+    if deferred and img_preload == false
       assign img_deferred = img_html | replace: ' srcset="', ' data-srcset="' | replace: ' src="', ' src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="' | replace_first: '<img ', '<img data-deferred-image '
       echo img_deferred
       echo '<noscript>' | append: img_html | append: '</noscript>'
     else
-      echo image | image_url: width: 1920 | image_tag: widths: img_widths, sizes: img_sizes, loading: img_loading, fetchpriority: img_priority, alt: img_alt, class: img_class
+      echo img_html
     endif
   endif
 -%}

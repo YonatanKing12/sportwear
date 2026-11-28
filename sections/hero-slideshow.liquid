@@ -15,6 +15,13 @@
   photo is at least as tall as that photo (outside the day scheme), else the height is unchanged.
   A focal point set on a photo in admin (Content > Files) moves its crop: the desktop photo's from
   750px, the phone photo's below.
+
+  Speed: the photos are requested at quality 70 (image_url quality; the AI renders are grainy, and the
+  CDN's automatic quality made a 750px phone photo 141 KB, 73 KB at 70). Phone widths stop at 900px.
+  The first slide's photo is preloaded from <head> with one <link> per screen size (media queries), so a
+  phone fetches only the phone photo and a computer only the desktop one: the links go out in an HTML
+  comment that snippets/lcp-preload.liquid copies into <head>. image_tag's own preload is off, because its
+  Link header has no media query and made computers download the phone photo too.
 {%- endcomment -%}
 {%- liquid
   assign scheme = section.settings.color_scheme
@@ -34,7 +41,8 @@
     assign is_ltr = true
   endif
   assign track_id = 'HeroSlides-' | append: section.id
-  assign desktop_widths = '750,1100,1500,1920,2560,3840' | split: ','
+  assign desktop_widths = '750,1100,1500,1920,2560,2880' | split: ','
+  assign image_quality = 70
 
   # Height on computers: the slide's shape from 750px (see the stylesheet below).
   assign desktop_height = section.settings.desktop_height | default: 'auto'
@@ -133,6 +141,20 @@
               assign mobile_height = 100 | divided_by: mobile_image.aspect_ratio | round: 2 | append: 'vw'
             endif
 
+            # The desktop photo's srcset, from 750px (with a phone photo) or at every width (without one).
+            capture desktop_srcset
+              for w in desktop_widths
+                assign width = w | plus: 0
+                if width <= desktop_image.width or forloop.first
+                  unless forloop.first
+                    echo ', '
+                  endunless
+                  echo desktop_image | image_url: width: width, quality: image_quality
+                  echo ' ' | append: width | append: 'w'
+                endif
+              endfor
+            endcapture
+
             assign image_loading = 'lazy'
             assign image_priority = 'auto'
             assign image_preload = false
@@ -148,13 +170,13 @@
             endif
           -%}
           <div
-            class="hero-slideshow__slide{% if block.settings.text_side == 'right' or block.settings.text_side == 'left' %} hero-slideshow__slide--text-{{ block.settings.text_side }}{% endif %}"
+            class="hero-slideshow__slide{% if block.settings.text_side == 'right' or block.settings.text_side == 'left' %} hero-slideshow__slide--text-{{ block.settings.text_side }}{% endif %}{% if mobile_height != blank %} hero-slideshow__slide--phone-photo{% endif %}"
             role="group"
             aria-roledescription="{{ 'home.hero_slideshow.slide' | t }}"
             aria-label="{{ 'home.hero_slideshow.slide_label' | t: index: forloop.index, count: slide_count }}"
             data-slide
             {% if mobile_height != blank %}
-              style="--hero-mobile-height: {{ mobile_height }};"
+              style="--hero-mobile-height: {{ mobile_height }}; --hero-text-start: {{ block.settings.mobile_text_start | default: 70 | divided_by: 100.0 }};"
             {% endif %}
             {% unless forloop.first %}
               inert
@@ -171,55 +193,62 @@
                 {%- capture slide_picture -%}
                 <picture>
                   {%- # image_tag would write the <img> photo's own focal point inline at every width; the style below hands the crop to the stylesheet (--hero-object-position), which knows the width. -%}
-                  {%- # Mobile first: the phone photo is the <img>, so the first slide's phone photo gets the Early Hints preload that most visitors need. -%}
                   {%- if mobile_image != blank -%}
                     <source
                       media="(min-width: 750px)"
-                      srcset="
-                        {%- for w in desktop_widths -%}
-                          {%- assign width = w | plus: 0 -%}
-                          {%- if width <= desktop_image.width or forloop.first -%}
-                            {%- unless forloop.first %}, {% endunless -%}
-                            {{- desktop_image | image_url: width: width }} {{ width }}w
-                          {%- endif -%}
-                        {%- endfor -%}
-                      "
+                      srcset="{{ desktop_srcset | strip }}"
                       sizes="100vw"
                       width="{{ desktop_image.width }}"
                       height="{{ desktop_image.height }}"
                     >
+                    {%- # Phones: 540-900px covers 1x to 3x screens; above 900px a 4:5 photo only grows in bytes. -%}
                     {{
                       mobile_image
-                      | image_url: width: 1200
+                      | image_url: width: 900, quality: image_quality
                       | image_tag:
-                        widths: '600, 720, 900, 1200',
+                        widths: '540, 750, 900',
                         sizes: mobile_sizes,
                         loading: image_loading,
                         fetchpriority: image_priority,
-                        preload: image_preload,
                         alt: '',
                         class: 'hero-slideshow__image',
                         style: 'object-position: var(--hero-object-position);'
                     }}
                   {%- else -%}
-                    {{
-                      desktop_image
-                      | image_url: width: 3840
-                      | image_tag:
-                        widths: '750, 1100, 1500, 1920, 2560, 3840',
-                        sizes: '100vw',
-                        loading: image_loading,
-                        fetchpriority: image_priority,
-                        preload: image_preload,
-                        alt: '',
-                        class: 'hero-slideshow__image',
-                        style: 'object-position: var(--hero-object-position);'
-                    }}
+                    <img
+                      src="{{ desktop_image | image_url: width: 1500, quality: image_quality }}"
+                      srcset="{{ desktop_srcset | strip }}"
+                      sizes="100vw"
+                      width="{{ desktop_image.width }}"
+                      height="{{ desktop_image.height }}"
+                      loading="{{ image_loading }}"
+                      fetchpriority="{{ image_priority }}"
+                      alt=""
+                      class="hero-slideshow__image"
+                      style="object-position: var(--hero-object-position);"
+                    >
                   {%- endif -%}
                 </picture>
                 {%- endcapture -%}
                 {%- if forloop.first -%}
                   {{ slide_picture }}
+                  {%- if image_preload -%}
+                    {%- liquid
+                      # The preload repeats the <img>'s own srcset (taken from its markup), so it fetches the very file the <img> picks.
+                      assign preload_mobile_srcset = slide_picture | split: '<img' | last | split: 'srcset="' | last | split: '"' | first
+                      assign preload_desktop_srcset = desktop_srcset | strip
+                    -%}
+                    {%- capture lcp_links -%}
+                      {%- if mobile_image != blank -%}
+                        <link rel="preload" as="image" fetchpriority="high" media="(max-width: 749px)" imagesrcset="{{ preload_mobile_srcset }}" imagesizes="{{ mobile_sizes }}">
+                        <link rel="preload" as="image" fetchpriority="high" media="(min-width: 750px)" imagesrcset="{{ preload_desktop_srcset }}" imagesizes="100vw">
+                      {%- else -%}
+                        <link rel="preload" as="image" fetchpriority="high" imagesrcset="{{ preload_desktop_srcset }}" imagesizes="100vw">
+                      {%- endif -%}
+                    {%- endcapture -%}
+                    {%- # Copied into <head> by snippets/lcp-preload.liquid; an HTML comment here, so the body never preloads it a second time. -%}
+                    {{- '<!--sw-lcp-preload ' | append: lcp_links | append: ' sw-lcp-preload-->' -}}
+                  {%- endif -%}
                 {%- else -%}
                   {%- # The other slides' photos load after the page (assets/hero-slideshow.js), so they don't compete with the first one. -%}
                   <template data-slide-media>{{ slide_picture }}</template>
@@ -491,6 +520,27 @@
 
       &::before {
         content: none;
+      }
+    }
+  }
+
+  /* Phones, a slide with a phone photo (outside the day scheme): the photo keeps its own 4:5 shape at the
+     top of the slide and the text starts no higher than the slide's "Text start on phones" (70% by
+     default), on the open ground below the people's feet (their shins were under the headline before).
+     When the copy needs more room the slide grows below the photo, which fades into the band's dark
+     background there. */
+  @media screen and (max-width: 749px) {
+    .hero-slideshow__slide--phone-photo {
+      --hero-photo-height: min(var(--hero-mobile-height), 80svh);
+
+      .hero-slideshow__media {
+        inset-block-end: auto;
+        block-size: var(--hero-photo-height);
+        mask-image: linear-gradient(to bottom, #000 84%, transparent);
+      }
+
+      .hero-slideshow__content {
+        margin-block-start: calc(var(--hero-photo-height) * var(--hero-text-start, 0.7) - var(--space-6));
       }
     }
   }
@@ -1004,6 +1054,17 @@
           "id": "image_mobile",
           "label": "t:settings.image_mobile",
           "info": "t:sections.hero_slideshow.blocks.slide.settings.image_mobile.info"
+        },
+        {
+          "type": "range",
+          "id": "mobile_text_start",
+          "label": "t:sections.hero_slideshow.blocks.slide.settings.mobile_text_start.label",
+          "info": "t:sections.hero_slideshow.blocks.slide.settings.mobile_text_start.info",
+          "min": 40,
+          "max": 80,
+          "step": 5,
+          "unit": "%",
+          "default": 70
         },
         {
           "type": "select",
