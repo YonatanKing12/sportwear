@@ -43,20 +43,28 @@ The page source is `paste-page.src.html`; its `/*POLICIES_JS*/` slot receives th
 Taken on the owner's behalf on 2026-09-27 ("תטפל כבר בכל המעטפת המשפטית"), all following our earlier
 recommendations. The owner can change any of them.
 
-- Returns or exchanges within 45 days of delivery, as long as the item is still sealed in its original packaging (owner
-  decision, 28.11: "45 כל עוד המוצר סגור באריזתו המקורית"). Until then the texts said "unworn (trying it on is fine),
-  unwashed, tags on", our earlier recommendation instead of the owner's "unopened".
-- A cancellation fee of 5% of the transaction price or ₪100, whichever is lower (owner decision, 28.11: "וכן גם להוסיף את
-  הדמי ביטול"; the cap in the consumer protection cancellation regulations). It applies to the 45-day returns and to
-  cancellations under the law. No fee, and no packaging condition, when the item is faulty, wrong or not as described, or
-  the order arrived late. Until 28.11 the texts said there is no cancellation fee.
-- The return address is not published: it goes to the customer by email once the return request is approved.
-- **For the lawyer (28.11):** the sealed-packaging condition is ours for the 45-day window. The text keeps the statutory
-  14-day (and 4-month) cancellation right as the law gives it, with no packaging condition written into that section.
-  Check whether requiring sealed packaging, or charging the fee on items opened to try them on, is stricter than the law
-  allows inside the statutory period, and whether the texts make the two regimes clear enough. Also check that the fee
-  wording matches the regulations, and how a size exchange that ends in a refund because the size sold out should be
-  treated (the texts don't say; the owner hasn't decided).
+- Returns or exchanges within 45 days of delivery. The item comes back the way it was received: not worn, not washed
+  and not damaged, with its tags and in its original packaging; packaging opened to check the item is never a reason to
+  refuse (owner, 28.11, second decision after reading the law: "מאשר הכל תן בראש"). The first decision that day was
+  "sealed in its original packaging", and before that "unworn (trying it on is fine), unwashed, tags on".
+- A cancellation fee of 5% of the transaction price or ₪100, whichever is lower (owner, 28.11). It includes shipping
+  and packaging costs: nothing is charged beyond it. In an ordinary cancellation the customer sends the item back at
+  their own cost; a faulty item is collected by us. No fee for a faulty, wrong or not-as-described item, an order not
+  delivered or delivered late, or any other breach on our side. Until 28.11 the texts said there is no cancellation fee.
+- Refund to the original payment method within 7 business days of receiving the cancellation notice (was 14 days).
+- An exchange for a size that turns out to be out of stock becomes a full refund with no cancellation fee.
+- The return address is not published: it goes to the customer by email once the return request is approved. Cancelling
+  is explained on `/pages/cancel` ("ביטול עסקה", made by another agent), linked from the texts.
+- **For the lawyer (28.11):**
+  1. *Decided per the law:* packaging. Consumer Protection Law s. 4ג(ב): "פתיחת האריזה כשלעצמה לא תיחשב כהרעה במצב
+     הטובין"; the cancellation regulations, reg. 2, treat the original packaging as evidence that the item wasn't used,
+     not as a condition. The texts no longer require sealed packaging, in the 45-day window or the statutory period.
+  2. Check that the fee wording matches the regulations (5% or ₪100, the lower, shipping and packaging included).
+  3. Check that the texts keep the store's 45-day window and the statutory 14-day (and 4-month) right clear enough
+     apart.
+  4. *Decided per the law:* refund timing. Cancellation regulations, reg. 4(א): the refund is made "לא מאוחר משבעה ימי
+     עסקים"; the texts now say 7 business days from the cancellation notice. The out-of-stock exchange is decided too:
+     full refund, no fee.
 - The customer pays return shipping, except for a faulty item or the wrong item, which the store collects.
 - Refund to the original payment method within 14 days of the return or cancellation notice.
 - A damaged or incomplete package is reported with a photo within 7 days of delivery.
