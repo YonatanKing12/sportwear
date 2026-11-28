@@ -1,0 +1,952 @@
+{
+ "_note": "Remaining adult 'S to XL' texts changed to S to XXL (10 collections, 2 blog articles, the size-guide page SEO description), the two adult size charts given the supplier's own XXL/2XL row, filter names for 4 teams and 3 players (taxonomy.json and the shop metafield), the wrong player removed from sw-jerseys-250037084, and a check of the James Harden Cavaliers shirts. Added on the coordinator's instruction: the owner-approved return sentence on all 38 collection descriptions and on the 3 articles left in returns-terms-2026-11-28.json (step1b_returns). Owner approval of XXL for adults: 28.11 ('מאשר להוסיף XXL ומידות לפי התוכנית. כנל למכנסיים'). Continues catalog/published/sizes-xxl-2026-11-28-defaults.json (resume_point), whose three pending items are all done here.",
+ "shop": "sfgzdp-1m.myshopify.com (checked with shop { myshopifyDomain } before the first write)",
+ "date": "2026-11-28",
+ "step1_texts": {
+  "collections": {
+   "how": "collectionUpdate descriptionHtml (he), then translationsRegister body_html en/ar against the new digest. Only the adult size phrase changed: he 'S עד XL' -> 'S עד XXL', en 'S to XL' -> 'S to XXL', ar 'S إلى XL' -> 'S إلى XXL' (one occurrence per language in each). Before = after with that one XXL put back to XL. meta_title and meta_description of all 10 name no sizes: unchanged. Read back: the he/en/ar bodies show XXL, every en/ar translation not outdated.",
+   "items": {
+    "barcelona": {
+     "id": "gid://shopify/Collection/512860225840",
+     "old_body_digest": "5a92516ca5ec8a2f3cc8d862dade1bc87b1102d3078d6bb1f1d4936acc0a7b14",
+     "new_body_digest": "b821507c777d07c715a0b1e4408f9f65063640e08c50898bccb2413c7963ac38"
+    },
+    "manchester-city": {
+     "id": "gid://shopify/Collection/512860324144",
+     "old_body_digest": "ea65364af4aab3eca47a310c58ce16d14c73a6ed0375bbf0ae15060176cb4ada",
+     "new_body_digest": "26937424cca663ba62f3bb7132f03cfeb6c5112823aef673fc0446f178118ceb"
+    },
+    "los-angeles-lakers": {
+     "id": "gid://shopify/Collection/512860520752",
+     "old_body_digest": "90e987b87d879dbdc2c59013b7ca9dc4e41968d05b38278936ea2fa8abf1db11",
+     "new_body_digest": "5d97c52f6400c64db7e258269eabb95820e6d43b23eaa6800a5ca659361bc956"
+    },
+    "chicago-bulls": {
+     "id": "gid://shopify/Collection/512860553520",
+     "old_body_digest": "254558188eaf58e20de6c8ed6e5defa760cc426b35a5ff22a8e8b2733a98d8c9",
+     "new_body_digest": "23393f1f4cde8ffb8b0c44c525c9908ed41c2cf98a1cccf9e47e75151e5a0751"
+    },
+    "golden-state-warriors": {
+     "id": "gid://shopify/Collection/512860586288",
+     "old_body_digest": "b0d6e9b72b61dce77f4da644df631888f9e998c0bb0a9a3e1d92480fd1e2d8e2",
+     "new_body_digest": "aa92981d7bee369d60085b3c909b1cd751d9cd6db68ea3d1b4ee37c988104951"
+    },
+    "boston-celtics": {
+     "id": "gid://shopify/Collection/512860619056",
+     "old_body_digest": "e9900a114a6b8bcc704e5e901f599c6628d46af08330aa650f4d52ce3227e13c",
+     "new_body_digest": "9023eabe56ba9f554f21cddf6801750b13681a205cf27a4a98a23a0516a26aa8"
+    },
+    "manchester-united": {
+     "id": "gid://shopify/Collection/512869138736",
+     "old_body_digest": "e4e9d021bfff682bcc9b401bcd2308a00819f3200651ade5529611fa25eb0ac4",
+     "new_body_digest": "18ce4c5ebf82cdfee9afd443b09f0b7c8b79c7235c1c012764bb31db47b456b5"
+    },
+    "hapoel-petah-tikva": {
+     "id": "gid://shopify/Collection/512869499184",
+     "old_body_digest": "4a6b88fbc05c3d59953a8e97794731a34bcf702d545111de0a3e2ae589ed58dc",
+     "new_body_digest": "6766fe9cc6ce733bb02c4b4fa92b98109255f14719641cd3acfa15998a6212fa"
+    },
+    "rangers": {
+     "id": "gid://shopify/Collection/512900727088",
+     "old_body_digest": "b1b670793ecf0c78d160b4319f152c6bb90cddcff75786bcac71e4fb6e4e11b8",
+     "new_body_digest": "03ef1a4f3168a40b06820f9408fb546b950c8ab5673ce063c8afc0efa1b7296d"
+    },
+    "flamengo": {
+     "id": "gid://shopify/Collection/512900956464",
+     "old_body_digest": "598e72b0688d3f033fa2244fb29b036054850cddc62c45b4c0609cba6376f2f8",
+     "new_body_digest": "987877976fab1ab0c566bba32b1b60c9eac844c79020e10819204c718c7b41a4"
+    }
+   },
+   "phrases": {
+    "hapoel-petah-tikva": "he 'במידות מבוגרים S עד XL' / en 'in adult sizes S to XL' / ar 'بمقاسات الكبار من S إلى XL'"
+   }
+  },
+  "articles": {
+   "how": "articleUpdate body (he) and global.description_tag (SEO description), then translationsRegister body_html / meta_description en/ar against the new digest, in a separate call after the write. Only adult size phrases changed (S עד XL -> S עד XXL, S to XL -> S to XXL, من S إلى XL -> من S إلى XXL), plus one XXL row added to each adult chart table in the size guide, from the supplier's own 2XL data (see step2_charts). Kids sizes (S עד XL kids, 16 עד 28) stay. Before = after with those phrases back at XL and the XXL rows removed. Read back: he/en/ar show XXL, no en/ar translation outdated.",
+   "size-guide-football-basketball-jerseys": {
+    "id": "gid://shopify/Article/625982832944",
+    "body": {
+     "old_digest": "1772f2e78043c6e270ca46c0da14e4d95f3ee0c7fc4739ceefd7a493424e214d",
+     "new_digest": "39b626f0424763b5a23bbd59b7c71f113374b08db15215b37a3abe74034bf83c",
+     "changed": [
+      "football shirts: 'הן נמכרות במידות S עד XL' -> 'S עד XXL'",
+      "football table: row XXL 185–190 / 81–87 / 59 / 81 added (jerseyxie football-adult-fan 2XL)",
+      "basketball jerseys: 'נמכרות באתר במידות S עד XL' -> 'S עד XXL'",
+      "shorts table: row XXL 190–200 / 90–100 / 53 added (xingkong nba-shorts-fan XXL reference row)",
+      "FAQ: 'יש מידות גדולות מ-XL?' -> 'מ-XXL?', answer 'S עד XL' -> 'S עד XXL'"
+     ]
+    },
+    "meta_description": {
+     "old_digest": "163947cc78afec20861bb7251233a78753247a884b36cc8cd87a0a7b39a9c2ae",
+     "new_digest": "a5c5ea3e7c61148ecda6524aac44c08167c7a169a25a7975f56f53148ac7cfdc",
+     "after_he": "איך בוחרים מידה לחולצת כדורגל, גופיית כדורסל ומכנסיים: מדידה בבית, טבלאות S עד XXL, מידות ילדים 16 עד 28 לפי גובה, וטיפים כשנמצאים בין שתי מידות",
+     "before_he": "the same with 'טבלאות S עד XL'"
+    }
+   },
+   "nfl-jerseys-guide": {
+    "id": "gid://shopify/Article/625982931248",
+    "body": {
+     "old_digest": "96bac88512cab3ef01cf3f4d62b093e7ec144d19382f224e30f16fc970dc85e6",
+     "new_digest": "ecf1b9f92ef9ea359ef3114dd94b399047ccb29cb824ff507a32820bf2f61f58",
+     "changed": [
+      "'חולצות ה-NFL למבוגרים נמכרות במידות S עד XL' -> 'S עד XXL' (kids NFL jerseys and hoodies stay S עד XL)"
+     ]
+    },
+    "meta_description": "names no sizes: unchanged"
+   },
+   "kits-2026-27-home-away-third": {
+    "id": "gid://shopify/Article/625982865712",
+    "result": "no adult 'S עד XL' in body, summary or SEO: unchanged"
+   },
+   "gift-for-young-sports-fan": {
+    "id": "gid://shopify/Article/625982898480",
+    "result": "only kids sizes (S עד XL kids, 16 עד 28): unchanged for sizes"
+   },
+   "note": "The size-guide and NFL bodies changed again later the same day for the return wording (step1b_returns.articles below); the digests here are those of the size edit."
+  },
+  "page": {
+   "size-guide": {
+    "id": "gid://shopify/Page/162272117040",
+    "body": "names no sizes ('כאן תמצאו איך לבחור מידה...'): unchanged",
+    "meta_description": {
+     "old_digest": "450af3f32fe425c635251b58dba18b7c045f243c9d9bc9a416c230c25e0ce8a1",
+     "new_digest": "2d445b9218d56ca652a0d736b6694f79d823d771d732f0650af5a84f7d571619",
+     "after_he": "איך לבחור מידה בחולצות כדורגל, בגופיות כדורסל ובסטים לילדים: S עד XXL למבוגרים, ו-16 עד 28 לילדים לפי גיל וגובה. החלפה או החזרה עד 45 יום.",
+     "before_he": "the same with 'S עד XL למבוגרים'",
+     "after_en": "How to choose a size for football shirts, basketball jerseys and kids' kits: S to XXL for adults, 16 to 28 for kids by age and height...",
+     "after_ar": "كيف تختار المقاس لقمصان كرة القدم وكرة السلة وأطقم الأطفال: من S إلى XXL للكبار، ومن 16 إلى 28 للأطفال حسب العمر والطول...",
+     "note": "metafieldsSet global.description_tag. The first translationsRegister ran in the same document as metafieldsSet and the en translation came back outdated; registered again in a separate call: 0 outdated."
+    }
+   }
+  }
+ },
+ "step1b_returns": {
+  "owner": "Owner approval relayed by the coordinator ('מאשר הכל', 28.11): every collection description ends with the new return sentence. he: 'התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.' en: 'Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.' No 'סגור באריזה המקורית' / 'sealed'.",
+  "collections": {
+   "how": "Each description re-read live first; only the last <p> (the shipping and returns paragraph) was replaced, keeping its shipping sentence; every earlier paragraph checked equal before and after (incl. the XXL edits of step1). collectionUpdate descriptionHtml (he), then translationsRegister body_html en/ar with the new digest in a separate call. Read back: 38 checked, he/en/ar show the new sentence, 0 outdated, no 'סגור'/'sealed'/'مغلق' left.",
+   "count": 38,
+   "before_note": "last_paragraph_before is the live text right before this round: 31 carried the 'sealed' paragraph (the 28 of returns-terms-2026-11-28.json collections_pending, applied a few minutes earlier in this job on the coordinator's first instruction, and the 10 of its collections_done) and the rest the older 'לא נלבש (מדידה מותרת)' wording. The original texts before the returns work are in returns-terms-2026-11-28.json (collections_done / collections_pending he.before).",
+   "items": {
+    "football": {
+     "id": "gid://shopify/Collection/512840302896",
+     "he_digest_before": "6d09f2f0d3c282352a43c777a17a1e7d6f452709768bcd5e0b57597d2927109a",
+     "he_digest_after": "1b273413391cdf95cf550d94f2ccdb4f89d5178a410190d406ad44be1c54a51b",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "basketball-jerseys": {
+     "id": "gid://shopify/Collection/512840368432",
+     "he_digest_before": "a42c6c8b20437343330c55be28d8bf94a50fb91ce272f21530f3de6abe8ae6a8",
+     "he_digest_after": "50980795acbb1fdcfae7da86500557b9dc7922bb0db6f85ac34dee91c55bfe06",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "kids": {
+     "id": "gid://shopify/Collection/512840466736",
+     "he_digest_before": "fe2b84beadba620a30eb1080b3b8a939531d9f9db13b9019de532d4807799fab",
+     "he_digest_after": "654cd7ae1295e19e5f7f3474cc07566d830a9dd5d41114e2d82c262748784651",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "premier-league": {
+     "id": "gid://shopify/Collection/512840597808",
+     "he_digest_before": "29e0f85b450f1cc3cc5f16c9cd13095e2b0b4303280fd236b65b2b4664c6bc96",
+     "he_digest_after": "e1bc5e60d5292e3f01618cb6a0c4871e7c85487fa90a08460addd558f1f5650c",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "la-liga": {
+     "id": "gid://shopify/Collection/512840630576",
+     "he_digest_before": "0e32c544e39302ce198f289a4811b28715bb0e2be2284f45d1486c1bfa0014f4",
+     "he_digest_after": "bb9cd30e2d04df33df8fef01c550c7464cb454ca4b9d272eada80509008c2147",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "serie-a": {
+     "id": "gid://shopify/Collection/512840663344",
+     "he_digest_before": "1e9d4312a301b754ecfb7ba08c02e7509707d69ab0c34e5dda5cdc16e45c00e9",
+     "he_digest_after": "c0b49547fc8e1d531ad0983edec1821dc64cfe634048cf3b5eadf42807c1e297",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "bundesliga": {
+     "id": "gid://shopify/Collection/512840696112",
+     "he_digest_before": "0adedafb2ee749bfd8d8b4dcdf858b22fc0d7cb04d4944305bf8461915b1766c",
+     "he_digest_after": "205e5467c8cdb619edae710b3827c42496d73b60fa522b6d56b2d2665c371574",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "ligue-1": {
+     "id": "gid://shopify/Collection/512840728880",
+     "he_digest_before": "405548018dc26b7d7349518d7c0356ed7920271e0a48be7a4f153effc6da28ce",
+     "he_digest_after": "4d105b72b6a186f15988dea41da8a462054d59f990b4eacab5b7de3c4c521a9c",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "israeli-premier-league": {
+     "id": "gid://shopify/Collection/512840761648",
+     "he_digest_before": "12cfa2242706c8c66600b258a24ccf6b5e10dfdd41f45f84587c045248f410ee",
+     "he_digest_after": "6bf6967508a1f13c6d2ffcbb0dd5c4fda2b43e3adbbac932c1669f9af49f1522",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "national-teams": {
+     "id": "gid://shopify/Collection/512840794416",
+     "he_digest_before": "2c2921365f16f78a925071b9fea6a766e71e1211d6e08cd8bd77a21a0eb2ae27",
+     "he_digest_after": "437455915a82af66deeb7ea05e447b7e3e8976fee036bd07d8477e55de3d2173",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "nba": {
+     "id": "gid://shopify/Collection/512840827184",
+     "he_digest_before": "e9a62d3fca2774378c9ccc9965d8645bffa888a1f932ca140e4d053788b5d2cd",
+     "he_digest_after": "3f405ca5902e1688c62acd65a4a8960e15c959de3673c33bdfca79188e85ac44",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "real-madrid": {
+     "id": "gid://shopify/Collection/512860193072",
+     "he_digest_before": "edc8243263c55cd6c080a2c9c01481c4b775174440169442eb42e94ce624078e",
+     "he_digest_after": "10d4bae7a20c4db649a7358c148fbbec8c002c56c4485650fc9e981a3a324d02",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "barcelona": {
+     "id": "gid://shopify/Collection/512860225840",
+     "he_digest_before": "944724eb6be123619e53e2f0294b50a6caff430e47183f6390cd5c0391a98cbe",
+     "he_digest_after": "9b835d41ca36496fa661134a59a83e472cbe4a8da148b7234634a2bdb4b8aceb",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "manchester-city": {
+     "id": "gid://shopify/Collection/512860324144",
+     "he_digest_before": "9fb3f0797a39b64614f6c23243159c29170d68d78697729c39bf674d16639e1b",
+     "he_digest_after": "14a5ab32021dc260724e6396bc30eafa29a9eeb236592f7024002c4dfaa6137f",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "los-angeles-lakers": {
+     "id": "gid://shopify/Collection/512860520752",
+     "he_digest_before": "f769e452ac0314ad980adfa2e128e51d77bd5d11b55a987f2159fd4b58bbade8",
+     "he_digest_after": "9f2c450d27873b5daecd2b826f24d46e309b5b5ce281a6a6fec454407996a7d6",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "chicago-bulls": {
+     "id": "gid://shopify/Collection/512860553520",
+     "he_digest_before": "c109ab53b140b482b008ea8b35725647212953454b326fb881ae94a2d1e21a5c",
+     "he_digest_after": "739a379006d40af72b9b9c674fa556f761b2c370f4879c7171c2b682d05d954a",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "golden-state-warriors": {
+     "id": "gid://shopify/Collection/512860586288",
+     "he_digest_before": "7c8a34903541b69940a400d4e20e7106d998b7caa308030673d7ede465490e7c",
+     "he_digest_after": "f43b6e4827c1dc3a14c16f56f9acb2da938c38f1aeccd94c4b77fe873539e2b4",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "boston-celtics": {
+     "id": "gid://shopify/Collection/512860619056",
+     "he_digest_before": "728765304ee60dd1347434402d3b8c1d952ce897422034984f5ba442c4b0a094",
+     "he_digest_after": "002a927df62070021c22ae55b078e7ebff6c549c17f29c3fd922e6f1b6b37c96",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "philadelphia-76ers": {
+     "id": "gid://shopify/Collection/512860651824",
+     "he_digest_before": "71b21b9e072eb0f508362a1c0f2230f556d0066d1fadf757c4a3b5177b535aed",
+     "he_digest_after": "4db9b3e1e2be29248279469f973ab77a2ef290d7e7265aecfed6dca04cdfa4a8",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "dallas-mavericks": {
+     "id": "gid://shopify/Collection/512860717360",
+     "he_digest_before": "3cbbc3cbd90ed35d9771d57c0dad12341bad2796a040906151aadd72a3ad8d71",
+     "he_digest_after": "22e6a894174038e71c8381179e4bd3b58968be721ad975cc3b6ca2103dae583a",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "washington-wizards": {
+     "id": "gid://shopify/Collection/512861438256",
+     "he_digest_before": "9bd8b34a790e4f53c6491f46cf117c3df517340d82a2072ad71dd556304baa71",
+     "he_digest_after": "866768e65dcd543cb8ae1634caebff860c100ebb85fb815fc6264273335e42f7",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "portland-trail-blazers": {
+     "id": "gid://shopify/Collection/512861471024",
+     "he_digest_before": "d1bacad5cd5c885d8584d6c105ec822fbd6a3976b51ab073c8d9669cae2a4b60",
+     "he_digest_after": "9657dda3f4b218ba5d6fba3cdaced2215802abd08f16bfb3555fd8ee36561a70",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "college-and-wnba": {
+     "id": "gid://shopify/Collection/512861634864",
+     "he_digest_before": "b1c7d7e2f4bddd8dcb3efb111466f456de9e9f63620755aa410310c50af1e866",
+     "he_digest_after": "118e05721679504a276af637c20f777ff7065ebde801adc9ba6b290a9637087d",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "city-edition": {
+     "id": "gid://shopify/Collection/512861700400",
+     "he_digest_before": "41c5bc5537a000a6ba05428a88fd1d22d8e6ea39941ac36b31c9467fa31358d5",
+     "he_digest_after": "a46b8f55f4acea55ced99c47df9b3e07fec9f814d5fa8ee150c0eb9f25b8ad99",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "lamelo-ball": {
+     "id": "gid://shopify/Collection/512862093616",
+     "he_digest_before": "1c8bc8fb9ad01fe68e0d39f55e0047cd152a804a4c91ffdcfd95d9246dc673b2",
+     "he_digest_after": "1aa07a7bd619915cbb6995ac24966871c5fffbfcaba7604d9455fd35db883387",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "jayson-tatum": {
+     "id": "gid://shopify/Collection/512862191920",
+     "he_digest_before": "2a7b077c3d8bbfee77a8aef60de51aeac6cd310f0d45148e0a5a9e3466eae6e5",
+     "he_digest_after": "059a87f6d2b5e5b91e23e1ee122c4e66326e015e801ffe6859ce838a59c929ff",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "dennis-rodman": {
+     "id": "gid://shopify/Collection/512862421296",
+     "he_digest_before": "316270f0d4cc3e0e8a2d5ad20ce9ac8477911fa29342cc349b736f8d62b3bacf",
+     "he_digest_after": "701f80a28cb985d6d49f7767df39e3c57e592e324dc2d6155be3903646d980b0",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "joel-embiid": {
+     "id": "gid://shopify/Collection/512862486832",
+     "he_digest_before": "5c79541c504106b26783ccfd568c21542489515b244d41448b52d745d7bc42fc",
+     "he_digest_after": "4c241531d07274713619c64872a73b07dfb9b2fe2c7e72d8b6115e4358912086",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "kids-football": {
+     "id": "gid://shopify/Collection/512864780592",
+     "he_digest_before": "2a9fae2322fae18a0cd8063fd81224b617a2294e09ca0bcdf83097531e780330",
+     "he_digest_after": "711709c3bfbaa5f155b9e861f489b88bb88ec93a2f85bb745645c47c026893d4",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "manchester-united": {
+     "id": "gid://shopify/Collection/512869138736",
+     "he_digest_before": "88a7741d4c099c13070b3295f2c5bcd021c1c29821c36314b1de0348885e4469",
+     "he_digest_after": "d9ac033de50e37502c9adb2166cb00dc87acd03b86003831a785ab88fa8c648f",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "hapoel-petah-tikva": {
+     "id": "gid://shopify/Collection/512869499184",
+     "he_digest_before": "fce40db455399c3df8f68c8024ddbeb8dd0a4aef6c96f12dcd22df66a2b5fb1e",
+     "he_digest_after": "e159a01a7645f1dce5436b1a4c0f2baf0a4c2ce1258bc955fea0c8d2dadaf9e4",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט סגור באריזה המקורית שלו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can exchange or return within 45 days of delivery, as long as the item is still sealed in its original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج مغلقًا في عبوته الأصلية.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "germany": {
+     "id": "gid://shopify/Collection/512869728560",
+     "he_digest_before": "47cf234b673de1b3a81603868ca1d7515317900a370f0b18c58f4cee799c4b38",
+     "he_digest_after": "426bc0933ccf6812eb0e1fb82ce00f5e2978150ca0daf81451294f343a353907",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "rangers": {
+     "id": "gid://shopify/Collection/512900727088",
+     "he_digest_before": "03ef1a4f3168a40b06820f9408fb546b950c8ab5673ce063c8afc0efa1b7296d",
+     "he_digest_after": "07324bdc16f2f449e50f91e1964b81e9e955bb37446f36eec3cff839a9a7db6a",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "flamengo": {
+     "id": "gid://shopify/Collection/512900956464",
+     "he_digest_before": "987877976fab1ab0c566bba32b1b60c9eac844c79020e10819204c718c7b41a4",
+     "he_digest_after": "179515adba3f6e61755cd2156fa356daf014f9fed234e465a256d5582a9cc9d0",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "nfl": {
+     "id": "gid://shopify/Collection/513263272240",
+     "he_digest_before": "fee9f6795b8d1e1a577b29609c768f50f9fa19df0f2e0b16abaed3394982a564",
+     "he_digest_after": "b2897e5b9c04ee0446d3c3210375b4fddac2f93150dcd6b292a2b8543c334156",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "nfl-jerseys-kids": {
+     "id": "gid://shopify/Collection/513263337776",
+     "he_digest_before": "3f0ce6ad86e7a9215319c9bc1a4212cc0888da0e92c8b97f395f59593c8d460b",
+     "he_digest_after": "ed0386d66c2b2bc6d03e17917de238d95a332c230a06fb6041bd9a4373e19f22",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "beitar-jerusalem": {
+     "id": "gid://shopify/Collection/516374069552",
+     "he_digest_before": "7c1bd2a15fe29de83f96c7d712c9d1a7593bd5e4ddc3ef60fe3fc2564bc4a878",
+     "he_digest_after": "649d43c99eed6972a11d91bfe085669211f50678150b61d4516f1841fbd92ab3",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    },
+    "maccabi-tel-aviv": {
+     "id": "gid://shopify/Collection/516374102320",
+     "he_digest_before": "651956c66ec21aebbe184e60196b1687de5baa98ac2547220f672ba7d9bc14e1",
+     "he_digest_after": "273275bc93e14baac16a96aafd463d7eb651742ead50a5cfcda5000a1e2836de",
+     "last_paragraph_before": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. לא בטוחים במידה? אפשר להחליף או להחזיר עד 45 יום מקבלת החבילה, כל עוד הפריט לא נלבש (מדידה מותרת), לא כובס והתוויות עליו.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Not sure about the size? You can exchange or return within 45 days of delivery, as long as the item is unworn (trying it on is fine), unwashed and has its tags on.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. لست متأكدًا من المقاس؟ يمكن الاستبدال أو الإرجاع خلال 45 يومًا من الاستلام، ما دام المنتج غير ملبوس (القياس مسموح) وغير مغسول وبطاقاته عليه.</p>"
+     },
+     "last_paragraph_after": {
+      "he": "<p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "en": "<p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "ar": "<p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>"
+     }
+    }
+   }
+  },
+  "articles": {
+   "how": "The 3 articles of returns-terms-2026-11-28.json revision_2.store_pending. Re-read live: he/en/ar equal that record's stored before (with this job's XXL edits already in), so its he.after and en/ar were applied as stored: articleUpdate body, then translationsRegister body_html en/ar. Only the return sentences changed ('לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית; אריזה שנפתחה היא לא סיבה לסרב'). Read back: body_html digest equals he_digest_after, en/ar not outdated (title, summary, meta_title, meta_description not outdated either).",
+   "nfl-jerseys-guide": {
+    "id": "gid://shopify/Article/625982931248",
+    "he_digest_after": "1d9337d6915a62c1beaa8246b8570e14dd83591280385bd177d0d818a7da1dd6"
+   },
+   "gift-for-young-sports-fan": {
+    "id": "gid://shopify/Article/625982898480",
+    "he_digest_after": "b0f7698cb14ceec4c1b8f138d218ed01107608e249a9fb2ee4112325b4737b83"
+   },
+   "size-guide-football-basketball-jerseys": {
+    "id": "gid://shopify/Article/625982832944",
+    "he_digest_after": "e37472d517afa2dc996a8e31583fc59af5b0f828e84b3f339bfecc93b46f7d66"
+   },
+   "before": "returns-terms-2026-11-28.json revision_2.store_pending (he/en/ar before)"
+  }
+ },
+ "step2_charts": {
+  "how": "metaobjectUpdate field 'table' (JSON rows) of the two adult sw_size_chart metaobjects the products use. Rows are language-neutral (no translations); name and fit_note unchanged, their en/ar translations not outdated. The XXL row is the supplier's own 2XL/XXL measurement, never extrapolated.",
+  "jerseyxie-football-adult-fan": {
+   "id": "gid://shopify/Metaobject/282968949040",
+   "before": {
+    "rows": [
+     {
+      "size": "S",
+      "height_cm": "160-170",
+      "weight_kg": "60-65",
+      "chest_width_cm": 50,
+      "length_cm": 71
+     },
+     {
+      "size": "M",
+      "height_cm": "170-175",
+      "weight_kg": "66-70",
+      "chest_width_cm": 52,
+      "length_cm": 73
+     },
+     {
+      "size": "L",
+      "height_cm": "175-180",
+      "weight_kg": "71-75",
+      "chest_width_cm": 54,
+      "length_cm": 75
+     },
+     {
+      "size": "XL",
+      "height_cm": "180-185",
+      "weight_kg": "76-80",
+      "chest_width_cm": 56,
+      "length_cm": 77
+     }
+    ]
+   },
+   "added_row": {
+    "size": "XXL",
+    "height_cm": "185-190",
+    "weight_kg": "81-87",
+    "chest_width_cm": 59,
+    "length_cm": 81
+   },
+   "source": "catalog/size-charts/jerseyxie.json, football-adult-fan, row 2XL (height 185-190, weight 81-87, chest width 59, length 81; its sleeve 42 is not a column of the store chart)"
+  },
+  "xingkong-nba-shorts-fan": {
+   "id": "gid://shopify/Metaobject/283181383984",
+   "before": {
+    "rows": [
+     {
+      "size": "S",
+      "height_cm": "160-170",
+      "weight_kg": "45-57.5",
+      "shorts_length_cm": 47,
+      "waist_cm": 62
+     },
+     {
+      "size": "M",
+      "height_cm": "170-175",
+      "weight_kg": "57.5-67.5",
+      "shorts_length_cm": 48,
+      "waist_cm": 64
+     },
+     {
+      "size": "L",
+      "height_cm": "175-180",
+      "weight_kg": "67.5-80",
+      "shorts_length_cm": 49,
+      "waist_cm": 66
+     },
+     {
+      "size": "XL",
+      "height_cm": "180-190",
+      "weight_kg": "80-90",
+      "shorts_length_cm": 51,
+      "waist_cm": 69
+     }
+    ]
+   },
+   "added_row": {
+    "size": "XXL",
+    "height_cm": "190-200",
+    "weight_kg": "90-100",
+    "shorts_length_cm": 53,
+    "waist_cm": 72
+   },
+   "source": "catalog/size-charts/xingkong-sports.json, nba-shorts-fan, its reference XXL row (height 190-200, weight 90-100, shorts length 53, waist 72)"
+  },
+  "kids_charts": "jerseyxie-football-kids-set (sizes 16-28): unchanged, kids sizes stay.",
+  "no_2xl_source": [
+   "968-NBA (the 1,098 imported source:yupoo products' supplier): no adult chart at all (catalog/size-charts/968-nba.json), so no XXL row exists for those products; their product pages keep the how-to-measure guidance.",
+   "xingkong-sports adult basketball jerseys: the supplier publishes no jersey chart (only the shorts chart above).",
+   "nfl-cyq888 (NFL jerseys) and the NFL hoodies: no chart from the supplier.",
+   "jerseyxie football-women: S-XL only, no 2XL row (not imported, no store chart)."
+  ],
+  "not_in_store": "jerseyxie.json also has 2XL rows for basketball-adult-jersey, basketball-shorts, football-adult-player and basketball-kids-jersey, but no store metaobject uses those charts: nothing to change.",
+  "repo_files": "catalog/size-charts/*.json were not edited (outside this job's files): jerseyxie.json still says 'We sell S-XL' in football-adult-fan.used_for, and xingkong-sports.json keeps XXL as a reference row. Worth updating to 'We sell S-XXL' by whoever owns those files."
+ },
+ "step3_taxonomy_filter_names": {
+  "taxonomy": "catalog/taxonomy.json: 4 teams after football:flamengo (beitar-jerusalem BEI, maccabi-netanya MNE, hapoel-beer-sheva HBS, hapoel-haifa HHA; sport football, leagues ['israeli-premier-league']) and 3 players after jayden-daniels (deni-avdija, mikal-bridges, jordan-clarkson), from the proposals in sizes-xxl-2026-11-28-defaults.json.",
+  "names": {
+   "beitar-jerusalem": [
+    "בית״ר ירושלים",
+    "Beitar Jerusalem",
+    "بيتار القدس"
+   ],
+   "maccabi-netanya": [
+    "מכבי נתניה",
+    "Maccabi Netanya",
+    "مكابي نتانيا"
+   ],
+   "hapoel-beer-sheva": [
+    "הפועל באר שבע",
+    "Hapoel Be'er Sheva",
+    "هبوعيل بئر السبع"
+   ],
+   "hapoel-haifa": [
+    "הפועל חיפה",
+    "Hapoel Haifa",
+    "هبوعيل حيفا"
+   ],
+   "deni-avdija": [
+    "דני אבדיה",
+    "Deni Avdija",
+    "ديني أفدييا"
+   ],
+   "mikal-bridges": [
+    "מיקאל ברידג׳ס",
+    "Mikal Bridges",
+    "ميكال بريدجز"
+   ],
+   "jordan-clarkson": [
+    "ג׳ורדן קלארקסון",
+    "Jordan Clarkson",
+    "جوردان كلاركسون"
+   ]
+  },
+  "deni_arabic": "Kept the proposal ديني أفدييا. The form دني أفدييا was not found in any source; Arabic Wikipedia/Wikidata spell him ديني أفديجا. Change in taxonomy.json and rewrite the dictionary if the owner prefers that spelling.",
+  "shop_metafield": {
+   "id": "gid://shopify/Metafield/189562572308784",
+   "key": "sportwear.filter_names",
+   "before": "the builder output (scripts/lib/filter-names.mjs buildFilterNames) from taxonomy.json at HEAD before this change, written 2026-10-04T10:43:16Z: 188 teams, 191 players, 25 leagues (the live value had the same keys and order: last team duke, last player jayden-daniels)",
+   "after": "buildFilterNames() from the new taxonomy: 192 teams, 194 players; the only difference is the 7 entries above (no other value changed)",
+   "written": "2026-11-28T07:57:00Z (metafieldsSet, type json)",
+   "read_back": "the stored value parses equal to the builder output, keys in the same order"
+  }
+ },
+ "step4_sw-jerseys-250037084": {
+  "why": "The supplier album 250037084 (xingkong-sports, '26赛季 76人 复古黑色 7号 布朗') shows 'BROWN 7' on the back with no first name, on a 76ers black Classic Edition; Jaylen Brown plays for Boston. The store photos show only the front ('SIXERS 7', Classic Edition) and an AI model render of the front. Coordinator instruction 28.11: remove 'Jaylen' and the player link everywhere.",
+  "before": {
+   "id": "gid://shopify/Product/15456439894320",
+   "title": "גופיית כדורסל פילדלפיה 76׳ | ג׳יילן בראון #7 | רטרו שחור",
+   "handle": "philadelphia-76ers-7-jaylen-brown-black-retro-jersey",
+   "original_handle": "sw-jerseys-250037084",
+   "descriptionHtml": "<div dir=\"rtl\">\n<p>פילדלפיה 76׳, מספר 7 של ג׳יילן בראון: גופיית כדורסל בצבע שחור בעיצוב רטרו.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של פילדלפיה 76׳. פילדלפיה 76׳ משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+   "body_html_en": "<p>Philadelphia 76ers #7 (Jaylen Brown): a basketball jersey in black, in a retro design.</p>\n<p>A retro design inspired by classic Philadelphia 76ers jerseys. Philadelphia 76ers play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+   "body_html_ar": "<p>فيلادلفيا سفنتي سيكسرز، رقم 7 (جايلن براون): قميص كرة سلة باللون الأسود بتصميم ريترو.</p>\n<p>تصميم ريترو مستوحى من قمصان فيلادلفيا سفنتي سيكسرز الكلاسيكية. يلعب فيلادلفيا سفنتي سيكسرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>",
+   "title_en": null,
+   "title_ar": null,
+   "tags": [
+    "album:250037084",
+    "audience:adult",
+    "league:nba",
+    "player:jaylen-brown",
+    "source:yupoo",
+    "sport:basketball",
+    "style:retro",
+    "supplier:xingkong",
+    "team:philadelphia-76ers"
+   ],
+   "metafield_sportwear_player": "[\"jaylen-brown\"]",
+   "media_alt": {
+    "gid://shopify/MediaImage/46525243359536": "המחשת AI – גופיית פילדלפיה 76׳ ג׳יילן בראון מספר 7 על דוגמן",
+    "gid://shopify/MediaImage/46524917317936": "גופיית כדורסל פילדלפיה 76׳ ג׳יילן בראון מספר 7 רטרו שחור – חזית"
+   },
+   "collections": [
+    "basketball",
+    "basketball-jerseys",
+    "best-sellers",
+    "nba",
+    "philadelphia-76ers",
+    "retro",
+    "jaylen-brown",
+    "players"
+   ],
+   "redirect": {
+    "id": "gid://shopify/UrlRedirect/695394992432",
+    "path": "/products/sw-jerseys-250037084",
+    "target": "/products/philadelphia-76ers-7-jaylen-brown-black-retro-jersey"
+   }
+  },
+  "after": {
+   "title": "גופיית כדורסל פילדלפיה 76׳ | בראון #7 | רטרו שחור",
+   "handle": "philadelphia-76ers-7-brown-black-retro-jersey",
+   "descriptionHtml": "<div dir=\"rtl\">\n<p>פילדלפיה 76׳, מספר 7 עם השם בראון בגב: גופיית כדורסל בצבע שחור בעיצוב רטרו.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של פילדלפיה 76׳. פילדלפיה 76׳ משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים.</li>\n</ul>\n</div>",
+   "body_html_en": "<p>Philadelphia 76ers #7, with BROWN on the back: a basketball jersey in black, in a retro design.</p>\n<p>A retro design inspired by classic Philadelphia 76ers jerseys. Philadelphia 76ers play in the NBA.</p>\n<ul>\n<li>Sleeveless jersey.</li>\n</ul>",
+   "body_html_ar": "<p>فيلادلفيا سفنتي سيكسرز، رقم 7 مع اسم براون على الظهر: قميص كرة سلة باللون الأسود بتصميم ريترو.</p>\n<p>تصميم ريترو مستوحى من قمصان فيلادلفيا سفنتي سيكسرز الكلاسيكية. يلعب فيلادلفيا سفنتي سيكسرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام.</li>\n</ul>",
+   "title_en": "Philadelphia 76ers Brown #7 Basketball Jersey – Retro, Black",
+   "title_ar": "قميص كرة سلة فيلادلفيا سفنتي سيكسرز براون رقم 7 ريترو أسود",
+   "tags_removed": [
+    "player:jaylen-brown"
+   ],
+   "metafield_sportwear_player": "deleted",
+   "media_alt": {
+    "gid://shopify/MediaImage/46525243359536": "המחשת AI – גופיית פילדלפיה 76׳ מספר 7 בראון שחורה על דוגמן",
+    "gid://shopify/MediaImage/46524917317936": "גופיית כדורסל פילדלפיה 76׳ בראון מספר 7 רטרו שחור – חזית"
+   },
+   "redirect_target": "/products/philadelphia-76ers-7-brown-black-retro-jersey",
+   "digests": {
+    "title": "7385ff8a23a88c1f964753374c263e3e6d1ba4177f9fa78da197febfb6b8e025",
+    "body_html": "434a18239ed604589c6597bcc9c6802dfc452c2adc3d9cc57a0680ca9ac2c6a0"
+   }
+  },
+  "how": "productUpdate (title, handle with redirectNewHandle: true, descriptionHtml), tagsRemove player:jaylen-brown, metafieldsDelete sportwear.player, fileUpdate alt on both images; then translationsRegister title and body_html en/ar against the new digests, urlRedirectUpdate of the older redirect /products/sw-jerseys-250037084 straight to the new handle (no chain), and a temporary sw-reindex tag added and removed so the storefront filters drop the player value. Prices, variants, stock, status, publication, other tags and metafields untouched.",
+  "read_back": "title, handle, description, alts and tags as planned; metafields audience, team_handle, league_handle, styles only; en/ar title and body_html not outdated; redirects /products/sw-jerseys-250037084 and /products/philadelphia-76ers-7-jaylen-brown-black-retro-jersey both -> /products/philadelphia-76ers-7-brown-black-retro-jersey; collections now basketball, basketball-jerseys, best-sellers, nba, philadelphia-76ers, retro (out of jaylen-brown and players).",
+  "naming": "Title follows the November player titles' pattern ('… | name #N | style colour') with only the name printed on the back, as the products-seo record proposed ('בראון #7'); en/ar follow the sibling #23 retro titles."
+ },
+ "step5_harden_cavaliers": {
+  "result": "Match: left unchanged.",
+  "items": {
+   "cleveland-cavaliers-1-james-harden-city-edition-jersey": {
+    "id": "gid://shopify/Product/15456439927088",
+    "album": "230511445 ('26赛季 骑士队 城市版 1号 哈登')",
+    "photos": "supplier back photos read 'HARDEN 1' on the orange Cavaliers City Edition ('THE LAND', 'FOR THE LOVE, FOR THE LAND. CLEVELAND CAVALIERS' jock tag); the store front shows the same shirt with 1"
+   },
+   "cleveland-cavaliers-1-james-harden-retro-jersey": {
+    "id": "gid://shopify/Product/15456439959856",
+    "album": "230511114 ('26赛季 骑士队 复古 1号 哈登')",
+    "photos": "supplier back photos read 'HARDEN 1' on the navy Cavaliers Classic Edition ('CLEVELAND' script, red and gold side panels); the store front shows the same shirt with 1"
+   }
+  },
+  "note": "The back name matches the album titles and the product titles (James Harden moved to Cleveland in February 2026). Title, tag player:james-harden and the player link stay."
+ }
+}
