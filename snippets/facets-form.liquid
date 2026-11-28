@@ -9,7 +9,8 @@
   - price_range filters: two labelled number inputs in the store currency.
   Names come from snippets/facet-label.liquid (SportWear's own filters in the shopper's language).
   SportWear's filters list their values by name, or in the catalog's order for short lists (kit,
-  audience, style, product type); other filters keep Shopify's order. A list filter that cannot narrow
+  audience, style, product type, season: newest first and retro last, colour: by colour family, each
+  with a swatch); other filters keep Shopify's order. A list filter that cannot narrow
   the results is left out while nothing in it is selected: no value has products, or every value has
   all of them (the team filter on a team's page, availability while everything is in stock).
   The first three groups shown start open. assets/facets.js submits the form on change and moves it
@@ -91,6 +92,8 @@
           assign filter_key = filter.param_name | remove_first: 'filter.p.m.sportwear.'
         elsif filter.param_name == 'filter.p.product_type'
           assign filter_key = 'product_type'
+        elsif filter.param_name == 'filter.p.m.shopify.color-pattern'
+          assign filter_key = 'color'
         endif
 
         capture filter_label
@@ -253,12 +256,19 @@
                       <span class="facets-value__box" aria-hidden="true">
                         {%- render 'icon', name: 'check', size: 14, class: 'facets-value__check' -%}
                       </span>
-                      {%- if filter.presentation == 'swatch' -%}
+                      {%- if filter.presentation == 'swatch' or filter_key == 'color' -%}
+                        {%- liquid
+                          # The colour filter always shows a dot: the metaobject's colour, else the dictionary's hex.
+                          assign swatch_color = value.swatch.color
+                          if swatch_color == blank and filter_key == 'color'
+                            assign swatch_color = names.color[value.value].hex
+                          endif
+                        -%}
                         <span
                           class="facets-value__swatch"
                           aria-hidden="true"
-                          {% if value.swatch.color != blank %}
-                            style="--swatch-color: {{ value.swatch.color }};"
+                          {% if swatch_color != blank %}
+                            style="--swatch-color: {{ swatch_color }};"
                           {% endif %}
                         >
                           {%- if value.swatch.image != blank -%}

@@ -38,6 +38,7 @@ import {
   ValueDrop,
   windowed,
 } from './drops.mjs';
+import { readFileSync } from 'node:fs';
 import { escapeHtml, handleize, numericId, shortHash, stripHtml } from './util.mjs';
 import { buildFilterNames } from '../../lib/filter-names.mjs';
 
@@ -54,6 +55,17 @@ const METAFIELD_FILTER_LABELS = {
   kit: 'סוג חולצה (Kit)',
 };
 const FOOTBALL_KIT_TYPES = new Set(['Football Jersey', 'Football Kit']);
+
+/**
+ * The season filter (sportwear.season) and the colour filter (the category metafield
+ * shopify.color-pattern, values are the store's colour metaobjects, catalog/filter-values.json). The demo
+ * products carry no colour and are all 26/27, so the preview gives them mock colours and seasons in turn,
+ * only to show the two filters.
+ */
+const SEASON_FILTER_LABEL = 'עונה (Season)';
+const FILTER_VALUES = JSON.parse(readFileSync(new URL('../../../catalog/filter-values.json', import.meta.url), 'utf8'));
+const MOCK_SEASONS = ['26/27', '25/26', 'older', '26/27', 'retro'];
+const MOCK_COLOURS = [['white'], ['black', 'gold'], ['red'], ['dark-blue'], ['white', 'purple'], ['green'], ['yellow']];
 
 export const CONTENT_FOR_HEADER_PLACEHOLDER = '<!--sw-preview:content_for_header-->';
 
@@ -705,6 +717,11 @@ export class World {
         team_handle: def.team,
         league_handle: def.league,
         kit: FOOTBALL_KIT_TYPES.has(def.type) ? def.kit : null,
+        season:
+          def.season ??
+          (def.styles?.includes('retro')
+            ? 'retro'
+            : MOCK_SEASONS[[...def.handle].reduce((sum, char) => sum + char.charCodeAt(0), 0) % MOCK_SEASONS.length]),
       }[key];
       return (Array.isArray(raw) ? raw : [raw]).filter(Boolean);
     };
@@ -717,6 +734,18 @@ export class World {
       );
     };
     const metafieldFilters = Object.entries(METAFIELD_FILTER_LABELS).map(([key, label]) => metafieldFilter(key, label));
+    const colourParam = 'filter.p.m.shopify.color-pattern';
+    const colourOf = (p) => {
+      const index = [...p.__def.handle].reduce((sum, char) => sum + char.charCodeAt(0), 0);
+      return (MOCK_COLOURS[index % MOCK_COLOURS.length] ?? []).map((h) => FILTER_VALUES.colours[h].id);
+    };
+    const colourIds = [...new Set(products.flatMap(colourOf))];
+    const colourName = (id) => Object.values(FILTER_VALUES.colours).find((c) => c.id === id)?.[locale];
+    const colourFilter = listFilter(
+      'Color',
+      colourParam,
+      colourIds.map((id) => [id, colourName(id), products.filter((p) => colourOf(p).includes(id)).length]),
+    );
 
     const filters = [
       ...metafieldFilters.slice(0, 3),
@@ -739,6 +768,8 @@ export class World {
           products.filter((p) => p.variants.some((v) => v.option1 === size && v.available)).length,
         ]),
       ),
+      colourFilter,
+      metafieldFilter('season', SEASON_FILTER_LABEL),
       priceFilter,
       listFilter(t(SYSTEM_STRINGS.filters.availability, locale), availabilityParam, [
         ['1', t(SYSTEM_STRINGS.filters.in_stock, locale), products.filter((p) => p.available).length],
@@ -755,7 +786,9 @@ export class World {
     if (types.length) filtered = filtered.filter((p) => types.includes(p.type));
     if (Number.isFinite(gte)) filtered = filtered.filter((p) => p.price_max >= gte * 100);
     if (Number.isFinite(lte)) filtered = filtered.filter((p) => p.price_min <= lte * 100);
-    for (const key of Object.keys(METAFIELD_FILTER_LABELS)) {
+    const colours = activeValues(colourParam);
+    if (colours.length) filtered = filtered.filter((p) => colourOf(p).some((id) => colours.includes(id)));
+    for (const key of [...Object.keys(METAFIELD_FILTER_LABELS), 'season']) {
       const chosen = activeValues(`filter.p.m.sportwear.${key}`);
       if (chosen.length) filtered = filtered.filter((p) => metafieldValues(p, key).some((v) => chosen.includes(v)));
     }

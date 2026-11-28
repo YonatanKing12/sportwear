@@ -2,6 +2,8 @@
 // filter metafields (namespace sportwear) and for the product types. It is the value of the shop
 // metafield sportwear.filter_names, which snippets/facet-label.liquid reads. Enumerations carry an
 // "order" (their display order); teams, leagues and players have none and sort by name.
+// season (sportwear.season) and color (the category metafield shopify.color-pattern, keyed by the
+// metaobject id the filter values carry, with the swatch hex) come from catalog/filter-values.json.
 // Used by scripts/catalog/filter-data.mjs and by the local preview harness.
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
@@ -19,13 +21,15 @@ export const ENUM_ORDER = {
 };
 
 /**
- * @param {{ taxonomy?: object, classification?: object }} [sources] Defaults to catalog/taxonomy.json
- *   and catalog/classification.json (classification fills the names taxonomy lacks).
+ * @param {{ taxonomy?: object, classification?: object, values?: object }} [sources] Defaults to
+ *   catalog/taxonomy.json, catalog/classification.json (it fills the names taxonomy lacks) and
+ *   catalog/filter-values.json (seasons and colours).
  */
 export function buildFilterNames(sources = {}) {
   const taxonomy = sources.taxonomy ?? JSON.parse(readFileSync(path.join(repoRoot, 'catalog/taxonomy.json'), 'utf8'));
   const classification =
     sources.classification ?? JSON.parse(readFileSync(path.join(repoRoot, 'catalog/classification.json'), 'utf8'));
+  const values = sources.values ?? JSON.parse(readFileSync(path.join(repoRoot, 'catalog/filter-values.json'), 'utf8'));
 
   const withOrder = (source, keys) =>
     Object.fromEntries(keys.map((key, index) => [key, { ...pick(source[key]), order: index + 1 }]));
@@ -50,5 +54,13 @@ export function buildFilterNames(sources = {}) {
     league_handle: leagues,
     team_handle: teams,
     player: players,
+    season: Object.fromEntries(
+      values.seasons.map((entry, index) => [entry.value, { ...pick(entry), order: index + 1 }]),
+    ),
+    color: Object.fromEntries(
+      Object.values(values.colours)
+        .filter((entry) => entry.id)
+        .map((entry, index) => [entry.id, { ...pick(entry), hex: entry.hex, order: index + 1 }]),
+    ),
   };
 }

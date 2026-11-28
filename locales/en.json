@@ -114,7 +114,14 @@
       "product_type": "Product type",
       "team_handle": "Team",
       "league_handle": "League",
-      "kit": "Kit"
+      "kit": "Kit",
+      "season": "Season",
+      "color": "Colour",
+      "availability": "Availability"
+    },
+    "availability": {
+      "in_stock": "In stock",
+      "out_of_stock": "Out of stock"
     },
     "heading": "Filters",
     "filter_button": "Filter",

@@ -1,0 +1,258 @@
+{
+  "_note": "Values of the storefront filters that are not in taxonomy.json. scripts/lib/filter-names.mjs adds them to the shop metafield sportwear.filter_names (he/en/ar names and display order), which snippets/facet-label.liquid and snippets/facets-form.liquid read. seasons: the values (a list, because they are shown in this order) of sportwear.season (scripts/catalog/colour-season.py), newest first, retro last. colours: the entries of the standard metaobject shopify--color-pattern behind the category metafield shopify.color-pattern (the 'צבע' filter); id is the store's metaobject, hex is only the swatch shown in the filter (a display colour per name, never read from a product). The same he/en/ar names are the metaobjects' label and its en/ar translations. Record: catalog/published/filters-2026-11-28.json.",
+  "seasons": [
+    {
+      "value": "26/27",
+      "he": "26/27",
+      "en": "26/27",
+      "ar": "26/27"
+    },
+    {
+      "value": "2026",
+      "he": "2026",
+      "en": "2026",
+      "ar": "2026"
+    },
+    {
+      "value": "25/26",
+      "he": "25/26",
+      "en": "25/26",
+      "ar": "25/26"
+    },
+    {
+      "value": "2025",
+      "he": "2025",
+      "en": "2025",
+      "ar": "2025"
+    },
+    {
+      "value": "24/25",
+      "he": "24/25",
+      "en": "24/25",
+      "ar": "24/25"
+    },
+    {
+      "value": "2024",
+      "he": "2024",
+      "en": "2024",
+      "ar": "2024"
+    },
+    {
+      "value": "older",
+      "he": "עונות קודמות",
+      "en": "Earlier seasons",
+      "ar": "مواسم سابقة"
+    },
+    {
+      "value": "retro",
+      "he": "רטרו",
+      "en": "Retro",
+      "ar": "ريترو"
+    }
+  ],
+  "colours": {
+    "white": {
+      "id": "gid://shopify/Metaobject/345751585072",
+      "he": "לבן",
+      "en": "White",
+      "ar": "أبيض",
+      "hex": "#FFFFFF"
+    },
+    "cream": {
+      "id": "gid://shopify/Metaobject/345752273200",
+      "he": "שמנת",
+      "en": "Cream",
+      "ar": "كريمي",
+      "hex": "#F2E8D0"
+    },
+    "beige": {
+      "id": "gid://shopify/Metaobject/345752240432",
+      "he": "בז׳",
+      "en": "Beige",
+      "ar": "بيج",
+      "hex": "#D8C7A5"
+    },
+    "black": {
+      "id": "gid://shopify/Metaobject/345751617840",
+      "he": "שחור",
+      "en": "Black",
+      "ar": "أسود",
+      "hex": "#111111"
+    },
+    "grey": {
+      "id": "gid://shopify/Metaobject/345752338736",
+      "he": "אפור",
+      "en": "Grey",
+      "ar": "رمادي",
+      "hex": "#8A8D91"
+    },
+    "dark-grey": {
+      "id": "gid://shopify/Metaobject/345752371504",
+      "he": "אפור כהה",
+      "en": "Dark Grey",
+      "ar": "رمادي داكن",
+      "hex": "#4A4D52"
+    },
+    "red": {
+      "id": "gid://shopify/Metaobject/345751945520",
+      "he": "אדום",
+      "en": "Red",
+      "ar": "أحمر",
+      "hex": "#C8102E"
+    },
+    "burgundy": {
+      "id": "gid://shopify/Metaobject/345751978288",
+      "he": "בורדו",
+      "en": "Burgundy",
+      "ar": "عنابي",
+      "hex": "#7A1F35"
+    },
+    "pink": {
+      "id": "gid://shopify/Metaobject/345752404272",
+      "he": "ורוד",
+      "en": "Pink",
+      "ar": "وردي",
+      "hex": "#F2A1C0"
+    },
+    "dark-pink": {
+      "id": "gid://shopify/Metaobject/345752437040",
+      "he": "ורוד כהה",
+      "en": "Dark Pink",
+      "ar": "وردي داكن",
+      "hex": "#C2457A"
+    },
+    "orange": {
+      "id": "gid://shopify/Metaobject/345752305968",
+      "he": "כתום",
+      "en": "Orange",
+      "ar": "برتقالي",
+      "hex": "#E8731C"
+    },
+    "yellow": {
+      "id": "gid://shopify/Metaobject/345752174896",
+      "he": "צהוב",
+      "en": "Yellow",
+      "ar": "أصفر",
+      "hex": "#F5C518"
+    },
+    "gold": {
+      "id": "gid://shopify/Metaobject/345752207664",
+      "he": "זהב",
+      "en": "Gold",
+      "ar": "ذهبي",
+      "hex": "#C9A227"
+    },
+    "green": {
+      "id": "gid://shopify/Metaobject/345752011056",
+      "he": "ירוק",
+      "en": "Green",
+      "ar": "أخضر",
+      "hex": "#1E7B3A"
+    },
+    "light-green": {
+      "id": "gid://shopify/Metaobject/345752043824",
+      "he": "ירוק בהיר",
+      "en": "Light Green",
+      "ar": "أخضر فاتح",
+      "hex": "#7CC36B"
+    },
+    "neon-green": {
+      "id": "gid://shopify/Metaobject/345752109360",
+      "he": "ירוק זוהר",
+      "en": "Neon Green",
+      "ar": "أخضر نيون",
+      "hex": "#69BE28"
+    },
+    "midnight-green": {
+      "id": "gid://shopify/Metaobject/345752076592",
+      "he": "ירוק כהה",
+      "en": "Midnight Green",
+      "ar": "أخضر داكن",
+      "hex": "#004C54"
+    },
+    "dark-teal-green": {
+      "id": "gid://shopify/Metaobject/345752142128",
+      "he": "ירוק טורקיז כהה",
+      "en": "Dark Teal Green",
+      "ar": "أخضر مزرق داكن",
+      "hex": "#1F5E5B"
+    },
+    "olive": {
+      "id": "gid://shopify/Metaobject/345776947504",
+      "he": "ירוק זית",
+      "en": "Olive Green",
+      "ar": "أخضر زيتي",
+      "hex": "#5B6236"
+    },
+    "turquoise": {
+      "id": "gid://shopify/Metaobject/345751847216",
+      "he": "טורקיז",
+      "en": "Turquoise",
+      "ar": "فيروزي",
+      "hex": "#30C5C0"
+    },
+    "aqua": {
+      "id": "gid://shopify/Metaobject/345751814448",
+      "he": "אקווה",
+      "en": "Aqua",
+      "ar": "أزرق مائي",
+      "hex": "#22B5C6"
+    },
+    "light-blue": {
+      "id": "gid://shopify/Metaobject/345751716144",
+      "he": "תכלת",
+      "en": "Light Blue",
+      "ar": "أزرق فاتح",
+      "hex": "#8EC5EA"
+    },
+    "powder-blue": {
+      "id": "gid://shopify/Metaobject/345751748912",
+      "he": "תכלת בהיר",
+      "en": "Powder Blue",
+      "ar": "أزرق بودرة",
+      "hex": "#B0D4EE"
+    },
+    "blue": {
+      "id": "gid://shopify/Metaobject/345751650608",
+      "he": "כחול",
+      "en": "Blue",
+      "ar": "أزرق",
+      "hex": "#1F5FBF"
+    },
+    "royal-blue": {
+      "id": "gid://shopify/Metaobject/345751781680",
+      "he": "כחול רויאל",
+      "en": "Royal Blue",
+      "ar": "أزرق ملكي",
+      "hex": "#2851B5"
+    },
+    "dark-blue": {
+      "id": "gid://shopify/Metaobject/345751683376",
+      "he": "כחול כהה",
+      "en": "Dark Blue",
+      "ar": "أزرق داكن",
+      "hex": "#1B2A5C"
+    },
+    "navy": {
+      "id": "gid://shopify/Metaobject/345751879984",
+      "he": "נייבי",
+      "en": "Navy",
+      "ar": "كحلي",
+      "hex": "#14213D"
+    },
+    "purple": {
+      "id": "gid://shopify/Metaobject/345751912752",
+      "he": "סגול",
+      "en": "Purple",
+      "ar": "بنفسجي",
+      "hex": "#5B2A86"
+    },
+    "brown": {
+      "id": "gid://shopify/Metaobject/345752469808",
+      "he": "חום",
+      "en": "Brown",
+      "ar": "بني",
+      "hex": "#6B4226"
+    }
+  }
+}

@@ -10,6 +10,10 @@
     in the Search & Discovery app;
   - a value's name comes from the shop metafield sportwear.filter_names (he/en/ar names written by
     scripts/catalog/filter-data.mjs from catalog/taxonomy.json), then Shopify's label.
+  The season filter (sportwear.season: "26/27", "older", "retro") and the colour filter (the category
+  metafield shopify.color-pattern, whose values are colour metaobjects) work the same way: names and
+  order from the dictionary (keys season and color, from catalog/filter-values.json), else Shopify's
+  label (the colour metaobjects' label is translated too). Availability prints the theme's words.
   Option filters (size) print the theme's word for the option (snippets/option-name.liquid). Any other
   filter or value prints Shopify's label.
 
@@ -27,6 +31,8 @@
     assign key = filter.param_name | remove_first: 'filter.p.m.sportwear.'
   elsif filter.param_name == 'filter.p.product_type'
     assign key = 'product_type'
+  elsif filter.param_name == 'filter.p.m.shopify.color-pattern'
+    assign key = 'color'
   endif
 
   if value == blank
@@ -45,8 +51,14 @@
         echo 'facets.groups.league_handle' | t
       when 'kit'
         echo 'facets.groups.kit' | t
+      when 'season'
+        echo 'facets.groups.season' | t
+      when 'color'
+        echo 'facets.groups.color' | t
       else
-        if filter.param_name contains 'filter.v.option.'
+        if filter.param_name == 'filter.v.availability'
+          echo 'facets.groups.availability' | t
+        elsif filter.param_name contains 'filter.v.option.'
           render 'option-name', name: filter.label
         else
           echo filter.label | escape
@@ -54,7 +66,13 @@
     endcase
   else
     assign label = blank
-    if key != blank
+    if filter.param_name == 'filter.v.availability'
+      if value.value == '1'
+        assign label = 'facets.availability.in_stock' | t
+      elsif value.value == '0'
+        assign label = 'facets.availability.out_of_stock' | t
+      endif
+    elsif key != blank
       if names == blank
         assign names = shop.metafields.sportwear.filter_names.value
       endif

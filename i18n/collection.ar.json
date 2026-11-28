@@ -27,7 +27,14 @@
       "product_type": "نوع المنتج",
       "team_handle": "الفريق",
       "league_handle": "الدوري",
-      "kit": "القميص"
+      "kit": "القميص",
+      "season": "الموسم",
+      "color": "اللون",
+      "availability": "التوفر"
+    },
+    "availability": {
+      "in_stock": "متوفر",
+      "out_of_stock": "نفد من المخزون"
     },
     "heading": "التصفية",
     "filter_button": "تصفية",
