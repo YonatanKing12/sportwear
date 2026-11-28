@@ -1,0 +1,692 @@
+{
+  "_note": "Kit lineup banners (2026-11-28; the owner on the La Liga banner: a generic AI stadium says nothing about the league). Each banner is a lineup of the shirts the store sells, cut out of our own studio photos: no AI, so crests and sponsors are exact. scripts/images/kit-lineup.py reads this file. An item is either a collector card ({\"card\": collection}, the cut-out sw-card-<collection>.png listed in collector-cards.json) or a product photo cut with scripts/images/recut-card.py ({\"product\": handle, \"image\": the photo's file name without extension, \"cut\": recut-card.py's mode, cut and erode}). Items are in priority order: the first is the front shirt in the middle; the phone version takes the first three (or \"mobile\": a list of indexes). The banner keeps the start side's lower corner calm in both directions (the title sits bottom-right in Hebrew and Arabic, bottom-left in English, over one shared picture), so the lineup stays in the middle. Previews only: nothing here is uploaded.",
+  "output": {
+    "desktop": [3072, 614],
+    "mobile": [1440, 600],
+    "quality": 82
+  },
+  "store": "https://sportwear.co.il",
+  "files_cdn": "https://cdn.shopify.com/s/files/1/0999/6746/7824/files/",
+  "layouts": {
+    "desktop": {
+      "front_height": 0.9,
+      "decay": 0.86,
+      "bottom": 0.99,
+      "rise": 0.085,
+      "step": 0.1,
+      "tilt": 5,
+      "shade": 0.09,
+      "floor_start": 0.5,
+      "floor_dark": 0.3
+    },
+    "mobile": {
+      "front_height": 0.92,
+      "decay": 0.54,
+      "bottom": 1.0,
+      "rise": 0.47,
+      "step": 0.235,
+      "tilt": 6,
+      "shade": 0.1,
+      "floor_start": 0.22,
+      "floor_dark": 0.62,
+      "dim": 0.3
+    }
+  },
+  "palettes": {
+    "la-liga": {
+      "stops": ["#1C0503", "#7A160A", "#C23A12", "#3A0903"],
+      "glow": "#FFB347",
+      "glow_strength": 0.62,
+      "accent": "#FFD84D",
+      "accent_strength": 0.22,
+      "pattern": "pitch",
+      "pattern_color": "#FFE2B0",
+      "pattern_alpha": 0.09,
+      "grain": 0.05
+    },
+    "premier-league": {
+      "stops": ["#12041F", "#3B0D5E", "#2A0846", "#16052A"],
+      "glow": "#9B4DFF",
+      "glow_strength": 0.5,
+      "accent": "#C6FF3D",
+      "accent_strength": 0.2,
+      "pattern": "pitch",
+      "pattern_color": "#C6FF3D",
+      "pattern_alpha": 0.1,
+      "grain": 0.05
+    },
+    "serie-a": {
+      "stops": ["#030F2A", "#0A3A8E", "#0B4FB8", "#04173D"],
+      "glow": "#4D9BFF",
+      "glow_strength": 0.5,
+      "accent": "#B8E0FF",
+      "accent_strength": 0.14,
+      "pattern": "pitch",
+      "pattern_color": "#CFE6FF",
+      "pattern_alpha": 0.09,
+      "grain": 0.05
+    },
+    "bundesliga": {
+      "stops": ["#070707", "#3E0609", "#8E0E16", "#120304"],
+      "glow": "#FF3540",
+      "glow_strength": 0.45,
+      "accent": "#FFFFFF",
+      "accent_strength": 0.08,
+      "pattern": "pitch",
+      "pattern_color": "#FFD0D3",
+      "pattern_alpha": 0.08,
+      "grain": 0.06
+    },
+    "ligue-1": {
+      "stops": ["#040A1C", "#0C1D4A", "#132C6E", "#060E26"],
+      "glow": "#5C86FF",
+      "glow_strength": 0.45,
+      "accent": "#DCE6FF",
+      "accent_strength": 0.12,
+      "pattern": "pitch",
+      "pattern_color": "#DCE6FF",
+      "pattern_alpha": 0.08,
+      "grain": 0.05
+    },
+    "primeira-liga": {
+      "stops": ["#041A10", "#0B4A2B", "#5C1016", "#200508"],
+      "glow": "#2DBF6A",
+      "glow_strength": 0.42,
+      "accent": "#FF4B4B",
+      "accent_strength": 0.18,
+      "pattern": "pitch",
+      "pattern_color": "#E4FFE9",
+      "pattern_alpha": 0.08,
+      "grain": 0.05
+    },
+    "israeli-premier-league": {
+      "stops": ["#041537", "#0D3A86", "#1C5BC2", "#061D4A"],
+      "glow": "#9CC4FF",
+      "glow_strength": 0.5,
+      "accent": "#FFFFFF",
+      "accent_strength": 0.16,
+      "pattern": "pitch",
+      "pattern_color": "#FFFFFF",
+      "pattern_alpha": 0.1,
+      "grain": 0.05
+    },
+    "other-leagues": {
+      "stops": ["#04161A", "#0C3A40", "#12545A", "#061E22"],
+      "glow": "#34D1C2",
+      "glow_strength": 0.42,
+      "accent": "#C6FF3D",
+      "accent_strength": 0.12,
+      "pattern": "pitch",
+      "pattern_color": "#D9FFFA",
+      "pattern_alpha": 0.08,
+      "grain": 0.05
+    },
+    "national-teams": {
+      "stops": ["#070B18", "#16244A", "#26386A", "#0A1024"],
+      "glow": "#F2C75C",
+      "glow_strength": 0.42,
+      "accent": "#FFFFFF",
+      "accent_strength": 0.1,
+      "pattern": "pitch",
+      "pattern_color": "#FFF1C9",
+      "pattern_alpha": 0.08,
+      "grain": 0.05
+    },
+    "football": {
+      "stops": ["#02110A", "#0A3A1E", "#0F5A2C", "#04190D"],
+      "glow": "#C6FF3D",
+      "glow_strength": 0.32,
+      "accent": "#FFFFFF",
+      "accent_strength": 0.1,
+      "pattern": "pitch",
+      "pattern_color": "#E9FFE0",
+      "pattern_alpha": 0.11,
+      "grain": 0.05
+    },
+    "basketball": {
+      "stops": ["#160902", "#4E2208", "#8A3E10", "#220E03"],
+      "glow": "#FF8E2B",
+      "glow_strength": 0.45,
+      "accent": "#FFD9A8",
+      "accent_strength": 0.12,
+      "pattern": "court",
+      "pattern_color": "#FFE3C2",
+      "pattern_alpha": 0.1,
+      "grain": 0.06
+    },
+    "nba": {
+      "stops": ["#040A1C", "#0D1E4C", "#16307A", "#060E26"],
+      "glow": "#3A66FF",
+      "glow_strength": 0.42,
+      "accent": "#FF7A1A",
+      "accent_strength": 0.3,
+      "pattern": "court",
+      "pattern_color": "#FFB27A",
+      "pattern_alpha": 0.1,
+      "grain": 0.05
+    },
+    "nfl": {
+      "stops": ["#03110A", "#0A3016", "#10461F", "#04170B"],
+      "glow": "#7FE09A",
+      "glow_strength": 0.3,
+      "accent": "#FFFFFF",
+      "accent_strength": 0.08,
+      "pattern": "yards",
+      "pattern_color": "#F2FFF2",
+      "pattern_alpha": 0.12,
+      "grain": 0.06
+    },
+    "kids": {
+      "stops": ["#1B3FE0", "#6A2BEF", "#C2338F", "#2A1BA8"],
+      "glow": "#FFE14D",
+      "glow_strength": 0.45,
+      "accent": "#3DE6D2",
+      "accent_strength": 0.35,
+      "pattern": "confetti",
+      "pattern_color": "#FFFFFF",
+      "pattern_alpha": 0.16,
+      "grain": 0.03
+    },
+    "kids-basketball": {
+      "stops": ["#0A7F86", "#1E52E0", "#6A2BEF", "#0D2FA0"],
+      "glow": "#FF9A2B",
+      "glow_strength": 0.5,
+      "accent": "#FFE14D",
+      "accent_strength": 0.3,
+      "pattern": "court",
+      "pattern_color": "#FFFFFF",
+      "pattern_alpha": 0.13,
+      "grain": 0.03
+    },
+    "shorts": {
+      "stops": ["#0D0E11", "#1C1F26", "#262A33", "#0D0E11"],
+      "glow": "#C6FF3D",
+      "glow_strength": 0.26,
+      "accent": "#FFFFFF",
+      "accent_strength": 0.08,
+      "pattern": "court",
+      "pattern_color": "#C6FF3D",
+      "pattern_alpha": 0.08,
+      "grain": 0.05
+    },
+    "retro": {
+      "stops": ["#1E140B", "#4F3620", "#7A5733", "#2A1C10"],
+      "glow": "#F0CD8E",
+      "glow_strength": 0.42,
+      "accent": "#FFE8C2",
+      "accent_strength": 0.1,
+      "pattern": "court",
+      "pattern_color": "#FFE8C2",
+      "pattern_alpha": 0.09,
+      "grain": 0.11,
+      "tone": "sepia"
+    },
+    "city-edition": {
+      "stops": ["#0A0520", "#2A0D4D", "#152A66", "#070B24"],
+      "glow": "#FF3DA8",
+      "glow_strength": 0.4,
+      "accent": "#3DD6FF",
+      "accent_strength": 0.35,
+      "pattern": "court",
+      "pattern_color": "#7FE6FF",
+      "pattern_alpha": 0.1,
+      "grain": 0.05
+    },
+    "new": {
+      "stops": ["#0D0E11", "#16181D", "#1F2229", "#0D0E11"],
+      "glow": "#C6FF3D",
+      "glow_strength": 0.38,
+      "accent": "#FFFFFF",
+      "accent_strength": 0.08,
+      "pattern": "rays",
+      "pattern_color": "#C6FF3D",
+      "pattern_alpha": 0.06,
+      "grain": 0.05
+    },
+    "real-madrid": {
+      "stops": ["#0B0B12", "#1C1A2E", "#2A2440", "#0B0B12"],
+      "glow": "#FEBE10",
+      "glow_strength": 0.38,
+      "accent": "#FFFFFF",
+      "accent_strength": 0.12,
+      "pattern": "pitch",
+      "pattern_color": "#FFE7A3",
+      "pattern_alpha": 0.08,
+      "grain": 0.05
+    },
+    "maccabi-haifa": {
+      "stops": ["#021208", "#064022", "#0B6B35", "#03190C"],
+      "glow": "#2EE07A",
+      "glow_strength": 0.42,
+      "accent": "#FFFFFF",
+      "accent_strength": 0.12,
+      "pattern": "pitch",
+      "pattern_color": "#E4FFEE",
+      "pattern_alpha": 0.09,
+      "grain": 0.05
+    }
+  },
+  "banners": [
+    {
+      "name": "la-liga",
+      "collections": ["la-liga"],
+      "kits": [
+        { "team": "real-madrid", "card": "real-madrid" },
+        { "team": "barcelona", "card": "barcelona" },
+        { "team": "atletico-madrid", "card": "atletico-madrid" },
+        { "team": "valencia", "card": "valencia" },
+        { "team": "real-betis", "card": "real-betis" }
+      ]
+    },
+    {
+      "name": "premier-league",
+      "collections": ["premier-league"],
+      "_note": "No Liverpool product in the store, so Tottenham takes its place.",
+      "kits": [
+        { "team": "manchester-united", "card": "manchester-united" },
+        { "team": "manchester-city", "card": "manchester-city" },
+        { "team": "arsenal", "card": "arsenal" },
+        { "team": "chelsea", "card": "chelsea" },
+        { "team": "tottenham-hotspur", "card": "tottenham-hotspur" },
+        { "team": "newcastle-united", "card": "newcastle-united" }
+      ]
+    },
+    {
+      "name": "serie-a",
+      "collections": ["serie-a"],
+      "_note": "Juventus has no home shirt in the store (its newest are the light blue 25/26 and the dark grey 24/25 third, its card), so AC Milan leads and Juventus stands at the side. Napoli's card is its home shirt.",
+      "kits": [
+        { "team": "ac-milan", "card": "ac-milan" },
+        { "team": "inter-milan", "card": "inter-milan" },
+        { "team": "napoli", "card": "napoli" },
+        { "team": "as-roma", "card": "as-roma" },
+        { "team": "juventus", "card": "juventus" }
+      ]
+    },
+    {
+      "name": "bundesliga",
+      "collections": ["bundesliga"],
+      "kits": [
+        { "team": "bayern-munich", "card": "bayern-munich" },
+        { "team": "borussia-dortmund", "card": "borussia-dortmund" },
+        { "team": "bayer-leverkusen", "card": "bayer-leverkusen" },
+        { "team": "rb-leipzig", "card": "rb-leipzig" },
+        { "team": "eintracht-frankfurt", "card": "eintracht-frankfurt" }
+      ]
+    },
+    {
+      "name": "ligue-1",
+      "collections": ["ligue-1"],
+      "kits": [
+        { "team": "paris-saint-germain", "card": "paris-saint-germain" },
+        { "team": "olympique-marseille", "card": "olympique-marseille" },
+        { "team": "lyon", "card": "lyon" },
+        { "team": "monaco", "card": "monaco" },
+        { "team": "lille", "card": "lille" }
+      ]
+    },
+    {
+      "name": "primeira-liga",
+      "collections": ["primeira-liga"],
+      "kits": [
+        { "team": "benfica", "card": "benfica" },
+        { "team": "porto", "card": "porto" },
+        { "team": "sporting-cp", "card": "sporting-cp" },
+        { "team": "braga", "card": "braga" }
+      ]
+    },
+    {
+      "name": "israeli-premier-league",
+      "collections": ["israeli-premier-league"],
+      "_note": "Maccabi Tel Aviv, Beitar Jerusalem and Hapoel Be'er Sheva have no collector card, and Hapoel Tel Aviv's card is its away shirt: their home shirts are cut here from their studio photos.",
+      "kits": [
+        { "team": "maccabi-haifa", "card": "maccabi-haifa" },
+        {
+          "team": "hapoel-tel-aviv",
+          "product": "hapoel-tel-aviv-home-red-jersey-26-27",
+          "image": "sw-studio-hapoel-tel-aviv-home-red-jersey-26-27-front",
+          "cut": "auto 160 1"
+        },
+        {
+          "team": "maccabi-tel-aviv",
+          "product": "maccabi-tel-aviv-home-yellow-jersey-26-27",
+          "image": "sw-studio-front-257736848",
+          "cut": "flood 45 2"
+        },
+        {
+          "team": "beitar-jerusalem",
+          "product": "beitar-jerusalem-home-yellow-black-jersey-26-27",
+          "image": "sw-studio-257738487",
+          "cut": "auto 160 1"
+        },
+        {
+          "team": "hapoel-beer-sheva",
+          "product": "hapoel-beer-sheva-home-jersey",
+          "image": "sw-studio-hapoel-beer-sheva-home-jersey-front",
+          "cut": "flood 10 2"
+        }
+      ]
+    },
+    {
+      "name": "other-leagues",
+      "collections": ["other-leagues"],
+      "kits": [
+        { "team": "al-nassr", "card": "al-nassr" },
+        { "team": "inter-miami", "card": "inter-miami" },
+        { "team": "celtic", "card": "celtic" },
+        { "team": "galatasaray", "card": "galatasaray" },
+        { "team": "boca-juniors", "card": "boca-juniors" }
+      ]
+    },
+    {
+      "name": "national-teams",
+      "collections": ["national-teams"],
+      "_note": "France's card is the navy 25/26 home, the last French home shirt in the store.",
+      "kits": [
+        { "team": "israel", "card": "israel" },
+        { "team": "argentina", "card": "argentina" },
+        { "team": "brazil", "card": "brazil" },
+        { "team": "france", "card": "france" },
+        { "team": "portugal", "card": "portugal" }
+      ]
+    },
+    {
+      "name": "football",
+      "collections": ["football", "season-2026-27"],
+      "kits": [
+        { "team": "real-madrid", "card": "real-madrid" },
+        { "team": "barcelona", "card": "barcelona" },
+        { "team": "manchester-united", "card": "manchester-united" },
+        { "team": "manchester-city", "card": "manchester-city" },
+        { "team": "argentina", "card": "argentina" },
+        { "team": "maccabi-haifa", "card": "maccabi-haifa" }
+      ],
+      "mobile": [0, 1, 4]
+    },
+    {
+      "name": "basketball",
+      "collections": ["basketball", "basketball-jerseys"],
+      "kits": [
+        { "team": "chicago-bulls (Michael Jordan)", "card": "michael-jordan" },
+        { "team": "los-angeles-lakers (LeBron James)", "card": "lebron-james" },
+        {
+          "team": "portland-trail-blazers (Deni Avdija)",
+          "product": "portland-trail-blazers-8-deni-avdija-white-jersey",
+          "image": "sw-studio-209084656",
+          "cut": "flood 8 2"
+        },
+        { "team": "golden-state-warriors (Stephen Curry)", "card": "stephen-curry" },
+        {
+          "team": "los-angeles-lakers (shorts)",
+          "product": "los-angeles-lakers-yellow-shorts",
+          "image": "sw-shorts-102715994",
+          "cut": "auto 160 1"
+        }
+      ]
+    },
+    {
+      "name": "nba",
+      "collections": ["nba"],
+      "_note": "Deni Avdija first, as on the nba page (featured_first in catalog/collection-order.json).",
+      "kits": [
+        {
+          "team": "portland-trail-blazers",
+          "product": "portland-trail-blazers-8-deni-avdija-black-jersey",
+          "image": "sw-studio-209084713",
+          "cut": "auto 160 1"
+        },
+        { "team": "los-angeles-lakers", "card": "los-angeles-lakers" },
+        { "team": "chicago-bulls", "card": "chicago-bulls" },
+        { "team": "golden-state-warriors", "card": "golden-state-warriors" },
+        { "team": "boston-celtics", "card": "boston-celtics" },
+        { "team": "new-york-knicks", "card": "new-york-knicks" }
+      ]
+    },
+    {
+      "name": "nfl",
+      "collections": ["nfl", "nfl-jerseys"],
+      "kits": [
+        { "team": "kansas-city-chiefs", "card": "kansas-city-chiefs" },
+        { "team": "dallas-cowboys", "card": "dallas-cowboys" },
+        { "team": "san-francisco-49ers", "card": "san-francisco-49ers" },
+        { "team": "philadelphia-eagles", "card": "philadelphia-eagles" }
+      ]
+    },
+    {
+      "name": "kids",
+      "collections": ["kids", "kids-football"],
+      "kits": [
+        {
+          "team": "real-madrid",
+          "product": "real-madrid-home-kit-2026-27-kids",
+          "image": "real-madrid-home-kit-2026-27-kids",
+          "cut": "flood 4 1"
+        },
+        {
+          "team": "los-angeles-lakers",
+          "product": "los-angeles-lakers-23-lebron-james-yellow-jersey-kids",
+          "image": "sw-studio-jerseys-90705750",
+          "cut": "auto 160 1"
+        },
+        {
+          "team": "barcelona",
+          "product": "barcelona-home-kit-2026-27-kids",
+          "image": "barcelona-home-kit-2026-27-kids",
+          "cut": "auto 160 1"
+        },
+        {
+          "team": "kansas-city-chiefs",
+          "product": "kansas-city-chiefs-patrick-mahomes-15-red-jersey-kids",
+          "image": "kansas-city-chiefs-15-red-213772247-04-kids",
+          "cut": "grey 170 1"
+        },
+        {
+          "team": "beitar-jerusalem",
+          "product": "beitar-jerusalem-home-jersey-kids",
+          "image": "sw-studio-football-264347142",
+          "cut": "grey 170 1"
+        }
+      ]
+    },
+    {
+      "name": "kids-basketball",
+      "collections": ["kids-basketball"],
+      "kits": [
+        {
+          "team": "los-angeles-lakers",
+          "product": "los-angeles-lakers-23-lebron-james-yellow-jersey-kids",
+          "image": "sw-studio-jerseys-90705750",
+          "cut": "auto 160 1"
+        },
+        {
+          "team": "chicago-bulls",
+          "product": "chicago-bulls-23-michael-jordan-black-retro-jersey-kids",
+          "image": "sw-studio-jerseys-108094119",
+          "cut": "auto 160 1"
+        },
+        {
+          "team": "golden-state-warriors",
+          "product": "golden-state-warriors-30-stephen-curry-black-gold-jersey-kids",
+          "image": "sw-studio-jerseys-125236932",
+          "cut": "auto 160 1"
+        },
+        {
+          "team": "boston-celtics",
+          "product": "boston-celtics-0-jayson-tatum-green-jersey-kids",
+          "image": "sw-studio-jerseys-126717776",
+          "cut": "flood 8 2"
+        },
+        {
+          "team": "new-york-knicks",
+          "product": "new-york-knicks-11-jalen-brunson-blue-jersey-kids",
+          "image": "sw-studio-jerseys-244982450",
+          "cut": "flood 8 2"
+        }
+      ]
+    },
+    {
+      "name": "shorts",
+      "collections": ["basketball-shorts"],
+      "kits": [
+        {
+          "team": "los-angeles-lakers",
+          "product": "los-angeles-lakers-yellow-shorts",
+          "image": "sw-shorts-102715994",
+          "cut": "auto 160 1"
+        },
+        {
+          "team": "chicago-bulls",
+          "product": "chicago-bulls-red-shorts",
+          "image": "sw-shorts-114463096",
+          "cut": "flood 8 2"
+        },
+        {
+          "team": "boston-celtics",
+          "product": "boston-celtics-green-shorts",
+          "image": "sw-shorts-116518878",
+          "cut": "flood 8 2"
+        },
+        {
+          "team": "golden-state-warriors",
+          "product": "golden-state-warriors-blue-shorts",
+          "image": "sw-shorts-100267629",
+          "cut": "flood 4 1"
+        },
+        {
+          "team": "miami-heat",
+          "product": "miami-heat-black-shorts",
+          "image": "sw-shorts-141803097",
+          "cut": "auto 160 1"
+        }
+      ]
+    },
+    {
+      "name": "retro",
+      "collections": ["retro"],
+      "kits": [
+        { "team": "los-angeles-lakers (Kobe Bryant)", "card": "kobe-bryant" },
+        { "team": "chicago-bulls (Michael Jordan)", "card": "michael-jordan" },
+        { "team": "boston-celtics (Larry Bird)", "card": "larry-bird" },
+        { "team": "philadelphia-76ers (Allen Iverson)", "card": "allen-iverson" },
+        {
+          "team": "golden-state-warriors (Klay Thompson)",
+          "product": "golden-state-warriors-11-klay-thompson-blue-retro-jersey",
+          "image": "sw-studio-jerseys-104886809",
+          "cut": "auto 160 1"
+        }
+      ]
+    },
+    {
+      "name": "city-edition",
+      "collections": ["city-edition", "special-editions"],
+      "kits": [
+        {
+          "team": "los-angeles-lakers",
+          "product": "los-angeles-lakers-24-kobe-bryant-purple-city-edition-pinstripe-jersey",
+          "image": "sw-studio-jerseys-96835638",
+          "cut": "auto 160 1"
+        },
+        {
+          "team": "chicago-bulls",
+          "product": "chicago-bulls-23-michael-jordan-city-edition-2023-jersey",
+          "image": "sw-studio-jerseys-126415506",
+          "cut": "flood 8 2"
+        },
+        {
+          "team": "dallas-mavericks",
+          "product": "dallas-mavericks-77-luka-doncic-blue-city-edition-2023-jersey",
+          "image": "sw-studio-jerseys-126415536",
+          "cut": "auto 160 1"
+        },
+        {
+          "team": "miami-heat",
+          "product": "miami-heat-14-tyler-herro-city-edition-gradient-2021-jersey",
+          "image": "sw-studio-jerseys-90409539",
+          "cut": "flood 8 2"
+        },
+        {
+          "team": "golden-state-warriors",
+          "product": "golden-state-warriors-23-black-city-edition-2024-jersey",
+          "image": "sw-studio-jerseys-150931928",
+          "cut": "auto 160 1"
+        }
+      ]
+    },
+    {
+      "name": "new",
+      "collections": ["new"],
+      "_note": "The newest arrivals across the sports: the Israeli 26/27 shirts, the Saints (live 28.11), Avdija and an NFL hoodie (live 28.11).",
+      "kits": [
+        {
+          "team": "maccabi-tel-aviv",
+          "product": "maccabi-tel-aviv-home-yellow-jersey-26-27",
+          "image": "sw-studio-front-257736848",
+          "cut": "flood 45 2"
+        },
+        {
+          "team": "portland-trail-blazers",
+          "product": "portland-trail-blazers-8-deni-avdija-black-jersey",
+          "image": "sw-studio-209084713",
+          "cut": "auto 160 1"
+        },
+        {
+          "team": "beitar-jerusalem",
+          "product": "beitar-jerusalem-home-yellow-black-jersey-26-27",
+          "image": "sw-studio-257738487",
+          "cut": "auto 160 1"
+        },
+        { "team": "new-orleans-saints", "card": "new-orleans-saints" },
+        {
+          "team": "kansas-city-chiefs (NFL hoodie)",
+          "product": "sw-hoodies-213101663-17",
+          "image": "sw-studio-213101663-17-main",
+          "cut": "grey 160 1"
+        }
+      ]
+    }
+  ],
+  "team_examples": [
+    {
+      "name": "team-real-madrid",
+      "palette": "real-madrid",
+      "collections": ["real-madrid"],
+      "_note": "Example for team pages: home, third, away (the kids kit; the adult 26/27 away is not in the store) and the kids home kit.",
+      "kits": [
+        { "team": "real-madrid", "card": "real-madrid" },
+        {
+          "team": "real-madrid",
+          "product": "real-madrid-third-jersey-2026-27",
+          "image": "real-madrid-third-jersey-2026-27",
+          "cut": "flood 8 2"
+        },
+        {
+          "team": "real-madrid",
+          "product": "real-madrid-away-kit-2026-27-kids",
+          "image": "real-madrid-away-kit-2026-27-kids",
+          "cut": "auto 160 1"
+        },
+        {
+          "team": "real-madrid",
+          "product": "real-madrid-home-kit-2026-27-kids",
+          "image": "real-madrid-home-kit-2026-27-kids",
+          "cut": "flood 4 1"
+        }
+      ]
+    },
+    {
+      "name": "team-maccabi-haifa",
+      "palette": "maccabi-haifa",
+      "collections": ["maccabi-haifa"],
+      "_note": "Maccabi Haifa has two products, the 26/27 home and away.",
+      "kits": [
+        { "team": "maccabi-haifa", "card": "maccabi-haifa" },
+        {
+          "team": "maccabi-haifa",
+          "product": "maccabi-haifa-away-jersey-2026-27",
+          "image": "maccabi-haifa-away-jersey-2026-27",
+          "cut": "flood 4 1"
+        }
+      ]
+    }
+  ]
+}

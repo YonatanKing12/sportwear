@@ -204,3 +204,40 @@ crests, sponsor boards, real people, players or stadiums. Prompts, file names an
   basketball; Theme settings → Cart → Empty cart → Picture. It goes with the heading "הסל עוד על הספסל".
 - **404** (`sw-not-found.jpg`): an assistant referee's flag on the touchline; the 404 template's
   "Picture" setting, with the heading "נבדל!".
+
+## Kit lineup banners (previews, 2026-11-28)
+
+The owner on the La Liga banner (an AI stadium at night with palm trees): it isn't eye-catching, has nothing to do
+with La Liga and says nothing about it; rethink the league, category and team banners. Our answer: a league is
+recognised by its clubs' shirts, and we have exact cut-outs of them, so the banners are built from the store's own
+shirts, with no AI: crests and sponsors are exactly the products sold.
+
+`python3 scripts/images/kit-lineup.py design/imagery/kit-lineups.json <out_dir> [names] [--teams] [--cutouts]
+[--sheet] [--plain]` renders each banner twice: desktop 3072 × 614 (5:1, `sportwear.banner`) and phone 1440 × 600
+(12:5, `sportwear.banner_mobile`), JPEG q82.
+
+- **Composition.** The first shirt big in the middle, the others stepping back and up to the sides, tilted outward,
+  darker with depth, a soft double shadow; a gradient in the league's colours, a spotlight, a faint pitch, court or
+  field pattern, grain and a vignette. No text, no league logos, no people. The phone version is re-arranged, not
+  cropped: three shirts, the two side ones small and high, above the title.
+- **The title.** `sections/main-collection.liquid` sets the title at the bottom of the banner on the start side
+  (right in Hebrew and Arabic, left in English) over one shared picture, so the lineup stays in the middle and both
+  lower corners stay calm. On phones the long Arabic and English titles wrap across the whole banner, so the phone
+  file is 30% darker with a darker floor (`dim`, `floor_*` in the config's layouts). Measured with the theme's
+  scrim (the 95th-percentile pixel under each title box, the boxes measured on the live store for all 17 banner
+  pages in he/en/ar): desktop 5.0:1 at worst, phone 3.4:1 at worst (large text needs 3:1).
+- **Sources.** An item is a collector card (`{"card": collection}`, `sw-card-*.png` from `collector-cards.json`)
+  or a product photo cut with `recut-card.py` (`{"product", "image", "cut"}`; the photo is named exactly, because
+  product galleries now open with a `*-model-ice-studio` photo). Downloads and cut-outs are cached in
+  `~/.cache/sportwear/kit-lineup`. `auto` eats white trim at the garment's edge (white hems, piping, waistbands)
+  on many basketball photos: those use `flood 4 1` or `flood 8 2`. Real photos on a grey or blue backdrop with a soft
+  shadow (the Maccabi Tel Aviv home, the NFL hoodie, the Chiefs and Beitar kids shirts) use `flood 45 2` or
+  `grey 160`/`170`. Every cut was checked on the dark card colour.
+- **Team pages.** A team page without its own banner borrows its league's and draws its collector card at the end
+  side, which clashes with a lineup. `--plain` writes each banner's background alone (`<name>-plain-*.jpg`) for those
+  pages. The two `team_examples` (Real Madrid, Maccabi Haifa) show a single team's lineup, for a page whose card is
+  switched off.
+- **Not shown today.** `football` and `new` use the catalog template, which has no banner.
+
+Previews, the La Liga page mock (the live page with the banner swapped in the DOM) and the Hebrew note for the owner:
+`/home/user/deliverables/sportwear/kit-lineups/`. Nothing was uploaded; no metafield or theme file changed.
