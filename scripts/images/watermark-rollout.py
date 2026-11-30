@@ -200,8 +200,9 @@ def prep(work, n):
 
     with cf.ThreadPoolExecutor(4) as ex:
         info = dict(ex.map(one, items))
-    for mid, inf in info.items():  # the batch keeps its own copy of the originals for the zips
-        (bdir / 'orig' / f'{mid}.png').write_bytes((Path(work) / 'cache' / f'{mid}.png').read_bytes())
+    for mid, inf in info.items():  # zip members come straight from the cache (no second copy: disk is tight)
+        if hashlib.md5((Path(work) / 'cache' / f'{mid}.png').read_bytes()).hexdigest() != inf['orig_md5']:
+            sys.exit(f'cached original of {mid} does not match its MD5')
     # backup zips of at most ZIP_LIMIT bytes, unguessable names
     zips, cur, size = [], [], 0
     for ph in items:
@@ -219,7 +220,7 @@ def prep(work, n):
         zp = bdir / name
         with zipfile.ZipFile(zp, 'w', zipfile.ZIP_STORED) as z:
             for ph in group:
-                z.write(bdir / 'orig' / f"{ph['media_id']}.png", f"{ph['media_id']}.png")
+                z.write(Path(work) / 'cache' / f"{ph['media_id']}.png", f"{ph['media_id']}.png")
         data = zp.read_bytes()
         zrecs.append(dict(name=name, md5=hashlib.md5(data).hexdigest(), bytes=len(data),
                           members=[ph['media_id'] for ph in group], verified=False, staged=None))
