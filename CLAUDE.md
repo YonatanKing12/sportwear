@@ -148,7 +148,10 @@ Answer in Hebrew and address them in the plural (אתם) unless they say otherwi
 - **Not watermarked:** photo 1 of each product (Google Shopping disapproves a main image with a watermark; it gets
   the mark only after the owner confirms a Merchant Center supplemental source serving clean main images:
   `catalog/google/merchant-clean-images.he.md`), and the supplier's own photos (`sw-detail-*` close-ups, the real
-  hoodie chest and badge details), which aren't ours to mark.
+  hoodie chest and badge details), which aren't ours to mark. Also left clean for now: the 27 lifestyle scenes
+  (`sw-look-*`, people in the street, at the beach, in a cafe), "lifestyle scene, needs a person-aware placement"
+  (coordinator, 30.11): the V2 placement read them as close-ups, put the mark mid-frame and tiled the text over faces
+  and background. Revisit with a placement on each wearer's chest and the text over the garment only.
 - **New products get it too**: every photo after the first, as part of publishing (photo 1 excluded until the
   Merchant step). Replace in place with `fileUpdate` (same media id, so order, alt and variant links stay), after
   backing up the original.

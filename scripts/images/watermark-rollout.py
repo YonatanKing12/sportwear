@@ -7,7 +7,8 @@ and staged URLs ever needs to be typed into a mutation:
   plan <work>                 reads the public storefront (products.json, /products/<handle>.js) and writes
                               <work>/state.json: every photo to watermark, with its media id, product, position and file.
                               Skipped: photo 1 of every product (Google Merchant main image, until the Merchant step),
-                              the supplier's close-ups (sw-detail-*) and the other real detail photos.
+                              the supplier's close-ups (sw-detail-*) and the other real detail photos, and the
+                              lifestyle scenes (sw-look-*), until a person-aware placement.
   prep <work> <n>             takes the next <n> products not done yet as one batch: downloads each photo from the CDN
                               as PNG (?format=png, pixel-identical to the original), writes the watermarked file
                               (scripts/images/watermark.py, V2, seed = media id), packs the originals into backup zips
@@ -57,6 +58,9 @@ from PIL import Image
 STORE = 'https://sportwear.co.il'
 CDN = 'https://cdn.shopify.com/s/files/1/0999/6746/7824/files/'
 SKIP_REAL = re.compile(r'^sw-detail-|chest-detail\.|olive-badge|sw-gallery-', re.I)
+# lifestyle scenes (people in the street, at the beach, in a cafe): the garment mask fills the frame, so the mark went
+# mid-frame and the tiled text over faces and background. Left clean until a person-aware placement (30.11).
+SKIP_LIFESTYLE = re.compile(r'^sw-look-', re.I)
 ZIP_LIMIT = 18 * 1024 * 1024
 
 _spec = importlib.util.spec_from_file_location('watermark', Path(__file__).with_name('watermark.py'))
@@ -115,7 +119,7 @@ def plan(work):
 
     with cf.ThreadPoolExecutor(3) as ex:
         js = dict(ex.map(media, products))
-    photos, skipped = [], {'photo_1': 0, 'supplier_detail': 0, 'not_image': 0}
+    photos, skipped = [], {'photo_1': 0, 'supplier_detail': 0, 'lifestyle': 0, 'not_image': 0}
     for p in products:
         for m in js[p['handle']]:
             if m['media_type'] != 'image':
@@ -127,6 +131,9 @@ def plan(work):
                 continue
             if SKIP_REAL.search(name):
                 skipped['supplier_detail'] += 1
+                continue
+            if SKIP_LIFESTYLE.search(name):
+                skipped['lifestyle'] += 1
                 continue
             photos.append(dict(media_id=m['id'], handle=p['handle'], position=m['position'], filename=name,
                                status='todo'))
