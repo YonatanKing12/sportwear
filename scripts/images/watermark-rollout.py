@@ -138,6 +138,43 @@ def mark_done(work, ids, note):
     save(work, st)
 
 
+def render_cached(work, ph):
+    """Original from the CDN (?format=png, pixel-identical) and its watermarked file, cached under <work>/cache."""
+    cache = Path(work) / 'cache'
+    cache.mkdir(exist_ok=True)
+    mid = ph['media_id']
+    meta = cache / f'{mid}.json'
+    if meta.exists():
+        return json.loads(meta.read_text())
+    raw = get(CDN + ph['filename'] + '?format=png')
+    o = cache / f'{mid}.png'
+    o.write_bytes(raw)
+    img = Image.open(o)
+    res, p = wm.render(img, 'v2', mid % (2 ** 32), False, ph['filename'])
+    jpg = ph['filename'].lower().endswith(('.jpg', '.jpeg'))
+    out = cache / (f'{mid}.wm.jpg' if jpg else f'{mid}.wm.png')
+    if jpg:
+        res.save(out, quality=92, optimize=True)
+    else:
+        res.save(out, optimize=True)
+    px = np.asarray(img.convert('RGBA')).tobytes()
+    info = dict(orig_md5=hashlib.md5(raw).hexdigest(), orig_sha256=hashlib.sha256(raw).hexdigest(),
+                orig_bytes=len(raw), pixel_sha256=hashlib.sha256(px).hexdigest(), placement=p['kind'],
+                wm_file=str(out), wm_md5=hashlib.md5(out.read_bytes()).hexdigest())
+    meta.write_text(json.dumps(info))
+    return info
+
+
+def prerender(work):
+    """Renders every photo still to do into the cache (run in the background; it never writes state.json)."""
+    todo = [ph for ph in load(work)['photos'] if ph['status'] == 'todo']
+    with cf.ThreadPoolExecutor(4) as ex:
+        for i, _ in enumerate(ex.map(lambda ph: render_cached(work, ph), todo)):
+            if i % 50 == 0:
+                print(i, 'of', len(todo), flush=True)
+    print('done', len(todo))
+
+
 def prep(work, n):
     st = load(work)
     todo_handles = []
@@ -152,25 +189,12 @@ def prep(work, n):
     items = [ph for ph in st['photos'] if ph['status'] == 'todo' and ph['handle'] in handles]
 
     def one(ph):
-        mid = ph['media_id']
-        raw = get(CDN + ph['filename'] + '?format=png')
-        o = bdir / 'orig' / f'{mid}.png'
-        o.write_bytes(raw)
-        img = Image.open(o)
-        res, p = wm.render(img, 'v2', mid % (2 ** 32), False, ph['filename'])
-        jpg = ph['filename'].lower().endswith(('.jpg', '.jpeg'))
-        out = bdir / 'wm' / (f'{mid}.jpg' if jpg else f'{mid}.png')
-        if jpg:
-            res.save(out, quality=92, optimize=True)
-        else:
-            res.save(out, optimize=True)
-        px = np.asarray(img.convert('RGBA')).tobytes()
-        return mid, dict(orig_md5=hashlib.md5(raw).hexdigest(), orig_sha256=hashlib.sha256(raw).hexdigest(),
-                         orig_bytes=len(raw), pixel_sha256=hashlib.sha256(px).hexdigest(), placement=p['kind'],
-                         wm_file=str(out), wm_md5=hashlib.md5(out.read_bytes()).hexdigest())
+        return ph['media_id'], render_cached(work, ph)
 
-    with cf.ThreadPoolExecutor(6) as ex:
+    with cf.ThreadPoolExecutor(4) as ex:
         info = dict(ex.map(one, items))
+    for mid, inf in info.items():  # the batch keeps its own copy of the originals for the zips
+        (bdir / 'orig' / f'{mid}.png').write_bytes((Path(work) / 'cache' / f'{mid}.png').read_bytes())
     # backup zips of at most ZIP_LIMIT bytes, unguessable names
     zips, cur, size = [], [], 0
     for ph in items:
@@ -332,8 +356,59 @@ def manifest(work, out):
     print(len(rows), 'rows')
 
 
+def step(work, slots_file, batch_size):
+    """One step of the run, whatever comes next: verify the photos in flight, then stage the next group of photos,
+    or verify and stage the batch's backup zips, or prepare the next batch. Prints what to paste into the mutation:
+    'ZIPS <json>' for fileCreate, or 'PHOTOS' and one '<media id> <slot path>' line per photo for fileUpdate."""
+    import io
+    import contextlib
+    for _ in range(12):
+        if not any(ph['status'] == 'staged' for ph in load(work)['photos']):
+            break
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            verify(work)
+        if not any(ph['status'] == 'staged' for ph in load(work)['photos']):
+            break
+        time.sleep(15)
+    st = load(work)
+    if any(ph['status'] == 'staged' for ph in st['photos']):
+        sys.exit('photos still in flight: ' + ' '.join(str(ph['media_id']) for ph in st['photos']
+                                                        if ph['status'] == 'staged'))
+    b = st['batches'][-1] if st['batches'] else None
+    if b and any(z['staged'] and not z['verified'] for z in b['zips']):
+        for _ in range(12):
+            with contextlib.redirect_stdout(io.StringIO()):
+                verify_backups(work)
+            b = load(work)['batches'][-1]
+            if not any(z['staged'] and not z['verified'] for z in b['zips']):
+                break
+            time.sleep(10)
+        if any(z['staged'] and not z['verified'] for z in b['zips']):
+            sys.exit('backup zips not verified yet')
+    if b and any(not z['verified'] for z in b['zips']):
+        print('ZIPS', end=' ')
+        stage(work, slots_file, 'zip')
+        return
+    if b and any(ph['status'] == 'prepared' for ph in load(work)['photos']):
+        print('PHOTOS')
+        stage(work, slots_file, 'wm')
+        return
+    st = load(work)
+    if not any(ph['status'] == 'todo' for ph in st['photos']):
+        print('ALL DONE')
+        status(work)
+        return
+    with contextlib.redirect_stdout(io.StringIO()):
+        prep(work, batch_size)
+    b = load(work)['batches'][-1]
+    print(f"BATCH {b['no']}: {len(b['handles'])} products, {b['photos']} photos", end='; ZIPS ')
+    stage(work, slots_file, 'zip')
+
+
 if __name__ == '__main__':
     cmd, *a = sys.argv[1:]
     {'plan': lambda: plan(a[0]), 'prep': lambda: prep(a[0], int(a[1])), 'stage': lambda: stage(a[0], a[1], a[2]),
-     'verify-backups': lambda: verify_backups(a[0]), 'verify': lambda: verify(a[0]), 'status': lambda: status(a[0]),
+     'verify-backups': lambda: verify_backups(a[0]), 'prerender': lambda: prerender(a[0]),
+     'step': lambda: step(a[0], a[1], int(a[2]) if len(a) > 2 else 100), 'verify': lambda: verify(a[0]), 'status': lambda: status(a[0]),
      'manifest': lambda: manifest(a[0], a[1]), 'mark-done': lambda: mark_done(a[0], set(map(int, a[1].split(','))), a[2])}[cmd]()
