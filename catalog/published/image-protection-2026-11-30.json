@@ -1,0 +1,135 @@
+{
+  "_note": "Image and content protection, phase 1 (2026-11-30): inventory, watermark prototypes for the owner's choice, the Google Merchant decision, the phase 2 rollout plan, light deterrents on a new unpublished dev theme, and legal drafts. No product, file or live-theme write. Phase 2 runs only after the owner approves a variant.",
+  "shop": "sfgzdp-1m.myshopify.com (checked before every write)",
+  "inventory": {
+    "source": "public https://sportwear.co.il/products.json (every product on the Online Store; DRAFT products are not in it) and HEAD Content-Length of the served files; true originals via Admin API MediaImage.originalSource (sample: PNG 1.4-1.7 MB at 1254x1254)",
+    "products": 1929,
+    "images": 5886,
+    "per_product": {
+      "2": 638,
+      "3": 689,
+      "4": 488,
+      "5": 98,
+      "6+": 16
+    },
+    "formats": {
+      "png": 4602,
+      "jpg": 1284
+    },
+    "sizes": {
+      "1254x1254": 4686,
+      "1200x1200": 1179,
+      "other (portrait close-ups, 517-2048 px)": 21,
+      "over 2048 px": 0
+    },
+    "served_total_mb": 1036,
+    "variant_linked_images": 0,
+    "by_kind": {
+      "flat studio render (own, made from the supplier photo)": {
+        "count": 2931,
+        "featured": 214
+      },
+      "AI model on the ice-blue studio backdrop (*-model-ice-studio)": {
+        "count": 1642,
+        "featured": 1642
+      },
+      "AI lifestyle / wearing photo (sw-wear-ai, sw-ai-wearing, hoodie wear shots)": {
+        "count": 132,
+        "featured": 66
+      },
+      "supplier close-up, real photo (sw-detail-*)": {
+        "count": 1152,
+        "featured": 0,
+        "note": "the supplier's photo, used with permission: not ours to watermark or report"
+      },
+      "other real detail photos (supplier hoodie details, the owner's gallery photos)": {
+        "count": 29,
+        "featured": 7
+      }
+    },
+    "featured": "photo 1 of each product: 1,642 AI model photos, 214 flat renders, 66 lifestyle, 7 other",
+    "non_product_images": {
+      "home and site sections (shopify://shop_images in templates/sections/config)": 31,
+      "theme assets (team crests, video poster)": 19,
+      "layered collection banners (19 banners: desktop background, phone background, shirt layer) on 24 collections": 57,
+      "older collection banners sw-col-* (brand-prompts.json)": 20,
+      "collector cards sw-card-* (collection metafield sportwear.card_image)": 174
+    }
+  },
+  "prototypes": {
+    "script": "scripts/images/watermark.py (garment found from the background: quadratic background fit for flat studio photos, edge density for the model backdrop; a standing figure gets the mark on the torso; per-image jitter seeded by the media id)",
+    "products": {
+      "football jersey": "real-madrid-home-jersey-2026-27.png (white, hardest case)",
+      "basketball jersey": "sw-studio-jerseys-95048560.png (Lakers 32 yellow)",
+      "kids set": "barcelona-home-kit-2026-27-kids.png",
+      "model photo": "barcelona-home-jersey-2026-27-model-ice-studio.png"
+    },
+    "variants": {
+      "V1": "SW monogram, white 22% with a 3 px dark outline 22%, 30-45% of the image width on flat photos (the torso width, about 18%, on a full-figure model photo), on the garment's centre of mass",
+      "V2": "V1 plus 'sportwear.co.il' tiled at 30 degrees over the garment only, white 10% with a dark stroke 10%",
+      "V3": "'SPORTWEAR' in Anton across the garment centre at about 28 degrees, white 18% with a dark outline 20%, kept inside the garment"
+    },
+    "sheets": "scratchpad sw-watermark/: sheet-desktop.jpg, sheet-crops-100.jpg, sheet-mobile-gallery.jpg, sheet-mobile-cards.jpg (not in the repo)"
+  },
+  "recommendation": {
+    "variant": "V2: the monogram on the chest plus the fine tiled URL is the hardest to crop or paint out, and crest, sponsor, number and colours stay readable at 100% and at phone size. V1 if the owner finds V2 busy. V3 reads as stock-photo branding and is the easiest to paint out (one band of text).",
+    "merchant": "(b), with (a) as the fallback. Watermark every photo on the site and give Google a clean main photo through a supplemental data source in Merchant Center (image_link per item id, the ids the Google & YouTube app creates, e.g. shopify_IL_<product>_<variant>), pointing at a clean copy kept as an unattached file in Content > Files. The Google & YouTube app itself has no per-product image choice: it sends the variant image or else the product's first image as image_link and the rest as additional_image_link. If the supplemental source isn't available in the owner's Merchant Center, use (a): leave photo 1 clean (but 1,642 of those are the AI model photos, the most copyable image). (c) is not recommended: Google's image_link rules ban watermarks and logos on the main image and disapprove the image, and 1,453+ products are on the Google channel.",
+    "sources": [
+      "https://support.google.com/merchants/answer/6324350 (image_link: no watermarks, overlays or logos; violations cause image disapproval)",
+      "https://support.google.com/merchants/answer/6324370 (additional_image_link)",
+      "https://support.google.com/merchants/answer/14990942 (supplemental data sources override primary data by item id)",
+      "https://support.google.com/merchants/answer/9242973 (automatic image improvements may remove overlays: not reliable)"
+    ]
+  },
+  "phase_2_plan": {
+    "gate": "The owner approves a variant and the Merchant option. Then a pilot on 10 products (one of each kind), checked on the site and in Merchant Center, before the rest.",
+    "scope": "about 4,714 photos: the flat renders (2,931), the AI model photos (1,642), the lifestyle photos (132) and the owner's own gallery photos (9). Not the supplier close-ups (1,152) or the supplier's hoodie details (about 20). The 16 DRAFT products and new products join later through the same script.",
+    "steps": [
+      "1. Backup: read every product's media through the Admin API (MediaImage id, position, alt, mimeType, originalSource url and fileSize, product id, variant image links), download each original and write a manifest JSON with MD5 and SHA-256 per file. The originals (about 7 GB of PNG) go to a private archive (a private Google Drive folder or bucket), the manifest to catalog/published/image-originals-<date>.json. Nothing is changed before the manifest is complete and every checksum is verified.",
+      "2. Process: scripts/images/watermark.py with the media id as the seed, same format and extension as the original (fileUpdate keeps the extension), then automatic checks (garment found, mark inside the garment box) and a contact sheet of every batch for a human look; white garments, back views and model photos get a closer look.",
+      "3. Google (option b) before the featured photos change: upload the clean featured originals as unattached files, build the supplemental sheet (item id, image_link) for every variant on the Google channel, connect it in Merchant Center and check a few items show the clean image.",
+      "4. Replace in place: stagedUploadsCreate (IMAGE, PUT, up to 40 per call), PUT, then fileUpdate [{id: MediaImage id, originalSource: staged resourceUrl}] in groups of 25. The media id stays the same, so order, alt text, translations of the alt and variant-image links are untouched.",
+      "5. Verify each batch of about 100 products: fileStatus READY, then compare media ids, order and alt with the manifest, download the new CDN file and check its hash differs from the original and its perceptual hash matches the processed file; spot-check product pages in he/en/ar.",
+      "6. Rollback path: the same fileUpdate with originalSource = a staged upload of the archived original, per media id from the manifest (one batch or everything)."
+    ],
+    "estimate": {
+      "photos": 4714,
+      "processing": "about 0.5 s a photo locally: about 40 minutes",
+      "downloads": "about 4,714 GETs (about 7 GB)",
+      "admin_api_calls": "about 120 stagedUploadsCreate + 190 fileUpdate + 190 status checks + 40 media reads before and after: about 550 GraphQL calls, well inside the rate limits; plus about 4,714 PUTs to the staged upload storage",
+      "time": "about one working day in about 20 batches of 100 products, most of it the visual check of the contact sheets; best run with the store's Admin API app (scripted, with checkpoints) rather than call by call through the connector",
+      "limits": "Copies already saved or indexed (Google Images, CDN caches of the old file versions) stay clean: the watermark protects from the change on."
+    }
+  },
+  "dev_theme": {
+    "theme": "gid://shopify/OnlineStoreTheme/190902796592 'SportWear — Image protection dev 2026-11-30', UNPUBLISHED, made with themeDuplicate from the live theme 190791844144 on 2026-11-30 18:44 UTC (CLAUDE.md's dev theme 188617490736 no longer exists). The live theme's files matched the repo's HEAD 02edef0 before the change (checksumMd5 of every file touched, footer-group.json differs only in Shopify's comment header).",
+    "commit": "9bed57a on branch claude/image-protection-2026-11-30",
+    "files_upserted": {
+      "assets/product-protect.js": "429ab52b737295c3bf136dc65b2b6a85",
+      "locales/he.default.json": "7dccf173dd11516ae1f5542d1deaa2a2",
+      "locales/en.json": "9368151969a14662f863f222c12fca15",
+      "locales/ar.json": "26c31a8a5b89cb8dfd1bfcacb8a52de2",
+      "sections/footer.liquid": "ed65f2c1138540d332b091412f290d76",
+      "sections/hero-slideshow.liquid": "8b261d9b1fea77d9273d265619000190",
+      "sections/hero.liquid": "4bdd8045c7092becf84c291e6af08adf",
+      "sections/main-product.liquid": "082d53350e8c2afd9e8eb17cfda7941f",
+      "snippets/image.liquid": "d9dd5eb2cea77855739afe423d3ea675",
+      "snippets/picture-art-direction.liquid": "49fc9f72ca1cff877ee225e9b757287e",
+      "snippets/product-gallery.liquid": "fbb847f1d00a87929b9408688757e291",
+      "snippets/product-media.liquid": "1f4eed371b52dfa9695848cd9034bacd"
+    },
+    "store_checksums_match": true,
+    "checks": {
+      "storefront_preview": "?preview_theme_id=190902796592, product barcelona-home-jersey-2026-27 and home and la-liga in he/en/ar: 4 protected gallery tiles + zoom list, the copy guard with 'מקור:' / 'Source:' / 'المصدر:' and the page's canonical URL in each language, the footer line in each language; the largest image width on the home page is 2048 (2880 on the live theme)",
+      "behaviour (headless Chromium, he/en/ar)": "context menu after a pointer press on a photo: blocked; context menu with no pointer press (keyboard): not blocked; image drag: blocked; description user-select: auto; copying the whole description (120-161 characters) appends the source line; copying one bullet (31-49 characters): untouched",
+      "axe (npm run qa:a11y, home, pdp-adult, pdp-kids, pdp-bball, he/en/ar, mobile and desktop)": "no violations",
+      "gates": "theme:validate passes on every changed file; theme:check: 7 errors, the same 7 as on main before the change (featured-collection schema keys, content-size-table keys, sw-cart-disclosure doc type), none in the changed files; prettier clean on the changed files"
+    },
+    "i18n_note": "npm run i18n was not used for locales/*.json: on main the i18n parts and the live locales have drifted (a rebuild would rewrite 22 live strings and drop 16 purchase_disclosure keys). The four new keys were added to both the parts and the locale files by hand; i18n:check fails on main before and after."
+  },
+  "legal_drafts": [
+    "legal/drafts/terms-copyright-clause.{he,en,ar}.html",
+    "legal/drafts/takedown-notices.{he,en}.md",
+    "legal/drafts/image-monitoring-plan.he.md"
+  ]
+}
