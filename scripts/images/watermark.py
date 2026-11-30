@@ -18,6 +18,7 @@ from it are the garment. Product pixels are never moved or scaled: the mark is a
 import argparse
 import hashlib
 import math
+import re
 from pathlib import Path
 
 import io
@@ -109,8 +110,36 @@ def garment_mask(img):
     return np.asarray(filled) != 128
 
 
-def placement(mask):
-    """Centre and usable width for the mark: the torso on a model, the shirt's centre of mass otherwise."""
+PERSON_NAME = re.compile(r'wear|worn|ai-wearing|model', re.I)
+
+
+def torso(mask, y0, y1):
+    """Chest of a person: the shoulder line is the first row (below the head) at least twice as wide as the
+    head; the chest sits about half a shoulder width below it. Works for full figures and for photos cut at
+    the waist or thighs."""
+    rows = []
+    for y in range(int(y0), int(y1)):
+        xs = np.nonzero(mask[y])[0]
+        rows.append((y, xs.min(), xs.max()) if len(xs) > 3 else (y, 0, -1))
+    spans = np.array([r[2] - r[1] for r in rows], float)
+    top = max(3, int(0.06 * len(rows)))
+    head = np.median(spans[:top][spans[:top] > 0]) if (spans[:top] > 0).any() else spans.max() * 0.3
+    shoulder_i = next((i for i, v in enumerate(spans) if i > top and v > 2.0 * head), int(0.2 * len(rows)))
+    sy = rows[shoulder_i][0]
+    # shoulder width: the widest span in the next band (arms hanging down widen it later, so keep it short)
+    band = spans[shoulder_i:shoulder_i + max(5, int(0.06 * len(rows)))]
+    sw = float(band.max()) if len(band) else float(spans.max())
+    cy = sy + 0.5 * sw
+    yy = int(min(cy, y1 - 1))
+    xs = np.nonzero(mask[yy])[0]
+    cx = float(np.median(xs)) if len(xs) else mask.shape[1] / 2
+    width = sw * 0.62
+    return dict(cx=cx, cy=cy, width=width, kind='person',
+                box=(int(cx - sw / 2), int(sy), int(cx + sw / 2), int(min(sy + sw, y1))))
+
+
+def placement(mask, name=''):
+    """Centre and usable width for the mark: the chest on a model, the shirt's centre of mass otherwise."""
     h, w = mask.shape
     ys, xs = np.nonzero(mask)
     if len(ys) == 0:
@@ -118,18 +147,10 @@ def placement(mask):
     y0, y1 = np.percentile(ys, [0.5, 99.5])
     x0, x1 = np.percentile(xs, [0.5, 99.5])
     bw, bh = x1 - x0, y1 - y0
-    if bh / max(bw, 1) > 1.9:  # a standing person: head ~13%, shirt ~17-48% of the figure's height
-        t0, t1 = y0 + 0.19 * bh, y0 + 0.44 * bh
-        band = mask[int(t0):int(t1)]
-        bys, bxs = np.nonzero(band)
-        lx, rx = np.percentile(bxs, [8, 92])
-        # torso only: drop the arms by taking the densest central run of columns
-        col = band.sum(0)
-        core = np.nonzero(col > 0.6 * col.max())[0]
-        if len(core):
-            lx, rx = max(lx, core.min()), min(rx, core.max())
-        return dict(cx=(lx + rx) / 2, cy=(t0 + t1) / 2 - 0.02 * bh, width=(rx - lx) * 0.92, kind='person',
-                    box=(int(lx), int(t0), int(rx), int(t1)))
+    if mask.mean() > 0.8:  # a close-up: the fabric fills the frame, so the mark goes in the middle
+        return dict(cx=w / 2, cy=h / 2, width=w * 0.4, kind='closeup', box=(0, 0, w, h))
+    if bh / max(bw, 1) > 1.9 or PERSON_NAME.search(name):
+        return torso(mask, y0, y1)
     # flat garment; a kids set (shirt over shorts) keeps the mark on the shirt
     top = y0 + (0.62 if bh / max(bw, 1) > 1.12 else 1.0) * bh
     sel = ys <= top
@@ -219,14 +240,14 @@ def jitter(seed):
     return rng.uniform(-0.025, 0.025, 2), rng.uniform(-3, 3)
 
 
-def render(img, variant, seed=0, debug=False):
+def render(img, variant, seed=0, debug=False, name=''):
     img = img.convert('RGB')
     W, H = img.size
     a = np.asarray(img, np.float32)
     mask = garment_mask(img)
-    p = placement(mask)
+    p = placement(mask, name)
     (jx, jy), jang = jitter(seed)
-    mono_w = max(min(p['width'], W * 0.45), W * 0.30 if p['kind'] != 'person' else W * 0.18)
+    mono_w = max(min(p['width'], W * 0.45), W * 0.30 if p['kind'] != 'person' else W * 0.16)
     cx, cy = p['cx'] + jx * mono_w, p['cy'] + jy * mono_w
     r = max(2, int(W / 420))  # outline radius: 3 px at 1254
     out = a.copy()
@@ -268,6 +289,7 @@ def main():
     ap.add_argument('--variant', default='all')
     ap.add_argument('--seed', type=int, default=None)
     ap.add_argument('--debug', action='store_true')
+    ap.add_argument('--name', default=None, help="the photo's file name in Shopify (model photos are recognised by it)")
     args = ap.parse_args()
     src = Path(args.src)
     seed = args.seed if args.seed is not None else int(hashlib.md5(src.name.encode()).hexdigest()[:8], 16)
@@ -275,7 +297,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     img = Image.open(src)
     for v in (['v1', 'v2', 'v3'] if args.variant == 'all' else [args.variant]):
-        res, p = render(img, v, seed, args.debug)
+        res, p = render(img, v, seed, args.debug, args.name or src.name)
         res.save(out / f'{src.stem}-{v}.jpg', quality=90)
         print(src.name, v, p['kind'], [round(x) for x in (p['cx'], p['cy'], p['width'])])
 
