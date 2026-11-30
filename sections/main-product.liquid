@@ -467,7 +467,14 @@
                   endif
                 -%}
                 {%- capture accordion_content -%}
-                  <div class="rte">{{ product.description }}</div>
+                  <div
+                    class="rte"
+                    data-copy-guard
+                    data-copy-label="{{ 'products.copy_source' | t }}"
+                    data-copy-url="{{ canonical_url }}"
+                  >
+                    {{ product.description }}
+                  </div>
                 {%- endcapture -%}
                 {%- render 'product-accordion',
                   block: block,
@@ -599,6 +606,7 @@
 {%- render 'product-structured-data', product: product -%}
 <script type="module" src="{{ 'product-info.js' | asset_url }}"></script>
 <script type="module" src="{{ 'product-gallery.js' | asset_url }}"></script>
+<script type="module" src="{{ 'product-protect.js' | asset_url }}"></script>
 
 {% stylesheet %}
   .product-editor-note {

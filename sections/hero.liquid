@@ -119,7 +119,7 @@
             <picture class="hero__picture">
               {%- if media_image_mobile != blank -%}
                 {%- liquid
-                  assign mobile_max_width = media_image_mobile.width | at_most: 2200
+                  assign mobile_max_width = media_image_mobile.width | at_most: 2048
                   assign mobile_widths = '375,550,750,1100,1500,1800' | split: ','
                   capture mobile_srcset
                     for candidate in mobile_widths
@@ -148,7 +148,7 @@
               {%- render 'image',
                 image: media_image,
                 sizes: '100vw',
-                widths: '750, 1100, 1500, 1920, 2400',
+                widths: '750, 1100, 1500, 1920, 2048',
                 loading: media_loading,
                 fetchpriority: media_priority,
                 preload: preload_media,
