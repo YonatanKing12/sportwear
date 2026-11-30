@@ -235,7 +235,7 @@
             <span class="visually-hidden">{{ 'general.close' | t }}</span>
           </button>
         </div>
-        <ul class="product-zoom__list" role="list">
+        <ul class="product-zoom__list" role="list" data-protect-media>
           {%- if featured.media_type == 'image' -%}
             {%- capture zoom_alt -%}{% render 'media-alt', media: featured, product: product %}{%- endcapture -%}
             <li class="product-zoom__item" data-zoom-item>

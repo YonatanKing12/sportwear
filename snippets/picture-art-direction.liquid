@@ -11,7 +11,7 @@
   @param {image} mobile_image - Phone photo (under 750px)
   @param {string} sizes - The desktop sizes value, e.g. 'min(100vw - 64px, 1440px)'
   @param {string} mobile_sizes - The phone sizes value, e.g. 'calc(100vw - 40px)'
-  @param {string} [widths] - Desktop srcset widths (default '750,1100,1500,1920,2400')
+  @param {string} [widths] - Desktop srcset widths (default '750,1100,1500,1920,2048'); widths above 2048 are skipped
   @param {string} [mobile_widths] - Phone srcset widths (default '540, 720, 960, 1200')
   @param {string} [loading] - 'lazy' (default) or 'eager'
   @param {string} [fetchpriority] - 'auto' (default) or 'high'
@@ -23,9 +23,9 @@
   {% render 'picture-art-direction', image: banner, mobile_image: banner_mobile, sizes: '100vw', mobile_sizes: '100vw', class: 'banner__image' %}
 {%- enddoc -%}
 {%- liquid
-  assign pic_widths = widths | default: '750,1100,1500,1920,2400' | remove: ' ' | split: ','
+  assign pic_widths = widths | default: '750,1100,1500,1920,2048' | remove: ' ' | split: ','
   assign pic_mobile_widths = mobile_widths | default: '540, 720, 960, 1200'
-  assign pic_mobile_max = pic_mobile_widths | remove: ' ' | split: ',' | last | plus: 0
+  assign pic_mobile_max = pic_mobile_widths | remove: ' ' | split: ',' | last | plus: 0 | at_most: 2048
   assign pic_loading = loading | default: 'lazy'
   assign pic_priority = fetchpriority | default: 'auto'
   assign pic_alt = alt | default: ''
@@ -51,7 +51,7 @@
     srcset="
       {%- for w in pic_widths -%}
         {%- assign width = w | plus: 0 -%}
-        {%- if width <= image.width or forloop.first -%}
+        {%- if width <= 2048 and width <= image.width or forloop.first -%}
           {%- unless forloop.first %}, {% endunless -%}
           {{- image | image_url: width: width }} {{ width }}w
         {%- endif -%}
