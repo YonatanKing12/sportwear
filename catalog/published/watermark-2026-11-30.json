@@ -48,11 +48,19 @@
     "products": 100,
     "photos": 200,
     "zips": 16
+   },
+   {
+    "no": 4,
+    "products": 100,
+    "photos": 209,
+    "zips": 16,
+    "status": "backed up and verified (16 zips, GIDs in the manifest); no photo replaced: stopped at the sample check"
    }
   ],
   "status_counts": {
    "done": 448,
-   "todo": 2201
+   "prepared": 209,
+   "todo": 1992
   },
   "done_media_ids": [
    46534924697904,
@@ -505,7 +513,8 @@
    45489245749552
   ],
   "checks_per_group": "backup zips: each zip member checked against the original MD5 locally, then the zip downloaded from cdn.shopify.com, MD5 equal, before any photo of the batch was replaced. Photos: after fileUpdate, /products/<handle>.js gives the new ?v= of each photo at the same position; the CDN's pixels are compared with the watermarked file (exact for PNG).",
-  "security_note_2026_11_30": "The manifest first named each backup by its public CDN URL. Since commit 'Watermark backups: commit Shopify file GIDs only' it holds GIDs and hashes only, and the branch history was rewritten locally to redact the earlier backup file names (the force push is pending). Note: for a while after a photo is replaced, the CDN can still serve the old pixels from cache at the unversioned file URL (seen: '<file>?format=png' served the original with age about 18 min, while '?v=<new>' served the watermark); it ages out on its own."
+  "security_note_2026_11_30": "The manifest first named each backup by its public CDN URL. Since commit 'Watermark backups: commit Shopify file GIDs only' it holds GIDs and hashes only, and the branch history was rewritten locally to redact the earlier backup file names (the force push is pending). Note: for a while after a photo is replaced, the CDN can still serve the old pixels from cache at the unversioned file URL (seen: '<file>?format=png' served the original with age about 18 min, while '?v=<new>' served the watermark); it ages out on its own.",
+  "stop_2026_11_30": "Batch 4 stopped before fileUpdate. Its sample sheet showed the 27 lifestyle photos 'sw-look-*' (people in street, beach and cafe scenes; 9 in batch 4, 18 later) placed as 'closeup' by watermark.py: with no plain background the garment mask fills the frame, so the monogram goes to the middle of the photo (on the background or beside the person) and the tiled text runs over faces, sea and walls. None of them was replaced. The other 200 photos of batch 4 (flat product photos) looked right (numbers, names, crests and sponsors readable). Next: decide whether sw-look-* photos are excluded like the supplier close-ups or get a person placement (chest of each wearer, text over the garment only), re-render them, then apply batch 4."
  },
  "counts": {
   "watermarked": 451,
@@ -522,6 +531,8 @@
   "pilot_storefront_phone": "sw-watermark/pilot-storefront-phone.jpg",
   "batch_1": "sw-watermark/batch1-sheet.jpg",
   "batch_2": "sw-watermark/batch2-sheet.jpg (24 of 134, sampled)",
-  "batch_3": "sw-watermark/batch3-sheet.jpg (24 of 200, sampled)"
- }
+  "batch_3": "sw-watermark/batch3-sheet.jpg (24 of 200, sampled)",
+  "batch_4": "sw-watermark/batch4-sheet.jpg (24 of 209, sampled); sw-watermark/batch4-lifestyle-sheet.jpg (the 9 sw-look-* renders that stopped the run)"
+ },
+ "how_to_continue_note_batch4": "state.json has batch 4 'prepared' with all 16 zips verified and their GIDs recorded: the next 'step' stages its photos (PHOTOS). Fix or exclude the sw-look-* photos first (re-render them, or mark them skipped), or they go out as rendered."
 }
