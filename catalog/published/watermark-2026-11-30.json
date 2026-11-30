@@ -161,11 +161,12 @@
   "checks_per_group": "backup zips: downloaded from cdn.shopify.com, MD5 equal, before any photo of the batch was replaced. Photos: after fileUpdate, /products/<handle>.js gives the new ?v= of each photo at the same position; the CDN's pixels are compared with the watermarked file (exact for PNG)."
  },
  "counts": {
-  "watermarked": 114,
+  "watermarked": 117,
   "failed": 0,
   "skipped_photo_1": 1836,
   "skipped_supplier": 1154,
-  "remaining": 2535
+  "remaining": 2535,
+  "note": "117 = the 17 pilot photos (3 of them on the two hoodie products, which are no longer on the Online Store) + 100 in batch 1. remaining = photos of the 1,828 products still to do, on the Online Store at plan time."
  },
  "how_to_continue": "python3 scripts/images/watermark-rollout.py step <work> <slots.txt> 100, then paste what it prints: 'ZIPS [...]' into fileCreate(files: ...), 'PHOTOS' lines '<media id> <slot path>' into fileUpdate(files: [{id: gid://shopify/MediaImage/<id>, originalSource: https://shopify-staged-uploads.storage.googleapis.com/tmp/99967467824/files/<slot path>}]); repeat. The work dir with state.json and the render cache was in the agent scratchpad; in a new environment run plan again and mark-done with run.done_media_ids above. Slots are staged-upload PUT URLs (stagedUploadsCreate, 40 PNG + 2 JPG + 10 zip, resource IMAGE / FILE), valid 7 days; never commit them.",
  "theme_publish_note": "Publishing dev theme 190902796592 would add, on top of today's live theme: no context menu, dragging or iOS save sheet on product-page photos (keyboard and zoom untouched), a source line when more than 80 characters of a product description are copied, the footer line '© 2026 SportWear. כל הזכויות שמורות. אין להעתיק תמונות או תוכן ללא אישור.' (he/en/ar), and a 2048 px cap on served images (home hero and banners went to 2880 px; slightly softer on very wide retina screens; product photos unchanged). It is a copy of the live theme made at 18:44 UTC on 30.11: editor changes made in the live theme after that are not in it.",
