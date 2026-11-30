@@ -152,10 +152,12 @@ Answer in Hebrew and address them in the plural (אתם) unless they say otherwi
 - **New products get it too**: every photo after the first, as part of publishing (photo 1 excluded until the
   Merchant step). Replace in place with `fileUpdate` (same media id, so order, alt and variant links stay), after
   backing up the original.
-- Originals: backed up before replacement as unattached Shopify Files with unguessable names (`swbk-*`), verified
-  pixel for pixel; manifest `catalog/published/image-originals-2026-11-30.json`, run record
-  `catalog/published/watermark-2026-11-30.json`. To restore from a CDN URL, add `?format=png`: without it the CDN
-  hands Shopify a JPEG.
+- Originals: backed up before replacement as unattached Shopify Files (`swbk-*`), verified pixel for pixel; manifest
+  `catalog/published/image-originals-2026-11-30.json`, run record `catalog/published/watermark-2026-11-30.json`.
+  **Never commit a backup's file name or CDN URL**: the CDN serves it to anyone and it is the clean original. The repo
+  keeps only the Shopify file GID and the hashes. To restore, resolve the GID with the Admin API
+  (`node(id:) { ... on GenericFile { url } }`), take the zip member, stage it and `fileUpdate` the photo. To restore
+  from a CDN image URL, add `?format=png`: without it the CDN hands Shopify a JPEG.
 
 ## Locked decisions
 

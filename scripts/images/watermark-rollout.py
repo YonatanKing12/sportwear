@@ -23,9 +23,16 @@ and staged URLs ever needs to be typed into a mutation:
   verify <work>               reads each product's /products/<handle>.js, follows the new ?v= of every photo of the
                               group and compares the CDN's pixels with the watermarked file. Marks them done or failed.
   status <work>               counts.
-  manifest <work> <out.json>  writes the backup manifest (catalog/published/image-originals-2026-11-30.json).
+  zip-ids <work> <gid,gid,...> records the Shopify file GIDs that fileCreate returned for the batch's staged zips, in
+                              the order of the ZIPS line. Photos are staged only once every zip has its GID.
+  manifest <work> <out.json> [<secret map.json>]
+                              updates the backup manifest (catalog/published/image-originals-2026-11-30.json) in place.
+                              It holds Shopify file GIDs and hashes only, never a backup's file name or URL: the CDN URL
+                              of a backup is public and would hand out the clean original. The GID -> URL map goes only
+                              to <secret map.json> (scratchpad, never committed).
 
-Rollback of one photo: download its zip from the CDN, take the member, PUT it to a slot, then
+Rollback of one photo: resolve the backup's GID through the Admin API (node(id: <gid>) { ... on GenericFile { url } },
+or MediaImage { image { url } } for a pilot file), download the zip, take the member, PUT it to a slot, then
 fileUpdate { id, originalSource: <slot URL> }. Restoring straight from a CDN URL needs ?format=png, or the CDN hands
 Shopify a JPEG (seen in the pilot).
 """
@@ -341,19 +348,59 @@ def status(work):
     print(Counter(ph['status'] for ph in st['photos']), 'batches', len(st['batches']))
 
 
-def manifest(work, out):
+def zip_ids(work, gids):
     st = load(work)
-    rows = []
+    b = st['batches'][-1]
+    todo = [z for z in b['zips'] if z['staged'] and not z.get('gid')]
+    if len(gids) != len(todo):
+        sys.exit(f'{len(todo)} staged zips without a GID, {len(gids)} GIDs given')
+    for z, g in zip(todo, gids):
+        if not g.startswith('gid://shopify/GenericFile/'):
+            sys.exit(f'not a GenericFile GID: {g}')
+        z['gid'] = g
+    save(work, st)
+    print('zip GIDs recorded', len(gids))
+
+
+def manifest(work, out, secret=None):
+    """Upserts this run's rows into the committed manifest: GIDs and hashes, no backup file names or URLs."""
+    st = load(work)
+    p = Path(out)
+    man = json.loads(p.read_text()) if p.exists() else dict(zips=[], photos=[])
+    zip_gid = {}
+    for b in st['batches']:
+        for z in b['zips']:
+            if not z.get('gid'):
+                continue
+            zip_gid[z['name']] = z['gid']
+            row = dict(gid=z['gid'], md5=z['md5'], bytes=z['bytes'], members=len(z['members']), verified=z['verified'])
+            man['zips'] = [r for r in man['zips'] if r['gid'] != z['gid']] + [row]
+    rows = {r['media_id']: r for r in man['photos']}
+    smap = {}
     for ph in st['photos']:
-        if 'backup' not in ph:
+        if 'backup' not in ph or ph['backup']['zip'] not in zip_gid:
             continue
-        rows.append(dict(media_id=f"gid://shopify/MediaImage/{ph['media_id']}", product_handle=ph['handle'],
-                         position=ph['position'], source_url=CDN + ph['filename'],
-                         backup_location=f"{CDN}{ph['backup']['zip']} member {ph['backup']['member']}",
+        mid = f"gid://shopify/MediaImage/{ph['media_id']}"
+        gid = zip_gid[ph['backup']['zip']]
+        rows[mid] = dict(media_id=mid, product_handle=ph['handle'], position=ph['position'],
+                         source_file=ph['filename'], backup_file=gid, backup_member=ph['backup']['member'],
+                         backup_kind='pixel-identical PNG from the CDN (?format=png), stored in a zip '
+                                     '(Shopify generic file)',
                          md5=ph['orig_md5'], sha256=ph['orig_sha256'], pixel_sha256=ph['pixel_sha256'],
-                         status=ph['status']))
-    Path(out).write_text(json.dumps(rows, ensure_ascii=False, indent=1) + '\n')
-    print(len(rows), 'rows')
+                         backup_verified=True, batch=ph['batch'],
+                         status='watermarked' if ph['status'] == 'done' else ph['status'])
+        smap[gid] = CDN + ph['backup']['zip']
+    man['photos'] = list(rows.values())
+    text = json.dumps(man, ensure_ascii=False, indent=1) + '\n'
+    if re.search(r'swbk-[0-9a-f]{8,}|cdn\.shopify\.com/[^"]*swbk', text):
+        sys.exit('refusing to write: a backup file name or URL would end up in the committed manifest')
+    p.write_text(text)
+    if secret:
+        sp = Path(secret)
+        old = json.loads(sp.read_text()) if sp.exists() else {}
+        old.setdefault('zips', {}).update({g: dict(url=u) for g, u in smap.items()})
+        sp.write_text(json.dumps(old, indent=1))
+    print(len(man['photos']), 'photo rows,', len(man['zips']), 'zips')
 
 
 def step(work, slots_file, batch_size):
@@ -391,6 +438,8 @@ def step(work, slots_file, batch_size):
         stage(work, slots_file, 'zip')
         return
     if b and any(ph['status'] == 'prepared' for ph in load(work)['photos']):
+        if any(not z.get('gid') for z in b['zips']):
+            sys.exit('record the zips\' file GIDs first: zip-ids <work> <gid,...> (from the fileCreate result)')
         print('PHOTOS')
         stage(work, slots_file, 'wm')
         return
@@ -411,4 +460,5 @@ if __name__ == '__main__':
     {'plan': lambda: plan(a[0]), 'prep': lambda: prep(a[0], int(a[1])), 'stage': lambda: stage(a[0], a[1], a[2]),
      'verify-backups': lambda: verify_backups(a[0]), 'prerender': lambda: prerender(a[0]),
      'step': lambda: step(a[0], a[1], int(a[2]) if len(a) > 2 else 100), 'verify': lambda: verify(a[0]), 'status': lambda: status(a[0]),
-     'manifest': lambda: manifest(a[0], a[1]), 'mark-done': lambda: mark_done(a[0], set(map(int, a[1].split(','))), a[2])}[cmd]()
+     'manifest': lambda: manifest(a[0], a[1], a[2] if len(a) > 2 else None),
+     'zip-ids': lambda: zip_ids(a[0], [g for g in a[1].split(',') if g]), 'mark-done': lambda: mark_done(a[0], set(map(int, a[1].split(','))), a[2])}[cmd]()
