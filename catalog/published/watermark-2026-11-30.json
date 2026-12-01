@@ -2813,8 +2813,18 @@
   "batch9_restart_note": "The container restarted during batch 9, after its first 10 backup zips were PUT to staged slots and before any fileCreate. On resume: Shopify Files had no batch-9 backup, and all 156 batch-9 photos were checked on the storefront (same media id and position, pixels equal to the original), so nothing had been replaced unrecorded. The batch then ran as usual: 14 zips created, verified on the CDN by MD5 before any replacement, 156 photos replaced and verified (max pixel diff 0), and the whole batch checked live again afterwards.",
   "batch11_note": "A fileUpdate call of batch 11 (40 photos) answered 502 Bad Gateway. Before resending, every photo of the group was checked on the CDN: none had been replaced (all still the original pixels), so the same call was sent once more and verified.",
   "batches_9_12_note": "Batches 9-12 (30.11, 460 photos): every zip member checked against the original's MD5, zips verified on the CDN by MD5 before any replacement, every photo verified on the CDN with max pixel diff 0, and each batch checked live once more after its last group (all photos watermarked, same media id and position). Sample sheets checked by eye before the backups: marks on the garment, crests, sponsors and numbers readable, no lifestyle scene. Stopped at a clean boundary after batch 12: no photo staged or prepared, 729 to do.",
-  "batches_13_18_note": "Batches 13-17 (30.11-1.12, 548 photos): same checks as 9-12 (zip members against the original MD5, zips verified on the CDN by MD5 before any replacement, every photo verified on the CDN with max pixel diff 0, each batch checked live again after its last group). Batch 14's live re-check failed on one network fetch after the renders were cleaned up, so it was re-run by pixel hash: all 101 served pixels differ from the original's recorded pixel hash, same media id and position (the method was checked on batch 15 before replacement: all 114 read 'original'). One staged-upload PUT answered 500 (Google Cloud Storage, no store write); the step was retried. No fileCreate or fileUpdate call failed.",
-  "batch18_stop": "Batch 18 (100 products, 148 photos) was held before any fileUpdate: its 12 backup zips were created and verified on the CDN by MD5 (GIDs in image-originals-2026-11-30.json), and all 148 photos were checked live as still the originals. Reason: photo 9 of sw-jerseys-244984876 (gid://shopify/MediaImage/45304843338032, file sw-knicks-244984876-natural-flatlay_*.png) is a jersey laid on a grey textured surface; the V2 placement read it as a close-up and tiled 'sportwear.co.il' over the whole frame, background included (the stop condition 'mark on a background'). The other 147 passed the sample check (the two chest close-ups of the batch are garment only, like the 15 applied earlier). To finish: decide on that photo (skip it, or re-render with a garment-only placement), then run 'step' as usual; batch 18 needs no new prep or backups. 33 photos (28 products) are still todo after it, all sw-studio-* files."
+  "batches_13_18_note": "Batches 13-19 (30.11-1.12, 728 photos: 13-17 548, 18 147, 19 33): same checks as 9-12 (zip members against the original MD5, zips verified on the CDN by MD5 before any replacement, every photo verified on the CDN with max pixel diff 0, each batch checked live again after its last group). Batch 14's live re-check failed on one network fetch after the renders were cleaned up, so it was re-run by pixel hash: all 101 served pixels differ from the original's recorded pixel hash, same media id and position (the method was checked on batch 15 before replacement: all 114 read 'original'). One staged-upload PUT answered 500 (Google Cloud Storage, no store write); the step was retried. No fileCreate or fileUpdate call failed.",
+  "batch18_stop": "Batch 18 (100 products, 148 photos) was held before any fileUpdate: its 12 backup zips were created and verified on the CDN by MD5 (GIDs in image-originals-2026-11-30.json), and all 148 photos were checked live as still the originals. Reason: photo 9 of sw-jerseys-244984876 (gid://shopify/MediaImage/45304843338032, file sw-knicks-244984876-natural-flatlay_*.png) is a jersey laid on a grey textured surface; the V2 placement read it as a close-up and tiled 'sportwear.co.il' over the whole frame, background included (the stop condition 'mark on a background'). The other 147 passed the sample check (the two chest close-ups of the batch are garment only, like the 15 applied earlier). To finish: decide on that photo (skip it, or re-render with a garment-only placement), then run 'step' as usual; batch 18 needs no new prep or backups. 33 photos (28 products) are still todo after it, all sw-studio-* files. Resolved 1.12 (coordinator): the photo is skipped and keeps its original, reason 'flatlay on surface: closeup rule tiles the background'; not re-rendered. A scan of batch 18 and the 33 photos still to do for other 'closeup' frames that are mostly background found none: batch 18's only other close-ups are two chest close-ups that are garment only, and all 33 remaining photos got the 'flat' placement (scan of the live images). Batch 18 then ran as usual: 147 replaced and verified, the skipped photo checked live as the original.",
+  "skipped_photos": [
+   {
+    "media_id": "gid://shopify/MediaImage/45304843338032",
+    "product_handle": "sw-jerseys-244984876",
+    "position": 9,
+    "reason": "flatlay on surface: closeup rule tiles the background",
+    "decided_by": "coordinator, 1.12",
+    "backup": "in batch 18 backups (image-originals-2026-11-30.json, status skipped)"
+   }
+  ]
  },
  "counts": {
   "watermarked": 2624,
@@ -2823,7 +2833,8 @@
   "skipped_supplier": 1154,
   "remaining": 0,
   "note": "2624 = the 17 pilot photos (3 of them on the two hoodie products, which are no longer on the Online Store) + batch 1 (100) + batch 2 (134) + batch 3 (200) + batch 4 (200) + batch 5 (199) + batch 6 (198) + batch 7 (188) + batch 8 (200) + batch 9 (156) + batch 10 (104) + batch 11 (100) + batch 12 (100) + batch 13 (102) + batch 14 (101) + batch 15 (114) + batch 16 (131) + batch 17 (100) + batch 18 (147) + batch 19 (33). remaining = photos still to do on the products of the plan; the 27 sw-look-* lifestyle scenes are excluded (scope.lifestyle_note).",
-  "skipped_lifestyle": 27
+  "skipped_lifestyle": 27,
+  "skipped_flatlay": 1
  },
  "how_to_continue": "python3 scripts/images/watermark-rollout.py step <work> <slots.txt> 100, then paste what it prints. 'ZIPS [...]' goes into fileCreate(files: ...) (select files { id }); record the returned GIDs, in order, with 'watermark-rollout.py zip-ids <work> <gid,gid,...>' before the next step (photos are not staged until every zip of the batch has its GID). 'PHOTOS' lines '<media id> <slot path>' go into fileUpdate(files: [{id: gid://shopify/MediaImage/<id>, originalSource: https://shopify-staged-uploads.storage.googleapis.com/tmp/99967467824/files/<slot path>}]); repeat. After a batch: 'watermark-rollout.py manifest <work> catalog/published/image-originals-2026-11-30.json <scratchpad>/sw-watermark/secret/backup-url-map.json' (the committed manifest gets GIDs and hashes only; it refuses to write a backup file name or URL). The work dir with state.json and the render cache was in the agent scratchpad; in a new environment run plan again and mark-done with run.done_media_ids above, and take the zips' GIDs from the manifest. Slots are staged-upload PUT URLs (stagedUploadsCreate, 40 PNG + 2 JPG + 10 zip, resource IMAGE / FILE), valid 7 days; never commit them, nor any backup's swbk file name or CDN URL.",
  "theme_publish_note": "Publishing dev theme 190902796592 would add, on top of today's live theme: no context menu, dragging or iOS save sheet on product-page photos (keyboard and zoom untouched), a source line when more than 80 characters of a product description are copied, the footer line '© 2026 SportWear. כל הזכויות שמורות. אין להעתיק תמונות או תוכן ללא אישור.' (he/en/ar), and a 2048 px cap on served images (home hero and banners went to 2880 px; slightly softer on very wide retina screens; product photos unchanged). It is a copy of the live theme made at 18:44 UTC on 30.11: editor changes made in the live theme after that are not in it.",
@@ -2847,8 +2858,36 @@
   "batch_15": "sw-watermark/batch15-sheet.jpg (24 of 114, sampled)",
   "batch_16": "sw-watermark/batch16-sheet.jpg (24 of 131, sampled)",
   "batch_17": "sw-watermark/batch17-sheet.jpg (24 of 100, sampled)",
-  "batch_18": "sw-watermark/batch18-sheet.jpg (24 of 148, sampled)",
+  "batch_18": "sw-watermark/batch18-sheet.jpg (24 of 148, sampled); sw-watermark/b18-other.jpg and b18-knicks-tl.jpg (the flatlay held and skipped)",
   "batch_15_note": "batch 15: sw-football-222641859 photo 2 is a shirt whose print is a large face; the mark sits on that printed artwork (garment, flat studio shot), judged fine and applied",
-  "batch_19": "sw-watermark/batch19-sheet.jpg (24 of 33, sampled)"
+  "batch_19": "sw-watermark/batch19-sheet.jpg (all 33)"
+ },
+ "final_totals": {
+  "date": "2026-12-01",
+  "watermarked": 2624,
+  "watermarked_note": "17 pilot photos (3 on the two NFL hoodie products no longer on the Online Store) + batches 1-19 (2,607); every one replaced in place with fileUpdate after its original was backed up and verified, and verified on the CDN after replacement",
+  "skipped": {
+   "total": 3018,
+   "photo_1": {
+    "count": 1836,
+    "reason": "main image stays clean for Google Merchant Center until the supplemental-feed step"
+   },
+   "supplier_detail": {
+    "count": 1154,
+    "reason": "the supplier's own photos (sw-detail-* close-ups, real hoodie chest and badge details), not ours to mark"
+   },
+   "lifestyle": {
+    "count": 27,
+    "reason": "sw-look-* lifestyle scenes: lifestyle scene, needs a person-aware placement (scope.lifestyle_note)"
+   },
+   "flatlay": {
+    "count": 1,
+    "reason": "flatlay on surface: closeup rule tiles the background (run.skipped_photos)"
+   }
+  },
+  "failures": 0,
+  "remaining": 0,
+  "backups": "225 backup zips (Shopify generic files), GIDs and hashes in image-originals-2026-11-30.json",
+  "incidents": "two transient 5xx answers, neither left a partial write: one fileUpdate (batch 11, 502, checked on the CDN before the resend) and one staged-upload PUT (batch 14, 500 from Google Cloud Storage, retried); one live re-check redone by pixel hash (batch 14)"
  }
 }
