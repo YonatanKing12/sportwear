@@ -170,12 +170,18 @@
     "products": 100,
     "photos": 147,
     "zips": 12
+   },
+   {
+    "no": 19,
+    "products": 28,
+    "photos": 33,
+    "zips": 3
    }
   ],
   "status_counts": {
-   "done": 2588,
+   "done": 2621,
    "skipped": 28,
-   "todo": 33
+   "todo": 0
   },
   "done_media_ids": [
    46534924697904,
@@ -2765,7 +2771,40 @@
    45289719234864,
    45289718939952,
    45289718677808,
-   45289718382896
+   45289718382896,
+   45289718120752,
+   45289717825840,
+   45289717465392,
+   45289717203248,
+   45289717039408,
+   45286987333936,
+   45287100481840,
+   45287191052592,
+   45289815671088,
+   45289815376176,
+   45289815114032,
+   45289720381744,
+   45289720086832,
+   45289719791920,
+   45289719497008,
+   45289719202096,
+   45289718907184,
+   45289718645040,
+   45289718350128,
+   45289718087984,
+   45289717760304,
+   45289717793072,
+   45286381257008,
+   45286383976752,
+   45286386958640,
+   45289717006640,
+   45289716875568,
+   45289716744496,
+   45289716547888,
+   45289716416816,
+   45286446334256,
+   45286453150000,
+   45286449283376
   ],
   "checks_per_group": "backup zips: each zip member checked against the original MD5 locally, then the zip downloaded from cdn.shopify.com, MD5 equal, before any photo of the batch was replaced. Photos: after fileUpdate, /products/<handle>.js gives the new ?v= of each photo at the same position; the CDN's pixels are compared with the watermarked file (exact for PNG).",
   "security_note_2026_11_30": "The manifest first named each backup by its public CDN URL. Since commit 'Watermark backups: commit Shopify file GIDs only' it holds GIDs and hashes only, and the branch history was rewritten locally to redact the earlier backup file names (the force push is pending). Note: for a while after a photo is replaced, the CDN can still serve the old pixels from cache at the unversioned file URL (seen: '<file>?format=png' served the original with age about 18 min, while '?v=<new>' served the watermark); it ages out on its own.",
@@ -2778,12 +2817,12 @@
   "batch18_stop": "Batch 18 (100 products, 148 photos) was held before any fileUpdate: its 12 backup zips were created and verified on the CDN by MD5 (GIDs in image-originals-2026-11-30.json), and all 148 photos were checked live as still the originals. Reason: photo 9 of sw-jerseys-244984876 (gid://shopify/MediaImage/45304843338032, file sw-knicks-244984876-natural-flatlay_*.png) is a jersey laid on a grey textured surface; the V2 placement read it as a close-up and tiled 'sportwear.co.il' over the whole frame, background included (the stop condition 'mark on a background'). The other 147 passed the sample check (the two chest close-ups of the batch are garment only, like the 15 applied earlier). To finish: decide on that photo (skip it, or re-render with a garment-only placement), then run 'step' as usual; batch 18 needs no new prep or backups. 33 photos (28 products) are still todo after it, all sw-studio-* files."
  },
  "counts": {
-  "watermarked": 2591,
+  "watermarked": 2624,
   "failed": 0,
   "skipped_photo_1": 1836,
   "skipped_supplier": 1154,
-  "remaining": 33,
-  "note": "2591 = the 17 pilot photos (3 of them on the two hoodie products, which are no longer on the Online Store) + batch 1 (100) + batch 2 (134) + batch 3 (200) + batch 4 (200) + batch 5 (199) + batch 6 (198) + batch 7 (188) + batch 8 (200) + batch 9 (156) + batch 10 (104) + batch 11 (100) + batch 12 (100) + batch 13 (102) + batch 14 (101) + batch 15 (114) + batch 16 (131) + batch 17 (100) + batch 18 (147). remaining = photos still to do on the products of the plan; the 27 sw-look-* lifestyle scenes are excluded (scope.lifestyle_note).",
+  "remaining": 0,
+  "note": "2624 = the 17 pilot photos (3 of them on the two hoodie products, which are no longer on the Online Store) + batch 1 (100) + batch 2 (134) + batch 3 (200) + batch 4 (200) + batch 5 (199) + batch 6 (198) + batch 7 (188) + batch 8 (200) + batch 9 (156) + batch 10 (104) + batch 11 (100) + batch 12 (100) + batch 13 (102) + batch 14 (101) + batch 15 (114) + batch 16 (131) + batch 17 (100) + batch 18 (147) + batch 19 (33). remaining = photos still to do on the products of the plan; the 27 sw-look-* lifestyle scenes are excluded (scope.lifestyle_note).",
   "skipped_lifestyle": 27
  },
  "how_to_continue": "python3 scripts/images/watermark-rollout.py step <work> <slots.txt> 100, then paste what it prints. 'ZIPS [...]' goes into fileCreate(files: ...) (select files { id }); record the returned GIDs, in order, with 'watermark-rollout.py zip-ids <work> <gid,gid,...>' before the next step (photos are not staged until every zip of the batch has its GID). 'PHOTOS' lines '<media id> <slot path>' go into fileUpdate(files: [{id: gid://shopify/MediaImage/<id>, originalSource: https://shopify-staged-uploads.storage.googleapis.com/tmp/99967467824/files/<slot path>}]); repeat. After a batch: 'watermark-rollout.py manifest <work> catalog/published/image-originals-2026-11-30.json <scratchpad>/sw-watermark/secret/backup-url-map.json' (the committed manifest gets GIDs and hashes only; it refuses to write a backup file name or URL). The work dir with state.json and the render cache was in the agent scratchpad; in a new environment run plan again and mark-done with run.done_media_ids above, and take the zips' GIDs from the manifest. Slots are staged-upload PUT URLs (stagedUploadsCreate, 40 PNG + 2 JPG + 10 zip, resource IMAGE / FILE), valid 7 days; never commit them, nor any backup's swbk file name or CDN URL.",
@@ -2809,6 +2848,7 @@
   "batch_16": "sw-watermark/batch16-sheet.jpg (24 of 131, sampled)",
   "batch_17": "sw-watermark/batch17-sheet.jpg (24 of 100, sampled)",
   "batch_18": "sw-watermark/batch18-sheet.jpg (24 of 148, sampled)",
-  "batch_15_note": "batch 15: sw-football-222641859 photo 2 is a shirt whose print is a large face; the mark sits on that printed artwork (garment, flat studio shot), judged fine and applied"
+  "batch_15_note": "batch 15: sw-football-222641859 photo 2 is a shirt whose print is a large face; the mark sits on that printed artwork (garment, flat studio shot), judged fine and applied",
+  "batch_19": "sw-watermark/batch19-sheet.jpg (24 of 33, sampled)"
  }
 }
