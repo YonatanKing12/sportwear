@@ -1,0 +1,5134 @@
+{
+ "date": "2026-12-05",
+ "shop": "sfgzdp-1m.myshopify.com",
+ "approval": "וכן אני מאשר (owner, 2026-12-05), for the hoodie cleanup proposed after the 93 NFL hoodies were archived (30.11-4.12)",
+ "menus": {
+  "removed": [
+   "main-menu: NFL > קפוצ׳ונים (+ גברים, נשים, ילדים)",
+   "main-menu: ילדים > קפוצ׳ונים לילדים",
+   "footer-shop: קפוצ׳ונים"
+  ],
+  "before": [
+   {
+    "id": "gid://shopify/Menu/316216410416",
+    "handle": "main-menu",
+    "title": "תפריט ראשי",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/805103599920",
+      "title": "חולצות כדורגל",
+      "type": "COLLECTION",
+      "url": "/en/collections/football",
+      "resourceId": "gid://shopify/Collection/512840302896",
+      "tags": [],
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/805843829040",
+        "title": "עונת 26/27",
+        "type": "COLLECTION",
+        "url": "/en/collections/season-2026-27",
+        "resourceId": "gid://shopify/Collection/512860094768",
+        "tags": [],
+        "items": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/805103632688",
+        "title": "פרמייר ליג",
+        "type": "COLLECTION",
+        "url": "/en/collections/premier-league",
+        "resourceId": "gid://shopify/Collection/512840597808",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/805843861808",
+          "title": "ארסנל",
+          "type": "COLLECTION",
+          "url": "/en/collections/arsenal",
+          "resourceId": "gid://shopify/Collection/512860291376",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805843894576",
+          "title": "מנצ׳סטר סיטי",
+          "type": "COLLECTION",
+          "url": "/en/collections/manchester-city",
+          "resourceId": "gid://shopify/Collection/512860324144",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805999903024",
+          "title": "מנצ׳סטר יונייטד",
+          "type": "COLLECTION",
+          "url": "/en/collections/manchester-united",
+          "resourceId": "gid://shopify/Collection/512869138736",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805999935792",
+          "title": "צ׳לסי",
+          "type": "COLLECTION",
+          "url": "/en/collections/chelsea",
+          "resourceId": "gid://shopify/Collection/512869171504",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805999968560",
+          "title": "טוטנהאם",
+          "type": "COLLECTION",
+          "url": "/en/collections/tottenham-hotspur",
+          "resourceId": "gid://shopify/Collection/512869204272",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831096112",
+          "title": "ניוקאסל",
+          "type": "COLLECTION",
+          "url": "/en/collections/newcastle-united",
+          "resourceId": "gid://shopify/Collection/512899055920",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831128880",
+          "title": "אסטון וילה",
+          "type": "COLLECTION",
+          "url": "/en/collections/aston-villa",
+          "resourceId": "gid://shopify/Collection/512899088688",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831194416",
+          "title": "אברטון",
+          "type": "COLLECTION",
+          "url": "/en/collections/everton",
+          "resourceId": "gid://shopify/Collection/512899154224",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831227184",
+          "title": "לידס יונייטד",
+          "type": "COLLECTION",
+          "url": "/en/collections/leeds-united",
+          "resourceId": "gid://shopify/Collection/512899186992",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831259952",
+          "title": "נוטינגהאם פורסט",
+          "type": "COLLECTION",
+          "url": "/en/collections/nottingham-forest",
+          "resourceId": "gid://shopify/Collection/512899219760",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831292720",
+          "title": "ברייטון",
+          "type": "COLLECTION",
+          "url": "/en/collections/brighton",
+          "resourceId": "gid://shopify/Collection/512899252528",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831325488",
+          "title": "קריסטל פאלאס",
+          "type": "COLLECTION",
+          "url": "/en/collections/crystal-palace",
+          "resourceId": "gid://shopify/Collection/512899285296",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831358256",
+          "title": "פולהאם",
+          "type": "COLLECTION",
+          "url": "/en/collections/fulham",
+          "resourceId": "gid://shopify/Collection/512899318064",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831423792",
+          "title": "סנדרלנד",
+          "type": "COLLECTION",
+          "url": "/en/collections/sunderland",
+          "resourceId": "gid://shopify/Collection/512899383600",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831456560",
+          "title": "ברנטפורד",
+          "type": "COLLECTION",
+          "url": "/en/collections/brentford",
+          "resourceId": "gid://shopify/Collection/512899416368",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831489328",
+          "title": "בורנמות׳",
+          "type": "COLLECTION",
+          "url": "/en/collections/bournemouth",
+          "resourceId": "gid://shopify/Collection/512899449136",
+          "tags": []
+         }
+        ]
+       },
+       {
+        "id": "gid://shopify/MenuItem/805103665456",
+        "title": "לה ליגה",
+        "type": "COLLECTION",
+        "url": "/en/collections/la-liga",
+        "resourceId": "gid://shopify/Collection/512840630576",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/805843927344",
+          "title": "ריאל מדריד",
+          "type": "COLLECTION",
+          "url": "/en/collections/real-madrid",
+          "resourceId": "gid://shopify/Collection/512860193072",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805843960112",
+          "title": "ברצלונה",
+          "type": "COLLECTION",
+          "url": "/en/collections/barcelona",
+          "resourceId": "gid://shopify/Collection/512860225840",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805843992880",
+          "title": "אתלטיקו מדריד",
+          "type": "COLLECTION",
+          "url": "/en/collections/atletico-madrid",
+          "resourceId": "gid://shopify/Collection/512860258608",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831554864",
+          "title": "סביליה",
+          "type": "COLLECTION",
+          "url": "/en/collections/sevilla",
+          "resourceId": "gid://shopify/Collection/512899514672",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831587632",
+          "title": "ולנסיה",
+          "type": "COLLECTION",
+          "url": "/en/collections/valencia",
+          "resourceId": "gid://shopify/Collection/512899547440",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831620400",
+          "title": "אתלטיק בילבאו",
+          "type": "COLLECTION",
+          "url": "/en/collections/athletic-bilbao",
+          "resourceId": "gid://shopify/Collection/512899580208",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831653168",
+          "title": "ריאל בטיס",
+          "type": "COLLECTION",
+          "url": "/en/collections/real-betis",
+          "resourceId": "gid://shopify/Collection/512899612976",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831685936",
+          "title": "ריאל סוסיאדד",
+          "type": "COLLECTION",
+          "url": "/en/collections/real-sociedad",
+          "resourceId": "gid://shopify/Collection/512899645744",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831718704",
+          "title": "ויאריאל",
+          "type": "COLLECTION",
+          "url": "/en/collections/villarreal",
+          "resourceId": "gid://shopify/Collection/512899678512",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831784240",
+          "title": "סלטה ויגו",
+          "type": "COLLECTION",
+          "url": "/en/collections/celta-vigo",
+          "resourceId": "gid://shopify/Collection/512899744048",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831817008",
+          "title": "אספניול",
+          "type": "COLLECTION",
+          "url": "/en/collections/espanyol",
+          "resourceId": "gid://shopify/Collection/512899776816",
+          "tags": []
+         }
+        ]
+       },
+       {
+        "id": "gid://shopify/MenuItem/805103796528",
+        "title": "ליגת העל",
+        "type": "COLLECTION",
+        "url": "/en/collections/israeli-premier-league",
+        "resourceId": "gid://shopify/Collection/512840761648",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/806000623920",
+          "title": "מכבי חיפה",
+          "type": "COLLECTION",
+          "url": "/en/collections/maccabi-haifa",
+          "resourceId": "gid://shopify/Collection/512869433648",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000656688",
+          "title": "הפועל תל אביב",
+          "type": "COLLECTION",
+          "url": "/en/collections/hapoel-tel-aviv",
+          "resourceId": "gid://shopify/Collection/512869466416",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000689456",
+          "title": "הפועל פתח תקווה",
+          "type": "COLLECTION",
+          "url": "/en/collections/hapoel-petah-tikva",
+          "resourceId": "gid://shopify/Collection/512869499184",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/873669460272",
+          "title": "בית״ר ירושלים",
+          "type": "COLLECTION",
+          "url": "/en/collections/beitar-jerusalem",
+          "resourceId": "gid://shopify/Collection/516374069552",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/873669493040",
+          "title": "מכבי תל אביב",
+          "type": "COLLECTION",
+          "url": "/en/collections/maccabi-tel-aviv",
+          "resourceId": "gid://shopify/Collection/516374102320",
+          "tags": []
+         }
+        ]
+       },
+       {
+        "id": "gid://shopify/MenuItem/805103829296",
+        "title": "נבחרות",
+        "type": "COLLECTION",
+        "url": "/en/collections/national-teams",
+        "resourceId": "gid://shopify/Collection/512840794416",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/806000197936",
+          "title": "ארגנטינה",
+          "type": "COLLECTION",
+          "url": "/en/collections/argentina",
+          "resourceId": "gid://shopify/Collection/512869531952",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000230704",
+          "title": "ברזיל",
+          "type": "COLLECTION",
+          "url": "/en/collections/brazil",
+          "resourceId": "gid://shopify/Collection/512869564720",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000263472",
+          "title": "ישראל",
+          "type": "COLLECTION",
+          "url": "/en/collections/israel",
+          "resourceId": "gid://shopify/Collection/512869597488",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000296240",
+          "title": "ספרד",
+          "type": "COLLECTION",
+          "url": "/en/collections/spain",
+          "resourceId": "gid://shopify/Collection/512869630256",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000329008",
+          "title": "פורטוגל",
+          "type": "COLLECTION",
+          "url": "/en/collections/portugal",
+          "resourceId": "gid://shopify/Collection/512869663024",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000361776",
+          "title": "צרפת",
+          "type": "COLLECTION",
+          "url": "/en/collections/france",
+          "resourceId": "gid://shopify/Collection/512869695792",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000394544",
+          "title": "גרמניה",
+          "type": "COLLECTION",
+          "url": "/en/collections/germany",
+          "resourceId": "gid://shopify/Collection/512869728560",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000427312",
+          "title": "אנגליה",
+          "type": "COLLECTION",
+          "url": "/en/collections/england",
+          "resourceId": "gid://shopify/Collection/512869761328",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000460080",
+          "title": "איטליה",
+          "type": "COLLECTION",
+          "url": "/en/collections/italy",
+          "resourceId": "gid://shopify/Collection/512869794096",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000492848",
+          "title": "הולנד",
+          "type": "COLLECTION",
+          "url": "/en/collections/netherlands",
+          "resourceId": "gid://shopify/Collection/512869826864",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000525616",
+          "title": "בלגיה",
+          "type": "COLLECTION",
+          "url": "/en/collections/belgium",
+          "resourceId": "gid://shopify/Collection/512869859632",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000558384",
+          "title": "קרואטיה",
+          "type": "COLLECTION",
+          "url": "/en/collections/croatia",
+          "resourceId": "gid://shopify/Collection/512869892400",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000591152",
+          "title": "מרוקו",
+          "type": "COLLECTION",
+          "url": "/en/collections/morocco",
+          "resourceId": "gid://shopify/Collection/512869925168",
+          "tags": []
+         }
+        ]
+       },
+       {
+        "id": "gid://shopify/MenuItem/805103698224",
+        "title": "סרייה A",
+        "type": "COLLECTION",
+        "url": "/en/collections/serie-a",
+        "resourceId": "gid://shopify/Collection/512840663344",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/805844025648",
+          "title": "יובנטוס",
+          "type": "COLLECTION",
+          "url": "/en/collections/juventus",
+          "resourceId": "gid://shopify/Collection/512860356912",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844058416",
+          "title": "מילאן",
+          "type": "COLLECTION",
+          "url": "/en/collections/ac-milan",
+          "resourceId": "gid://shopify/Collection/512860389680",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844091184",
+          "title": "רומא",
+          "type": "COLLECTION",
+          "url": "/en/collections/as-roma",
+          "resourceId": "gid://shopify/Collection/512860422448",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000001328",
+          "title": "אינטר",
+          "type": "COLLECTION",
+          "url": "/en/collections/inter-milan",
+          "resourceId": "gid://shopify/Collection/512869302576",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000034096",
+          "title": "נאפולי",
+          "type": "COLLECTION",
+          "url": "/en/collections/napoli",
+          "resourceId": "gid://shopify/Collection/512869335344",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831849776",
+          "title": "לאציו",
+          "type": "COLLECTION",
+          "url": "/en/collections/lazio",
+          "resourceId": "gid://shopify/Collection/512899809584",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831882544",
+          "title": "אטאלנטה",
+          "type": "COLLECTION",
+          "url": "/en/collections/atalanta",
+          "resourceId": "gid://shopify/Collection/512899842352",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831915312",
+          "title": "פיורנטינה",
+          "type": "COLLECTION",
+          "url": "/en/collections/fiorentina",
+          "resourceId": "gid://shopify/Collection/512899875120",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831948080",
+          "title": "בולוניה",
+          "type": "COLLECTION",
+          "url": "/en/collections/bologna",
+          "resourceId": "gid://shopify/Collection/512899907888",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831980848",
+          "title": "טורינו",
+          "type": "COLLECTION",
+          "url": "/en/collections/torino",
+          "resourceId": "gid://shopify/Collection/512899940656",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832013616",
+          "title": "קומו",
+          "type": "COLLECTION",
+          "url": "/en/collections/como",
+          "resourceId": "gid://shopify/Collection/512899973424",
+          "tags": []
+         }
+        ]
+       },
+       {
+        "id": "gid://shopify/MenuItem/805103730992",
+        "title": "בונדסליגה",
+        "type": "COLLECTION",
+        "url": "/en/collections/bundesliga",
+        "resourceId": "gid://shopify/Collection/512840696112",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/806000066864",
+          "title": "באיירן מינכן",
+          "type": "COLLECTION",
+          "url": "/en/collections/bayern-munich",
+          "resourceId": "gid://shopify/Collection/512869237040",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000099632",
+          "title": "בורוסיה דורטמונד",
+          "type": "COLLECTION",
+          "url": "/en/collections/borussia-dortmund",
+          "resourceId": "gid://shopify/Collection/512869269808",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832046384",
+          "title": "באייר לברקוזן",
+          "type": "COLLECTION",
+          "url": "/en/collections/bayer-leverkusen",
+          "resourceId": "gid://shopify/Collection/512900006192",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832079152",
+          "title": "ר.ב. לייפציג",
+          "type": "COLLECTION",
+          "url": "/en/collections/rb-leipzig",
+          "resourceId": "gid://shopify/Collection/512900071728",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832111920",
+          "title": "איינטרכט פרנקפורט",
+          "type": "COLLECTION",
+          "url": "/en/collections/eintracht-frankfurt",
+          "resourceId": "gid://shopify/Collection/512900104496",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832144688",
+          "title": "שטוטגרט",
+          "type": "COLLECTION",
+          "url": "/en/collections/vfb-stuttgart",
+          "resourceId": "gid://shopify/Collection/512900137264",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832177456",
+          "title": "בורוסיה מנשנגלדבאך",
+          "type": "COLLECTION",
+          "url": "/en/collections/borussia-monchengladbach",
+          "resourceId": "gid://shopify/Collection/512900170032",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832210224",
+          "title": "ורדר ברמן",
+          "type": "COLLECTION",
+          "url": "/en/collections/werder-bremen",
+          "resourceId": "gid://shopify/Collection/512900202800",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832242992",
+          "title": "המבורג",
+          "type": "COLLECTION",
+          "url": "/en/collections/hamburger-sv",
+          "resourceId": "gid://shopify/Collection/512900235568",
+          "tags": []
+         }
+        ]
+       },
+       {
+        "id": "gid://shopify/MenuItem/805103763760",
+        "title": "ליג 1",
+        "type": "COLLECTION",
+        "url": "/en/collections/ligue-1",
+        "resourceId": "gid://shopify/Collection/512840728880",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/805844123952",
+          "title": "פריז סן ז׳רמן",
+          "type": "COLLECTION",
+          "url": "/en/collections/paris-saint-germain",
+          "resourceId": "gid://shopify/Collection/512860455216",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832275760",
+          "title": "מארסיי",
+          "type": "COLLECTION",
+          "url": "/en/collections/olympique-marseille",
+          "resourceId": "gid://shopify/Collection/512900268336",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832308528",
+          "title": "ליון",
+          "type": "COLLECTION",
+          "url": "/en/collections/lyon",
+          "resourceId": "gid://shopify/Collection/512900301104",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832341296",
+          "title": "מונאקו",
+          "type": "COLLECTION",
+          "url": "/en/collections/monaco",
+          "resourceId": "gid://shopify/Collection/512900333872",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832374064",
+          "title": "ליל",
+          "type": "COLLECTION",
+          "url": "/en/collections/lille",
+          "resourceId": "gid://shopify/Collection/512900366640",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832406832",
+          "title": "ניס",
+          "type": "COLLECTION",
+          "url": "/en/collections/nice",
+          "resourceId": "gid://shopify/Collection/512900399408",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832439600",
+          "title": "לאנס",
+          "type": "COLLECTION",
+          "url": "/en/collections/lens",
+          "resourceId": "gid://shopify/Collection/512900432176",
+          "tags": []
+         }
+        ]
+       },
+       {
+        "id": "gid://shopify/MenuItem/805844156720",
+        "title": "ליגה פורטוגלית",
+        "type": "COLLECTION",
+        "url": "/en/collections/primeira-liga",
+        "resourceId": "gid://shopify/Collection/512860127536",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/805844189488",
+          "title": "פורטו",
+          "type": "COLLECTION",
+          "url": "/en/collections/porto",
+          "resourceId": "gid://shopify/Collection/512860487984",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832472368",
+          "title": "בנפיקה",
+          "type": "COLLECTION",
+          "url": "/en/collections/benfica",
+          "resourceId": "gid://shopify/Collection/512900464944",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832505136",
+          "title": "ספורטינג ליסבון",
+          "type": "COLLECTION",
+          "url": "/en/collections/sporting-cp",
+          "resourceId": "gid://shopify/Collection/512900497712",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832537904",
+          "title": "בראגה",
+          "type": "COLLECTION",
+          "url": "/en/collections/braga",
+          "resourceId": "gid://shopify/Collection/512900530480",
+          "tags": []
+         }
+        ]
+       },
+       {
+        "id": "gid://shopify/MenuItem/805844222256",
+        "title": "ליגות נוספות",
+        "type": "COLLECTION",
+        "url": "/en/collections/other-leagues",
+        "resourceId": "gid://shopify/Collection/512860160304",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/806000132400",
+          "title": "אל נאסר",
+          "type": "COLLECTION",
+          "url": "/en/collections/al-nassr",
+          "resourceId": "gid://shopify/Collection/512869368112",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806000165168",
+          "title": "אינטר מיאמי",
+          "type": "COLLECTION",
+          "url": "/en/collections/inter-miami",
+          "resourceId": "gid://shopify/Collection/512869400880",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832570672",
+          "title": "אייאקס",
+          "type": "COLLECTION",
+          "url": "/en/collections/ajax",
+          "resourceId": "gid://shopify/Collection/512900596016",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832603440",
+          "title": "פ.ס.וו איינדהובן",
+          "type": "COLLECTION",
+          "url": "/en/collections/psv",
+          "resourceId": "gid://shopify/Collection/512900628784",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832636208",
+          "title": "פיינורד",
+          "type": "COLLECTION",
+          "url": "/en/collections/feyenoord",
+          "resourceId": "gid://shopify/Collection/512900661552",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832668976",
+          "title": "סלטיק",
+          "type": "COLLECTION",
+          "url": "/en/collections/celtic",
+          "resourceId": "gid://shopify/Collection/512900694320",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832701744",
+          "title": "ריינג׳רס",
+          "type": "COLLECTION",
+          "url": "/en/collections/rangers",
+          "resourceId": "gid://shopify/Collection/512900727088",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832734512",
+          "title": "גלאטסראיי",
+          "type": "COLLECTION",
+          "url": "/en/collections/galatasaray",
+          "resourceId": "gid://shopify/Collection/512900759856",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832767280",
+          "title": "פנרבחצ׳ה",
+          "type": "COLLECTION",
+          "url": "/en/collections/fenerbahce",
+          "resourceId": "gid://shopify/Collection/512900792624",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832800048",
+          "title": "בשיקטאש",
+          "type": "COLLECTION",
+          "url": "/en/collections/besiktas",
+          "resourceId": "gid://shopify/Collection/512900825392",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832832816",
+          "title": "אל הילאל",
+          "type": "COLLECTION",
+          "url": "/en/collections/al-hilal",
+          "resourceId": "gid://shopify/Collection/512900858160",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832865584",
+          "title": "בוקה ג׳וניורס",
+          "type": "COLLECTION",
+          "url": "/en/collections/boca-juniors",
+          "resourceId": "gid://shopify/Collection/512900890928",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832898352",
+          "title": "ריבר פלייט",
+          "type": "COLLECTION",
+          "url": "/en/collections/river-plate",
+          "resourceId": "gid://shopify/Collection/512900923696",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832931120",
+          "title": "פלמנגו",
+          "type": "COLLECTION",
+          "url": "/en/collections/flamengo",
+          "resourceId": "gid://shopify/Collection/512900956464",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832963888",
+          "title": "פלמייראס",
+          "type": "COLLECTION",
+          "url": "/en/collections/palmeiras",
+          "resourceId": "gid://shopify/Collection/512900989232",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806832996656",
+          "title": "קורינתיאנס",
+          "type": "COLLECTION",
+          "url": "/en/collections/corinthians",
+          "resourceId": "gid://shopify/Collection/512901022000",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831161648",
+          "title": "ווסטהאם",
+          "type": "COLLECTION",
+          "url": "/en/collections/west-ham-united",
+          "resourceId": "gid://shopify/Collection/512899121456",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831391024",
+          "title": "וולברהמפטון",
+          "type": "COLLECTION",
+          "url": "/en/collections/wolverhampton-wanderers",
+          "resourceId": "gid://shopify/Collection/512899350832",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831751472",
+          "title": "ג׳ירונה",
+          "type": "COLLECTION",
+          "url": "/en/collections/girona",
+          "resourceId": "gid://shopify/Collection/512899711280",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/806831522096",
+          "title": "ברנלי",
+          "type": "COLLECTION",
+          "url": "/en/collections/burnley",
+          "resourceId": "gid://shopify/Collection/512899481904",
+          "tags": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/805103862064",
+      "title": "כדורסל",
+      "type": "COLLECTION",
+      "url": "/en/collections/basketball",
+      "resourceId": "gid://shopify/Collection/512840335664",
+      "tags": [],
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/805103894832",
+        "title": "NBA",
+        "type": "COLLECTION",
+        "url": "/en/collections/nba",
+        "resourceId": "gid://shopify/Collection/512840827184",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/805844255024",
+          "title": "לוס אנג׳לס לייקרס",
+          "type": "COLLECTION",
+          "url": "/en/collections/los-angeles-lakers",
+          "resourceId": "gid://shopify/Collection/512860520752",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844287792",
+          "title": "שיקגו בולס",
+          "type": "COLLECTION",
+          "url": "/en/collections/chicago-bulls",
+          "resourceId": "gid://shopify/Collection/512860553520",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844320560",
+          "title": "גולדן סטייט ווריורס",
+          "type": "COLLECTION",
+          "url": "/en/collections/golden-state-warriors",
+          "resourceId": "gid://shopify/Collection/512860586288",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844353328",
+          "title": "בוסטון סלטיקס",
+          "type": "COLLECTION",
+          "url": "/en/collections/boston-celtics",
+          "resourceId": "gid://shopify/Collection/512860619056",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844386096",
+          "title": "פילדלפיה 76׳",
+          "type": "COLLECTION",
+          "url": "/en/collections/philadelphia-76ers",
+          "resourceId": "gid://shopify/Collection/512860651824",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844418864",
+          "title": "מיאמי היט",
+          "type": "COLLECTION",
+          "url": "/en/collections/miami-heat",
+          "resourceId": "gid://shopify/Collection/512860684592",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844451632",
+          "title": "דאלאס מאבריקס",
+          "type": "COLLECTION",
+          "url": "/en/collections/dallas-mavericks",
+          "resourceId": "gid://shopify/Collection/512860717360",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844484400",
+          "title": "פיניקס סאנס",
+          "type": "COLLECTION",
+          "url": "/en/collections/phoenix-suns",
+          "resourceId": "gid://shopify/Collection/512860750128",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844517168",
+          "title": "ברוקלין נטס",
+          "type": "COLLECTION",
+          "url": "/en/collections/brooklyn-nets",
+          "resourceId": "gid://shopify/Collection/512860782896",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844549936",
+          "title": "לוס אנג׳לס קליפרס",
+          "type": "COLLECTION",
+          "url": "/en/collections/los-angeles-clippers",
+          "resourceId": "gid://shopify/Collection/512860815664",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844582704",
+          "title": "סן אנטוניו ספרס",
+          "type": "COLLECTION",
+          "url": "/en/collections/san-antonio-spurs",
+          "resourceId": "gid://shopify/Collection/512860848432",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844615472",
+          "title": "דטרויט פיסטונס",
+          "type": "COLLECTION",
+          "url": "/en/collections/detroit-pistons",
+          "resourceId": "gid://shopify/Collection/512860881200",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844648240",
+          "title": "ניו יורק ניקס",
+          "type": "COLLECTION",
+          "url": "/en/collections/new-york-knicks",
+          "resourceId": "gid://shopify/Collection/512860913968",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844681008",
+          "title": "דנבר נאגטס",
+          "type": "COLLECTION",
+          "url": "/en/collections/denver-nuggets",
+          "resourceId": "gid://shopify/Collection/512860946736",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844713776",
+          "title": "מילווקי באקס",
+          "type": "COLLECTION",
+          "url": "/en/collections/milwaukee-bucks",
+          "resourceId": "gid://shopify/Collection/512860979504",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844746544",
+          "title": "ממפיס גריזליס",
+          "type": "COLLECTION",
+          "url": "/en/collections/memphis-grizzlies",
+          "resourceId": "gid://shopify/Collection/512861012272",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844779312",
+          "title": "מינסוטה טימברוולבס",
+          "type": "COLLECTION",
+          "url": "/en/collections/minnesota-timberwolves",
+          "resourceId": "gid://shopify/Collection/512861045040",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844812080",
+          "title": "קליבלנד קאבלירס",
+          "type": "COLLECTION",
+          "url": "/en/collections/cleveland-cavaliers",
+          "resourceId": "gid://shopify/Collection/512861110576",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844844848",
+          "title": "שארלוט הורנטס",
+          "type": "COLLECTION",
+          "url": "/en/collections/charlotte-hornets",
+          "resourceId": "gid://shopify/Collection/512861143344",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844877616",
+          "title": "אינדיאנה פייסרס",
+          "type": "COLLECTION",
+          "url": "/en/collections/indiana-pacers",
+          "resourceId": "gid://shopify/Collection/512861176112",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844910384",
+          "title": "יוסטון רוקטס",
+          "type": "COLLECTION",
+          "url": "/en/collections/houston-rockets",
+          "resourceId": "gid://shopify/Collection/512861208880",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844943152",
+          "title": "אורלנדו מג׳יק",
+          "type": "COLLECTION",
+          "url": "/en/collections/orlando-magic",
+          "resourceId": "gid://shopify/Collection/512861241648",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805844975920",
+          "title": "סיאטל סופרסוניקס",
+          "type": "COLLECTION",
+          "url": "/en/collections/seattle-supersonics",
+          "resourceId": "gid://shopify/Collection/512861274416",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845008688",
+          "title": "טורונטו ראפטורס",
+          "type": "COLLECTION",
+          "url": "/en/collections/toronto-raptors",
+          "resourceId": "gid://shopify/Collection/512861307184",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845041456",
+          "title": "אטלנטה הוקס",
+          "type": "COLLECTION",
+          "url": "/en/collections/atlanta-hawks",
+          "resourceId": "gid://shopify/Collection/512861339952",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845074224",
+          "title": "אוקלהומה סיטי ת׳אנדר",
+          "type": "COLLECTION",
+          "url": "/en/collections/oklahoma-city-thunder",
+          "resourceId": "gid://shopify/Collection/512861372720",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845106992",
+          "title": "סקרמנטו קינגס",
+          "type": "COLLECTION",
+          "url": "/en/collections/sacramento-kings",
+          "resourceId": "gid://shopify/Collection/512861405488",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845139760",
+          "title": "וושינגטון וויזארדס",
+          "type": "COLLECTION",
+          "url": "/en/collections/washington-wizards",
+          "resourceId": "gid://shopify/Collection/512861438256",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845172528",
+          "title": "פורטלנד טרייל בלייזרס",
+          "type": "COLLECTION",
+          "url": "/en/collections/portland-trail-blazers",
+          "resourceId": "gid://shopify/Collection/512861471024",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845205296",
+          "title": "יוטה ג׳אז",
+          "type": "COLLECTION",
+          "url": "/en/collections/utah-jazz",
+          "resourceId": "gid://shopify/Collection/512861503792",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845238064",
+          "title": "ניו אורלינס פליקנס",
+          "type": "COLLECTION",
+          "url": "/en/collections/new-orleans-pelicans",
+          "resourceId": "gid://shopify/Collection/512861536560",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845270832",
+          "title": "אולסטאר NBA",
+          "type": "COLLECTION",
+          "url": "/en/collections/all-star",
+          "resourceId": "gid://shopify/Collection/512861569328",
+          "tags": []
+         }
+        ]
+       },
+       {
+        "id": "gid://shopify/MenuItem/805845303600",
+        "title": "שחקנים",
+        "type": "COLLECTION",
+        "url": "/en/collections/players",
+        "resourceId": "gid://shopify/Collection/512863240496",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/805845336368",
+          "title": "קובי בראיינט",
+          "type": "COLLECTION",
+          "url": "/en/collections/kobe-bryant",
+          "resourceId": "gid://shopify/Collection/512861765936",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845369136",
+          "title": "מייקל ג׳ורדן",
+          "type": "COLLECTION",
+          "url": "/en/collections/michael-jordan",
+          "resourceId": "gid://shopify/Collection/512861798704",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845401904",
+          "title": "לברון ג׳יימס",
+          "type": "COLLECTION",
+          "url": "/en/collections/lebron-james",
+          "resourceId": "gid://shopify/Collection/512861831472",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845434672",
+          "title": "סטפן קרי",
+          "type": "COLLECTION",
+          "url": "/en/collections/stephen-curry",
+          "resourceId": "gid://shopify/Collection/512861864240",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845467440",
+          "title": "קווין דוראנט",
+          "type": "COLLECTION",
+          "url": "/en/collections/kevin-durant",
+          "resourceId": "gid://shopify/Collection/512861897008",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845500208",
+          "title": "לוקה דונצ׳יץ׳",
+          "type": "COLLECTION",
+          "url": "/en/collections/luka-doncic",
+          "resourceId": "gid://shopify/Collection/512861929776",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845532976",
+          "title": "קיירי אירווינג",
+          "type": "COLLECTION",
+          "url": "/en/collections/kyrie-irving",
+          "resourceId": "gid://shopify/Collection/512861962544",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845565744",
+          "title": "ג׳ה מוראנט",
+          "type": "COLLECTION",
+          "url": "/en/collections/ja-morant",
+          "resourceId": "gid://shopify/Collection/512861995312",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845598512",
+          "title": "אלן אייברסון",
+          "type": "COLLECTION",
+          "url": "/en/collections/allen-iverson",
+          "resourceId": "gid://shopify/Collection/512862028080",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845631280",
+          "title": "יאניס אנטטוקומפו",
+          "type": "COLLECTION",
+          "url": "/en/collections/giannis-antetokounmpo",
+          "resourceId": "gid://shopify/Collection/512862060848",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845664048",
+          "title": "למלו בול",
+          "type": "COLLECTION",
+          "url": "/en/collections/lamelo-ball",
+          "resourceId": "gid://shopify/Collection/512862093616",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845696816",
+          "title": "אנתוני אדוארדס",
+          "type": "COLLECTION",
+          "url": "/en/collections/anthony-edwards",
+          "resourceId": "gid://shopify/Collection/512862126384",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845729584",
+          "title": "דוויין וייד",
+          "type": "COLLECTION",
+          "url": "/en/collections/dwyane-wade",
+          "resourceId": "gid://shopify/Collection/512862159152",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845762352",
+          "title": "ג׳ייסון טייטום",
+          "type": "COLLECTION",
+          "url": "/en/collections/jayson-tatum",
+          "resourceId": "gid://shopify/Collection/512862191920",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845795120",
+          "title": "לארי בירד",
+          "type": "COLLECTION",
+          "url": "/en/collections/larry-bird",
+          "resourceId": "gid://shopify/Collection/512862224688",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845827888",
+          "title": "ג׳ימי באטלר",
+          "type": "COLLECTION",
+          "url": "/en/collections/jimmy-butler",
+          "resourceId": "gid://shopify/Collection/512862257456",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845860656",
+          "title": "ניקולה יוקיץ׳",
+          "type": "COLLECTION",
+          "url": "/en/collections/nikola-jokic",
+          "resourceId": "gid://shopify/Collection/512862290224",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845893424",
+          "title": "ויקטור וומבניאמה",
+          "type": "COLLECTION",
+          "url": "/en/collections/victor-wembanyama",
+          "resourceId": "gid://shopify/Collection/512862322992",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845926192",
+          "title": "אנתוני דייוויס",
+          "type": "COLLECTION",
+          "url": "/en/collections/anthony-davis",
+          "resourceId": "gid://shopify/Collection/512862355760",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845958960",
+          "title": "שאקיל אוניל",
+          "type": "COLLECTION",
+          "url": "/en/collections/shaquille-oneal",
+          "resourceId": "gid://shopify/Collection/512862388528",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805845991728",
+          "title": "דניס רודמן",
+          "type": "COLLECTION",
+          "url": "/en/collections/dennis-rodman",
+          "resourceId": "gid://shopify/Collection/512862421296",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846024496",
+          "title": "דווין בוקר",
+          "type": "COLLECTION",
+          "url": "/en/collections/devin-booker",
+          "resourceId": "gid://shopify/Collection/512862454064",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846057264",
+          "title": "ג׳ואל אמביד",
+          "type": "COLLECTION",
+          "url": "/en/collections/joel-embiid",
+          "resourceId": "gid://shopify/Collection/512862486832",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846090032",
+          "title": "קוואי לנארד",
+          "type": "COLLECTION",
+          "url": "/en/collections/kawhi-leonard",
+          "resourceId": "gid://shopify/Collection/512862519600",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846122800",
+          "title": "טיילר הירו",
+          "type": "COLLECTION",
+          "url": "/en/collections/tyler-herro",
+          "resourceId": "gid://shopify/Collection/512862552368",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846155568",
+          "title": "ג׳יילן ברונסון",
+          "type": "COLLECTION",
+          "url": "/en/collections/jalen-brunson",
+          "resourceId": "gid://shopify/Collection/512862585136",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846188336",
+          "title": "טריי יאנג",
+          "type": "COLLECTION",
+          "url": "/en/collections/trae-young",
+          "resourceId": "gid://shopify/Collection/512862617904",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846221104",
+          "title": "ג׳יילן בראון",
+          "type": "COLLECTION",
+          "url": "/en/collections/jaylen-brown",
+          "resourceId": "gid://shopify/Collection/512862650672",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846253872",
+          "title": "סקוטי פיפן",
+          "type": "COLLECTION",
+          "url": "/en/collections/scottie-pippen",
+          "resourceId": "gid://shopify/Collection/512862683440",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846286640",
+          "title": "שיי גילג׳ס-אלכסנדר",
+          "type": "COLLECTION",
+          "url": "/en/collections/shai-gilgeous-alexander",
+          "resourceId": "gid://shopify/Collection/512862716208",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846319408",
+          "title": "טים דאנקן",
+          "type": "COLLECTION",
+          "url": "/en/collections/tim-duncan",
+          "resourceId": "gid://shopify/Collection/512862748976",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846352176",
+          "title": "טייריס מקסי",
+          "type": "COLLECTION",
+          "url": "/en/collections/tyrese-maxey",
+          "resourceId": "gid://shopify/Collection/512862781744",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846384944",
+          "title": "דמיאן לילארד",
+          "type": "COLLECTION",
+          "url": "/en/collections/damian-lillard",
+          "resourceId": "gid://shopify/Collection/512862814512",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846417712",
+          "title": "ג׳יימס הארדן",
+          "type": "COLLECTION",
+          "url": "/en/collections/james-harden",
+          "resourceId": "gid://shopify/Collection/512862847280",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846450480",
+          "title": "דריק רוז",
+          "type": "COLLECTION",
+          "url": "/en/collections/derrick-rose",
+          "resourceId": "gid://shopify/Collection/512862880048",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846483248",
+          "title": "גרנט היל",
+          "type": "COLLECTION",
+          "url": "/en/collections/grant-hill",
+          "resourceId": "gid://shopify/Collection/512862912816",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846516016",
+          "title": "קליי תומפסון",
+          "type": "COLLECTION",
+          "url": "/en/collections/klay-thompson",
+          "resourceId": "gid://shopify/Collection/512862945584",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846548784",
+          "title": "מג׳יק ג׳ונסון",
+          "type": "COLLECTION",
+          "url": "/en/collections/magic-johnson",
+          "resourceId": "gid://shopify/Collection/512862978352",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846581552",
+          "title": "פול ג׳ורג׳",
+          "type": "COLLECTION",
+          "url": "/en/collections/paul-george",
+          "resourceId": "gid://shopify/Collection/512863011120",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846614320",
+          "title": "רג׳י מילר",
+          "type": "COLLECTION",
+          "url": "/en/collections/reggie-miller",
+          "resourceId": "gid://shopify/Collection/512863043888",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846647088",
+          "title": "שון קמפ",
+          "type": "COLLECTION",
+          "url": "/en/collections/shawn-kemp",
+          "resourceId": "gid://shopify/Collection/512863076656",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846679856",
+          "title": "וינס קרטר",
+          "type": "COLLECTION",
+          "url": "/en/collections/vince-carter",
+          "resourceId": "gid://shopify/Collection/512863109424",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846712624",
+          "title": "גארי פייטון",
+          "type": "COLLECTION",
+          "url": "/en/collections/gary-payton",
+          "resourceId": "gid://shopify/Collection/512863142192",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846745392",
+          "title": "פייג׳ בוקרס",
+          "type": "COLLECTION",
+          "url": "/en/collections/paige-bueckers",
+          "resourceId": "gid://shopify/Collection/512863174960",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805846778160",
+          "title": "וילט צ׳מברליין",
+          "type": "COLLECTION",
+          "url": "/en/collections/wilt-chamberlain",
+          "resourceId": "gid://shopify/Collection/512863207728",
+          "tags": []
+         }
+        ]
+       },
+       {
+        "id": "gid://shopify/MenuItem/805846810928",
+        "title": "רטרו",
+        "type": "COLLECTION",
+        "url": "/en/collections/retro",
+        "resourceId": "gid://shopify/Collection/512861667632",
+        "tags": [],
+        "items": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/805846843696",
+        "title": "מהדורת עיר",
+        "type": "COLLECTION",
+        "url": "/en/collections/city-edition",
+        "resourceId": "gid://shopify/Collection/512861700400",
+        "tags": [],
+        "items": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/805846876464",
+        "title": "נבחרת ארה״ב",
+        "type": "COLLECTION",
+        "url": "/en/collections/usa-basketball",
+        "resourceId": "gid://shopify/Collection/512861602096",
+        "tags": [],
+        "items": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/805846909232",
+        "title": "מכללות ו-WNBA",
+        "type": "COLLECTION",
+        "url": "/en/collections/college-and-wnba",
+        "resourceId": "gid://shopify/Collection/512861634864",
+        "tags": [],
+        "items": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/805846942000",
+        "title": "מהדורות מיוחדות",
+        "type": "COLLECTION",
+        "url": "/en/collections/special-editions",
+        "resourceId": "gid://shopify/Collection/512861733168",
+        "tags": [],
+        "items": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/805104025904",
+        "title": "מכנסי כדורסל",
+        "type": "COLLECTION",
+        "url": "/en/collections/basketball-shorts",
+        "resourceId": "gid://shopify/Collection/512840401200",
+        "tags": [],
+        "items": []
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/814082588976",
+      "title": "NFL",
+      "type": "COLLECTION",
+      "url": "/en/collections/nfl",
+      "resourceId": "gid://shopify/Collection/513263272240",
+      "tags": [],
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/814082621744",
+        "title": "חולצות NFL",
+        "type": "COLLECTION",
+        "url": "/en/collections/nfl-jerseys",
+        "resourceId": "gid://shopify/Collection/513263305008",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/814082654512",
+          "title": "קנזס סיטי צ׳יפס",
+          "type": "COLLECTION",
+          "url": "/en/collections/kansas-city-chiefs",
+          "resourceId": "gid://shopify/Collection/513263862064",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814082687280",
+          "title": "דאלאס קאובויס",
+          "type": "COLLECTION",
+          "url": "/en/collections/dallas-cowboys",
+          "resourceId": "gid://shopify/Collection/513263632688",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814082720048",
+          "title": "פילדלפיה איגלס",
+          "type": "COLLECTION",
+          "url": "/en/collections/philadelphia-eagles",
+          "resourceId": "gid://shopify/Collection/513264255280",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814082752816",
+          "title": "סן פרנסיסקו 49׳",
+          "type": "COLLECTION",
+          "url": "/en/collections/san-francisco-49ers",
+          "resourceId": "gid://shopify/Collection/513264320816",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814082785584",
+          "title": "פיטסבורג סטילרס",
+          "type": "COLLECTION",
+          "url": "/en/collections/pittsburgh-steelers",
+          "resourceId": "gid://shopify/Collection/513264288048",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814082818352",
+          "title": "גרין ביי פאקרס",
+          "type": "COLLECTION",
+          "url": "/en/collections/green-bay-packers",
+          "resourceId": "gid://shopify/Collection/513263730992",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814082851120",
+          "title": "ניו אינגלנד פטריוטס",
+          "type": "COLLECTION",
+          "url": "/en/collections/new-england-patriots",
+          "resourceId": "gid://shopify/Collection/513264124208",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814082883888",
+          "title": "באפלו בילס",
+          "type": "COLLECTION",
+          "url": "/en/collections/buffalo-bills",
+          "resourceId": "gid://shopify/Collection/513263468848",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814082916656",
+          "title": "בולטימור רייבנס",
+          "type": "COLLECTION",
+          "url": "/en/collections/baltimore-ravens",
+          "resourceId": "gid://shopify/Collection/513263436080",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814082949424",
+          "title": "דטרויט ליונס",
+          "type": "COLLECTION",
+          "url": "/en/collections/detroit-lions",
+          "resourceId": "gid://shopify/Collection/513263698224",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814082982192",
+          "title": "מיאמי דולפינס",
+          "type": "COLLECTION",
+          "url": "/en/collections/miami-dolphins",
+          "resourceId": "gid://shopify/Collection/513263993136",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083014960",
+          "title": "לאס וגאס ריידרס",
+          "type": "COLLECTION",
+          "url": "/en/collections/las-vegas-raiders",
+          "resourceId": "gid://shopify/Collection/513263894832",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083047728",
+          "title": "שיקגו ברס",
+          "type": "COLLECTION",
+          "url": "/en/collections/chicago-bears",
+          "resourceId": "gid://shopify/Collection/513263534384",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083080496",
+          "title": "ניו יורק ג׳איינטס",
+          "type": "COLLECTION",
+          "url": "/en/collections/new-york-giants",
+          "resourceId": "gid://shopify/Collection/513264189744",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083113264",
+          "title": "סינסינטי בנגלס",
+          "type": "COLLECTION",
+          "url": "/en/collections/cincinnati-bengals",
+          "resourceId": "gid://shopify/Collection/513263567152",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083146032",
+          "title": "דנבר ברונקוס",
+          "type": "COLLECTION",
+          "url": "/en/collections/denver-broncos",
+          "resourceId": "gid://shopify/Collection/513263665456",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083178800",
+          "title": "לוס אנג׳לס ראמס",
+          "type": "COLLECTION",
+          "url": "/en/collections/los-angeles-rams",
+          "resourceId": "gid://shopify/Collection/513263960368",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083211568",
+          "title": "סיאטל סיהוקס",
+          "type": "COLLECTION",
+          "url": "/en/collections/seattle-seahawks",
+          "resourceId": "gid://shopify/Collection/513264353584",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083244336",
+          "title": "מינסוטה ויקינגס",
+          "type": "COLLECTION",
+          "url": "/en/collections/minnesota-vikings",
+          "resourceId": "gid://shopify/Collection/513264025904",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083277104",
+          "title": "יוסטון טקסאנס",
+          "type": "COLLECTION",
+          "url": "/en/collections/houston-texans",
+          "resourceId": "gid://shopify/Collection/513263763760",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083309872",
+          "title": "לוס אנג׳לס צ׳ארג׳רס",
+          "type": "COLLECTION",
+          "url": "/en/collections/los-angeles-chargers",
+          "resourceId": "gid://shopify/Collection/513263927600",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083342640",
+          "title": "ניו יורק ג׳טס",
+          "type": "COLLECTION",
+          "url": "/en/collections/new-york-jets",
+          "resourceId": "gid://shopify/Collection/513264222512",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083375408",
+          "title": "טמפה ביי באקנירס",
+          "type": "COLLECTION",
+          "url": "/en/collections/tampa-bay-buccaneers",
+          "resourceId": "gid://shopify/Collection/513264386352",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083408176",
+          "title": "וושינגטון קומנדרס",
+          "type": "COLLECTION",
+          "url": "/en/collections/washington-commanders",
+          "resourceId": "gid://shopify/Collection/513264451888",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083440944",
+          "title": "אטלנטה פאלקונס",
+          "type": "COLLECTION",
+          "url": "/en/collections/atlanta-falcons",
+          "resourceId": "gid://shopify/Collection/513263403312",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083473712",
+          "title": "ניו אורלינס סיינטס",
+          "type": "COLLECTION",
+          "url": "/en/collections/new-orleans-saints",
+          "resourceId": "gid://shopify/Collection/513264156976",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083506480",
+          "title": "קליבלנד בראונס",
+          "type": "COLLECTION",
+          "url": "/en/collections/cleveland-browns",
+          "resourceId": "gid://shopify/Collection/513263599920",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083539248",
+          "title": "אינדיאנפוליס קולטס",
+          "type": "COLLECTION",
+          "url": "/en/collections/indianapolis-colts",
+          "resourceId": "gid://shopify/Collection/513263796528",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083572016",
+          "title": "ג׳קסונוויל ג׳גוארס",
+          "type": "COLLECTION",
+          "url": "/en/collections/jacksonville-jaguars",
+          "resourceId": "gid://shopify/Collection/513263829296",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083604784",
+          "title": "טנסי טייטאנס",
+          "type": "COLLECTION",
+          "url": "/en/collections/tennessee-titans",
+          "resourceId": "gid://shopify/Collection/513264419120",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083637552",
+          "title": "אריזונה קרדינלס",
+          "type": "COLLECTION",
+          "url": "/en/collections/arizona-cardinals",
+          "resourceId": "gid://shopify/Collection/513263370544",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/814083670320",
+          "title": "קרוליינה פנתרס",
+          "type": "COLLECTION",
+          "url": "/en/collections/carolina-panthers",
+          "resourceId": "gid://shopify/Collection/513263501616",
+          "tags": []
+         }
+        ]
+       },
+       {
+        "id": "gid://shopify/MenuItem/814083703088",
+        "title": "חולצות NFL לילדים",
+        "type": "COLLECTION",
+        "url": "/en/collections/nfl-jerseys-kids",
+        "resourceId": "gid://shopify/Collection/513263337776",
+        "tags": [],
+        "items": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/805846974768",
+        "title": "קפוצ׳ונים",
+        "type": "COLLECTION",
+        "url": "/en/collections/nfl-hoodies",
+        "resourceId": "gid://shopify/Collection/512863273264",
+        "tags": [],
+        "items": [
+         {
+          "id": "gid://shopify/MenuItem/805847007536",
+          "title": "גברים",
+          "type": "COLLECTION",
+          "url": "/en/collections/nfl-hoodies-men",
+          "resourceId": "gid://shopify/Collection/512863306032",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805847040304",
+          "title": "נשים",
+          "type": "COLLECTION",
+          "url": "/en/collections/nfl-hoodies-women",
+          "resourceId": "gid://shopify/Collection/512863338800",
+          "tags": []
+         },
+         {
+          "id": "gid://shopify/MenuItem/805847073072",
+          "title": "ילדים",
+          "type": "COLLECTION",
+          "url": "/en/collections/nfl-hoodies-kids",
+          "resourceId": "gid://shopify/Collection/512863371568",
+          "tags": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/805104091440",
+      "title": "ילדים",
+      "type": "COLLECTION",
+      "url": "/en/collections/kids",
+      "resourceId": "gid://shopify/Collection/512840466736",
+      "tags": [],
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/806000722224",
+        "title": "כדורגל לילדים",
+        "type": "COLLECTION",
+        "url": "/en/collections/kids-football",
+        "resourceId": "gid://shopify/Collection/512864780592",
+        "tags": [],
+        "items": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/805847105840",
+        "title": "גופיות כדורסל לילדים",
+        "type": "COLLECTION",
+        "url": "/en/collections/kids-basketball",
+        "resourceId": "gid://shopify/Collection/512863404336",
+        "tags": [],
+        "items": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/814083735856",
+        "title": "חולצות NFL לילדים",
+        "type": "COLLECTION",
+        "url": "/en/collections/nfl-jerseys-kids",
+        "resourceId": "gid://shopify/Collection/513263337776",
+        "tags": [],
+        "items": []
+       },
+       {
+        "id": "gid://shopify/MenuItem/805847138608",
+        "title": "קפוצ׳ונים לילדים",
+        "type": "COLLECTION",
+        "url": "/en/collections/nfl-hoodies-kids",
+        "resourceId": "gid://shopify/Collection/512863371568",
+        "tags": [],
+        "items": []
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/805104156976",
+      "title": "הזמנות לקבוצות",
+      "type": "PAGE",
+      "url": "/en/pages/team-orders",
+      "resourceId": "gid://shopify/Page/162272051504",
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/Menu/316216443184",
+    "handle": "footer",
+    "title": "שירות לקוחות",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/805104189744",
+      "title": "מדריך מידות",
+      "type": "PAGE",
+      "url": "/en/pages/size-guide",
+      "resourceId": "gid://shopify/Page/162272117040",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/805104222512",
+      "title": "משלוחים והחזרות",
+      "type": "PAGE",
+      "url": "/en/pages/shipping-returns",
+      "resourceId": "gid://shopify/Page/162272149808",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/805104255280",
+      "title": "שאלות נפוצות",
+      "type": "PAGE",
+      "url": "/en/pages/faq",
+      "resourceId": "gid://shopify/Page/162272084272",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/873669951792",
+      "title": "מדריכים",
+      "type": "BLOG",
+      "url": "/en/blogs/news",
+      "resourceId": "gid://shopify/Blog/122944586032",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/805104288048",
+      "title": "הזמנות לקבוצות",
+      "type": "PAGE",
+      "url": "/en/pages/team-orders",
+      "resourceId": "gid://shopify/Page/162272051504",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/873673228592",
+      "title": "אודות",
+      "type": "PAGE",
+      "url": "/en/pages/about",
+      "resourceId": "gid://shopify/Page/164605985072",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/805104320816",
+      "title": "צור קשר",
+      "type": "PAGE",
+      "url": "/en/pages/contact",
+      "resourceId": "gid://shopify/Page/162268021040",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/873739354416",
+      "title": "ביטול עסקה",
+      "type": "PAGE",
+      "url": "/en/pages/cancel",
+      "resourceId": "gid://shopify/Page/164621975856",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/805104353584",
+      "title": "הצהרת נגישות",
+      "type": "PAGE",
+      "url": "/en/pages/accessibility",
+      "resourceId": "gid://shopify/Page/162272182576",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/805104386352",
+      "title": "חיפוש",
+      "type": "SEARCH",
+      "url": "/en/search",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/Menu/316216475952",
+    "handle": "customer-account-main-menu",
+    "title": "Customer account main menu",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/804958044464",
+      "title": "Orders",
+      "type": "CUSTOMER_ACCOUNT_PAGE",
+      "url": "https://shopify.com/99967467824/account/orders",
+      "resourceId": "gid://shopify/CustomerAccountPage/238452474160",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/804958077232",
+      "title": "Profile",
+      "type": "CUSTOMER_ACCOUNT_PAGE",
+      "url": "https://shopify.com/99967467824/account/profile",
+      "resourceId": "gid://shopify/CustomerAccountPage/238452506928",
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/Menu/316236693808",
+    "handle": "footer-shop",
+    "title": "חנות",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/805104419120",
+      "title": "חולצות כדורגל",
+      "type": "COLLECTION",
+      "url": "/en/collections/football",
+      "resourceId": "gid://shopify/Collection/512840302896",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/805104451888",
+      "title": "גופיות כדורסל",
+      "type": "COLLECTION",
+      "url": "/en/collections/basketball-jerseys",
+      "resourceId": "gid://shopify/Collection/512840368432",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/805104484656",
+      "title": "מכנסי כדורסל",
+      "type": "COLLECTION",
+      "url": "/en/collections/basketball-shorts",
+      "resourceId": "gid://shopify/Collection/512840401200",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/814084391216",
+      "title": "חולצות NFL",
+      "type": "COLLECTION",
+      "url": "/en/collections/nfl-jerseys",
+      "resourceId": "gid://shopify/Collection/513263305008",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/805847171376",
+      "title": "קפוצ׳ונים",
+      "type": "COLLECTION",
+      "url": "/en/collections/nfl-hoodies",
+      "resourceId": "gid://shopify/Collection/512863273264",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/805847204144",
+      "title": "גופיות רטרו",
+      "type": "COLLECTION",
+      "url": "/en/collections/retro",
+      "resourceId": "gid://shopify/Collection/512861667632",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/805104517424",
+      "title": "ילדים",
+      "type": "COLLECTION",
+      "url": "/en/collections/kids",
+      "resourceId": "gid://shopify/Collection/512840466736",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/805104550192",
+      "title": "חדש באתר",
+      "type": "COLLECTION",
+      "url": "/en/collections/new",
+      "resourceId": "gid://shopify/Collection/512840532272",
+      "tags": [],
+      "items": []
+     }
+    ]
+   }
+  ]
+ },
+ "collections": {
+  "note": "nfl-hoodies, -men, -women, -kids unpublished from Online Store and Google & YouTube (kept in admin with their archived products); 301 to /collections/nfl (he/en/ar checked)",
+  "applied": [
+   {
+    "collection": "gid://shopify/Collection/512863273264",
+    "handle": "nfl-hoodies",
+    "unpublished_from": [
+     "Online Store",
+     "Google & YouTube"
+    ],
+    "redirect": {
+     "id": "gid://shopify/UrlRedirect/696858247472",
+     "path": "/collections/nfl-hoodies",
+     "target": "/collections/nfl"
+    }
+   },
+   {
+    "collection": "gid://shopify/Collection/512863306032",
+    "handle": "nfl-hoodies-men",
+    "unpublished_from": [
+     "Online Store",
+     "Google & YouTube"
+    ],
+    "redirect": {
+     "id": "gid://shopify/UrlRedirect/696858280240",
+     "path": "/collections/nfl-hoodies-men",
+     "target": "/collections/nfl"
+    }
+   },
+   {
+    "collection": "gid://shopify/Collection/512863338800",
+    "handle": "nfl-hoodies-women",
+    "unpublished_from": [
+     "Online Store",
+     "Google & YouTube"
+    ],
+    "redirect": {
+     "id": "gid://shopify/UrlRedirect/696858313008",
+     "path": "/collections/nfl-hoodies-women",
+     "target": "/collections/nfl"
+    }
+   },
+   {
+    "collection": "gid://shopify/Collection/512863371568",
+    "handle": "nfl-hoodies-kids",
+    "unpublished_from": [
+     "Online Store",
+     "Google & YouTube"
+    ],
+    "redirect": {
+     "id": "gid://shopify/UrlRedirect/696858345776",
+     "path": "/collections/nfl-hoodies-kids",
+     "target": "/collections/nfl"
+    }
+   }
+  ]
+ },
+ "texts": {
+  "note": "hoodie wording removed from 36 collections (nfl, nfl-jerseys-kids, kids, best-sellers SEO, 32 NFL team pages) and the about page, he + 80 en/ar translations; 0 left, 0 outdated",
+  "before": [
+   {
+    "resourceId": "gid://shopify/Page/164605985072",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "אודות",
+      "digest": "3965621b7319205d478e1fa82074b778922e8d3e84f8262e356560bbbe3e048e",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p><strong>SportWear היא חנות אונליין ישראלית לחולצות של הקבוצות שאתם אוהבים: חולצות כדורגל, גופיות ומכנסי כדורסל, חולצות וקפוצ׳ונים של NFL, למבוגרים ולילדים.</strong></p>\n\n<h2>מי אנחנו</h2>\n<p>האתר מופעל בידי תדלוק פשוט בע״מ, חברה ישראלית. אנחנו חנות אונליין בלבד, בלי חנות פיזית ובלי איסוף עצמי: מזמינים באתר, והחבילה מגיעה עד הבית. כל פרטי העסק מופיעים בסוף העמוד.</p>\n\n<h2>מה יש אצלנו</h2>\n<ul>\n  <li>\n<a href=\"/collections/football\">חולצות כדורגל</a> של מועדונים ונבחרות למבוגרים, וסטים של חולצה ומכנס ל<a href=\"/collections/kids-football\">ילדים</a>.</li>\n  <li>\n<a href=\"/collections/basketball-jerseys\">גופיות כדורסל</a> ו<a href=\"/collections/basketball-shorts\">מכנסי כדורסל</a>, וגם <a href=\"/collections/kids-basketball\">גופיות לילדים</a>.</li>\n  <li>\n<a href=\"/collections/nfl-jerseys\">חולצות NFL</a> ו<a href=\"/collections/nfl-hoodies\">קפוצ׳ונים</a>, למבוגרים ולילדים.</li>\n</ul>\n<p>בעמוד של כל מוצר מופיעות המידות שלו. איך בוחרים מידה, מוסבר ב<a href=\"/pages/size-guide\">מדריך המידות</a>.</p>\n\n<h2>הדפסת שם ומספר על הגב</h2>\n<p>בחולצות כדורגל ובערכות כדורגל אפשר להוסיף על הגב שם, מספר או את שניהם, ב-₪35 לחולצה. בוחרים את ההדפסה בעמוד המוצר. על גופיות כדורסל, מכנסיים וחולצות NFL אין הדפסה.</p>\n\n<h2>איך מזמינים ומתי זה מגיע</h2>\n<ol>\n  <li>בוחרים מוצר ומידה, ומוסיפים לעגלה.</li>\n  <li>משלמים בקופה של האתר.</li>\n  <li>ההזמנה נשלחת ישירות מהספק בחו״ל עד הדלת שלכם.</li>\n</ol>\n<ul>\n  <li>המשלוח חינם בכל הזמנה, לכל כתובת בישראל.</li>\n  <li>ההזמנה מגיעה תוך 10 ימי עסקים לכל היותר מהיום שהיא אושרה. ימי עסקים הם ימים א׳ עד ה׳, בלי שבתות וחגים.</li>\n  <li>ארץ המשלוח תלויה במלאי, והיא לא בהכרח ארץ הייצור.</li>\n</ul>\n\n<h2>החזרות והחלפות</h2>\n<p>יש לכם 45 יום מהיום שקיבלתם את המוצר כדי להחזיר או להחליף אותו, כל עוד הוא חוזר כמו שקיבלתם אותו: לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית. אריזה שנפתחה כדי לבדוק את המוצר היא לא סיבה לסרב. מוצר עם הדפסה אישית מיוצר במיוחד בשבילכם, ולכן לא ניתן להחזיר או להחליף אותו, אלא אם הוא הגיע פגום או שונה ממה שהזמנתם. בביטול עסקה נגבים דמי ביטול של 5% ממחיר העסקה או ₪100, הנמוך מביניהם, חוץ ממוצר שהגיע פגום או שונה ממה שהזמנתם. בנוסף עומדת לכם תמיד זכות הביטול לפי חוק הגנת הצרכן. כל הפרטים ב<a href=\"/pages/shipping-returns\">משלוחים והחזרות</a>, ואיך מבטלים עסקה ב<a href=\"/pages/cancel\">ביטול עסקה</a>.</p>\n\n<h2>איך יוצרים קשר</h2>\n<p>כתבו לנו ב<a href=\"/pages/contact\">עמוד צור קשר</a>, או בטלפון ובאימייל שלמטה. מזמינים לקבוצה, לחוג או לבית ספר? ראו <a href=\"/pages/team-orders\">הזמנות לקבוצות</a>.</p>\n\n<h2>פרטי העסק</h2>\n<ul>\n  <li>\n<strong>שם העסק:</strong> תדלוק פשוט בע״מ</li>\n  <li>\n<strong>מס׳ עוסק/ח.פ.:</strong> <bdi>515847184</bdi>\n</li>\n  <li>\n<strong>כתובת:</strong> <bdi>טללים 1, קיבוץ טללים 8554500</bdi>\n</li>\n  <li>\n<strong>טלפון:</strong> <a href=\"tel:0547842680\" dir=\"ltr\">0547842680</a>\n</li>\n  <li>\n<strong>אימייל:</strong> <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a>\n</li>\n</ul>\n<p>זו כתובת העסק הרשומה, ואין בה חנות או איסוף. כדי להחזיר מוצר פונים אלינו קודם, ואחרי שנאשר את הבקשה נשלח באימייל את כתובת ההחזרה ואת כל ההוראות.</p>\n",
+      "digest": "df7fe984fff129f3c169251357bbe57fa7885531dc1492a8accead76e36e5f8f",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "about",
+      "digest": "a4262e1c9bcbc1721eb3fe13558154460a2b2a2d307daa32532478526ce6ccb1",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "אודות: חנות אונליין לחולצות כדורגל, כדורסל ו-NFL | SportWear",
+      "digest": "607484e2449bfd1b640a8b297f44cbe4abb22ba820fbe9b888f62ae7a50a88b9",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "מי עומד מאחורי SportWear: חנות אונליין ישראלית של תדלוק פשוט בע״מ. חולצות כדורגל, כדורסל ו-NFL למבוגרים ולילדים, משלוח חינם עד 10 ימי עסקים, החזרה עד 45 יום.",
+      "digest": "3d7123e8c78c912de451983fbd3882b3ca99750c1a567a87c62e0c1b337572a2",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "About Us",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p><strong>SportWear is an Israeli online store for the shirts of the teams you love: football shirts, basketball jerseys and shorts, NFL jerseys and hoodies, for adults and kids.</strong></p>\n\n<h2>Who we are</h2>\n<p>The site is run by תדלוק פשוט בע״מ, an Israeli company. We are an online-only store, with no physical shop and no pickup: you order on the site and the parcel comes to your door. All the business details are at the end of this page.</p>\n\n<h2>What we sell</h2>\n<ul>\n  <li><a href=\"/en/collections/football\">Football shirts</a> of clubs and national teams for adults, and shirt and shorts sets for <a href=\"/en/collections/kids-football\">kids</a>.</li>\n  <li><a href=\"/en/collections/basketball-jerseys\">Basketball jerseys</a> and <a href=\"/en/collections/basketball-shorts\">basketball shorts</a>, plus <a href=\"/en/collections/kids-basketball\">jerseys for kids</a>.</li>\n  <li><a href=\"/en/collections/nfl-jerseys\">NFL jerseys</a> and <a href=\"/en/collections/nfl-hoodies\">hoodies</a>, for adults and kids.</li>\n</ul>\n<p>Every product page lists its own sizes. How to choose a size is explained in the <a href=\"/en/pages/size-guide\">size guide</a>.</p>\n\n<h2>Name and number printing on the back</h2>\n<p>On football shirts and football kits you can add a name, a number or both on the back, for ₪35 per shirt. You choose the printing on the product page. Basketball jerseys, shorts and NFL jerseys are not printed.</p>\n\n<h2>How ordering and delivery work</h2>\n<ol>\n  <li>Pick a product and a size, and add it to the cart.</li>\n  <li>Pay at the site's checkout.</li>\n  <li>Your order ships directly from the supplier abroad to your door.</li>\n</ol>\n<ul>\n  <li>Shipping is free on every order, to any address in Israel.</li>\n  <li>Your order arrives within 10 business days at most from the day it is confirmed. Business days are Sunday to Thursday, not counting Saturdays and holidays.</li>\n  <li>The dispatch country depends on stock and is not necessarily the country of manufacture.</li>\n</ul>\n\n<h2>Returns and exchanges</h2>\n<p>You have 45 days from the day you receive a product to return or exchange it, as long as it comes back the way you received it: not worn, not washed and not damaged, with its tags and in its original packaging. Packaging opened to check the item is not a reason to refuse a return. An item with personal printing is made especially for you, so it can't be returned or exchanged unless it arrived faulty or isn't what you ordered. When you cancel a purchase, a cancellation fee of 5% of the transaction price or ₪100, whichever is lower, applies, except for an item that arrived faulty or isn't what you ordered. Your right to cancel under the Consumer Protection Law always applies as well. All the details are in <a href=\"/en/pages/shipping-returns\">Shipping &amp; Returns</a>, and how to cancel is on the <a href=\"/en/pages/cancel\">Cancel a purchase</a> page.</p>\n\n<h2>How to reach us</h2>\n<p>Write to us on the <a href=\"/en/pages/contact\">Contact Us page</a>, or use the phone and email below. Ordering for a team, a club or a school? See <a href=\"/en/pages/team-orders\">Team orders</a>.</p>\n\n<h2>Business details</h2>\n<ul>\n  <li><strong>Business name:</strong> תדלוק פשוט בע״מ</li>\n  <li><strong>Business ID:</strong> <bdi>515847184</bdi></li>\n  <li><strong>Address:</strong> <bdi>טללים 1, קיבוץ טללים 8554500</bdi></li>\n  <li><strong>Phone:</strong> <a href=\"tel:0547842680\" dir=\"ltr\">0547842680</a></li>\n  <li><strong>Email:</strong> <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a></li>\n</ul>\n<p>This is the registered business address, with no shop or pickup there. To return a product, contact us first, and once we approve your request we will email you the return address and all the instructions.</p>\n",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "About us: an online store for football, basketball and NFL shirts | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Who is behind SportWear: an Israeli online store run by תדלוק פשוט בע״מ. Football, basketball and NFL shirts for adults and kids, free delivery within 10 business days, returns up to 45 days.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "من نحن",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p><strong>SportWear متجر إلكتروني إسرائيلي لقمصان الفرق التي تحبّونها: قمصان كرة القدم، وقمصان وشورتات كرة السلة، وقمصان وهوديات NFL، للكبار والأطفال.</strong></p>\n\n<h2>من نحن</h2>\n<p>يدير الموقع תדלוק פשוט בע״מ، وهي شركة إسرائيلية. نحن متجر إلكتروني فقط، بلا متجر فعلي وبلا استلام ذاتي: تطلبون عبر الموقع ويصل الطرد إلى باب البيت. تجدون كل بيانات المصلحة في آخر هذه الصفحة.</p>\n\n<h2>ماذا نبيع</h2>\n<ul>\n  <li><a href=\"/ar/collections/football\">قمصان كرة القدم</a> للأندية والمنتخبات للكبار، وأطقم قميص وشورت <a href=\"/ar/collections/kids-football\">للأطفال</a>.</li>\n  <li><a href=\"/ar/collections/basketball-jerseys\">قمصان كرة السلة</a> و<a href=\"/ar/collections/basketball-shorts\">شورتات كرة السلة</a>، وكذلك <a href=\"/ar/collections/kids-basketball\">قمصان للأطفال</a>.</li>\n  <li><a href=\"/ar/collections/nfl-jerseys\">قمصان NFL</a> و<a href=\"/ar/collections/nfl-hoodies\">الهوديات</a>، للكبار والأطفال.</li>\n</ul>\n<p>في صفحة كل منتج تظهر مقاساته. كيف تختارون المقاس، تجدون الشرح في <a href=\"/ar/pages/size-guide\">دليل المقاسات</a>.</p>\n\n<h2>طباعة الاسم والرقم على الظهر</h2>\n<p>في قمصان كرة القدم وأطقم كرة القدم يمكن إضافة اسم أو رقم أو كليهما على الظهر، مقابل ₪35 للقميص. تختارون الطباعة في صفحة المنتج. لا تتوفر الطباعة على قمصان كرة السلة والشورتات وقمصان NFL.</p>\n\n<h2>كيف تطلبون ومتى يصل الطلب</h2>\n<ol>\n  <li>تختارون المنتج والمقاس، وتضيفونه إلى السلة.</li>\n  <li>تدفعون في صفحة الدفع في الموقع.</li>\n  <li>يُشحن الطلب مباشرةً من المورّد في الخارج إلى باب بيتكم.</li>\n</ol>\n<ul>\n  <li>الشحن مجاني لكل طلب، إلى أي عنوان في إسرائيل.</li>\n  <li>يصل الطلب خلال 10 أيام عمل على الأكثر من يوم تأكيده. أيام العمل من الأحد إلى الخميس، من دون السبت والأعياد.</li>\n  <li>بلد الشحن يتعلق بالمخزون، وليس بالضرورة بلد التصنيع.</li>\n</ul>\n\n<h2>الإرجاع والاستبدال</h2>\n<p>لديكم 45 يومًا من يوم استلام المنتج لإرجاعه أو استبداله، ما دام يعود كما استلمتموه: غير ملبوس وغير مغسول وغير تالف، مع البطاقات وفي عبوته الأصلية. فتح العبوة لفحص المنتج ليس سببًا لرفض الإرجاع. المنتج الذي عليه طباعة شخصية يُصنع خصيصًا لكم، لذلك لا يمكن إرجاعه أو استبداله إلا إذا وصل تالفًا أو مختلفًا عمّا طلبتم. عند إلغاء الصفقة تُفرض رسوم إلغاء قدرها 5% من سعر الصفقة أو ₪100، أيهما أقل، إلا إذا وصل المنتج معيبًا أو مختلفًا عمّا طلبتم. وإلى جانب ذلك يبقى لكم دائمًا حق الإلغاء بموجب قانون حماية المستهلك. كل التفاصيل في <a href=\"/ar/pages/shipping-returns\">الشحن والإرجاع</a>، وطريقة إلغاء الصفقة في صفحة <a href=\"/ar/pages/cancel\">إلغاء الصفقة</a>.</p>\n\n<h2>كيف تتواصلون معنا</h2>\n<p>راسلونا في <a href=\"/ar/pages/contact\">صفحة تواصل معنا</a>، أو عبر الهاتف والبريد الإلكتروني أدناه. تطلبون لفريق أو نادٍ أو مدرسة؟ انظروا <a href=\"/ar/pages/team-orders\">طلبات الفرق</a>.</p>\n\n<h2>بيانات المصلحة التجارية</h2>\n<ul>\n  <li><strong>اسم المصلحة:</strong> תדלוק פשוט בע״מ</li>\n  <li><strong>رقم المشتغل/الشركة:</strong> <bdi>515847184</bdi></li>\n  <li><strong>العنوان:</strong> <bdi>טללים 1, קיבוץ טללים 8554500</bdi></li>\n  <li><strong>الهاتف:</strong> <a href=\"tel:0547842680\" dir=\"ltr\">0547842680</a></li>\n  <li><strong>البريد الإلكتروني:</strong> <a href=\"mailto:Yonatan@SimpleRefueling.com\" dir=\"ltr\">Yonatan@SimpleRefueling.com</a></li>\n</ul>\n<p>هذا هو العنوان المسجّل للمصلحة، ولا يوجد فيه متجر أو استلام. لإرجاع منتج تواصلوا معنا أولًا، وبعد أن نوافق على الطلب سنرسل لكم بالبريد الإلكتروني عنوان الإرجاع وكل التعليمات.</p>\n",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "من نحن: متجر إلكتروني لقمصان كرة القدم وكرة السلة وNFL | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "من يقف وراء SportWear: متجر إلكتروني إسرائيلي تديره תדלוק פשוט בע״מ. قمصان كرة القدم وكرة السلة وNFL للكبار والأطفال، شحن مجاني خلال 10 أيام عمل، وإرجاع حتى 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/512840466736",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "ילדים",
+      "digest": "a9974f03112aeabdfef92d44b4293fea89f0dc690ff1a806f86c77f8a99cf837",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות ספורט במידות ילדים.</p><p>בכדורגל, רוב המוצרים הם סטים של חולצה ומכנס של הקבוצה, בבית, בחוץ או שלישית, רובם מעונת 26/27. הסטים מגיעים ברובם במידות 16 עד 28, בערך לגילאי 2 עד 13 (לבן 12 מתאימה בדרך כלל מידה 28), ועל החולצה אפשר להוסיף הדפסת שם ומספר בגב, בתוספת תשלום.</p><p>בכדורסל יש גופיות NBA במידות ילדים של לייקרס, בולס, מיאמי היט ועוד. ב-NFL יש חולצות של כוכבי הקבוצות במידות ילדים, וקפוצ׳ונים בגזרת ילדים. אפשר לסנן לפי ענף, קבוצה ומידה.</p><p>הקבוצות האהובות על ילדים בארץ, כמו ריאל מדריד, ברצלונה ומנצ׳סטר סיטי, נמצאות כאן גם בגרסת ילדים. לפי ענף: <a href=\"/collections/kids-football\">כדורגל לילדים</a>, <a href=\"/collections/kids-basketball\">גופיות כדורסל לילדים</a> ו<a href=\"/collections/nfl-jerseys-kids\">חולצות NFL לילדים</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "digest": "654cd7ae1295e19e5f7f3474cc07566d830a9dd5d41114e2d82c262748784651",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "kids",
+      "digest": "2ec716e4dc4329cdd25b5714267892d55d4c035f82418b32226be31278cbef79",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות ספורט לילדים: כדורגל, כדורסל ו-NFL | SportWear",
+      "digest": "62936a4adeb04df4110e8f6373e307626dee045d520c24363c05f4628a694361",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "סטים של חולצה ומכנס כדורגל לגילאי 2 עד 13, גופיות כדורסל NBA, וחולצות וקפוצ׳ונים NFL, במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "1c2c1d5ce84bb4656d98b932a65f27dc98a9d1290c223df41806ab1d13740870",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Kids",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Sports shirts in kids' sizes.</p><p>In football, most products are team kits of shirt and shorts, home, away or third, most of them from the 26/27 season. Most kits come in sizes 16 to 28, roughly ages 2 to 13 (a 12-year-old usually wears 28), and you can add a printed name and number on the back of the shirt for an extra charge.</p><p>In basketball there are NBA jerseys in kids' sizes of the Lakers, Bulls, Miami Heat and more. In the NFL there are jerseys of the teams' stars in kids' sizes, and hoodies in a kids' fit. Filter by sport, team and size.</p><p>The teams kids in Israel love, like Real Madrid, FC Barcelona and Manchester City, are here in kids' versions too. By sport: <a href=\"/en/collections/kids-football\">kids' football</a>, <a href=\"/en/collections/kids-basketball\">kids' basketball jerseys</a> and <a href=\"/en/collections/nfl-jerseys-kids\">kids' NFL jerseys</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Kids' Sports Shirts: Football, Basketball, NFL | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Football shirt and shorts kits for ages 2 to 13, NBA basketball jerseys, NFL jerseys and hoodies in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "الأطفال",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان رياضية بمقاسات الأطفال.</p><p>في كرة القدم، معظم المنتجات أطقم للفريق من قميص وشورت، للأرض أو الخارج أو الثالث، ومعظمها من موسم 26/27. تأتي معظم الأطقم بالمقاسات من 16 إلى 28، تقريبًا من عمر 2 إلى 13 سنة (ابن 12 سنة يلبس عادة المقاس 28)، ويمكن إضافة طباعة الاسم والرقم على ظهر القميص مقابل رسوم إضافية.</p><p>في كرة السلة توجد قمصان NBA بمقاسات الأطفال لليكرز وبولز وميامي هيت وغيرها. وفي NFL توجد قمصان نجوم الفرق بمقاسات الأطفال، وهوديات بقصّة للأطفال. ويمكن التصفية حسب الرياضة والفريق والمقاس.</p><p>الفرق التي يحبها الأطفال، مثل ريال مدريد وبرشلونة ومانشستر سيتي، موجودة هنا بنسخ للأطفال أيضًا. حسب الرياضة: <a href=\"/ar/collections/kids-football\">كرة القدم للأطفال</a> و<a href=\"/ar/collections/kids-basketball\">قمصان كرة سلة للأطفال</a> و<a href=\"/ar/collections/nfl-jerseys-kids\">قمصان NFL للأطفال</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان رياضية للأطفال: كرة القدم والسلة وNFL | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "أطقم كرة قدم من قميص وشورت من عمر 2 إلى 13 سنة، وقمصان NBA، وقمصان وهوديات NFL بمقاسات الأطفال فقط. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/512840565040",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "הכי נמכרים",
+      "digest": "441b47a087ce59205a51918fcf3923109c37bf9c9ce04e632e0a9f95a6d95118",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "",
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "best-sellers",
+      "digest": "3f7650d7bdf1abd6e4e1159c2a46d2e42a86f0589b522fa7d1b2b71cd0c363c4",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "כל המוצרים באתר לפי מכירות: חולצות כדורגל, גופיות כדורסל, מכנסיים וקפוצ׳ונים. משלוח חינם עד הבית, עד 10 ימי עסקים.",
+      "digest": "5520a0e58932f069d74c9cf84adc6b1abfdff8dcb6c2c9279759832fb4a3991e",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Best Sellers",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Every product in our store, sorted by sales: football jerseys, basketball jerseys, shorts and hoodies. Free home delivery within 10 business days.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "الأكثر مبيعًا",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "كل منتجات متجرنا مرتبة حسب المبيعات: قمصان كرة القدم وقمصان كرة السلة والشورتات والهوديز. توصيل مجاني إلى المنزل خلال 10 أيام عمل.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263272240",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "NFL",
+      "digest": "b217235b16b5defda14c851d8e8161508fa2387026c9eeb904e66a43d3be5d75",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות פוטבול וקפוצ׳ונים של קבוצות ה-NFL.</p><p>חולצות ה-NFL באתר נושאות את השם והמספר של כוכבי הקבוצות, למשל פטריק מהומס וטראוויס קלסי מקנזס סיטי צ׳יפס, ג׳יילן הרטס מפילדלפיה איגלס, ג׳וש אלן מבאפלו בילס ולמאר ג׳קסון מבולטימור רייבנס. לכל קבוצה יש עמוד משלה, עם החולצות והקפוצ׳ונים שלה.</p><p>יש חולצות למבוגרים וחולצות במידות ילדים, וקפוצ׳ונים בשלוש גזרות: גברים, נשים וילדים. אפשר לסנן לפי קבוצה, שחקן ומידה. כך אפשר למצוא לכל אחד במשפחה פריט של הקבוצה שהוא אוהד.</p><p>רוצים רק חולצות? עברו ל<a href=\"/collections/nfl-jerseys\">חולצות NFL</a> או ל<a href=\"/collections/nfl-jerseys-kids\">חולצות NFL לילדים</a>. הקפוצ׳ונים מחכים ב<a href=\"/collections/nfl-hoodies\">קפוצ׳ונים NFL</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "digest": "b2897e5b9c04ee0446d3c3210375b4fddac2f93150dcd6b292a2b8543c334156",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "nfl",
+      "digest": "196e2aa52f81dffeeaad4e6ee89acbf57bc6a98e31f2e286fdf57bc7f3258190",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות וקפוצ׳ונים NFL למבוגרים ולילדים | SportWear",
+      "digest": "be6345c2dec79ca8dc9098fdfc26db114a14b1772bf12ad2826fba9a5d00fde3",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL עם השמות והמספרים של הכוכבים, וגם קפוצ׳ונים לגברים, לנשים ולילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "ca6e235b9a4751152ee30b13cf9236d6c151d98f315bebea23f33533b0409183",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "NFL",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>NFL football jerseys and hoodies.</p><p>The NFL jerseys in the store carry the name and number of each team's stars, for example Patrick Mahomes and Travis Kelce of the Kansas City Chiefs, Jalen Hurts of the Philadelphia Eagles, Josh Allen of the Buffalo Bills and Lamar Jackson of the Baltimore Ravens. Every team has its own page with its jerseys and hoodies.</p><p>There are adult jerseys and jerseys in kids' sizes, and hoodies in three fits: men, women and kids. Filter by team, player and size.</p><p>Only want jerseys? Go to <a href=\"/en/collections/nfl-jerseys\">NFL jerseys</a> or <a href=\"/en/collections/nfl-jerseys-kids\">kids' NFL jerseys</a>. The hoodies are in <a href=\"/en/collections/nfl-hoodies\">NFL hoodies</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "NFL Jerseys and Hoodies for Adults and Kids | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "NFL football jerseys with the stars' names and numbers, and hoodies for men, women and kids. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "NFL",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات فرق NFL.</p><p>قمصان NFL في المتجر تحمل اسم ورقم نجوم كل فريق، مثل باتريك ماهومز وترافيس كيلسي من كانساس سيتي تشيفس، وجايلن هيرتس من فيلادلفيا إيغلز، وجوش ألين من بافالو بيلز، ولامار جاكسون من بالتيمور رايفنز. لكل فريق صفحة خاصة بقمصانه وهودياته.</p><p>تتوفر قمصان للكبار وقمصان بمقاسات الأطفال، وهوديات بثلاثة قصّات: للرجال والنساء والأطفال. ويمكن التصفية حسب الفريق واللاعب والمقاس. وهكذا يجد كل فرد في العائلة قطعة لفريقه المفضل.</p><p>تريد القمصان فقط؟ انتقل إلى <a href=\"/ar/collections/nfl-jerseys\">قمصان NFL</a> أو <a href=\"/ar/collections/nfl-jerseys-kids\">قمصان NFL للأطفال</a>. والهوديات في <a href=\"/ar/collections/nfl-hoodies\">هوديات NFL</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان وهوديات NFL للكبار والأطفال | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان فوتبول NFL بأسماء نجوم الفرق وأرقامهم، وهوديات للرجال والنساء والأطفال. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263337776",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "חולצות NFL לילדים",
+      "digest": "4719367a5fdbc19cce0cd1a875af66b8a30691675aa394229d142721a8f9404d",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות פוטבול של קבוצות ה-NFL, במידות ילדים.</p><p>החולצות נושאות את השם והמספר של כוכבי הקבוצות, כמו חולצות המבוגרים, ומגיעות במידות ילדים S, M, L ו-XL. הספק לא מפרסם טבלה שמתאימה את המידות האלה לגילים, ולכן אם המידה לא מתאימה אפשר להחליף אותה.</p><p>חולצות למבוגרים ב<a href=\"/collections/nfl-jerseys\">חולצות NFL</a>, וקפוצ׳ונים לילדים ב<a href=\"/collections/nfl-hoodies-kids\">קפוצ׳ונים לילדים</a>. כל מוצרי הילדים ב<a href=\"/collections/kids\">ילדים</a>.</p><p>המשלוח חינם לכל הארץ ומגיע עד 10 ימי עסקים. התחרטתם? אפשר להחזיר תוך 45 יום, כשהפריט לא נלבש, לא כובס ולא נפגם, עם התוויות ובאריזה המקורית.</p>",
+      "digest": "ed0386d66c2b2bc6d03e17917de238d95a332c230a06fb6041bd9a4373e19f22",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "nfl-jerseys-kids",
+      "digest": "2b5f01d1dccfd74de8e4de30320ac552c9391565c16573d35024dfcb6d12aff5",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול NFL לילדים: מידות S עד XL | SportWear",
+      "digest": "4ca9298416623e982e6ba6f93e20815070bf2eed064ef24d5ee52db771ff713e",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול אמריקאי של קבוצות ה-NFL במידות ילדים S עד XL, עם השמות והמספרים של כוכבי הקבוצות. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "658677b91d99870f197966b9600c253bdd77b46f77071033f135390cc9109c78",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Kids' NFL Jerseys",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>NFL team jerseys in kids' sizes.</p><p>They carry the names and numbers of the teams' stars, like the adult jerseys, and come in kids' sizes S, M, L and XL. The supplier publishes no chart that matches these sizes to ages, so if the size does not fit, you can exchange it.</p><p>Adult jerseys under <a href=\"/en/collections/nfl-jerseys\">NFL jerseys</a>, and kids' hoodies under <a href=\"/en/collections/nfl-hoodies-kids\">kids' hoodies</a>. Everything for kids under <a href=\"/en/collections/kids\">kids</a>.</p><p>Delivery is free across Israel and arrives within 10 business days. Changed your mind? You can return within 45 days, as long as the item hasn't been worn, washed or damaged, with its tags and original packaging.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Kids' NFL Football Jerseys: Sizes S to XL | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "American football jerseys of NFL teams in kids' sizes S to XL, with the names and numbers of the teams' stars. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "قمصان NFL للأطفال",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان فرق NFL بمقاسات الأطفال.</p><p>تحمل القمصان أسماء نجوم الفرق وأرقامهم، مثل قمصان الكبار، وتأتي بمقاسات الأطفال S وM وL وXL. لا ينشر المورد جدولًا يربط هذه المقاسات بالأعمار، لذلك إذا لم يناسب المقاس يمكن استبداله.</p><p>قمصان الكبار في <a href=\"/ar/collections/nfl-jerseys\">قمصان NFL</a>، وهوديات الأطفال في <a href=\"/ar/collections/nfl-hoodies-kids\">هوديات الأطفال</a>. وكل منتجات الأطفال في <a href=\"/ar/collections/kids\">الأطفال</a>.</p><p>التوصيل مجاني إلى كل البلاد ويصل خلال 10 أيام عمل. غيّرتم رأيكم؟ يمكن الإرجاع خلال 45 يومًا، ما دام المنتج غير ملبوس وغير مغسول وغير تالف، مع بطاقاته وفي عبوته الأصلية.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان فوتبول NFL للأطفال: مقاسات S إلى XL | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان كرة القدم الأمريكية لفرق NFL بمقاسات الأطفال من S إلى XL، بأسماء نجوم الفرق وأرقامهم. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263370544",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "אריזונה קרדינלס",
+      "digest": "4d07e3cfc060f1c9c0b3f35e513b4e904fd88931a0407c1e567c76b968243a1d",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של אריזונה קרדינלס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "677eaa50e4486b2caea7ca33c61edb324c4b4992b366317ba781238e93cfddfe",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "arizona-cardinals",
+      "digest": "1e65250c09bf4f56b832bc7aabbcd4edf59b887efef80603173650724bba0302",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול אריזונה קרדינלס: הריסון | SportWear",
+      "digest": "7a4a42f370f12b2082f42f4301048d7326c735cf327ad209e78f749cb36e2a28",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של אריזונה קרדינלס עם השמות והמספרים של מרווין הריסון ג׳וניור, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "eb6dac183de379ec9fef09153a3588c1e1ae7f37349d2601b0f3d382e6de74cf",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Arizona Cardinals",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Arizona Cardinals jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Arizona Cardinals Jerseys: Marvin Harrison Jr. | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Arizona Cardinals NFL jerseys of Marvin Harrison Jr. and Kyler Murray, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "أريزونا كاردينالز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات أريزونا كاردينالز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان أريزونا كاردينالز: مارفن هاريسون جونيور | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان أريزونا كاردينالز بأسماء وأرقام مارفن هاريسون جونيور وكايلر موراي، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263403312",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "אטלנטה פאלקונס",
+      "digest": "cfe50a5da7202e8557bb5567cd7844f7ea50ab832188a50e251f413ae7d87aa7",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של אטלנטה פאלקונס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "b6b2d3050344923670ce8d9634fd698008062d60141a71bed5f248bc6e31ea16",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "atlanta-falcons",
+      "digest": "76f0b85c344c40ebfcd3ec3bd31fdb81af5fcd06e844796ac32b731ad7c19a14",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול אטלנטה פאלקונס: רובינסון ולונדון | SportWear",
+      "digest": "77282e7115b36c731a51c86dd379c22d3c083c7d6ede9a0acc491969faaf6c19",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול של אטלנטה פאלקונס עם השמות והמספרים של ביז׳אן רובינסון ודרייק לונדון, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "0f8fcaa970dc2e7269b5758b971968b460a22dce9b326f542d758ca8ebb0dc6c",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Atlanta Falcons",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Atlanta Falcons jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Atlanta Falcons Jerseys: Robinson and London | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Atlanta Falcons jerseys of Bijan Robinson, Drake London and Michael Penix Jr., also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "أتلانتا فالكونز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات أتلانتا فالكونز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان أتلانتا فالكونز: بيجان روبنسون ودريك لندن | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان أتلانتا فالكونز بأسماء وأرقام بيجان روبنسون ودريك لندن، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263436080",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "בולטימור רייבנס",
+      "digest": "533d7efd95718da96139ef13ceb00c300f5927f2d849c2b48fb1971b6bb0fe73",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של בולטימור רייבנס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "37838cc7887949e7778bdb628466a2c26fc4ba9e75167d341a87795958adbdf8",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "baltimore-ravens",
+      "digest": "989f1cef306385d3526cbdff69e5bb65381b40a0fa66b97f384e8c8ac39c4839",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול בולטימור רייבנס: ג׳קסון והנרי | SportWear",
+      "digest": "01adb5dc01fc3f33207fe325fac4651404eeb0b67d8f37f749de58d1189eca0b",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של בולטימור רייבנס עם השמות והמספרים של למאר ג׳קסון ודריק הנרי, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "221527cb8703ad91c45b4d77f9dcf2130f52c0e83468833e991ad4e4eca271ca",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Baltimore Ravens",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Baltimore Ravens jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Baltimore Ravens Jerseys: Jackson and Henry | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Baltimore Ravens NFL jerseys of Lamar Jackson, Derrick Henry and Kyle Hamilton, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "بالتيمور رافنز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات بالتيمور رافنز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان بالتيمور رافنز: لامار جاكسون وديريك هنري | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان بالتيمور رافنز بأسماء وأرقام لامار جاكسون وديريك هنري، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263468848",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "באפלו בילס",
+      "digest": "e4ee15b6b17e6efca6d01f079a76d6eb319ccc6f364ef36a8cdbbc3738a00eb8",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של באפלו בילס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "488edf9ebb19828982d9bbdd3798aae64c02c61832b94123a1ab59662e9306f3",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "buffalo-bills",
+      "digest": "f4da8d30d6e657fad593f5c2f6121cc11a77f943b32630e65923957e91fe5a5d",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול באפלו בילס: אלן וקוק | SportWear",
+      "digest": "a58907a5a752c2665b06b8866cf6e40643ae41f844f6530bb833a7be089f21d9",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של באפלו בילס עם השמות והמספרים של ג׳וש אלן וג׳יימס קוק השלישי, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "6b745e159ce1eee8a135af83929f3e2c69a867c781b30570664d9d73c979fd33",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Buffalo Bills",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Buffalo Bills jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Buffalo Bills Jerseys: Allen and Cook | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Buffalo Bills NFL jerseys of Josh Allen, James Cook III and Dalton Kincaid, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "بافالو بيلز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات بافالو بيلز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان بافالو بيلز: جوش ألين وجيمس كوك الثالث | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان بافالو بيلز بأسماء وأرقام جوش ألين وجيمس كوك الثالث، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263501616",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "קרוליינה פנתרס",
+      "digest": "d897796954d3a10ab1f965ae3f883637f478d59aac1f1e320c3595459b2fc813",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של קרוליינה פנתרס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "7a4f7fd63878ef24e0b6344dc06f7f62d0378722bee4673360ab7c085e4df0d6",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "carolina-panthers",
+      "digest": "cdd90c6d026351a4dc87375b7f3d96f7aee50e27dd98e8fcae6c069ead59e6b9",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול קרוליינה פנתרס: יאנג ומקמילן | SportWear",
+      "digest": "7a3ee8d6b1ccd147bc0985569a5c1cbd764afcbf93bb06edde87341c4de67c44",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של קרוליינה פנתרס עם השמות והמספרים של בראיס יאנג וטטאירואה מקמילן, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "c9c9b60eac13221b509731e6cdf57aba96bd7da4f2242a78a1b1ff792bf892f1",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Carolina Panthers",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Carolina Panthers jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Carolina Panthers Jerseys: Young and McMillan | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Carolina Panthers NFL jerseys of Bryce Young and Tetairoa McMillan, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "كارولينا بانثرز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات كارولينا بانثرز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان كارولينا بانثرز: يونغ وماكميلان | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان كارولينا بانثرز بأسماء وأرقام برايس يونغ وتيتايروا ماكميلان، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263534384",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "שיקגו ברס",
+      "digest": "7172908e18302374c54cf22a16f3546a25ed90f0b805b890d9a8efaed3c07d48",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של שיקגו ברס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "891657f7f31ad308d7843157b5725665ea2296c13597384b35f2017b43be95e8",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "chicago-bears",
+      "digest": "2a6436f985d9705763b3ce9ebab2e835f7772bbf428ab06e83386067d9e1f749",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול שיקגו ברס: ויליאמס ופייטון | SportWear",
+      "digest": "251e3713e0b50a80bb78b085baa44e74fd671a806f21f6dfd06f868db74d6283",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של שיקגו ברס עם השמות והמספרים של קיילב ויליאמס ווולטר פייטון, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "2419da0d8a7fcb1c9212004872a115cf1df7324e21222c529650613aeab31230",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Chicago Bears",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Chicago Bears jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Chicago Bears Jerseys: Williams and Payton | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Chicago Bears NFL jerseys of Caleb Williams, Walter Payton and Rome Odunze, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "شيكاغو بيرز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات شيكاغو بيرز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان شيكاغو بيرز: كاليب ويليامز ووالتر بايتون | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان شيكاغو بيرز بأسماء وأرقام كاليب ويليامز ووالتر بايتون، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263567152",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "סינסינטי בנגלס",
+      "digest": "c4f698b93967d3d4c8d42def5f6b0b17424f3499ad9f6652a27339b6284e8d8f",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של סינסינטי בנגלס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "3e925eb35fdf4628378d62eff0eba753a4f465e58dbd432133bf25d69203aa84",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "cincinnati-bengals",
+      "digest": "68eeef9665de44ce4985dca14bc9b87791ebe30e00e915469dfebd18aa3dc73f",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול סינסינטי בנגלס: בארו וצ׳ייס | SportWear",
+      "digest": "0769a88dcab32a3d88d1640d8a40a7f6fe4ba9512776c909456db205fbb85e46",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול של סינסינטי בנגלס עם השמות והמספרים של ג׳ו בארו, ג׳מאר צ׳ייס וטי היגינס, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "617c886f39d76e7e34ba802c8f3f65fc0d80aa77c747308d2543be41e1e48e8f",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Cincinnati Bengals",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Cincinnati Bengals jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Cincinnati Bengals Jerseys: Burrow and Chase | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Cincinnati Bengals NFL jerseys of Joe Burrow, Ja'Marr Chase and Tee Higgins, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "سينسيناتي بنغالز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات سينسيناتي بنغالز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان سينسيناتي بنغالز: جو بورو وجامار تشيس | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان سينسيناتي بنغالز بأسماء وأرقام جو بورو وجامار تشيس وتي هيغينز، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263599920",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "קליבלנד בראונס",
+      "digest": "f3e7593f3f816e561a67dcbda1ae3838f6e95fd16de533216c4e23343827bb3c",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של קליבלנד בראונס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "bde7fa8bf1a9807d9e5272023ad579af58f775dd6b40b95f1ed9adea567e3c18",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "cleveland-browns",
+      "digest": "05a32668123bbe1322b351bee5e3f9bdd206204df5a81f6eda86f12fb43cc1df",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול קליבלנד בראונס: גארט וסנדרס | SportWear",
+      "digest": "0856229011ab5599a360c9962e2d06cde9a48fca979f684d3187472a1e696fcf",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של קליבלנד בראונס עם השמות והמספרים של מיילס גארט ושדור סנדרס, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "a107e9e67063efda396751905e704a417ef153aa3531c2bb4710e6d5a1c941cb",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Cleveland Browns",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Cleveland Browns jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Cleveland Browns Jerseys: Garrett and Sanders | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Cleveland Browns jerseys of Myles Garrett, Shedeur Sanders and Quinshon Judkins, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "كليفلاند براونز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات كليفلاند براونز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان كليفلاند براونز: مايلز غاريت وشيدور ساندرز | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان كليفلاند براونز بأسماء وأرقام مايلز غاريت وشيدور ساندرز، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263632688",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "דאלאס קאובויס",
+      "digest": "f58949023b62d27a36681848e768eaed2e2e6d9db86c1f51ed0d7f805c000c2f",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של דאלאס קאובויס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "a43e0823012ec6d6ca274fcd78691fa8dc6f20f691bd0c6401df81786127494d",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "dallas-cowboys",
+      "digest": "1faecc8f0dd1f04669267b9c3586936aaa7c8358beabb3406d4ebf539f8bf209",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול דאלאס קאובויס: לאמב ופרסקוט | SportWear",
+      "digest": "414de7467d447c345e9fbf4165cd39b4cb0f952618fe608b2be8b061d80d7635",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של דאלאס קאובויס עם השמות והמספרים של סי די לאמב ודאק פרסקוט, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "bff35be8833e7ed058d7301199bfb56b014865cdccfd685136fb4e5a6337f6ff",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Dallas Cowboys",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Dallas Cowboys jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Dallas Cowboys Jerseys: Lamb and Prescott | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Dallas Cowboys NFL jerseys of CeeDee Lamb, Dak Prescott and George Pickens, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "دالاس كاوبويز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات دالاس كاوبويز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان دالاس كاوبويز: سي دي لامب وداك بريسكوت | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان دالاس كاوبويز بأسماء وأرقام سي دي لامب وداك بريسكوت وجورج بيكنز، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263665456",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "דנבר ברונקוס",
+      "digest": "24355d5d3ced2ed39f3ab1d3f8d709d0c6f7f5eea6e6110da04b966fd84e43b3",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של דנבר ברונקוס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "d9674c6ebd921b529622bdbf08e7242af05698b2f90550568d2699b5d680767f",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "denver-broncos",
+      "digest": "46bea36735e8dae5bf61395488de3397d237f7460549e05455db4dfafc1b3016",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול דנבר ברונקוס: ניקס וסרטיין | SportWear",
+      "digest": "b8d47912ce95c663b7e084ae1d97d376c463fcb14ddc1b12c99013d687629771",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של דנבר ברונקוס עם השמות והמספרים של בו ניקס ופטריק סרטיין השני, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "3e689edc913937bc19051bdbb70d421896a7b53832666bb481b864b635d449a5",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Denver Broncos",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Denver Broncos jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Denver Broncos Jerseys: Nix and Surtain | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Denver Broncos NFL jerseys of Bo Nix, Patrick Surtain II and Jaylen Waddle, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "دنفر برونكوز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات دنفر برونكوز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان دنفر برونكوز: نيكس وسورتين | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان دنفر برونكوز بأسماء وأرقام بو نيكس وباتريك سورتين الثاني، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263698224",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "דטרויט ליונס",
+      "digest": "c2f5d77599377f0deb809b6b669ea17402dfff5c02b57b4f007e3a6e4720dee6",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של דטרויט ליונס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "71e2310089ef30491a7739573706c7dfa4d8c7ec99cc1993716f517aab9a0be6",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "detroit-lions",
+      "digest": "5e2a97d2b5191f712f3d634eb35729ea9d6d34c3b1453557cdbbaf4fe336b865",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול דטרויט ליונס: סנט בראון וגיבס | SportWear",
+      "digest": "c4e72ab831192f7bd194df7a75100bd9062d566d4aa54065e1045d95a4ba894a",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של דטרויט ליונס עם השמות והמספרים של אמון-רה סנט בראון וג׳מיר גיבס, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "2ec84a1d95cf0f4b953fc7617668171ad0c0bc582f4f52ffddb25e10f9cf0587",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Detroit Lions",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Detroit Lions jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Detroit Lions Jerseys: St. Brown and Gibbs | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Detroit Lions NFL jerseys of Amon-Ra St. Brown, Jahmyr Gibbs and Jared Goff, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "ديترويت لايونز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات ديترويت لايونز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان ديترويت لايونز: سانت براون وغيبس | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان ديترويت لايونز بأسماء وأرقام أمون-رع سانت براون وجامير غيبس، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263730992",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "גרין ביי פאקרס",
+      "digest": "cc3e7695e50654c314c1f05477447480362be99c7f3178a2f1cd793598801de6",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של גרין ביי פאקרס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "7ce7c61d695d248751f28de1cc101e8dc6be542316ff5e3ff194b2ac32067c5c",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "green-bay-packers",
+      "digest": "2887d00c7b861b724f35b351ef354d31a57955dde2f7a7b35dcbca9cb9135531",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול גרין ביי פאקרס: לאב ופרסונס | SportWear",
+      "digest": "03e99c09dc496619e903feb3e61d883a2a6187208ef6e32d0b37e3fe3103b786",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של גרין ביי פאקרס עם השמות והמספרים של ג׳ורדן לאב ומייקה פרסונס, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "bff88f57056c32db918f266fbe24dc5fa634949c23c34870d81cea320fb652a5",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Green Bay Packers",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Green Bay Packers jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Green Bay Packers Jerseys: Love and Parsons | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Green Bay Packers NFL jerseys of Jordan Love, Micah Parsons and Josh Jacobs, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "غرين باي باكرز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات غرين باي باكرز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان غرين باي باكرز: جوردان لوف وميكاه بارسونز | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان غرين باي باكرز بأسماء وأرقام جوردان لوف وميكاه بارسونز، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263763760",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "יוסטון טקסאנס",
+      "digest": "2ac9cbc99de18762570d46a8d07493abe57bea639a19b1ba6e49f2530bb45c3f",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של יוסטון טקסאנס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "3da26bc6625718c0b0df42d72725a0a22c26c49449439049924c90ea202f8e93",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "houston-texans",
+      "digest": "3f7a0582979b33888afc5c72709262c9ae0475eb3e537c1c530b5dd921396ed9",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול יוסטון טקסאנס: סי ג׳יי סטראוד | SportWear",
+      "digest": "540e2ac4e9459e68d3e255a88eb5c4d8d3e439b4ab8bd8b6920366b79e241654",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של יוסטון טקסאנס עם השמות והמספרים של סי ג׳יי סטראוד וניקו קולינס, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "14cd8e4d5ff511ae4f9fd00a34b0d59fbcacc9240ab16dd54786506e5844a8a1",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Houston Texans",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Houston Texans jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Houston Texans Jerseys: C.J. Stroud | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Houston Texans NFL jerseys of C.J. Stroud, Nico Collins and Will Anderson Jr., also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "هيوستن تكسانز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات هيوستن تكسانز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان هيوستن تكسانز: سي جي سترود | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان هيوستن تكسانز بأسماء وأرقام سي جي سترود ونيكو كولينز، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263796528",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "אינדיאנפוליס קולטס",
+      "digest": "786eb230505118ee78a530b3a9229053e7f2823a05adf7cfe64875c2ddbdfa2b",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של אינדיאנפוליס קולטס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "ef95c2f33d2cdd9cd307c91dbb0a8c6fb106f44f23e50142efc312cfaf4b853d",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "indianapolis-colts",
+      "digest": "cdcdcae3f6a461711a9a8d0204dd43d9a6da4cc21f8604f0b045a2eb354ccb0c",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול אינדיאנפוליס קולטס: ג׳ונתן טיילור | SportWear",
+      "digest": "85035ddd27dbe44284d89af25ed632131a4a309df90a10528ee7bde8c80d40ef",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול של אינדיאנפוליס קולטס עם השמות והמספרים של ג׳ונתן טיילור ודניאל ג׳ונס, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "2185d278542e446b86adb6458f8d96ffdb6e125931167b09f1cec32b1de6ab07",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Indianapolis Colts",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Indianapolis Colts jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Indianapolis Colts Jerseys: Jonathan Taylor | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Indianapolis Colts jerseys of Jonathan Taylor, Daniel Jones and Tyler Warren, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "إنديانابوليس كولتس",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات إنديانابوليس كولتس في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان إنديانابوليس كولتس: جوناثان تايلور | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان إنديانابوليس كولتس بأسماء وأرقام جوناثان تايلور ودانيال جونز، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263829296",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "ג׳קסונוויל ג׳גוארס",
+      "digest": "75d427d0ffcaadaaf37a5308c4e0ff7b19c6aefec7d8ce8a4033db156f2f4182",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של ג׳קסונוויל ג׳גוארס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "3003d6fb29392f405e5616e028cebeb079e7d162bb34e6b54fc534a7e7a272f1",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "jacksonville-jaguars",
+      "digest": "d51f192805aa8ab2cdfe6531becbdbfeaef54ce68c73636c19979ebfb8447b1c",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול ג׳קסונוויל ג׳גוארס: האנטר ולורנס | SportWear",
+      "digest": "93c1b29d2ce657c08e7e85e5678822822399e9850c0af7bd6a2f30a9fb918142",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול של ג׳קסונוויל ג׳גוארס עם השמות והמספרים של טרוויס האנטר וטרבור לורנס, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "ec9f9bb3873a9f9931349bfd29f0d12e20e46c6b7ab75df29669b825851ebb78",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Jacksonville Jaguars",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Jacksonville Jaguars jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Jacksonville Jaguars Jerseys: Hunter | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Jacksonville Jaguars NFL jerseys of Travis Hunter and Trevor Lawrence, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "جاكسونفيل جاغوارز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات جاكسونفيل جاغوارز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان جاكسونفيل جاغوارز: هانتر ولورانس | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان جاكسونفيل جاغوارز بأسماء وأرقام ترافيس هانتر وتريفور لورانس، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263862064",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "קנזס סיטי צ׳יפס",
+      "digest": "f363fe407216d90aa58c8e4fe199b969ffeb15d5982c05ffb1b7453a04d9d3a2",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של קנזס סיטי צ׳יפס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "d95ada45616a9bc84317d8460a728328fbdaccd4ae145d7e3868f3f7fbe82129",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "kansas-city-chiefs",
+      "digest": "d978bb7be0cc5794b986b21bd39a18ec7f1f755e2973155f786b49db67b64430",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול קנזס סיטי צ׳יפס: מהומס וקלסי | SportWear",
+      "digest": "2a2c3ff1fc690a9eda6290583d60122b98941733a7e7339ca8271fdb847b53f7",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של קנזס סיטי צ׳יפס עם השמות והמספרים של פטריק מהומס וטרוויס קלסי, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "454e4fab536ea06d0915f8a371242f95782e29e29bc3dfd02c4c391a285cad9c",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Kansas City Chiefs",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Kansas City Chiefs jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Kansas City Chiefs Jerseys: Mahomes and Kelce | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Kansas City Chiefs jerseys of Patrick Mahomes, Travis Kelce and Xavier Worthy, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "كانساس سيتي تشيفز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات كانساس سيتي تشيفز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان كانساس سيتي تشيفز: ماهومز وكيلسي | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان كانساس سيتي تشيفز بأسماء وأرقام باتريك ماهومز وترافيس كيلسي، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263894832",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "לאס וגאס ריידרס",
+      "digest": "54ae55c350cb8c97ffc33e9776f29bf9af8b20de0c1318b749aab6d2eb0fcb6d",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של לאס וגאס ריידרס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "68cedcc2bf93fcb79c38ebd553b2c14265e435373f43484e00f8aecbfbe9a5c2",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "las-vegas-raiders",
+      "digest": "c1802c19689fec2e2eb4a4a10f9b39773f3a145bd555c8b7d1107260f4667825",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול לאס וגאס ריידרס: ג׳נטי ובאוורס | SportWear",
+      "digest": "9bee0db94b7f7bcda4ccba0940482257a8cd03dbf07f7b53e5b2419082ebb3b1",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של לאס וגאס ריידרס עם השמות והמספרים של אשטון ג׳נטי וברוק באוורס, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "a7ac87ddc246ae6a4bb82626e6379a48bea9a741067f0662b40c17959ba2c9df",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Las Vegas Raiders",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Las Vegas Raiders jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Las Vegas Raiders Jerseys: Jeanty and Bowers | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Las Vegas Raiders NFL jerseys of Ashton Jeanty, Brock Bowers and Maxx Crosby, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "لاس فيغاس رايدرز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات لاس فيغاس رايدرز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان لاس فيغاس رايدرز: آشتون جينتي وبروك باورز | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان لاس فيغاس رايدرز بأسماء وأرقام آشتون جينتي وبروك باورز، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263927600",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "לוס אנג׳לס צ׳ארג׳רס",
+      "digest": "0b33d90ae7dcf94daacf80b2a22fd4f13bdbbc2748f74e05074fc4f59904493e",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של לוס אנג׳לס צ׳ארג׳רס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "50d7b5b1408b11126ddfdca0a33bb6d089deddd1bf7ec7a03e1b49811746f46a",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "los-angeles-chargers",
+      "digest": "4e9efa077ae9914501105dc22b3b9e82e58f3401c719004f32082d8d8339da99",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול לוס אנג׳לס צ׳ארג׳רס: הרברט ומקונקי | SportWear",
+      "digest": "aa9b22d6cda7481541066a2be6f6b00001205e52b3d0b7d994b720d22e642c57",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול של לוס אנג׳לס צ׳ארג׳רס עם השמות והמספרים של ג׳סטין הרברט ולאד מקונקי, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "e87801085a7d2d58d60dcf011d9d64921df0f60cf34b79657fe2940453ebeb33",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Los Angeles Chargers",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Los Angeles Chargers jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Los Angeles Chargers Jerseys: Herbert | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Los Angeles Chargers NFL jerseys of Justin Herbert and Ladd McConkey, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "لوس أنجلوس تشارجرز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات لوس أنجلوس تشارجرز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان لوس أنجلوس تشارجرز: هيربرت وماكونكي | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان لوس أنجلوس تشارجرز بأسماء وأرقام جاستن هيربرت ولاد ماكونكي، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263960368",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "לוס אנג׳לס ראמס",
+      "digest": "fb33e8534346d64ba32324042ed226e72e13b627055e4f87d75b86065480060f",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של לוס אנג׳לס ראמס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "3db7af2a5aad03ca1b7bfcae4172a84e65e3f49af50bde589d5fffe6a2acf93e",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "los-angeles-rams",
+      "digest": "49ffd40503f6f4c9a2b19a1ee4176491ea9ac815b89cb96e40f64fa0b8901738",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול לוס אנג׳לס ראמס: נקואה וסטאפורד | SportWear",
+      "digest": "c9244d136016ff2a9764b0fc4c27527c69dec7c46b985b0463e4c33312d80ea0",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של לוס אנג׳לס ראמס עם השמות והמספרים של פוקה נקואה ומת׳יו סטאפורד, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "4e96d7f24e5ea65dbc81aa59cd5555fcc98fe7129755fb34cff926490e3a4f14",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Los Angeles Rams",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Los Angeles Rams jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Los Angeles Rams Jerseys: Nacua and Stafford | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Los Angeles Rams NFL jerseys of Puka Nacua, Matthew Stafford and Aaron Donald, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "لوس أنجلوس رامز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات لوس أنجلوس رامز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان لوس أنجلوس رامز: بوكا ناكوا وماثيو ستافورد | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان لوس أنجلوس رامز بأسماء وأرقام بوكا ناكوا وماثيو ستافورد، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513263993136",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "מיאמי דולפינס",
+      "digest": "ec4a9d43b3219e1a34963c055bff5a56323eefc01deabe04089245f6768dba48",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של מיאמי דולפינס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "53c6e360128fd5f13a2177f30b7d9fe27ccc52e9940e1e4add4f0c11aae934ec",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "miami-dolphins",
+      "digest": "098478d22f3e9f4bd861dd93b71510cc6a20999bfff38de900d68590640a915a",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול מיאמי דולפינס: אשיין ומרינו | SportWear",
+      "digest": "d89a86cdf747c1c569cbe7e8b53a33a4013744dd36c692c13eec6be88fbb8197",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של מיאמי דולפינס עם השמות והמספרים של דה׳וון אשיין ודן מרינו, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "60df09675a3b9e37013a489b1c0caf9aaea72d21d8136d365532c9700a9b333a",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Miami Dolphins",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Miami Dolphins jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Miami Dolphins Jerseys: Achane and Marino | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Miami Dolphins NFL jerseys of De'Von Achane, Dan Marino and Malik Willis, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "ميامي دولفينز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات ميامي دولفينز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان ميامي دولفينز: ديفون أشين ودان مارينو | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان ميامي دولفينز بأسماء وأرقام ديفون أشين ودان مارينو ومالك ويليس، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513264025904",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "מינסוטה ויקינגס",
+      "digest": "73527d6a8618bbd12858665c9829b5408f88cdaa13f5e04a2333937b9918f098",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של מינסוטה ויקינגס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "ae8d73091b5e1b0782ebdf1ed81abb8ca3ef5d8f9989ad634a148fea13582411",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "minnesota-vikings",
+      "digest": "3338cc21e623e70a2a0b915d0df3d9c8a1c8de6a68111d110d6257d67eb15cc6",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול מינסוטה ויקינגס: ג׳פרסון ומקארתי | SportWear",
+      "digest": "84a804f6e9ad3bc418cdc6626a4d07447a1175a2b836d29ba602b165179204cc",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של מינסוטה ויקינגס עם השמות והמספרים של ג׳סטין ג׳פרסון, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "1ff8a98bcf96356a3696eb5f603eba6fcd6a0af93180fee27b89eda365b5507a",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Minnesota Vikings",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Minnesota Vikings jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Minnesota Vikings Jerseys: Jefferson | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Minnesota Vikings jerseys of Justin Jefferson, J.J. McCarthy and Jordan Addison, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "مينيسوتا فايكنغز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات مينيسوتا فايكنغز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان مينيسوتا فايكنغز: جيفرسون ومكارثي | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان مينيسوتا فايكنغز بأسماء وأرقام جاستن جيفرسون وجي جي مكارثي، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513264124208",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "ניו אינגלנד פטריוטס",
+      "digest": "5f422cb0b01600318903437794ab89a69a66bb606ec8c6e6a8b4a44ff7ea0957",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של ניו אינגלנד פטריוטס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "b896df2252a5287f16f134a0b4a2b6487b190aefc971af50bf7ebc81cd4979b6",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "new-england-patriots",
+      "digest": "8263d974bdf0e980b7a6a92d2b144384691fcdbf5e0384ebc4509540f94125fd",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול ניו אינגלנד פטריוטס: מיי ובריידי | SportWear",
+      "digest": "4402740e9470c58bff0923ffe9bf243bad351b12cbce9484e2ab8d09d73963cb",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של ניו אינגלנד פטריוטס עם השמות והמספרים של דרייק מיי וטום בריידי, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "d688e91975fa13f9d90c86c7488f241e7fa07d89112fb5e1890cdef56dfbe1f1",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "New England Patriots",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>New England Patriots jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "New England Patriots Jerseys: Maye and Brady | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "New England Patriots jerseys of Drake Maye, Tom Brady and Christian Gonzalez, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "نيو إنجلاند باتريوتس",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات نيو إنجلاند باتريوتس في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان نيو إنجلاند باتريوتس: دريك ماي وتوم برادي | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان نيو إنجلاند باتريوتس بأسماء وأرقام دريك ماي وتوم برادي، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513264156976",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "ניו אורלינס סיינטס",
+      "digest": "72c2146133e2e9d8d3e8d914bcb54973eee97b38cea25fd2c89308714d202f2b",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של ניו אורלינס סיינטס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "2e3a99f3710cfa2734374f7189515bc8d3a238a19c8f6d85e6b045e4bda198df",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "new-orleans-saints",
+      "digest": "f46f76a8acc0408c73d1ecb408fab805bc97f9baea94153628c03a89ae7dcd76",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול ניו אורלינס סיינטס: קמארה ואולב | SportWear",
+      "digest": "5a3bbbb68f485680bb8857aaa0067cbd10ebd4c59148648b43dedb358e660baf",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של ניו אורלינס סיינטס עם השמות והמספרים של אלווין קמארה וכריס אולב, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "8c734c2b08fa40da02bd67450f148028b6033a9bdf0bb691638c3f7456050dbb",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "New Orleans Saints",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>New Orleans Saints jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "New Orleans Saints Jerseys: Kamara and Olave | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "New Orleans Saints NFL jerseys of Alvin Kamara, Chris Olave and Drew Brees, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "نيو أورلينز سينتس",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات نيو أورلينز سينتس في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان نيو أورلينز سينتس: كامارا وأولاف | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان نيو أورلينز سينتس بأسماء وأرقام ألفين كامارا وكريس أولاف، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513264189744",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "ניו יורק ג׳איינטס",
+      "digest": "29e9cc97420a930c2b7127119d78ef69b35abef152f62cc1b15f8dc4a2339ccc",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של ניו יורק ג׳איינטס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "6277ab262d426212cbe3f7938b9c3d07cf63faa3f39a348a35247da002b37476",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "new-york-giants",
+      "digest": "1f7923f2fdee1cc600c375c0cda8690a6bcfd0b0d79aeeefc2e8571bee31c62e",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול ניו יורק ג׳איינטס: נייברס ודארט | SportWear",
+      "digest": "047a8527a3f56d269b1b8dca1c5a94df0e9ae82ddbaf20df6b4f6514d9bca607",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של ניו יורק ג׳איינטס עם השמות והמספרים של מאליק נייברס וג׳קסון דארט, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "10c0d870aa5bcd33cb46c8a3852647fde209b039f1e1d5e389ce2565e0308107",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "New York Giants",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>New York Giants jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "New York Giants Jerseys: Nabers and Dart | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "New York Giants NFL jerseys of Malik Nabers, Jaxson Dart and Abdul Carter, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "نيويورك جاينتس",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات نيويورك جاينتس في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان نيويورك جاينتس: مالك نايبرز وجاكسون دارت | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان نيويورك جاينتس بأسماء وأرقام مالك نايبرز وجاكسون دارت، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513264222512",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "ניו יורק ג׳טס",
+      "digest": "65c50a26fff6deb13b779c75456674149901d498fd2c42d1061e1bab1ea46c37",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של ניו יורק ג׳טס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "40ab7282046c8a93baadd0432b71b7f87f55e01d21a6d45f60f8a190544fed8e",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "new-york-jets",
+      "digest": "ee3b76f44a20b73404b70fb67f590229ece0c8960f104e707983a5348ff61cfb",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול ניו יורק ג׳טס: גארט וילסון | SportWear",
+      "digest": "89c0b6e295cd3ea26dd8c32ea5bdb27bdefabb56d50bfc49720501ea7fc00289",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של ניו יורק ג׳טס עם השמות והמספרים של גארט וילסון ובריס הול, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "d9e4387f2fa74d9923ab25ec0e97fbce0712c5a69ecc03a8dc3bc51acdc3e470",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "New York Jets",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>New York Jets jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "New York Jets Jerseys: Garrett Wilson | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "New York Jets NFL jerseys of Garrett Wilson, Breece Hall and Justin Fields, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "نيويورك جتس",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات نيويورك جتس في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان نيويورك جتس: غاريت ويلسون | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان نيويورك جتس بأسماء وأرقام غاريت ويلسون وبريس هول وجاستن فيلدز، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513264255280",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "פילדלפיה איגלס",
+      "digest": "0c07aa7101350a9fd16b3c891975cc3acdef3f881ee6032b86c50f66c16c5874",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של פילדלפיה איגלס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "f3a5d8236af68f10505791fdd5e3512088e72a5fc24e1fb3ed7c02bed6ea181f",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "philadelphia-eagles",
+      "digest": "f9912abaf0b09f7c1f2cd7c7dcc824ae522fa9f1aad8e034d555ab380b613aef",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול פילדלפיה איגלס: הרטס ובארקלי | SportWear",
+      "digest": "8fb7cae40f91c5eca63e1538c0a6e19ced7f830cbbe679f2392dc8b9011a59cf",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של פילדלפיה איגלס עם השמות והמספרים של ג׳יילן הרטס וסקוואן בארקלי, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "d2da1bd88718636be6a0ab4bd8d226fdbbeef8a566312bdfe51d3df45f3200a6",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Philadelphia Eagles",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Philadelphia Eagles jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Philadelphia Eagles Jerseys: Hurts and Barkley | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Philadelphia Eagles NFL jerseys of Jalen Hurts, Saquon Barkley and A.J. Brown, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "فيلادلفيا إيغلز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات فيلادلفيا إيغلز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان فيلادلفيا إيغلز: هيرتس وباركلي | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان فيلادلفيا إيغلز بأسماء وأرقام جالين هيرتس وساكوان باركلي، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513264288048",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "פיטסבורג סטילרס",
+      "digest": "990cbecc8478b562a5956c349b5b49c3c554a1d80b46ed19ed8d8330afc6ee17",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של פיטסבורג סטילרס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "2b291078f2fa9ce756e9be95a28ebc3377695e1fcab526e1daf95e50262d7002",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "pittsburgh-steelers",
+      "digest": "27ac08ea2371342105139e367d7ae05ccabbffc2b7fd7d4e6a89bb2ff42f557b",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול פיטסבורג סטילרס: וואט ומטקאלף | SportWear",
+      "digest": "8fe9dd45cf7c17f39241155cee154baf04ea6f3f2edcb4d0d4247149d9b2a848",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של פיטסבורג סטילרס עם השמות והמספרים של טי ג׳יי וואט ודי קיי מטקאלף, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "377dd94260f873dba9a268e83c6c1f15015a32f6066f7506500302f9f603840e",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Pittsburgh Steelers",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Pittsburgh Steelers jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Pittsburgh Steelers Jerseys: Watt and Metcalf | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Pittsburgh Steelers NFL jerseys of T.J. Watt, DK Metcalf and Aaron Rodgers, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "بيتسبرغ ستيلرز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات بيتسبرغ ستيلرز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان بيتسبرغ ستيلرز: تي جي وات ودي كي ميتكالف | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان بيتسبرغ ستيلرز بأسماء وأرقام تي جي وات ودي كي ميتكالف، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513264320816",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "סן פרנסיסקו 49׳",
+      "digest": "87906a94b741a2a6268dfc599e233a75de6f4c2367be6f36c0663881821a4603",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של סן פרנסיסקו 49׳ באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "f2f859b38994eee1bc4c2e44f2b20ea5dfdafe09bc7d53ff8baa64d526434b45",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "san-francisco-49ers",
+      "digest": "571b9fb0e58a58f7a159c1b8aacbbd7492abf851d8ad9f83674bafaec9d8ba06",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול סן פרנסיסקו 49׳: פרדי ומקפרי | SportWear",
+      "digest": "493d819f9ceb62c142d87a5f3e5740252786efb3e3dde1e0dc8626cc9fa108e4",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של סן פרנסיסקו 49׳ עם השמות והמספרים של ברוק פרדי וכריסטיאן מקפרי, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "ba8e775dddad9d3766215810096f42c7b73fa636b1da4ebdea9994f38d20110a",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "San Francisco 49ers",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>San Francisco 49ers jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "San Francisco 49ers Jerseys: Purdy and McCaffrey | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "San Francisco 49ers NFL jerseys of Brock Purdy and Christian McCaffrey, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "سان فرانسيسكو فورتي ناينرز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات سان فرانسيسكو فورتي ناينرز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان سان فرانسيسكو فورتي ناينرز: بوردي ومكافري | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان سان فرانسيسكو فورتي ناينرز بأسماء وأرقام بروك بوردي، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513264353584",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "סיאטל סיהוקס",
+      "digest": "449937eee54a47bfb9dbdbe6820565a0016fe25b5f28b0503f10207024b3d18e",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של סיאטל סיהוקס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "1379d5e7e441d383827f3e2001594889c7b845b48da7cb46c60e2288cc7c1268",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "seattle-seahawks",
+      "digest": "4b5b90c1d76872034e37c5289253757658f88c78ec4af71fb85b8a598546b5d8",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות סיאטל סיהוקס: סמית׳-ניג׳בה ודארנולד | SportWear",
+      "digest": "3d8e48432a2dea4c60e7c7e0c6d94fbe99d37efacd50ac0083ce9edb0f3bface",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול של סיאטל סיהוקס עם השמות והמספרים של ג׳קסון סמית׳-ניג׳בה וסם דארנולד, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "b99016a121dee1a3fe72f392b226457db6a1baab7665f53481adcf024cb96b70",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Seattle Seahawks",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Seattle Seahawks jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Seattle Seahawks Jerseys: Smith-Njigba | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Seattle Seahawks NFL jerseys of Jaxon Smith-Njigba and Sam Darnold, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "سياتل سيهوكس",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات سياتل سيهوكس في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان سياتل سيهوكس: سميث-نجيبا ودارنولد | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان سياتل سيهوكس بأسماء وأرقام جاكسون سميث-نجيبا وسام دارنولد، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513264386352",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "טמפה ביי באקנירס",
+      "digest": "11cf218404bc9a110ead50dc86dc6806a2bb4ed343bc298b3be51345c6f82acd",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של טמפה ביי באקנירס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "37744dd4e44974a20e1bea25927ffed4ac70b8229020952e3170d96be32f856f",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "tampa-bay-buccaneers",
+      "digest": "7a066f4bb380dfbb8b73f01499816ff3517080933113d7ec5e1016cad3c56973",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול טמפה ביי באקנירס: מייפילד ובריידי | SportWear",
+      "digest": "f9965c6a38a5f15f8d68f24cf2a4bdb731c0f1339219b742f122066ee56e0f8d",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של טמפה ביי באקנירס עם השמות והמספרים של בייקר מייפילד וטום בריידי, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "ea65ea9c6d8a693f53e71020f2fa50c51c478bc587de997efe35eb7f582df651",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Tampa Bay Buccaneers",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Tampa Bay Buccaneers jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Tampa Bay Buccaneers Jerseys: Mayfield and Brady | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Tampa Bay Buccaneers NFL jerseys of Baker Mayfield, Tom Brady and Emeka Egbuka, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "تامبا باي بوكانيرز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات تامبا باي بوكانيرز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان تامبا باي بوكانيرز: مايفيلد وبرادي | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان تامبا باي بوكانيرز بأسماء وأرقام بيكر مايفيلد وتوم برادي، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513264419120",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "טנסי טייטאנס",
+      "digest": "78d4fc14ea7486b3d4d479b2f0cbe6c55daee4e3fea51fb5bfed69610285a762",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של טנסי טייטאנס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "65b6c2e388348896465a9dbca110504c96a3be8034f001d8d7990a0634785475",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "tennessee-titans",
+      "digest": "cf4789be8d98711072c70bd7b1269b990bc2c58cd659bf6a854e89fe6351566a",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול טנסי טייטאנס: קאם וורד | SportWear",
+      "digest": "d22e9b16858782cb392b2d9402153d4aa3ea43c57e6ea80959f1909b81d5ab8a",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול של טנסי טייטאנס עם השמות והמספרים של קאם וורד וג׳פרי סימונס, כולל רטרו, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "762ef052da1b714f5d1efaef19cce79dccfc1550ac02e9ddf757f54b98aed90e",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Tennessee Titans",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Tennessee Titans jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Tennessee Titans Jerseys: Cam Ward | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Tennessee Titans NFL jerseys of Cam Ward and Jeffery Simmons, including retro, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "تينيسي تايتنز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات تينيسي تايتنز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان تينيسي تايتنز: كام وارد | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان تينيسي تايتنز بأسماء وأرقام كام وارد وجيفري سيمونز، ومنها ريترو، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/513264451888",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "וושינגטון קומנדרס",
+      "digest": "51e003cb8595fca33dc068b909996c51025db08cf6f0672f73e2c74d930404be",
+      "locale": "he"
+     },
+     {
+      "key": "body_html",
+      "value": "<p>חולצות וקפוצ׳ונים של וושינגטון קומנדרס באתר. משלוח חינם עד הבית, עד 10 ימי עסקים.</p>",
+      "digest": "0e10342fa206a3e2d6d100f48f1fedd8972521fde599f6a05c60326d60e269fb",
+      "locale": "he"
+     },
+     {
+      "key": "handle",
+      "value": "washington-commanders",
+      "digest": "3233859df3fe1ab9a00c7a564f2edf38bf14610efd3f40186e8659afaa66230d",
+      "locale": "he"
+     },
+     {
+      "key": "meta_title",
+      "value": "חולצות פוטבול וושינגטון קומנדרס: ג׳יידן דניאלס | SportWear",
+      "digest": "55a9cdc21b323e8c3a151fff53eea361c2fafaac163cb1ada31b6611be3bbd15",
+      "locale": "he"
+     },
+     {
+      "key": "meta_description",
+      "value": "חולצות פוטבול NFL של וושינגטון קומנדרס עם השמות והמספרים של ג׳יידן דניאלס, כולל רטרו, וגם במידות ילדים. משלוח חינם לכל הארץ, עד 10 ימי עסקים, והחזרה עד 45 יום.",
+      "digest": "f960f399e3ede332ec2a8a5dea1b8eb73cff22a4f7f095b1a8aeaf891ac897d6",
+      "locale": "he"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Washington Commanders",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>Washington Commanders jerseys and hoodies in our store. Free home delivery within 10 business days.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "Washington Commanders Jerseys: Jayden Daniels | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "Washington Commanders NFL jerseys of Jayden Daniels, including retro, also in kids' sizes. Free delivery in Israel, 10 business days, 45-day returns.",
+      "outdated": false
+     }
+    ],
+    "ar": [
+     {
+      "key": "title",
+      "value": "واشنطن كوماندرز",
+      "outdated": false
+     },
+     {
+      "key": "body_html",
+      "value": "<p>قمصان وهوديات واشنطن كوماندرز في متجرنا. توصيل مجاني إلى المنزل خلال 10 أيام عمل.</p>",
+      "outdated": false
+     },
+     {
+      "key": "meta_title",
+      "value": "قمصان واشنطن كوماندرز: جايدن دانيلز | SportWear",
+      "outdated": false
+     },
+     {
+      "key": "meta_description",
+      "value": "قمصان واشنطن كوماندرز بأسماء وأرقام جايدن دانيلز، ومنها ريترو، وبمقاسات الأطفال أيضًا. توصيل مجاني داخل إسرائيل خلال 10 أيام عمل وإرجاع خلال 45 يومًا.",
+      "outdated": false
+     }
+    ]
+   }
+  ]
+ },
+ "theme": "size_guide.kids_note and the sizes FAQ answer: kids hoodies -> kids NFL jerseys (S-XL), he/en/ar; uploaded to the unpublished copy 191085576496 only",
+ "to_undo": "republish the 4 collections, delete the 4 redirects, restore menus and texts from the before values"
+}
