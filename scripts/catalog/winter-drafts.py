@@ -162,7 +162,8 @@ def _token(refresh=False):
     r = json.loads(urllib.request.urlopen(urllib.request.Request(f'https://{SHOP}/admin/oauth/access_token', data=body), timeout=60).read())
     r['obtained'] = int(time.time())
     tmp = path + f'.{os.getpid()}.tmp'
-    with open(tmp, 'w') as fh:
+    fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)  # owner-only: it holds the access token
+    with os.fdopen(fd, 'w') as fh:
         json.dump(r, fh)
     os.replace(tmp, path)
     return r['access_token']
