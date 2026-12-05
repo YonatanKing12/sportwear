@@ -4,7 +4,7 @@
 
   @param {image} image - Image, or media.preview_image; blank renders a placeholder illustration
   @param {string} [sizes] - The sizes attribute (default '100vw'). Always pass a real value.
-  @param {string} [widths] - Comma-separated srcset widths (default '360, 540, 720, 1080, 1440, 1920')
+  @param {string} [widths] - Comma-separated srcset widths (default '360, 540, 720, 1080, 1440, 1920'). Widths above 2048 are dropped: the store never serves a photo larger than 2048 px (image protection, 2026-11-30)
   @param {string} [loading] - 'lazy' (default) or 'eager'
   @param {string} [fetchpriority] - 'auto' (default) or 'high'
   @param {boolean} [preload] - Send a preload Link header (LCP image only)
@@ -20,6 +20,15 @@
 {%- liquid
   assign img_sizes = sizes | default: '100vw'
   assign img_widths = widths | default: '360, 540, 720, 1080, 1440, 1920'
+  assign capped_widths = ''
+  assign width_list = img_widths | remove: ' ' | split: ','
+  for w in width_list
+    assign width_number = w | plus: 0
+    if width_number <= 2048
+      assign capped_widths = capped_widths | append: ',' | append: w
+    endif
+  endfor
+  assign img_widths = capped_widths | remove_first: ','
   assign img_loading = loading | default: 'lazy'
   assign img_priority = fetchpriority | default: 'auto'
   assign img_class = class | default: ''

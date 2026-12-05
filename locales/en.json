@@ -229,7 +229,8 @@
       "form_email_html": "To cancel a purchase: use the <a href=\"{{ url }}\">form on our site</a> or email <a href=\"mailto:{{ email }}\" dir=\"ltr\">{{ email }}</a>. Include your full name and ID number.",
       "form_phone_html": "To cancel a purchase: use the <a href=\"{{ url }}\">form on our site</a> or call <a href=\"tel:{{ phone_href }}\" dir=\"ltr\">{{ phone }}</a>. Include your full name and ID number.",
       "form_html": "To cancel a purchase: use the <a href=\"{{ url }}\">form on our site</a>. Include your full name and ID number."
-    }
+    },
+    "rights": "All rights reserved. Do not copy images or content without permission."
   },
   "pages": {
     "form": {
@@ -1175,7 +1176,8 @@
         "theirs": "From 298 ₪",
         "theirs_note": "Jersey and shorts apart, no set price"
       }
-    }
+    },
+    "copy_source": "Source:"
   },
   "search_hints": {
     "inexact": "No exact match for \"⁨{{ terms }}⁩\". These are the closest results.",

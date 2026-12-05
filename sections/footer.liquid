@@ -2,7 +2,7 @@
   Site footer, dark brand shell by default (scheme-night). Compact, in two tiers:
   - Main: the blocks in one row on desktop (brand, menu links in a row, contact, newsletter) and the
     social links; stacked on mobile, with the menu links in two columns.
-  - Bottom: copyright, the business details line required by Israeli law and the store policies
+  - Bottom: copyright with the rights notice (no copying of photos or content), the business details line required by Israeli law and the store policies
     (with the accessibility statement link) on one side; the language switcher and payment icons on
     the other.
 {%- endcomment -%}
@@ -259,8 +259,11 @@
       <div class="footer__legal">
         {%- assign copyright_year = 'now' | date: '%Y' -%}
         <p class="footer__copyright">
-          &copy; {{ copyright_year }}
-          <bdi>{{ shop.name | escape }}</bdi>
+          <span class="footer__copyright-owner"
+            >&copy; {{ copyright_year }}
+            <bdi>{{ shop.name | escape }}</bdi>.</span
+          >
+          {{ 'footer.rights' | t }}
         </p>
         {%- if has_business -%}
           <address class="footer__business">
@@ -540,7 +543,7 @@
     font-size: var(--text-xs);
   }
 
-  .footer__copyright {
+  .footer__copyright-owner {
     white-space: nowrap;
   }
 

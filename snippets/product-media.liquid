@@ -34,7 +34,7 @@
   endif
 -%}
 {%- if media.media_type == 'image' -%}
-  <div class="product-media media-tile">
+  <div class="product-media media-tile" data-protect-media>
     {%- render 'image',
       image: media.preview_image,
       sizes: sizes,
@@ -122,6 +122,14 @@
 {% stylesheet %}
   .product-media {
     inline-size: 100%;
+  }
+
+  /* No iOS "Save image" sheet and no image dragging on product photos (assets/product-protect.js).
+     Text selection, zoom and keyboard use are untouched. */
+  [data-protect-media],
+  [data-protect-media] img {
+    -webkit-touch-callout: none;
+    -webkit-user-drag: none;
   }
 
   .product-media__zoom {

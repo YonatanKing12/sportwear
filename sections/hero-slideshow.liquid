@@ -48,7 +48,8 @@
     assign is_ltr = true
   endif
   assign track_id = 'HeroSlides-' | append: section.id
-  assign desktop_widths = '750,1100,1500,1920,2560,2880' | split: ','
+  # Up to 2048 px: the store never serves a photo larger than that (image protection, 2026-11-30).
+  assign desktop_widths = '750,1100,1500,1920,2048' | split: ','
   assign image_quality = 70
 
   # Height on computers: the slide's shape from 750px (see the stylesheet below).
