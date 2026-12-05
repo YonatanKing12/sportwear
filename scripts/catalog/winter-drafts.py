@@ -662,7 +662,7 @@ def cmd_create(work, rec_path):
                   mf('league_handle', 'single_line_text_field', b['team']['league']), mf('source_url', 'url', rec['album_url'])]
     if b['retro']:
         metafields.append(mf('styles', 'list.single_line_text_field', json.dumps(['retro'])))
-    if b['kit']:
+    if b['kit'] and b['kit'] != 'goalkeeper':  # the sportwear.kit metafield has no goalkeeper choice (the kit: tag carries it)
         metafields.append(mf('kit', 'single_line_text_field', b['kit']))
     inp = {
         'title': title['he'], 'handle': handle, 'status': 'DRAFT', 'descriptionHtml': b['desc']['he'],
