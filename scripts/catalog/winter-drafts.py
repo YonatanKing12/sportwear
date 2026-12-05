@@ -19,8 +19,8 @@ Usage: python3 scripts/catalog/winter-drafts.py <command> <work_dir> [args]
          the chosen supplier photos, the sportwear filter metafields, tags, category, and the en/ar translations.
          Refuses when the album is already in the store or was taken by another record (lock files in <work>/locks).
          Writes <work>/created/<record id>.json. Never activates and never publishes to a channel.
-  list <team_slug>          The team's designs, one line each.
-  covers <team_slug> [page] A sheet of the covers of the team's designs (60 a page), to spot one design posted twice.
+  list <team_slug> [types]  The team's designs, one line each (types: comma-separated, e.g. half-zip,tracksuit).
+  covers <team_slug> [page] [types]  A sheet of the covers of the team's designs (60 a page), to spot one design posted twice.
   preview <record.json>     Prints the title, handle, price, sizes and tags a record would get. Writes nothing.
   status  Counts designs, records and created products.
 
@@ -650,19 +650,19 @@ def cmd_preview(work, rec_path):
     print(json.dumps({k: b[k] for k in ('title', 'handle', 'type', 'price', 'sizes', 'tags')} | {'desc_he': b['desc']['he']}, ensure_ascii=False, indent=1))
 
 
-def cmd_list(work, team):
+def cmd_list(work, team, types=''):
     for d in json.load(open(P_(work, 'designs.json'))):
-        if d['team_slug'] == team:
+        if d['team_slug'] == team and (not types or d['type'] in types.split(',')):
             a = d['albums'][0]
             print(d['id'], d['type'], d.get('season'), d.get('colour'), d['audience'], f"{len(d['albums'])} album(s)",
                   '|', a['title'], '|', (a.get('why') or '')[:90], '| in store: ' + d['in_store'] if d['in_store'] else '')
 
 
-def cmd_covers(work, team, page='1'):
+def cmd_covers(work, team, page='1', types=''):
     """One sheet with the cover of every design of a team (60 per page), labelled with the design id, to spot the same
     design posted twice before opening the albums."""
     from PIL import Image, ImageDraw, ImageFont
-    ds = [d for d in json.load(open(P_(work, 'designs.json'))) if d['team_slug'] == team]
+    ds = [d for d in json.load(open(P_(work, 'designs.json'))) if d['team_slug'] == team and (not types or d['type'] in types.split(','))]
     page = int(page)
     chunk = ds[(page - 1) * 60: page * 60]
     box, cols, pad = 200, 10, 6
@@ -687,7 +687,7 @@ def cmd_covers(work, team, page='1'):
             os.remove(f)
         except Exception:
             continue
-    out = P_(work, 'sheets', f'covers-{team}-{page}.jpg')
+    out = P_(work, 'sheets', f"covers-{team}{'-' + types.replace(',', '+') if types else ''}-{page}.jpg")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     sheet.save(out, quality=80)
     os.rmdir(tmp) if not os.listdir(tmp) else None
