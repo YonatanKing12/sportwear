@@ -4,7 +4,7 @@ catalogs, created in the store as DRAFTS (owner, 2026-12-05: "אני מאשר ל
 
 Usage: python3 scripts/catalog/winter-drafts.py <command> <work_dir> [args]
 
-  merge <store_products.json> <scout.json>...
+  merge <store_products.json> <scout.json>...   (run again with every scout when one is added: ids already given stay)
          Joins the scouts' item lists into <work>/designs.json: one entry per design (design_key), the albums that show
          it (best first: reviewed, studio photos, most photos), generic templates and non-winter items left out, and
          every album already in the store (sportwear.source_url or an album tag) marked. Writes <work>/groups.json:
@@ -265,8 +265,24 @@ def cmd_merge(work, store_json, *scouts):
         size[d['team_slug']] = size.get(d['team_slug'], 0) + 1
     items = sorted(designs.values(), key=lambda d: (pri.get(d['team_slug'], 2), sport_rank(d), -size[d['team_slug']],
                                                      d['team_slug'], d['type'], d.get('season') or '', d['audience']))
-    for n, d in enumerate(items, 1):
-        d['id'] = f'W{n:04d}'
+    old_path = P_(work, 'designs.json')
+    if os.path.exists(old_path):  # a later scout: keep every id the agents already work with, number new designs after
+        old = {d['key']: d for d in json.load(open(old_path))}
+        last = max(int(d['id'][1:]) for d in old.values())
+        for d in items:
+            if d['key'] in old:
+                d['id'] = old[d['key']]['id']
+                known = {a['url'] for a in d['albums']}
+                d['albums'] += [a for a in old[d['key']]['albums'] if a['url'] not in known]
+            else:
+                last += 1
+                d['id'] = f'W{last:04d}'
+        ids = {d['id'] for d in items}
+        items += [d for d in old.values() if d['id'] not in ids]
+        items.sort(key=lambda d: d['id'])
+    else:
+        for n, d in enumerate(items, 1):
+            d['id'] = f'W{n:04d}'
     groups = {}
     for d in items:
         groups.setdefault(d['team_slug'], []).append(d['id'])
