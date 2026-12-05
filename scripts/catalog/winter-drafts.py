@@ -32,6 +32,7 @@ Record (one product; an album with adults and kids is two records):
    "garment": "hoodie", "colour": "navy", "colour2": null, "season": "2025-26", "retro": false,
    "audience": "adult", "sizes": "S-2XL", "sizes_source": "album", "vendor": "adidas",
    "detail": {"he": "...", "en": "...", "ar": "..."},   # optional, tells look-alikes of one team apart
+   "part": 2,                       # optional: only when one album holds several designs, one record per design
    "note": "..."}
 
 The Admin API token is read from $SW_APP/token.json (refreshed with the app's client credentials when it expires) and is
@@ -567,7 +568,7 @@ def cmd_create(work, rec_path):
         raise SystemExit(f"album {b['album']} is already in the store: {alb['in_store']}")
     # one product per album and audience, across all agents
     os.makedirs(P_(work, 'locks'), exist_ok=True)
-    lock = P_(work, 'locks', f"{b['album']}-{b['aud']}")
+    lock = P_(work, 'locks', f"{b['album']}-{b['aud']}{'-' + str(rec['part']) if rec.get('part') else ''}")
     try:
         fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
         os.write(fd, rec['id'].encode())
@@ -578,7 +579,7 @@ def cmd_create(work, rec_path):
             raise SystemExit(f"album {b['album']} ({b['aud']}) is taken by {owner}")
     existing = gql('query($q: String!) { products(first: 3, query: $q) { nodes { handle } } }', {'q': f"tag:'album:{b['album']}'"})
     same_aud = [n for n in existing['products']['nodes']]
-    if same_aud:
+    if same_aud and not rec.get('part'):
         # created before by this tool (a run that stopped before writing created/): check its audience by handle
         hs = [n['handle'] for n in same_aud if n['handle'].endswith('-kids') == (b['aud'] == 'kids')]
         if hs:
