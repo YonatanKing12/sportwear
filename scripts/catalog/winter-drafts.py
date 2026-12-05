@@ -30,6 +30,7 @@ Record (one product; an album with adults and kids is two records):
    "team_slug": "real-madrid",      # a team of catalog/classification.json, or a new slug with "team" below
    "team": {"sport": "football", "league": "mls", "he": "...", "en": "...", "ar": "...", "code": "MIA"},  # new teams only
    "garment": "hoodie", "colour": "navy", "colour2": null, "season": "2025-26", "retro": false,
+   "kit": null,                     # long-sleeve match shirts: home|away|third|fourth|special|goalkeeper (colour then optional)
    "audience": "adult", "sizes": "S-2XL", "sizes_source": "album", "vendor": "adidas",
    "detail": {"he": "...", "en": "...", "ar": "..."},   # optional, tells look-alikes of one team apart
    "part": 2,                       # optional: only when one album holds several designs, one record per design
@@ -90,6 +91,12 @@ GARMENTS = {
                        'pieces': {'he': 'עליונית עם שרוולים ארוכים', 'en': 'A top with long sleeves', 'ar': 'توب بأكمام طويلة'}},
     'coat':           {'type': 'Winter Coat', 'code': 'WC', 'he': 'מעיל חורף', 'he_g': 'm', 'en': 'Winter Coat', 'ar': 'معطف شتوي', 'ar_g': 'm',
                        'pieces': {'he': 'מעיל חורף מרופד עם רוכסן', 'en': 'A padded winter coat with a zip', 'ar': 'معطف شتوي مبطّن بسحاب'}},
+    'long-sleeve-jersey': {'type': 'Long Sleeve Jersey', 'code': 'LS', 'kit_based': True, 'set': False,
+                       'he': 'חולצה שרוול ארוך', 'he_g': 'f', 'en': 'Long Sleeve Jersey', 'ar': 'قميص بأكمام طويلة', 'ar_g': 'm',
+                       'pieces': {'he': 'חולצה עם שרוולים ארוכים', 'en': 'A jersey with long sleeves', 'ar': 'قميص بأكمام طويلة'}},
+    'long-sleeve-kit': {'type': 'Long Sleeve Jersey', 'code': 'LK', 'kit_based': True, 'set': True,
+                       'he': 'חולצה שרוול ארוך ומכנס', 'he_g': 'f', 'en': 'Long Sleeve Kit', 'ar': 'طقم بأكمام طويلة', 'ar_g': 'm',
+                       'pieces': {'he': 'סט של חולצה עם שרוולים ארוכים ומכנס קצר', 'en': 'A set of a long-sleeve jersey and shorts', 'ar': 'طقم من قميص بأكمام طويلة وشورت'}},
     'hockey-jersey':  {'type': 'Hockey Jersey', 'code': 'HJ', 'he': 'חולצת הוקי', 'he_g': 'f', 'en': 'Hockey Jersey', 'ar': 'قميص هوكي', 'ar_g': 'm',
                        'pieces': {'he': 'חולצת הוקי עם שרוולים ארוכים', 'en': 'A hockey jersey with long sleeves', 'ar': 'قميص هوكي بأكمام طويلة'}},
 }
@@ -100,9 +107,10 @@ CATEGORY = {  # Shopify standard taxonomy, read from the Admin API on 2026-12-05
     'Tracksuit': 'aa-1-1',         # Activewear
     'Winter Coat': 'aa-1-10-2',    # Outerwear > Coats & Jackets
     'Hockey Jersey': 'aa-1-24-7',  # Sports Uniforms, as every jersey
+    'Long Sleeve Jersey': 'aa-1-24-7',
 }
 TYPE_TAG = {'Hoodie': 'hoodie', 'Jacket': 'jacket', 'Training Top': 'training-top', 'Tracksuit': 'tracksuit',
-            'Winter Coat': 'winter-coat', 'Hockey Jersey': 'hockey-jersey'}
+            'Winter Coat': 'winter-coat', 'Hockey Jersey': 'hockey-jersey', 'Long Sleeve Jersey': 'long-sleeve-jersey'}
 SEARCH_WORDS = {  # plain tags so the storefront search finds the product in the three languages
     'Hoodie': ['hoodie', 'קפוצון', "קפוצ'ון", 'סווטשירט', 'هودي'],
     'Jacket': ['jacket', "ג'קט", 'גקט', 'מעיל', 'جاكيت'],
@@ -110,7 +118,9 @@ SEARCH_WORDS = {  # plain tags so the storefront search finds the product in the
     'Tracksuit': ['tracksuit', 'חליפה', 'חליפת אימון', 'טרנינג', 'بدلة رياضية'],
     'Winter Coat': ['coat', 'winter coat', 'מעיל', 'מעיל חורף', 'معطف'],
     'Hockey Jersey': ['hockey', 'hockey jersey', 'הוקי', 'חולצת הוקי', 'هوكي'],
+    'Long Sleeve Jersey': ['long sleeve', 'long sleeve jersey', 'שרוול ארוך', 'חולצה ארוכה', 'أكمام طويلة'],
 }
+KITS = dict(T['kits'], goalkeeper={'code': 'GK', 'he': 'שוער', 'he_football': 'חולצת שוער', 'en': 'Goalkeeper', 'ar': 'حارس المرمى'})
 COLOURS = {  # he masculine / feminine, en, ar masculine / feminine
     'black': ('שחור', 'שחורה', 'Black', 'أسود', 'سوداء'),
     'white': ('לבן', 'לבנה', 'White', 'أبيض', 'بيضاء'),
@@ -231,9 +241,7 @@ def cmd_merge(work, store_json, *scouts):
             if it.get('distinct') == 'generic':
                 dropped['generic'] += 1
                 continue
-            if it.get('type') == 'long-sleeve' and 'training' not in (it.get('why') or '').lower():
-                dropped['not winter'] += 1  # long-sleeve match shirts: price asked from the owner, not in this run
-                continue
+            # long-sleeve match shirts are in since the owner priced them (5.12: 169, kids 119)
             if not it.get('team'):
                 dropped['no team'] += 1
                 continue
@@ -415,6 +423,8 @@ def season_text(season, retro):
 
 
 def colour_words(rec, g):
+    if not rec.get('colour'):
+        return '', '', ''
     c1 = COLOURS[rec['colour']]
     c2 = COLOURS[rec['colour2']] if rec.get('colour2') else None
     he = c1[0] if g['he_g'] == 'm' else c1[1]
@@ -462,6 +472,8 @@ def build(rec):
     aud = rec['audience']
     season = season_text(rec.get('season'), rec.get('retro'))
     c_he, c_en, c_ar = colour_words(rec, g)
+    if not rec.get('colour') and not g.get('kit_based'):
+        raise SystemExit('colour is required for this garment')
     retro = bool(rec.get('retro'))
     sizes = sizes_list(rec.get('sizes'), aud)
     price = price_for(ptype, aud)
@@ -486,21 +498,52 @@ def build(rec):
     rng_en = f'{sizes[0]} to {sizes[-1]}' if len(sizes) > 1 else sizes[0]
     rng_ar = f'من {sizes[0]} إلى {sizes[-1]}' if len(sizes) > 1 else sizes[0]
     ar_of = f'ل{team["ar"]}' if nat else f'لنادي {team["ar"]}'
-    desc = {
-        'he': f"<p>{g['he']}{' רטרו' if retro else ''} של {team['he']}{who[0]}{when['he']}, בצבע {COLOURS[rec['colour']][0]}"
-              f"{' ו' + COLOURS[rec['colour2']][0] if rec.get('colour2') else ''}.</p>"
-              f"<ul><li>{g['pieces']['he']}</li><li>מידות {rng}</li></ul>",
-        'en': f"<p>The {team['en']}{' retro' if retro else ''} {g['en'].lower()}{who[1]}{when['en']}, in {c_en.lower().replace('/', ' and ')}.</p>"
-              f"<ul><li>{g['pieces']['en']}</li><li>Sizes {rng_en}</li></ul>",
-        'ar': f"<p>{g['ar']}{' ريترو' if retro else ''} {ar_of}{who[2]}{when['ar']}، "
-              f"{'باللونين ' + ar_def(COLOURS[rec['colour']][3]) + ' و' + ar_def(COLOURS[rec['colour2']][3]) if rec.get('colour2') else 'باللون ' + ar_def(COLOURS[rec['colour']][3])}.</p>"
-              f"<ul><li>{g['pieces']['ar']}</li><li>المقاسات {rng_ar}</li></ul>",
-    }
-    seo = {
-        'he': f"{g['he']}{' רטרו' if retro else ''} של {team['he']}{who[0]}{when['he']}, {c_he}, במידות {rng}.",
-        'en': f"The {team['en']}{' retro' if retro else ''} {g['en'].lower()}{who[1]}{when['en']}, {c_en.lower()}, sizes {rng_en}.",
-        'ar': f"{g['ar']}{' ريترو' if retro else ''} {ar_of}{who[2]}{when['ar']}، {c_ar}، بمقاسات {rng_ar}.",
-    }
+    desc = seo = None
+    if not g.get('kit_based'):  # the kit-based garments write their own texts below
+        desc = {
+            'he': f"<p>{g['he']}{' רטרו' if retro else ''} של {team['he']}{who[0]}{when['he']}, בצבע {COLOURS[rec['colour']][0]}"
+                  f"{' ו' + COLOURS[rec['colour2']][0] if rec.get('colour2') else ''}.</p>"
+                  f"<ul><li>{g['pieces']['he']}</li><li>מידות {rng}</li></ul>",
+            'en': f"<p>The {team['en']}{' retro' if retro else ''} {g['en'].lower()}{who[1]}{when['en']}, in {c_en.lower().replace('/', ' and ')}.</p>"
+                  f"<ul><li>{g['pieces']['en']}</li><li>Sizes {rng_en}</li></ul>",
+            'ar': f"<p>{g['ar']}{' ريترو' if retro else ''} {ar_of}{who[2]}{when['ar']}، "
+                  f"{'باللونين ' + ar_def(COLOURS[rec['colour']][3]) + ' و' + ar_def(COLOURS[rec['colour2']][3]) if rec.get('colour2') else 'باللون ' + ar_def(COLOURS[rec['colour']][3])}.</p>"
+                  f"<ul><li>{g['pieces']['ar']}</li><li>المقاسات {rng_ar}</li></ul>",
+        }
+        seo = {
+            'he': f"{g['he']}{' רטרו' if retro else ''} של {team['he']}{who[0]}{when['he']}, {c_he}, במידות {rng}.",
+            'en': f"The {team['en']}{' retro' if retro else ''} {g['en'].lower()}{who[1]}{when['en']}, {c_en.lower()}, sizes {rng_en}.",
+            'ar': f"{g['ar']}{' ريترو' if retro else ''} {ar_of}{who[2]}{when['ar']}، {c_ar}، بمقاسات {rng_ar}.",
+        }
+    kit = rec.get('kit')
+    if g.get('kit_based'):  # match shirts: the kit names them, the colour only when there is no kit
+        K = KITS[kit] if kit else None
+        st = g['set']
+        core_he = (K['he_football'] if K else 'חולצה') + ' שרוול ארוך' + (' ומכנס' if st else '') + (' רטרו' if retro else '')
+        core_en = f"{K['en'] + ' ' if K else ''}{'Retro ' if retro else ''}Long Sleeve {'Kit' if st else 'Jersey'}"
+        base_ar = 'طقم' if st else 'قميص'
+        col_he = '' if K or not rec.get('colour') else ' ' + colour_words(rec, {'he_g': 'f', 'ar_g': 'm'})[0]
+        col_en = '' if K or not rec.get('colour') else ' ' + c_en
+        col_ar = '' if K or not rec.get('colour') else ' ' + colour_words(rec, {'he_g': 'f', 'ar_g': 'm'})[2]
+        title = {
+            'he': f"{core_he} {team['he']}{' ' + season if season else ''}{col_he}{sfx[0]}",
+            'en': f"{team['en']} {core_en}{' ' + season if season else ''}{col_en}{sfx[1]}",
+            'ar': f"{base_ar} {team['ar']}{' ' + K['ar'] if K else ''}{' ريترو' if retro else ''} بأكمام طويلة{' ' + season if season else ''}{col_ar}{sfx[2]}",
+        }
+        for lang in title:
+            if det.get(lang):
+                title[lang] += f' | {det[lang]}'
+        lead_ar = f"{base_ar} {ar_of}{' ' + K['ar'] if K else ''}{' ريترو' if retro else ''} بأكمام طويلة"
+        desc = {
+            'he': f"<p>{core_he} של {team['he']}{who[0]}{when['he']}.</p><ul><li>{g['pieces']['he']}</li><li>מידות {rng}</li></ul>",
+            'en': f"<p>The {team['en']} {core_en.lower()}{who[1]}{when['en']}.</p><ul><li>{g['pieces']['en']}</li><li>Sizes {rng_en}</li></ul>",
+            'ar': f"<p>{lead_ar}{who[2]}{when['ar']}.</p><ul><li>{g['pieces']['ar']}</li><li>المقاسات {rng_ar}</li></ul>",
+        }
+        seo = {
+            'he': f"{core_he} של {team['he']}{who[0]}{when['he']}, במידות {rng}.",
+            'en': f"The {team['en']} {core_en.lower()}{who[1]}{when['en']}, sizes {rng_en}.",
+            'ar': f"{lead_ar}{who[2]}{when['ar']}، بمقاسات {rng_ar}.",
+        }
     for lang in seo:
         seo[lang] = seo[lang][:155]
     aid = album_id(rec['album_url'])
@@ -508,6 +551,8 @@ def build(rec):
             f'type:{TYPE_TAG[ptype]}', f'source:{aid.split("-")[0]}', f'album:{aid}', IMPORT_TAG, 'new']
     if retro:
         tags.append('style:retro')
+    if kit:
+        tags.append(f'kit:{kit}')
     if rec.get('season') and re.fullmatch(r'\d{4}-\d{2}', rec['season']) and team['sport'] == 'football' and not retro:
         tags.append(f"season:{rec['season']}")
     tags += SEARCH_WORDS[ptype] + [team['en'].lower(), team['ar']] + list((C['teams'].get(team['slug']) or {}).get('keywords') or [])
@@ -518,12 +563,13 @@ def build(rec):
             seen.add(h)
             tags_u.append(t)
     slug_season = (rec.get('season') or '').replace('/', '-') if season else ''
-    handle = '-'.join(x for x in [team['slug'], re.sub(r'[^a-z0-9]+', '-', g['en'].lower()).strip('-'), 'retro' if retro else '',
-                                  slug_season, rec['colour'], rec.get('colour2') or '', {'adult': '', 'kids': 'kids', 'women': 'women'}[aud]] if x)
+    g_en = (f"{kit or ''} long sleeve {'kit' if g['set'] else 'jersey'}" if g.get('kit_based') else g['en'])
+    handle = '-'.join(x for x in [team['slug'], re.sub(r'[^a-z0-9]+', '-', g_en.lower()).strip('-'), 'retro' if retro else '',
+                                  slug_season, '' if (g.get('kit_based') and kit) else (rec.get('colour') or ''), rec.get('colour2') or '', {'adult': '', 'kids': 'kids', 'women': 'women'}[aud]] if x)
     ak = {'adult': 'A', 'kids': 'K', 'women': 'W'}[aud]
     variants = [{'size': s, 'sku': f"SW-{g['code']}-{team['code']}-{rec['design']}-{ak}-{s}", 'price': price} for s in sizes]
     return {'title': title, 'desc': desc, 'seo': seo, 'tags': tags_u, 'handle': handle, 'type': ptype, 'team': team,
-            'variants': variants, 'sizes': sizes, 'price': price, 'aud': aud, 'retro': retro, 'album': aid}
+            'variants': variants, 'sizes': sizes, 'price': price, 'aud': aud, 'retro': retro, 'album': aid, 'kit': kit}
 
 
 # ---------------------------------------------------------------- create
@@ -616,6 +662,8 @@ def cmd_create(work, rec_path):
                   mf('league_handle', 'single_line_text_field', b['team']['league']), mf('source_url', 'url', rec['album_url'])]
     if b['retro']:
         metafields.append(mf('styles', 'list.single_line_text_field', json.dumps(['retro'])))
+    if b['kit']:
+        metafields.append(mf('kit', 'single_line_text_field', b['kit']))
     inp = {
         'title': title['he'], 'handle': handle, 'status': 'DRAFT', 'descriptionHtml': b['desc']['he'],
         'productType': b['type'], 'vendor': rec.get('vendor') or 'SportWear', 'tags': b['tags'],
