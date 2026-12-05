@@ -1,0 +1,354 @@
+{
+ "date": "2026-12-05T15:26:02.690888Z",
+ "created": [
+  {
+   "handle": "winter",
+   "id": "gid://shopify/Collection/516783145264",
+   "title": {
+    "he": "חורף",
+    "en": "Winter",
+    "ar": "الشتاء"
+   },
+   "rules": [
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "winter"
+    }
+   ],
+   "published": false
+  },
+  {
+   "handle": "winter-hoodies",
+   "id": "gid://shopify/Collection/516783178032",
+   "title": {
+    "he": "קפוצ'ונים",
+    "en": "Hoodies",
+    "ar": "هوديات"
+   },
+   "rules": [
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "winter"
+    },
+    {
+     "column": "TYPE",
+     "relation": "EQUALS",
+     "condition": "Hoodie"
+    }
+   ],
+   "published": false
+  },
+  {
+   "handle": "winter-jackets",
+   "id": "gid://shopify/Collection/516783210800",
+   "title": {
+    "he": "ג'קטים ומעילי רוח",
+    "en": "Jackets and Windbreakers",
+    "ar": "جاكيتات وجاكيتات واقية من الرياح"
+   },
+   "rules": [
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "winter"
+    },
+    {
+     "column": "TYPE",
+     "relation": "EQUALS",
+     "condition": "Jacket"
+    }
+   ],
+   "published": false
+  },
+  {
+   "handle": "winter-tracksuits",
+   "id": "gid://shopify/Collection/516783243568",
+   "title": {
+    "he": "חליפות אימון",
+    "en": "Tracksuits",
+    "ar": "بدل رياضية"
+   },
+   "rules": [
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "winter"
+    },
+    {
+     "column": "TYPE",
+     "relation": "EQUALS",
+     "condition": "Tracksuit"
+    }
+   ],
+   "published": false
+  },
+  {
+   "handle": "winter-training-tops",
+   "id": "gid://shopify/Collection/516783276336",
+   "title": {
+    "he": "עליוניות אימון",
+    "en": "Training Tops",
+    "ar": "توبات تدريب"
+   },
+   "rules": [
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "winter"
+    },
+    {
+     "column": "TYPE",
+     "relation": "EQUALS",
+     "condition": "Training Top"
+    }
+   ],
+   "published": false
+  },
+  {
+   "handle": "winter-coats",
+   "id": "gid://shopify/Collection/516783309104",
+   "title": {
+    "he": "מעילי חורף",
+    "en": "Winter Coats",
+    "ar": "معاطف شتوية"
+   },
+   "rules": [
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "winter"
+    },
+    {
+     "column": "TYPE",
+     "relation": "EQUALS",
+     "condition": "Winter Coat"
+    }
+   ],
+   "published": false
+  },
+  {
+   "handle": "winter-kids",
+   "id": "gid://shopify/Collection/516783341872",
+   "title": {
+    "he": "חורף לילדים",
+    "en": "Kids' Winter",
+    "ar": "ملابس شتوية للأطفال"
+   },
+   "rules": [
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "winter"
+    },
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "audience:kids"
+    }
+   ],
+   "published": false
+  },
+  {
+   "handle": "long-sleeve-jerseys",
+   "id": "gid://shopify/Collection/516783374640",
+   "title": {
+    "he": "חולצות שרוול ארוך",
+    "en": "Long Sleeve Jerseys",
+    "ar": "قمصان بأكمام طويلة"
+   },
+   "rules": [
+    {
+     "column": "TYPE",
+     "relation": "EQUALS",
+     "condition": "Long Sleeve Jersey"
+    }
+   ],
+   "published": false
+  }
+ ],
+ "rules_changed": [
+  {
+   "handle": "nfl-hoodies",
+   "id": "gid://shopify/Collection/512863273264",
+   "before": {
+    "appliedDisjunctively": false,
+    "rules": [
+     {
+      "column": "TYPE",
+      "relation": "EQUALS",
+      "condition": "Hoodie"
+     }
+    ]
+   },
+   "after": [
+    {
+     "column": "TYPE",
+     "relation": "EQUALS",
+     "condition": "Hoodie"
+    },
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "sport:american-football"
+    }
+   ]
+  },
+  {
+   "handle": "nfl-hoodies-men",
+   "id": "gid://shopify/Collection/512863306032",
+   "before": {
+    "appliedDisjunctively": false,
+    "rules": [
+     {
+      "column": "TYPE",
+      "relation": "EQUALS",
+      "condition": "Hoodie"
+     },
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "audience:adult"
+     }
+    ]
+   },
+   "after": [
+    {
+     "column": "TYPE",
+     "relation": "EQUALS",
+     "condition": "Hoodie"
+    },
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "audience:adult"
+    },
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "sport:american-football"
+    }
+   ]
+  },
+  {
+   "handle": "nfl-hoodies-women",
+   "id": "gid://shopify/Collection/512863338800",
+   "before": {
+    "appliedDisjunctively": false,
+    "rules": [
+     {
+      "column": "TYPE",
+      "relation": "EQUALS",
+      "condition": "Hoodie"
+     },
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "audience:women"
+     }
+    ]
+   },
+   "after": [
+    {
+     "column": "TYPE",
+     "relation": "EQUALS",
+     "condition": "Hoodie"
+    },
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "audience:women"
+    },
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "sport:american-football"
+    }
+   ]
+  },
+  {
+   "handle": "nfl-hoodies-kids",
+   "id": "gid://shopify/Collection/512863371568",
+   "before": {
+    "appliedDisjunctively": false,
+    "rules": [
+     {
+      "column": "TYPE",
+      "relation": "EQUALS",
+      "condition": "Hoodie"
+     },
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "audience:kids"
+     }
+    ]
+   },
+   "after": [
+    {
+     "column": "TYPE",
+     "relation": "EQUALS",
+     "condition": "Hoodie"
+    },
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "audience:kids"
+    },
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "sport:american-football"
+    }
+   ]
+  },
+  {
+   "handle": "football",
+   "id": "gid://shopify/Collection/512840302896",
+   "before": {
+    "appliedDisjunctively": false,
+    "rules": [
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "sport:football"
+     }
+    ]
+   },
+   "after": [
+    {
+     "column": "TAG",
+     "relation": "EQUALS",
+     "condition": "sport:football"
+    },
+    {
+     "column": "TYPE",
+     "relation": "NOT_EQUALS",
+     "condition": "Hoodie"
+    },
+    {
+     "column": "TYPE",
+     "relation": "NOT_EQUALS",
+     "condition": "Jacket"
+    },
+    {
+     "column": "TYPE",
+     "relation": "NOT_EQUALS",
+     "condition": "Tracksuit"
+    },
+    {
+     "column": "TYPE",
+     "relation": "NOT_EQUALS",
+     "condition": "Training Top"
+    },
+    {
+     "column": "TYPE",
+     "relation": "NOT_EQUALS",
+     "condition": "Winter Coat"
+    }
+   ]
+  }
+ ],
+ "note": "Owner 5.12: \"כן, תבנה את קולקציות החורף\". Created UNPUBLISHED (all their products are DRAFT); publish to the Online Store and add the menu entry when the winter products are activated. nfl-hoodies* had matched the football winter hoodies (TYPE Hoodie only): sport:american-football added. football (\"חולצות כדורגל\") now leaves out the winter garment types (488 active products before and after)."
+}

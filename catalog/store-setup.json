@@ -294,7 +294,7 @@
   },
   "collection_rules": {
     "_note": "Smart-collection rules as set in Shopify on 2026-09-26 (TAG = product tag, TYPE = product type). All sort by best selling except 'new' (newest first). The tags come from scripts/catalog/classify.mjs; see catalog/classification.json.",
-    "football": "TAG sport:football",
+    "football": "TAG sport:football AND TYPE NOT_EQUALS Hoodie, Jacket, Tracksuit, Training Top, Winter Coat (5.12)",
     "basketball": "TAG sport:basketball",
     "basketball-jerseys": "TYPE Basketball Jersey",
     "basketball-shorts": "TYPE Basketball Shorts",
@@ -493,16 +493,28 @@
     "paige-bueckers": "TAG player:paige-bueckers",
     "wilt-chamberlain": "TAG player:wilt-chamberlain",
     "players": "ANY of 60 rules: TAG player:kobe-bryant, TAG player:michael-jordan, TAG player:lebron-james, TAG player:stephen-curry, TAG player:kevin-durant, TAG player:luka-doncic, TAG player:kyrie-irving, TAG player:ja-morant, TAG player:allen-iverson, TAG player:giannis-antetokounmpo, TAG player:lamelo-ball, TAG player:anthony-edwards, TAG player:dwyane-wade, TAG player:jayson-tatum, TAG player:larry-bird, TAG player:jimmy-butler, TAG player:nikola-jokic, TAG player:victor-wembanyama, TAG player:anthony-davis, TAG player:shaquille-oneal, TAG player:dennis-rodman, TAG player:devin-booker, TAG player:joel-embiid, TAG player:kawhi-leonard, TAG player:tyler-herro, TAG player:jalen-brunson, TAG player:trae-young, TAG player:jaylen-brown, TAG player:scottie-pippen, TAG player:shai-gilgeous-alexander, TAG player:tim-duncan, TAG player:tyrese-maxey, TAG player:damian-lillard, TAG player:james-harden, TAG player:derrick-rose, TAG player:grant-hill, TAG player:klay-thompson, TAG player:magic-johnson, TAG player:paul-george, TAG player:reggie-miller, TAG player:shawn-kemp, TAG player:vince-carter, TAG player:gary-payton, TAG player:paige-bueckers, TAG player:wilt-chamberlain, TAG player:kareem-abdul-jabbar, TAG player:patrick-ewing, TAG player:paul-pierce, TAG player:zion-williamson, TAG player:charles-barkley, TAG player:chris-paul, TAG player:dirk-nowitzki, TAG player:hakeem-olajuwon, TAG player:isiah-thomas, TAG player:jamal-murray, TAG player:john-stockton, TAG player:kevin-garnett, TAG player:penny-hardaway, TAG player:ray-allen, TAG player:steve-nash",
-    "nfl-hoodies": "TYPE Hoodie",
-    "nfl-hoodies-men": "TYPE Hoodie AND TAG audience:adult",
-    "nfl-hoodies-women": "TYPE Hoodie AND TAG audience:women",
-    "nfl-hoodies-kids": "TYPE Hoodie AND TAG audience:kids",
+    "nfl-hoodies": "TYPE Hoodie AND TAG sport:american-football",
+    "nfl-hoodies-men": "TYPE Hoodie AND TAG audience:adult AND TAG sport:american-football",
+    "nfl-hoodies-women": "TYPE Hoodie AND TAG audience:women AND TAG sport:american-football",
+    "nfl-hoodies-kids": "TYPE Hoodie AND TAG audience:kids AND TAG sport:american-football",
     "kids-basketball": "TYPE Basketball Jersey AND TAG audience:kids",
-    "kids-football": "TAG sport:football AND TAG audience:kids (created 2026-09-26; in the main menu under ילדים since wave 1. The theme hides the link until the collection has active products)"
+    "kids-football": "TAG sport:football AND TAG audience:kids (created 2026-09-26; in the main menu under ילדים since wave 1. The theme hides the link until the collection has active products)",
+    "winter": "TAG winter",
+    "winter-hoodies": "TAG winter AND TYPE Hoodie",
+    "winter-jackets": "TAG winter AND TYPE Jacket",
+    "winter-tracksuits": "TAG winter AND TYPE Tracksuit",
+    "winter-training-tops": "TAG winter AND TYPE Training Top",
+    "winter-coats": "TAG winter AND TYPE Winter Coat",
+    "winter-kids": "TAG winter AND TAG audience:kids",
+    "long-sleeve-jerseys": "TYPE Long Sleeve Jersey"
   },
   "collections_added_2026-09-26": {
     "_note": "The 101 collections created by the categories work, by group. Team collections use the team slug as the handle (the theme's breadcrumbs link collections[team.slug]). A player gets a collection from 3 products up; 'players' is ANY of all 60 player tags (Shopify's limit is 60 rules).",
-    "football": ["season-2026-27", "primeira-liga", "other-leagues"],
+    "football": [
+      "season-2026-27",
+      "primeira-liga",
+      "other-leagues"
+    ],
     "football-club": [
       "real-madrid",
       "barcelona",
@@ -604,8 +616,15 @@
       "paige-bueckers",
       "wilt-chamberlain"
     ],
-    "hoodies": ["nfl-hoodies", "nfl-hoodies-men", "nfl-hoodies-women", "nfl-hoodies-kids"],
-    "kids": ["kids-basketball"]
+    "hoodies": [
+      "nfl-hoodies",
+      "nfl-hoodies-men",
+      "nfl-hoodies-women",
+      "nfl-hoodies-kids"
+    ],
+    "kids": [
+      "kids-basketball"
+    ]
   },
   "collections_added_2026-09-26_wave1": {
     "_note": "Wave 1 (2026-09-26 evening): 25 team collections for the teams of the new jerseyxie products (12 clubs, 13 national teams). Same setup as the other team collections: handle = team slug, one rule TAG team:<slug>, best selling, published to the Online Store, EN/AR registered. Each one is linked from the main menu under its league (national teams under נבחרות with the short country name). The theme hides menu links to collections with no active products.",
@@ -805,5 +824,15 @@
     "demo-fc-home-jersey-2026-27": "gid://shopify/Product/15307595448624"
   },
   "brand_images": "Brand graphics of 2026-09-27 in Content > Files: sw-empty-cart.jpg (empty cart), sw-not-found.jpg (404) and 18 collection banners sw-col-*.jpg, set on 32 collections through the collection metafield sportwear.banner (35 since 2026-10-04: the night-field banner sw-col-hoodies.jpg also on nfl, nfl-jerseys and nfl-jerseys-kids, so the NFL team pages show their cards) (definition gid://shopify/MetafieldDefinition/278240952624). IDs and mapping: design/imagery/brand-prompts.json.",
-  "collector_cards": "Collection metafields sportwear.card_image (sw-card-<collection>.png), card_color and card_mark on 170 collections: 34 player and team collections since 2026-09-28 and the other 136 team pages since 2026-10-04 (411 values set and read back). Files, colours, marks and source products: design/imagery/collector-cards.json. The NFL teams without a jersey yet (new-orleans-saints, tampa-bay-buccaneers, tennessee-titans, washington-commanders) have none."
+  "collector_cards": "Collection metafields sportwear.card_image (sw-card-<collection>.png), card_color and card_mark on 170 collections: 34 player and team collections since 2026-09-28 and the other 136 team pages since 2026-10-04 (411 values set and read back). Files, colours, marks and source products: design/imagery/collector-cards.json. The NFL teams without a jersey yet (new-orleans-saints, tampa-bay-buccaneers, tennessee-titans, washington-commanders) have none.",
+  "collections_added_2026-12-05_winter": {
+    "winter": "gid://shopify/Collection/516783145264",
+    "winter-hoodies": "gid://shopify/Collection/516783178032",
+    "winter-jackets": "gid://shopify/Collection/516783210800",
+    "winter-tracksuits": "gid://shopify/Collection/516783243568",
+    "winter-training-tops": "gid://shopify/Collection/516783276336",
+    "winter-coats": "gid://shopify/Collection/516783309104",
+    "winter-kids": "gid://shopify/Collection/516783341872",
+    "long-sleeve-jerseys": "gid://shopify/Collection/516783374640"
+  }
 }
