@@ -1,12 +1,3 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin language editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "cart": {
     "title": "My cart",
@@ -400,6 +391,12 @@
     "editor": {
       "no_chart": "Tip: choose an adult size chart in this section's settings to show its measurements here. This note is only shown in the theme editor.",
       "no_kids_chart": "Tip: choose a kids size chart in this section's settings to show its measurements here. This note is only shown in the theme editor."
+    },
+    "table": {
+      "size": "Size",
+      "height": "Height",
+      "chest": "Chest",
+      "length": "Length"
     }
   },
   "not_found": {
@@ -483,15 +480,26 @@
     "shop_link": "Start shopping",
     "print": "Print"
   },
-  "product_story": {
-    "heading": "See the product up close",
-    "text": "Real footage of our shirts: a closer look at the fabric, crests and finishing details.",
-    "transcript": "Video description",
-    "editor_empty": "Choose real product footage in this section. It stays hidden on the storefront until a video is selected.",
-    "description": "Silent video: close-ups of Arsenal, Bayern Munich, France and Ajax shirts. A gloved hand moves the fabric and shows the crests, collar and side seam.",
-    "fabric": "Fabric up close",
-    "seams": "Stitching details",
-    "crest": "Club crest"
+  "cancellation": {
+    "heading": "Cancellation form",
+    "text": "Fill in your details and send the form. We'll confirm by email that we've received your cancellation notice.",
+    "form": {
+      "name": "Full name",
+      "id_number": "ID number",
+      "id_number_hint": "9 digits. If yours is shorter, add zeros at the start.",
+      "id_number_error": "Please enter a 9-digit ID number.",
+      "email": "Email",
+      "email_hint": "So we can confirm your cancellation.",
+      "phone": "Phone",
+      "order_number": "Order number",
+      "order_number_hint": "You'll find it in your order confirmation email.",
+      "items": "What to cancel",
+      "items_hint": "The product name, size and quantity of each item. Cancelling the whole order? Write \"whole order\".",
+      "reason": "Reason for cancelling",
+      "submit": "Send cancellation notice",
+      "success": "Your cancellation notice has been sent. We'll confirm receipt by email and get back to you with the next steps.",
+      "request_type": "Order cancellation"
+    }
   },
   "general": {
     "home": "Home page",
@@ -557,6 +565,16 @@
     "facebook": "Facebook",
     "youtube": "YouTube",
     "whatsapp": "WhatsApp"
+  },
+  "editorial": {
+    "eyebrow": "FROM THE COURT TO THE STREET",
+    "heading": "Love the game.",
+    "highlight": "Wear your style.",
+    "intro": "Football, basketball and everything in between. Find the jersey that speaks your language.",
+    "football": "Shop football",
+    "basketball": "Shop NBA",
+    "football_world": "Football collection",
+    "basketball_world": "Basketball collection"
   },
   "header": {
     "announcement": {
@@ -666,7 +684,6 @@
       "placeholder_label": "League name"
     },
     "featured_collection": {
-      "picks_heading": "Our picks",
       "heading": "This season's jerseys",
       "view_all": "View all",
       "count": {
@@ -711,7 +728,8 @@
           "eyebrow": "Basketball too",
           "text": "NBA jerseys of the great teams and players"
         }
-      }
+      },
+      "picks_heading": "Our picks"
     },
     "promo_banner": {
       "eyebrow": "Complete the set",
@@ -874,6 +892,16 @@
       }
     }
   },
+  "product_story": {
+    "heading": "See the product up close",
+    "text": "Real footage of our shirts: a closer look at the fabric, crests and finishing details.",
+    "transcript": "Video description",
+    "editor_empty": "Choose real product footage in this section. It stays hidden on the storefront until a video is selected.",
+    "description": "Silent video: close-ups of Arsenal, Bayern Munich, France and Ajax shirts. A gloved hand moves the fabric and shows the crests, collar and side seam.",
+    "fabric": "Fabric up close",
+    "seams": "Stitching details",
+    "crest": "Club crest"
+  },
   "navigation": {
     "guide": {
       "by_team": "Which team are you looking for?",
@@ -891,6 +919,36 @@
       "hub_cta": "Help me choose",
       "by_player": "Which player are you looking for?"
     }
+  },
+  "welcome_offer": {
+    "eyebrow": "A good place to start",
+    "heading": "15% off your first order",
+    "text": "Join our email updates and get a code for your first purchase.",
+    "terms": "First orders of ₪199 or more. One use per customer. Cannot be combined with other discounts. Standard shipping and return terms apply.",
+    "email": "Email address",
+    "submit": "Get my offer",
+    "consent": "I agree to receive updates and offers by email from SportWear. I can unsubscribe at any time.",
+    "success": "You’re subscribed. Your first-order code is:",
+    "shop": "Find your favourites",
+    "setup": "Set an active discount code before displaying this offer."
+  },
+  "purchase_disclosure": {
+    "import_label": "Shipping",
+    "condition_label": "Item condition",
+    "country_label": "Country of manufacture",
+    "notes_label": "Item details",
+    "guide_heading": "Shipping from abroad, item condition and defects",
+    "import_text": "Items ship directly from the supplier abroad to your door. The dispatch country depends on stock and is not necessarily the country of manufacture.",
+    "secondhand_text": "If a pre-owned item is offered, it will be clearly marked on its product page. Any known flaw will be noted in that item's description.",
+    "minor_label": "Examples of minor cosmetic variation",
+    "minor_text": "A short loose thread or slightly uneven stitching, with the seam closed and intact. These examples do not describe a specific item.",
+    "fault_label": "Defect or item not as described? Contact us",
+    "fault_text": "An open seam, tear, stain, damaged print, or an item, size or label that doesn't match the order. Contact us and we'll offer a replacement for a defect or mismatch, without limiting your legal rights.",
+    "rights_text": "Acknowledging this information does not limit your statutory rights, including your rights if an item is defective or not as described.",
+    "contact": "Email customer support",
+    "review_heading": "Review order details",
+    "review_link": "Review order details",
+    "acknowledgment": "I have read the item details and the information about shipping from abroad, item condition and defects."
   },
   "products": {
     "personalization_combined": {
@@ -1116,57 +1174,6 @@
         "theirs": "From 298 ₪",
         "theirs_note": "Jersey and shorts apart, no set price"
       }
-    }
-  },
-  "welcome_offer": {
-    "eyebrow": "A good place to start",
-    "heading": "15% off your first order",
-    "text": "Join our email updates and get a code for your first purchase.",
-    "terms": "First orders of ₪199 or more. One use per customer. Cannot be combined with other discounts. Standard shipping and return terms apply.",
-    "email": "Email address",
-    "submit": "Get my offer",
-    "consent": "I agree to receive updates and offers by email from SportWear. I can unsubscribe at any time.",
-    "success": "You’re subscribed. Your first-order code is:",
-    "shop": "Find your favourites",
-    "setup": "Set an active discount code before displaying this offer."
-  },
-  "purchase_disclosure": {
-    "import_label": "Shipping",
-    "condition_label": "Item condition",
-    "country_label": "Country of manufacture",
-    "notes_label": "Item details",
-    "guide_heading": "Shipping from abroad, item condition and defects",
-    "import_text": "Items ship directly from the supplier abroad to your door. The dispatch country depends on stock and is not necessarily the country of manufacture.",
-    "secondhand_text": "If a pre-owned item is offered, it will be clearly marked on its product page. Any known flaw will be noted in that item's description.",
-    "minor_label": "Examples of minor cosmetic variation",
-    "minor_text": "A short loose thread or slightly uneven stitching, with the seam closed and intact. These examples do not describe a specific item.",
-    "fault_label": "Defect or item not as described? Contact us",
-    "fault_text": "An open seam, tear, stain, damaged print, or an item, size or label that doesn't match the order. Contact us and we'll offer a replacement for a defect or mismatch, without limiting your legal rights.",
-    "rights_text": "Acknowledging this information does not limit your statutory rights, including your rights if an item is defective or not as described.",
-    "contact": "Email customer support",
-    "review_heading": "Review order details",
-    "review_link": "Review order details",
-    "acknowledgment": "I have read the item details and the information about shipping from abroad, item condition and defects."
-  },
-  "cancellation": {
-    "heading": "Cancellation form",
-    "text": "Fill in your details and send the form. We'll confirm by email that we've received your cancellation notice.",
-    "form": {
-      "name": "Full name",
-      "id_number": "ID number",
-      "id_number_hint": "9 digits. If yours is shorter, add zeros at the start.",
-      "id_number_error": "Please enter a 9-digit ID number.",
-      "email": "Email",
-      "email_hint": "So we can confirm your cancellation.",
-      "phone": "Phone",
-      "order_number": "Order number",
-      "order_number_hint": "You'll find it in your order confirmation email.",
-      "items": "What to cancel",
-      "items_hint": "The product name, size and quantity of each item. Cancelling the whole order? Write \"whole order\".",
-      "reason": "Reason for cancelling",
-      "submit": "Send cancellation notice",
-      "success": "Your cancellation notice has been sent. We'll confirm receipt by email and get back to you with the next steps.",
-      "request_type": "Order cancellation"
     }
   },
   "search_hints": {

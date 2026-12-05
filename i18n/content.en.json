@@ -94,8 +94,8 @@
         "text": "Adult and kids' sizes in one order. In football, kids' sets come in sizes 16 to 28 (ages about 2 to 13)."
       },
       "delivery": {
-        "title": "Delivery within 10 business days",
-        "text": "Items in stock are delivered to your door within 10 business days."
+        "title": "Home delivery",
+        "text": "We ship to addresses in Israel. Contact us before ordering to check the estimated delivery time for the item."
       }
     },
     "form": {
@@ -121,13 +121,13 @@
     "presets": {
       "delivery": {
         "question": "How long does delivery take?",
-        "answer_html": "<p>We deliver to your door within 10 business days. The shipping cost is shown in the cart and at checkout, before you pay. We ship to addresses in Israel only.</p>",
-        "answer_free_html": "<p>We deliver to your door within 10 business days, and shipping is free on every order. We ship to addresses in Israel only.</p>",
+        "answer_html": "<p>We ship to addresses in Israel. Contact us before ordering to check the estimated delivery time for the item.</p>",
+        "answer_free_html": "<p>We ship to addresses in Israel. Contact us before ordering to check the estimated delivery time for the item. Free shipping on every order.</p>",
         "link": "Read our shipping policy"
       },
       "returns": {
         "question": "Can I return an item?",
-        "answer_html": "<p>Yes, you can return items within 45 days. The full terms are in our returns policy.</p>",
+        "answer_html": "<p>See our returns policy for details on returns and cancellations.</p>",
         "link": "Read our returns policy"
       },
       "sizing": {

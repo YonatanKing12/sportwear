@@ -67,8 +67,8 @@
       "secure_checkout": "Secure checkout"
     },
     "shipping_note": {
-      "delivery": "Delivered within 10 business days",
-      "delivery_short": "Up to 10 business days",
+      "delivery": "Home delivery",
+      "delivery_short": "",
       "free_from": "Free shipping from {{ amount }}",
       "free_all": "Free shipping on every order"
     },
@@ -89,10 +89,10 @@
     },
     "shipping_returns": {
       "heading": "Shipping & returns",
-      "delivery": "We deliver to your door within 10 business days of your order.",
+      "delivery": "We ship to addresses in Israel. Contact us before ordering to check the estimated delivery time for the item.",
       "free_shipping": "Shipping is free on orders from {{ amount }}.",
       "free_shipping_all": "Shipping is free on every order.",
-      "returns": "You can return items within 45 days.",
+      "returns": "See our returns policy for details on returns and cancellations.",
       "returns_policy": "The full terms are in our returns policy.",
       "details": "Full details:"
     },
@@ -168,7 +168,7 @@
       "quality_check": {
         "label": "Checked before shipping",
         "ours": "Every item checked",
-        "ours_note": "Here in Israel, before it ships to you",
+        "ours_note": "Before it ships to you",
         "theirs": "Straight from the supplier, mostly",
         "theirs_note": "Sent from a warehouse abroad, with no check stated by the store"
       },
@@ -184,14 +184,14 @@
       "delivery": {
         "label": "Delivery time",
         "ours": "Up to 10 business days",
-        "ours_note": "From our stock in Israel, to your door",
+        "ours_note": "Directly from the supplier, to your door",
         "theirs": "Up to 14-35 business days",
         "theirs_note": "At most of them, some or all orders ship from abroad"
       },
       "returns": {
         "label": "Returns and exchanges",
         "ours": "45 days",
-        "ours_note": "From the day your order arrives",
+        "ours_note": "From the day your order arrives, returned the way you received it",
         "theirs": "14 days, mostly",
         "theirs_note": "And some take no returns at all"
       },
