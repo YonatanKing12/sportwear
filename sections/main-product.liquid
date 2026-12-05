@@ -510,6 +510,7 @@
                       {{- 'products.shipping_returns.returns' | t -}}
                       {%- if shop.refund_policy != blank %} {{ 'products.shipping_returns.returns_policy' | t }}{% endif -%}
                     </p>
+                    {%- render 'product-print-returns', product: product -%}
                     {%- if shop.shipping_policy != blank or shop.refund_policy != blank -%}
                       <p>
                         {{- 'products.shipping_returns.details' | t }}

@@ -1,0 +1,22 @@
+{%- doc -%}
+  The return exception for personal printing, as a paragraph, on the products that offer printing
+  (the same rule as snippets/product-buy-buttons.liquid: football shirts and kits, while the printing
+  product is set). A printed shirt is made to order, so the refund policy excludes it from returns
+  unless it arrives faulty or isn't what was ordered. Renders nothing on other products.
+
+  @param {product} product - The product
+
+  @example
+  {% render 'product-print-returns', product: product %}
+{%- enddoc -%}
+{%- liquid
+  assign print_eligible = false
+  if settings.personalization_variant_id != blank and product.tags contains 'sport:football'
+    if product.type == 'Football Jersey' or product.type == 'Football Kit'
+      assign print_eligible = true
+    endif
+  endif
+-%}
+{%- if print_eligible -%}
+  <p>{{ 'products.personalization.no_returns' | t }}</p>
+{%- endif -%}

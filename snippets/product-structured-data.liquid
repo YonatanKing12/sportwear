@@ -6,10 +6,11 @@
   - No brand: the products carry club and league marks, so claiming a brand would be wrong, and the
     store itself is not the brand. SportWear appears as the seller only.
   - Every offer: new item, price in the shop currency, availability from the variant, free delivery
-    in Israel within 10 business days (handling up to 2 plus transit up to 8; only while
-    free_shipping_threshold is 0, the store's setting, so the data never claims a rate the store
+    in Israel within 10 business days, Sunday to Thursday (handling 0 to 1 plus transit 2 to 9; only
+    while free_shipping_threshold is 0, the store's setting, so the data never claims a rate the store
     doesn't charge), and the 45-day return policy for Israel (the customer pays the return shipping:
-    legal/README.md).
+    legal/README.md), linked to the refund policy. The name-and-number printing product (the variant
+    in settings.personalization_variant_id) is made to order: the policy says it can't be returned.
   - Kids products (metafield sportwear.audience or tag audience:kids) get a PeopleAudience of ages 5
     to 13, Google's "kids" age group; women's products a female audience.
 
@@ -56,6 +57,16 @@
     assign images = images | append: image_src | append: '|'
   endfor
   assign images = images | split: '|' | compact
+
+  assign returnable = true
+  if settings.personalization_variant_id != blank
+    for item in product.variants
+      assign item_id = item.id | append: ''
+      if item_id == settings.personalization_variant_id
+        assign returnable = false
+      endif
+    endfor
+  endif
 -%}
 {%- capture offer_extras -%}
   "itemCondition": "https://schema.org/NewCondition",
@@ -71,8 +82,8 @@
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": ["https://schema.org/Sunday", "https://schema.org/Monday", "https://schema.org/Tuesday", "https://schema.org/Wednesday", "https://schema.org/Thursday"]
       },
-      "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 2, "unitCode": "DAY"},
-      "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 8, "unitCode": "DAY"}
+      "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY"},
+      "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 9, "unitCode": "DAY"}
     }
   },
   {%- endif %}
@@ -80,6 +91,10 @@
     "@type": "MerchantReturnPolicy",
     "applicableCountry": "IL",
     "returnPolicyCountry": "IL",
+    {%- if shop.refund_policy != blank %}
+    "merchantReturnLink": {{ request.origin | append: shop.refund_policy.url | json }},
+    {%- endif %}
+    {%- if returnable %}
     "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
     "merchantReturnDays": 45,
     "returnMethod": "https://schema.org/ReturnByMail",
@@ -87,6 +102,9 @@
     "customerRemorseReturnFees": "https://schema.org/ReturnFeesCustomerResponsibility",
     "itemDefectReturnFees": "https://schema.org/FreeReturn",
     "itemCondition": "https://schema.org/NewCondition"
+    {%- else %}
+    "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+    {%- endif %}
   }
 {%- endcapture -%}
 {%- capture audience_json -%}

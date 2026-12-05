@@ -67,9 +67,13 @@
       >
         <legend class="product-print__heading">{{ print_copy | append: '.heading' | t }}</legend>
         <label class="product-print__choice">
-          <input type="checkbox" data-print-toggle>
+          <input type="checkbox" data-print-toggle aria-describedby="{{ form_id }}-print-returns">
           <span>{{ print_copy | append: '.choice' | t: amount: '35' }}</span>
         </label>
+        {%- comment -%}Printed shirts are made to order: the refund policy excludes them from returns.{%- endcomment -%}
+        <p class="product-print__note" id="{{ form_id }}-print-returns">
+          {{- 'products.personalization.no_returns' | t -}}
+        </p>
         <div class="product-print__details" data-print-details hidden>
           <label class="field__label" for="{{ form_id }}-print-name">
             {{- 'products.personalization.name_label' | t -}}
