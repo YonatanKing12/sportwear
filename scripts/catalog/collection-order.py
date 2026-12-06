@@ -35,6 +35,13 @@ KIT = {'home': 0, 'away': 1, 'third': 2, 'fourth': 3, 'special': 4, 'training': 
 SEASON = {None: 0, '2026-27': 0, '2025-26': 1, '2024-25': 2}
 END = '99999'  # "newPosition" past the last product puts it at the end
 HOODIE_AUDIENCE = {'adult': 0, 'men': 0, 'women': 1, 'kids': 2}  # the men's hoodies are tagged audience:adult
+# Winter garments (tag `winter`, 2026-12-05): after everything else on a page (shirts, shorts, kids, NFL hoodies),
+# adults before kids; inside, the teams take turns like the shirts. NFL hoodies have no `winter` tag and stay group 3.
+WINTER_TYPES = {'Hoodie', 'Jacket', 'Tracksuit', 'Training Top', 'Winter Coat'}
+
+
+def is_winter(p):
+    return 'winter' in p['tags'] and p['type'] in WINTER_TYPES
 # Products imported without season:/kit: tags (the Israeli clubs of 2026-11-27) carry them in the title: "26/27",
 # "2015/16", "1984/85"; "חולצת בית", "חולצת חוץ", "שלישית". The kit also shows as a style:home|away|third tag.
 SEASON_IN_TITLE = re.compile(r'(?<!\d)(\d{2}|\d{4})/(\d{2})(?!\d)')
@@ -151,7 +158,10 @@ def order(handle, products, nba_index, nfl_rank, cfg, spec=None):
         f = facts(p, cfg)
         f['orig'] = i
         f['sub'] = 0
-        if p['type'] == 'Hoodie':
+        if is_winter(p):
+            f['group'] = 4
+            f['sub'] = 1 if f['kids'] else 0
+        elif p['type'] == 'Hoodie':
             f['group'] = 3
         elif f['kids']:
             f['group'] = 2
@@ -160,8 +170,10 @@ def order(handle, products, nba_index, nfl_rank, cfg, spec=None):
             f['group'] = 1
         else:
             f['group'] = 0
-        if mix:  # one stream per sport (merged below), then the kids shorts, then hoodies
-            if p['type'] == 'Hoodie':
+        if mix:  # one stream per sport (merged below), then the kids shorts, then hoodies, then winter
+            if is_winter(p):
+                f['group'] = 6
+            elif p['type'] == 'Hoodie':
                 f['group'] = 5
             elif p['type'] == 'Basketball Shorts':
                 f['group'] = 4
@@ -186,7 +198,7 @@ def order(handle, products, nba_index, nfl_rank, cfg, spec=None):
             f['round'] = r
 
     def key(f):
-        if f['p']['type'] == 'Hoodie':  # the NFL teams in turn, each team's men's, women's, then kids' hoodie
+        if f['p']['type'] == 'Hoodie' and not is_winter(f['p']):  # the NFL teams in turn, each team's men's, women's, then kids' hoodie
             rank = american_football.index(f['team']) if f['team'] in american_football else len(american_football)
             return (f['demote'], f['group'], 0, 0, rank, HOODIE_AUDIENCE.get(f['audience'], 3), f['orig'])
         ranks = {'football': football, 'american-football': american_football}.get(f['sport'], basketball)

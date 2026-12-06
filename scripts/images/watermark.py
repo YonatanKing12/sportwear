@@ -138,6 +138,38 @@ def torso(mask, y0, y1):
                 box=(int(cx - sw / 2), int(sy), int(cx + sw / 2), int(min(sy + sw, y1))))
 
 
+def side_by_side(mask):
+    """The mask of the larger of two separate garments (a tracksuit's top beside its pants), or None for one garment.
+    Pieces are the connected parts of the mask, found on a 4x smaller copy."""
+    from collections import deque
+    k = 4
+    small = mask[::k, ::k]
+    h, w = small.shape
+    label = np.zeros((h, w), np.int32)
+    sizes = [0]
+    for y0, x0 in zip(*np.nonzero(small)):
+        if label[y0, x0]:
+            continue
+        n = len(sizes)
+        label[y0, x0] = n
+        q, size = deque([(y0, x0)]), 0
+        while q:
+            y, x = q.popleft()
+            size += 1
+            for yy, xx in ((y - 1, x), (y + 1, x), (y, x - 1), (y, x + 1)):
+                if 0 <= yy < h and 0 <= xx < w and small[yy, xx] and not label[yy, xx]:
+                    label[yy, xx] = n
+                    q.append((yy, xx))
+        sizes.append(size)
+    total = sum(sizes)
+    big = [i for i in range(1, len(sizes)) if sizes[i] > 0.12 * total]  # specks and loose strings are not pieces
+    if len(big) < 2:
+        return None
+    best = max(big, key=lambda i: sizes[i])
+    keep = np.kron(label == best, np.ones((k, k), bool))[:mask.shape[0], :mask.shape[1]]
+    return mask & keep
+
+
 def placement(mask, name=''):
     """Centre and usable width for the mark: the chest on a model, the shirt's centre of mass otherwise."""
     h, w = mask.shape
@@ -151,6 +183,11 @@ def placement(mask, name=''):
         return dict(cx=w / 2, cy=h / 2, width=w * 0.4, kind='closeup', box=(0, 0, w, h))
     if bh / max(bw, 1) > 1.9 or PERSON_NAME.search(name):
         return torso(mask, y0, y1)
+    # two pieces laid side by side (a tracksuit's top and pants, 2026-12-05): the mark goes on the larger piece, the
+    # top, instead of the gap between them
+    piece = side_by_side(mask)
+    if piece is not None:
+        return placement(piece, name)
     # flat garment; a kids set (shirt over shorts) keeps the mark on the shirt
     top = y0 + (0.62 if bh / max(bw, 1) > 1.12 else 1.0) * bh
     sel = ys <= top

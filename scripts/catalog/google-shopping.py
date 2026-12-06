@@ -41,6 +41,13 @@ CATEGORY = {
     'NFL Jersey': 'aa-1-24-7',
     'Basketball Shorts': 'aa-1-1-1-3',  # ... > Activewear > Activewear Pants > Shorts
     'Hoodie': 'aa-1-1-7-2',            # ... > Activewear > Activewear Sweatshirts & Hoodies > Hoodies
+    # winter (2026-12-05): the categories scripts/catalog/winter-drafts.py gives them at creation
+    'Jacket': 'aa-1-1-8',              # ... > Activewear > Activewear Vests & Jackets
+    'Tracksuit': 'aa-1-1',             # ... > Clothing > Activewear (the taxonomy has no tracksuit category)
+    'Training Top': 'aa-1-1-2',        # ... > Activewear > Activewear Tops
+    'Winter Coat': 'aa-1-10-2',        # ... > Clothing > Outerwear > Coats & Jackets
+    'Hockey Jersey': 'aa-1-24-7',
+    'Long Sleeve Jersey': 'aa-1-24-7',
 }
 
 # Colour: only from the English title's colour clause ("Team #N Basketball Jersey – Dark Blue, Retro | detail"), and

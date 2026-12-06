@@ -339,7 +339,7 @@
     "season-2026-27": {
       "id": "gid://shopify/Collection/512860094768",
       "prefix": 96,
-      "to_end": [2]
+      "to_end": [2, 4]
     },
     "basketball": {
       "id": "gid://shopify/Collection/512840335664",
@@ -412,7 +412,8 @@
     "0": "adult shirts and jerseys",
     "1": "shorts",
     "2": "kids",
-    "3": "hoodies"
+    "3": "hoodies",
+    "4": "winter (tag winter: hoodies, jackets, tracksuits, training tops, coats; 2026-12-05): after everything else on a page, adults before kids, the teams in turn; on the kids page after the kids shorts and hoodies. season-2026-27 sends them to the end with the kids (to_end [2, 4])"
   },
   "_note_team_collections": "The team pages (one collection per club, national team or NBA team, handle = team slug): one team each, so the order is the team's own: adults first (football: current season first, then home > away > third; basketball: the nba page's order; NFL: the order of catalog/sources/nfl-cyq888/picks.json, stars first), then shorts, then kids, the flagged items last.",
   "team_collections": {
@@ -506,6 +507,7 @@
     "leeds-united": "gid://shopify/Collection/512899186992",
     "lens": "gid://shopify/Collection/512900432176",
     "lille": "gid://shopify/Collection/512900366640",
+    "liverpool": "gid://shopify/Collection/516794057008",
     "los-angeles-chargers": "gid://shopify/Collection/513263927600",
     "los-angeles-clippers": "gid://shopify/Collection/512860815664",
     "los-angeles-lakers": "gid://shopify/Collection/512860520752",
