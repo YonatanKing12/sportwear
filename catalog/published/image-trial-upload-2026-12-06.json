@@ -1785,7 +1785,8 @@
      "verdict": "PASS",
      "file": "catalog/image-trial/out/england-windbreaker-2026-beige-grey__flat-front.jpg"
     }
-   }
+   },
+   "later": "set A replaced by set B on 2026-12-06 (owner approval), see set_b_replacement"
   },
   {
    "product_id": "gid://shopify/Product/15482809090352",
@@ -1832,7 +1833,8 @@
      "verdict": "PASS",
      "file": "catalog/image-trial/out/manchester-city-training-top-2026-light-blue-white__flat-front.jpg"
     }
-   }
+   },
+   "later": "set A replaced by set B on 2026-12-06 (owner approval), see set_b_replacement"
   },
   {
    "product_id": "gid://shopify/Product/15482678608176",
@@ -2054,7 +2056,8 @@
      "verdict": "PASS",
      "file": "catalog/image-trial/out/ac-milan-training-top-2025-26-red-black__flat-front.jpg"
     }
-   }
+   },
+   "later": "set A replaced by set B on 2026-12-06 (owner approval), see set_b_replacement"
   },
   {
    "product_id": "gid://shopify/Product/15482990494000",
@@ -2121,7 +2124,8 @@
      "verdict": "PASS",
      "file": "catalog/image-trial/out/england-jacket-retro-2005-06-black-gold__flat-front.jpg"
     }
-   }
+   },
+   "later": "set A replaced by set B on 2026-12-06 (owner approval), see set_b_replacement"
   },
   {
    "product_id": "gid://shopify/Product/15483035746608",
@@ -2342,7 +2346,8 @@
      "verdict": "PASS",
      "file": "catalog/image-trial/out/ac-milan-hoodie-white__flat-front.jpg"
     }
-   }
+   },
+   "later": "set A replaced by set B on 2026-12-06 (owner approval), see set_b_replacement"
   },
   {
    "product_id": "gid://shopify/Product/15482742440240",
@@ -2424,7 +2429,1065 @@
      "verdict": "PASS",
      "file": "catalog/image-trial/out/manchester-city-half-zip-tracksuit-2025-26-black-white__flat-front.jpg"
     }
-   }
+   },
+   "later": "set A replaced by set B on 2026-12-06 (owner approval), see set_b_replacement"
   }
- ]
+ ],
+ "set_b_replacement": {
+  "date": "2026-12-06",
+  "instruction": "Owner 6.12 (\"מאשר הכל\"): on 6 of the 13 products left untouched above, replace the earlier AI set (set A, created 06:23-06:42Z: sw-winter-<handle>-model-studio/-model-front .jpg and <handle>.png) with the trial set B (catalog/image-trial/out/<handle>__<shot>.jpg, branch image-trial-2026-12-06).",
+  "shop": "sfgzdp-1m.myshopify.com (checked with shop { myshopifyDomain } before the first write)",
+  "api": "Admin API 2025-10 through the store app (token never printed): stagedUploadsCreate (IMAGE, PUT), productUpdate(media) to attach, productReorderMedia to put set B first, fileUpdate(referencesToRemove: [product]) to detach set A",
+  "rules": "As in \"rules\" above: order model-studio, model-front, flat-front, then the supplier photos in their previous order; V2 watermark on photos 2-3 (seed = first 8 hex of md5(file name)), photo 1 clean; same Hebrew alt pattern with the current product title; 1024 x 1024 JPEG named sw-winter-<handle>-<shot>.jpg.",
+  "set_a": "Detached from the product only, not deleted: each of the 18 files is still READY in Shopify Files (checked after the detach). To restore a product: fileUpdate(files: [{id: <set A media_id>, referencesToAdd: [<product_id>]}]) for its three, productReorderMedia to put them first, and detach set B the same way (referencesToRemove).",
+  "stored_names": "Shopify kept the requested name only for flat-front (set A used <handle>.png for that shot); model-studio and model-front collided with set A file names, so Shopify stored them with a _<uuid> suffix (\"stored_as\").",
+  "verification": "After the detach: media order == set B + the supplier photos in their previous order, every medium READY, status DRAFT, title unchanged, alts as set. Pixels: Shopify original (originalSource) is byte-identical to the uploaded file for all 18 (sha256); the CDN rendition is a re-encode (mean abs diff 0.18-1.06 of 255).",
+  "not_changed": "status (all DRAFT), price, stock, variants, channels, titles, descriptions, tags, the supplier media, any theme, the set A files themselves",
+  "counts": {
+   "products": 6,
+   "photos_uploaded": 18,
+   "set_a_media_detached": 18
+  },
+  "products": [
+   {
+    "product_id": "gid://shopify/Product/15483017330992",
+    "handle": "england-windbreaker-2026-beige-grey",
+    "title": "מעיל רוח נבחרת אנגליה 2026 אפור",
+    "status": "DRAFT (unchanged)",
+    "uploaded_at": "2026-12-06T12:32:08Z",
+    "set_a_detached_at": "2026-12-06T12:32:21Z",
+    "media_added": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46709491564848",
+      "shot": "model-studio",
+      "file": "sw-winter-england-windbreaker-2026-beige-grey-model-studio.jpg",
+      "stored_as": "sw-winter-england-windbreaker-2026-beige-grey-model-studio_2b0df513-50f3-4b62-9524-9cafed146a58.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 אפור – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+      "watermark": false,
+      "source": "catalog/image-trial/out/england-windbreaker-2026-beige-grey__model-studio.jpg",
+      "source_sha256": "09c4d580b312fcfdbcb0c7c0abb27aed60b75c0a67cfe4bfdffe55a2bb34027e",
+      "uploaded_sha256": "09c4d580b312fcfdbcb0c7c0abb27aed60b75c0a67cfe4bfdffe55a2bb34027e",
+      "shopify_original_sha256": "09c4d580b312fcfdbcb0c7c0abb27aed60b75c0a67cfe4bfdffe55a2bb34027e",
+      "cdn_mean_abs_diff": 0.298,
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46709491597616",
+      "shot": "model-front",
+      "file": "sw-winter-england-windbreaker-2026-beige-grey-model-front.jpg",
+      "stored_as": "sw-winter-england-windbreaker-2026-beige-grey-model-front_d9a02403-3f8a-46d2-87d9-711a7c784ecb.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 אפור – המחשת לבישה מקרוב, נוצרה ב־AI",
+      "watermark": true,
+      "watermark_variant": "v2",
+      "watermark_seed": 1497207430,
+      "watermark_placement": "person",
+      "source": "catalog/image-trial/out/england-windbreaker-2026-beige-grey__model-front.jpg",
+      "source_sha256": "7b66d8ff894d0daeaa3c88e1756dcc2bc33d072bc37f9d0fe3093657e07b4cfc",
+      "uploaded_sha256": "0a008e87f5a5e470270c7239b3d5c7b32359fc03b574ee7f356505d1367fe57f",
+      "shopify_original_sha256": "0a008e87f5a5e470270c7239b3d5c7b32359fc03b574ee7f356505d1367fe57f",
+      "cdn_mean_abs_diff": 0.554,
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46709491630384",
+      "shot": "flat-front",
+      "file": "sw-winter-england-windbreaker-2026-beige-grey-flat-front.jpg",
+      "stored_as": "sw-winter-england-windbreaker-2026-beige-grey-flat-front.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 אפור – תמונת מוצר מלפנים, נוצרה ב־AI",
+      "watermark": true,
+      "watermark_variant": "v2",
+      "watermark_seed": 4117626614,
+      "watermark_placement": "flat",
+      "source": "catalog/image-trial/out/england-windbreaker-2026-beige-grey__flat-front.jpg",
+      "source_sha256": "de058b4bc1e7e0eb4e59ad780f6a1b9a79090e9359942a26a969bd3f524b888e",
+      "uploaded_sha256": "f2f49e5ede1ae09c25acb2c578673a9367847b04a59299f0b659e4242e54d5ea",
+      "shopify_original_sha256": "f2f49e5ede1ae09c25acb2c578673a9367847b04a59299f0b659e4242e54d5ea",
+      "cdn_mean_abs_diff": 1.056,
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "set_a_removed": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46706878185776",
+      "file_id": "gid://shopify/MediaImage/46706878185776",
+      "file": "sw-winter-england-windbreaker-2026-beige-grey-model-studio.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 אפור – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:41:35Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46706878218544",
+      "file_id": "gid://shopify/MediaImage/46706878218544",
+      "file": "sw-winter-england-windbreaker-2026-beige-grey-model-front.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 אפור – המחשת לבישה מקרוב, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:41:35Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46706878251312",
+      "file_id": "gid://shopify/MediaImage/46706878251312",
+      "file": "england-windbreaker-2026-beige-grey.png",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 אפור – תמונת מוצר מלפנים, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:41:35Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     }
+    ],
+    "before_media": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46706878185776",
+      "file": "sw-winter-england-windbreaker-2026-beige-grey-model-studio.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 אפור – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI"
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46706878218544",
+      "file": "sw-winter-england-windbreaker-2026-beige-grey-model-front.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 אפור – המחשת לבישה מקרוב, נוצרה ב־AI"
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46706878251312",
+      "file": "england-windbreaker-2026-beige-grey.png",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 אפור – תמונת מוצר מלפנים, נוצרה ב־AI"
+     },
+     {
+      "position": 4,
+      "media_id": "gid://shopify/MediaImage/46701556367664",
+      "file": "sw-winter-w3458-a-01.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 בז׳ ואפור – חזית"
+     },
+     {
+      "position": 5,
+      "media_id": "gid://shopify/MediaImage/46701556400432",
+      "file": "sw-winter-w3458-a-02.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 בז׳ ואפור – תמונה 2"
+     },
+     {
+      "position": 6,
+      "media_id": "gid://shopify/MediaImage/46701556433200",
+      "file": "sw-winter-w3458-a-03.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 בז׳ ואפור – תמונה 3"
+     },
+     {
+      "position": 7,
+      "media_id": "gid://shopify/MediaImage/46701556465968",
+      "file": "sw-winter-w3458-a-04.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 בז׳ ואפור – תמונה 4"
+     },
+     {
+      "position": 8,
+      "media_id": "gid://shopify/MediaImage/46701556498736",
+      "file": "sw-winter-w3458-a-05.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 בז׳ ואפור – תמונה 5"
+     },
+     {
+      "position": 9,
+      "media_id": "gid://shopify/MediaImage/46701556531504",
+      "file": "sw-winter-w3458-a-06.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 בז׳ ואפור – תמונה 6"
+     },
+     {
+      "position": 10,
+      "media_id": "gid://shopify/MediaImage/46701556564272",
+      "file": "sw-winter-w3458-a-07.jpg",
+      "alt": "מעיל רוח נבחרת אנגליה 2026 בז׳ ואפור – תמונה 7"
+     }
+    ],
+    "after_order": [
+     "gid://shopify/MediaImage/46709491564848",
+     "gid://shopify/MediaImage/46709491597616",
+     "gid://shopify/MediaImage/46709491630384",
+     "gid://shopify/MediaImage/46701556367664",
+     "gid://shopify/MediaImage/46701556400432",
+     "gid://shopify/MediaImage/46701556433200",
+     "gid://shopify/MediaImage/46701556465968",
+     "gid://shopify/MediaImage/46701556498736",
+     "gid://shopify/MediaImage/46701556531504",
+     "gid://shopify/MediaImage/46701556564272"
+    ],
+    "verified": true
+   },
+   {
+    "product_id": "gid://shopify/Product/15482809090352",
+    "handle": "manchester-city-training-top-2026-light-blue-white",
+    "title": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה",
+    "status": "DRAFT (unchanged)",
+    "uploaded_at": "2026-12-06T12:32:09Z",
+    "set_a_detached_at": "2026-12-06T12:32:36Z",
+    "media_added": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46709492187440",
+      "shot": "model-studio",
+      "file": "sw-winter-manchester-city-training-top-2026-light-blue-white-model-studio.jpg",
+      "stored_as": "sw-winter-manchester-city-training-top-2026-light-blue-white-model-studio_ed5c1a44-6c6b-4c84-a426-6bbece8cc7df.jpg",
+      "alt": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+      "watermark": false,
+      "source": "catalog/image-trial/out/manchester-city-training-top-2026-light-blue-white__model-studio.jpg",
+      "source_sha256": "1ef7f8aee8c9e39580c1bb666a0253ecc93d20186323b3e1829a5b80ef06f8b4",
+      "uploaded_sha256": "1ef7f8aee8c9e39580c1bb666a0253ecc93d20186323b3e1829a5b80ef06f8b4",
+      "shopify_original_sha256": "1ef7f8aee8c9e39580c1bb666a0253ecc93d20186323b3e1829a5b80ef06f8b4",
+      "cdn_mean_abs_diff": 0.21,
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46709492220208",
+      "shot": "model-front",
+      "file": "sw-winter-manchester-city-training-top-2026-light-blue-white-model-front.jpg",
+      "stored_as": "sw-winter-manchester-city-training-top-2026-light-blue-white-model-front_e5524afa-fa4f-425b-95a0-0f190adcd04a.jpg",
+      "alt": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה – המחשת לבישה מקרוב, נוצרה ב־AI",
+      "watermark": true,
+      "watermark_variant": "v2",
+      "watermark_seed": 895038382,
+      "watermark_placement": "person",
+      "source": "catalog/image-trial/out/manchester-city-training-top-2026-light-blue-white__model-front.jpg",
+      "source_sha256": "50a326401155e91e117c09d6141c2f7b0dbcb14cbb5b9eb849a3ab228c585015",
+      "uploaded_sha256": "4d5a041261925f41cf10487bc7dd6bf7c54799fbf052d8f65015434afbe02056",
+      "shopify_original_sha256": "4d5a041261925f41cf10487bc7dd6bf7c54799fbf052d8f65015434afbe02056",
+      "cdn_mean_abs_diff": 0.443,
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46709492252976",
+      "shot": "flat-front",
+      "file": "sw-winter-manchester-city-training-top-2026-light-blue-white-flat-front.jpg",
+      "stored_as": "sw-winter-manchester-city-training-top-2026-light-blue-white-flat-front.jpg",
+      "alt": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה – תמונת מוצר מלפנים, נוצרה ב־AI",
+      "watermark": true,
+      "watermark_variant": "v2",
+      "watermark_seed": 4222479043,
+      "watermark_placement": "flat",
+      "source": "catalog/image-trial/out/manchester-city-training-top-2026-light-blue-white__flat-front.jpg",
+      "source_sha256": "2851019a11ff3027b1525b0b5bbfda136c2b37930064892884843a89e1dcaf94",
+      "uploaded_sha256": "704da72b4be23b5baf3e3e884575fcba3ddcfb305e84d7b71d0106f27266f317",
+      "shopify_original_sha256": "704da72b4be23b5baf3e3e884575fcba3ddcfb305e84d7b71d0106f27266f317",
+      "cdn_mean_abs_diff": 0.63,
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "set_a_removed": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46706840797488",
+      "file_id": "gid://shopify/MediaImage/46706840797488",
+      "file": "sw-winter-manchester-city-training-top-2026-light-blue-white-model-studio.jpg",
+      "alt": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:38:00Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46706840830256",
+      "file_id": "gid://shopify/MediaImage/46706840830256",
+      "file": "sw-winter-manchester-city-training-top-2026-light-blue-white-model-front.jpg",
+      "alt": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה – המחשת לבישה מקרוב, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:38:00Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46706840863024",
+      "file_id": "gid://shopify/MediaImage/46706840863024",
+      "file": "manchester-city-training-top-2026-light-blue-white.png",
+      "alt": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה – תמונת מוצר מלפנים, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:38:00Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     }
+    ],
+    "before_media": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46706840797488",
+      "file": "sw-winter-manchester-city-training-top-2026-light-blue-white-model-studio.jpg",
+      "alt": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI"
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46706840830256",
+      "file": "sw-winter-manchester-city-training-top-2026-light-blue-white-model-front.jpg",
+      "alt": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה – המחשת לבישה מקרוב, נוצרה ב־AI"
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46706840863024",
+      "file": "manchester-city-training-top-2026-light-blue-white.png",
+      "alt": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה – תמונת מוצר מלפנים, נוצרה ב־AI"
+     },
+     {
+      "position": 4,
+      "media_id": "gid://shopify/MediaImage/46700645351728",
+      "file": "sw-winter-w1927-a-01.jpg",
+      "alt": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה – חזית"
+     },
+     {
+      "position": 5,
+      "media_id": "gid://shopify/MediaImage/46700645384496",
+      "file": "sw-winter-w1927-a-02.jpg",
+      "alt": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה – תמונה 2"
+     }
+    ],
+    "after_order": [
+     "gid://shopify/MediaImage/46709492187440",
+     "gid://shopify/MediaImage/46709492220208",
+     "gid://shopify/MediaImage/46709492252976",
+     "gid://shopify/MediaImage/46700645351728",
+     "gid://shopify/MediaImage/46700645384496"
+    ],
+    "verified": true
+   },
+   {
+    "product_id": "gid://shopify/Product/15482677231920",
+    "handle": "ac-milan-training-top-2025-26-red-black",
+    "title": "עליונית אימון מילאן 25/26 אדומה ושחורה",
+    "status": "DRAFT (unchanged)",
+    "uploaded_at": "2026-12-06T12:32:11Z",
+    "set_a_detached_at": "2026-12-06T12:32:37Z",
+    "media_added": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46709492318512",
+      "shot": "model-studio",
+      "file": "sw-winter-ac-milan-training-top-2025-26-red-black-model-studio.jpg",
+      "stored_as": "sw-winter-ac-milan-training-top-2025-26-red-black-model-studio_766af4e2-ba3c-453a-8b46-6b5898044c4a.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+      "watermark": false,
+      "source": "catalog/image-trial/out/ac-milan-training-top-2025-26-red-black__model-studio.jpg",
+      "source_sha256": "fa664034f023b16644a905df6de55b47487eaf0301c2016914f0892cff66e962",
+      "uploaded_sha256": "fa664034f023b16644a905df6de55b47487eaf0301c2016914f0892cff66e962",
+      "shopify_original_sha256": "fa664034f023b16644a905df6de55b47487eaf0301c2016914f0892cff66e962",
+      "cdn_mean_abs_diff": 0.214,
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46709492351280",
+      "shot": "model-front",
+      "file": "sw-winter-ac-milan-training-top-2025-26-red-black-model-front.jpg",
+      "stored_as": "sw-winter-ac-milan-training-top-2025-26-red-black-model-front_b716ec55-1dcd-4434-a950-90d138c68ee1.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – המחשת לבישה מקרוב, נוצרה ב־AI",
+      "watermark": true,
+      "watermark_variant": "v2",
+      "watermark_seed": 4014968415,
+      "watermark_placement": "person",
+      "source": "catalog/image-trial/out/ac-milan-training-top-2025-26-red-black__model-front.jpg",
+      "source_sha256": "8e9d1f121e894c215a908af1f15b8696b0fe7b49110302fc5436967b66f88c0b",
+      "uploaded_sha256": "6533cc26006bad62197a1cddff7568e1a9be3b2277df996c80cc365f81c44a43",
+      "shopify_original_sha256": "6533cc26006bad62197a1cddff7568e1a9be3b2277df996c80cc365f81c44a43",
+      "cdn_mean_abs_diff": 0.406,
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46709492384048",
+      "shot": "flat-front",
+      "file": "sw-winter-ac-milan-training-top-2025-26-red-black-flat-front.jpg",
+      "stored_as": "sw-winter-ac-milan-training-top-2025-26-red-black-flat-front.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – תמונת מוצר מלפנים, נוצרה ב־AI",
+      "watermark": true,
+      "watermark_variant": "v2",
+      "watermark_seed": 851438191,
+      "watermark_placement": "flat",
+      "source": "catalog/image-trial/out/ac-milan-training-top-2025-26-red-black__flat-front.jpg",
+      "source_sha256": "89eb516e70d0aaebd13f92730917b108239c55862ea19ed5e3eb9f307d008962",
+      "uploaded_sha256": "c420a1fa52f4f3d3286d237e14c0004ca416634caf462cf6fa1f7b40a6f71929",
+      "shopify_original_sha256": "c420a1fa52f4f3d3286d237e14c0004ca416634caf462cf6fa1f7b40a6f71929",
+      "cdn_mean_abs_diff": 0.6,
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "set_a_removed": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46706742624560",
+      "file_id": "gid://shopify/MediaImage/46706742624560",
+      "file": "sw-winter-ac-milan-training-top-2025-26-red-black-model-studio.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:30:35Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46706742657328",
+      "file_id": "gid://shopify/MediaImage/46706742657328",
+      "file": "sw-winter-ac-milan-training-top-2025-26-red-black-model-front.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – המחשת לבישה מקרוב, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:30:35Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46706742690096",
+      "file_id": "gid://shopify/MediaImage/46706742690096",
+      "file": "ac-milan-training-top-2025-26-red-black.png",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – תמונת מוצר מלפנים, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:30:35Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     }
+    ],
+    "before_media": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46706742624560",
+      "file": "sw-winter-ac-milan-training-top-2025-26-red-black-model-studio.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI"
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46706742657328",
+      "file": "sw-winter-ac-milan-training-top-2025-26-red-black-model-front.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – המחשת לבישה מקרוב, נוצרה ב־AI"
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46706742690096",
+      "file": "ac-milan-training-top-2025-26-red-black.png",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – תמונת מוצר מלפנים, נוצרה ב־AI"
+     },
+     {
+      "position": 4,
+      "media_id": "gid://shopify/MediaImage/46699761074480",
+      "file": "sw-winter-w2142-a-01.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – חזית"
+     },
+     {
+      "position": 5,
+      "media_id": "gid://shopify/MediaImage/46699761107248",
+      "file": "sw-winter-w2142-a-02.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – תמונה 2"
+     },
+     {
+      "position": 6,
+      "media_id": "gid://shopify/MediaImage/46699761140016",
+      "file": "sw-winter-w2142-a-03.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – תמונה 3"
+     },
+     {
+      "position": 7,
+      "media_id": "gid://shopify/MediaImage/46699761172784",
+      "file": "sw-winter-w2142-a-04.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – תמונה 4"
+     },
+     {
+      "position": 8,
+      "media_id": "gid://shopify/MediaImage/46699761205552",
+      "file": "sw-winter-w2142-a-05.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – תמונה 5"
+     },
+     {
+      "position": 9,
+      "media_id": "gid://shopify/MediaImage/46699761238320",
+      "file": "sw-winter-w2142-a-06.jpg",
+      "alt": "עליונית אימון מילאן 25/26 אדומה ושחורה – תמונה 6"
+     }
+    ],
+    "after_order": [
+     "gid://shopify/MediaImage/46709492318512",
+     "gid://shopify/MediaImage/46709492351280",
+     "gid://shopify/MediaImage/46709492384048",
+     "gid://shopify/MediaImage/46699761074480",
+     "gid://shopify/MediaImage/46699761107248",
+     "gid://shopify/MediaImage/46699761140016",
+     "gid://shopify/MediaImage/46699761172784",
+     "gid://shopify/MediaImage/46699761205552",
+     "gid://shopify/MediaImage/46699761238320"
+    ],
+    "verified": true
+   },
+   {
+    "product_id": "gid://shopify/Product/15482990494000",
+    "handle": "england-jacket-retro-2005-06-black-gold",
+    "title": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב",
+    "status": "DRAFT (unchanged)",
+    "uploaded_at": "2026-12-06T12:32:12Z",
+    "set_a_detached_at": "2026-12-06T12:32:37Z",
+    "media_added": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46709492416816",
+      "shot": "model-studio",
+      "file": "sw-winter-england-jacket-retro-2005-06-black-gold-model-studio.jpg",
+      "stored_as": "sw-winter-england-jacket-retro-2005-06-black-gold-model-studio_ff801ce6-a0f2-4ca8-b802-192da3e4891b.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+      "watermark": false,
+      "source": "catalog/image-trial/out/england-jacket-retro-2005-06-black-gold__model-studio.jpg",
+      "source_sha256": "d73ad528635061fd4d16d52b6e48f9ffaee674ab37cb92386d79b137178ea3ce",
+      "uploaded_sha256": "d73ad528635061fd4d16d52b6e48f9ffaee674ab37cb92386d79b137178ea3ce",
+      "shopify_original_sha256": "d73ad528635061fd4d16d52b6e48f9ffaee674ab37cb92386d79b137178ea3ce",
+      "cdn_mean_abs_diff": 0.226,
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46709492449584",
+      "shot": "model-front",
+      "file": "sw-winter-england-jacket-retro-2005-06-black-gold-model-front.jpg",
+      "stored_as": "sw-winter-england-jacket-retro-2005-06-black-gold-model-front_29779004-2f5c-4a4e-9f74-a22ec252cfcc.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – המחשת לבישה מקרוב, נוצרה ב־AI",
+      "watermark": true,
+      "watermark_variant": "v2",
+      "watermark_seed": 1583998694,
+      "watermark_placement": "person",
+      "source": "catalog/image-trial/out/england-jacket-retro-2005-06-black-gold__model-front.jpg",
+      "source_sha256": "8427b55f0d9be4d8b68d004b6c6cadb8ace817047b0f614c8f298cc9141d8123",
+      "uploaded_sha256": "80cc213fb869a948ebad756ce182101c7fb13de6d2a754f0e7b880fe0aaa1082",
+      "shopify_original_sha256": "80cc213fb869a948ebad756ce182101c7fb13de6d2a754f0e7b880fe0aaa1082",
+      "cdn_mean_abs_diff": 0.451,
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46709492482352",
+      "shot": "flat-front",
+      "file": "sw-winter-england-jacket-retro-2005-06-black-gold-flat-front.jpg",
+      "stored_as": "sw-winter-england-jacket-retro-2005-06-black-gold-flat-front.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – תמונת מוצר מלפנים, נוצרה ב־AI",
+      "watermark": true,
+      "watermark_variant": "v2",
+      "watermark_seed": 2278934635,
+      "watermark_placement": "flat",
+      "source": "catalog/image-trial/out/england-jacket-retro-2005-06-black-gold__flat-front.jpg",
+      "source_sha256": "9f9a09610d808ebc27a365a03db5b57afab491d2f7eeaeb3c556f2d58c2501d9",
+      "uploaded_sha256": "13ad1d49e03dd6d8f8d2c37be6c49a0b735bfb97981da198380611f22bdfe6b4",
+      "shopify_original_sha256": "13ad1d49e03dd6d8f8d2c37be6c49a0b735bfb97981da198380611f22bdfe6b4",
+      "cdn_mean_abs_diff": 0.714,
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "set_a_removed": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46706870911280",
+      "file_id": "gid://shopify/MediaImage/46706870911280",
+      "file": "sw-winter-england-jacket-retro-2005-06-black-gold-model-studio.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:41:01Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46706870944048",
+      "file_id": "gid://shopify/MediaImage/46706870944048",
+      "file": "sw-winter-england-jacket-retro-2005-06-black-gold-model-front.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – המחשת לבישה מקרוב, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:41:01Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46706870976816",
+      "file_id": "gid://shopify/MediaImage/46706870976816",
+      "file": "england-jacket-retro-2005-06-black-gold.png",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – תמונת מוצר מלפנים, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:41:01Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     }
+    ],
+    "before_media": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46706870911280",
+      "file": "sw-winter-england-jacket-retro-2005-06-black-gold-model-studio.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI"
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46706870944048",
+      "file": "sw-winter-england-jacket-retro-2005-06-black-gold-model-front.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – המחשת לבישה מקרוב, נוצרה ב־AI"
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46706870976816",
+      "file": "england-jacket-retro-2005-06-black-gold.png",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – תמונת מוצר מלפנים, נוצרה ב־AI"
+     },
+     {
+      "position": 4,
+      "media_id": "gid://shopify/MediaImage/46701465141552",
+      "file": "sw-winter-w2635-a-01.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – חזית"
+     },
+     {
+      "position": 5,
+      "media_id": "gid://shopify/MediaImage/46701465174320",
+      "file": "sw-winter-w2635-a-02.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – תמונה 2"
+     },
+     {
+      "position": 6,
+      "media_id": "gid://shopify/MediaImage/46701465207088",
+      "file": "sw-winter-w2635-a-03.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – תמונה 3"
+     },
+     {
+      "position": 7,
+      "media_id": "gid://shopify/MediaImage/46701465239856",
+      "file": "sw-winter-w2635-a-04.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – תמונה 4"
+     },
+     {
+      "position": 8,
+      "media_id": "gid://shopify/MediaImage/46701465272624",
+      "file": "sw-winter-w2635-a-05.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – תמונה 5"
+     },
+     {
+      "position": 9,
+      "media_id": "gid://shopify/MediaImage/46701465305392",
+      "file": "sw-winter-w2635-a-06.jpg",
+      "alt": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב – תמונה 6"
+     }
+    ],
+    "after_order": [
+     "gid://shopify/MediaImage/46709492416816",
+     "gid://shopify/MediaImage/46709492449584",
+     "gid://shopify/MediaImage/46709492482352",
+     "gid://shopify/MediaImage/46701465141552",
+     "gid://shopify/MediaImage/46701465174320",
+     "gid://shopify/MediaImage/46701465207088",
+     "gid://shopify/MediaImage/46701465239856",
+     "gid://shopify/MediaImage/46701465272624",
+     "gid://shopify/MediaImage/46701465305392"
+    ],
+    "verified": true
+   },
+   {
+    "product_id": "gid://shopify/Product/15482669564208",
+    "handle": "ac-milan-hoodie-white",
+    "title": "קפוצ'ון מילאן לבן",
+    "status": "DRAFT (unchanged)",
+    "uploaded_at": "2026-12-06T12:32:13Z",
+    "set_a_detached_at": "2026-12-06T12:32:38Z",
+    "media_added": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46709492646192",
+      "shot": "model-studio",
+      "file": "sw-winter-ac-milan-hoodie-white-model-studio.jpg",
+      "stored_as": "sw-winter-ac-milan-hoodie-white-model-studio_1a37fc85-a155-4d79-90ac-7bb391d1ffa6.jpg",
+      "alt": "קפוצ'ון מילאן לבן – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+      "watermark": false,
+      "source": "catalog/image-trial/out/ac-milan-hoodie-white__model-studio.jpg",
+      "source_sha256": "e399c958d0fa5fa368e4c7426c1c8341cb2acb145bdad618968aecc971a688a0",
+      "uploaded_sha256": "e399c958d0fa5fa368e4c7426c1c8341cb2acb145bdad618968aecc971a688a0",
+      "shopify_original_sha256": "e399c958d0fa5fa368e4c7426c1c8341cb2acb145bdad618968aecc971a688a0",
+      "cdn_mean_abs_diff": 0.179,
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46709492678960",
+      "shot": "model-front",
+      "file": "sw-winter-ac-milan-hoodie-white-model-front.jpg",
+      "stored_as": "sw-winter-ac-milan-hoodie-white-model-front_33c945fe-817c-4390-8e07-e61e9ed6381e.jpg",
+      "alt": "קפוצ'ון מילאן לבן – המחשת לבישה מקרוב, נוצרה ב־AI",
+      "watermark": true,
+      "watermark_variant": "v2",
+      "watermark_seed": 75147791,
+      "watermark_placement": "person",
+      "source": "catalog/image-trial/out/ac-milan-hoodie-white__model-front.jpg",
+      "source_sha256": "796442d13490d184214f4eebc80630436be0a6a2be116399a8926b61fb2e8569",
+      "uploaded_sha256": "67b4bcae8dd7a15477187f18314272007bd8e2c9bc35d28fd8e5b2af54538f2c",
+      "shopify_original_sha256": "67b4bcae8dd7a15477187f18314272007bd8e2c9bc35d28fd8e5b2af54538f2c",
+      "cdn_mean_abs_diff": 0.413,
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46709492711728",
+      "shot": "flat-front",
+      "file": "sw-winter-ac-milan-hoodie-white-flat-front.jpg",
+      "stored_as": "sw-winter-ac-milan-hoodie-white-flat-front.jpg",
+      "alt": "קפוצ'ון מילאן לבן – תמונת מוצר מלפנים, נוצרה ב־AI",
+      "watermark": true,
+      "watermark_variant": "v2",
+      "watermark_seed": 2269087976,
+      "watermark_placement": "flat",
+      "source": "catalog/image-trial/out/ac-milan-hoodie-white__flat-front.jpg",
+      "source_sha256": "b6e450de98491b29d14df53ec9d842e1b1dfc3b2de30e8d5a940dc00ed0380d3",
+      "uploaded_sha256": "f2f47d6d02bb06de737918bdb461b3eee9f66e480e4410eac6a10fb08afa194f",
+      "shopify_original_sha256": "f2f47d6d02bb06de737918bdb461b3eee9f66e480e4410eac6a10fb08afa194f",
+      "cdn_mean_abs_diff": 0.567,
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "set_a_removed": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46706814943536",
+      "file_id": "gid://shopify/MediaImage/46706814943536",
+      "file": "sw-winter-ac-milan-hoodie-white-model-studio.jpg",
+      "alt": "קפוצ'ון מילאן לבן – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:35:56Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46706814976304",
+      "file_id": "gid://shopify/MediaImage/46706814976304",
+      "file": "sw-winter-ac-milan-hoodie-white-model-front.jpg",
+      "alt": "קפוצ'ון מילאן לבן – המחשת לבישה מקרוב, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:35:56Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46706815009072",
+      "file_id": "gid://shopify/MediaImage/46706815009072",
+      "file": "ac-milan-hoodie-white.png",
+      "alt": "קפוצ'ון מילאן לבן – תמונת מוצר מלפנים, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:35:56Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     }
+    ],
+    "before_media": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46706814943536",
+      "file": "sw-winter-ac-milan-hoodie-white-model-studio.jpg",
+      "alt": "קפוצ'ון מילאן לבן – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI"
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46706814976304",
+      "file": "sw-winter-ac-milan-hoodie-white-model-front.jpg",
+      "alt": "קפוצ'ון מילאן לבן – המחשת לבישה מקרוב, נוצרה ב־AI"
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46706815009072",
+      "file": "ac-milan-hoodie-white.png",
+      "alt": "קפוצ'ון מילאן לבן – תמונת מוצר מלפנים, נוצרה ב־AI"
+     },
+     {
+      "position": 4,
+      "media_id": "gid://shopify/MediaImage/46699710185776",
+      "file": "sw-winter-w2139-a-3-01.jpg",
+      "alt": "קפוצ'ון מילאן לבן – חזית"
+     }
+    ],
+    "after_order": [
+     "gid://shopify/MediaImage/46709492646192",
+     "gid://shopify/MediaImage/46709492678960",
+     "gid://shopify/MediaImage/46709492711728",
+     "gid://shopify/MediaImage/46699710185776"
+    ],
+    "verified": true
+   },
+   {
+    "product_id": "gid://shopify/Product/15482742440240",
+    "handle": "manchester-city-half-zip-tracksuit-2025-26-black-white",
+    "title": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה",
+    "status": "DRAFT (unchanged)",
+    "uploaded_at": "2026-12-06T12:32:14Z",
+    "set_a_detached_at": "2026-12-06T12:32:38Z",
+    "media_added": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46709492744496",
+      "shot": "model-studio",
+      "file": "sw-winter-manchester-city-half-zip-tracksuit-2025-26-black-white-model-studio.jpg",
+      "stored_as": "sw-winter-manchester-city-half-zip-tracksuit-2025-26-black-white-model-studio_981f34b5-4546-4a2c-b99e-190b9b2c578f.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+      "watermark": false,
+      "source": "catalog/image-trial/out/manchester-city-half-zip-tracksuit-2025-26-black-white__model-studio.jpg",
+      "source_sha256": "dd3d52e655b02d92096ae8da57edf5124420ebe328389a77cbc7bf573e3f6399",
+      "uploaded_sha256": "dd3d52e655b02d92096ae8da57edf5124420ebe328389a77cbc7bf573e3f6399",
+      "shopify_original_sha256": "dd3d52e655b02d92096ae8da57edf5124420ebe328389a77cbc7bf573e3f6399",
+      "cdn_mean_abs_diff": 0.253,
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46709492777264",
+      "shot": "model-front",
+      "file": "sw-winter-manchester-city-half-zip-tracksuit-2025-26-black-white-model-front.jpg",
+      "stored_as": "sw-winter-manchester-city-half-zip-tracksuit-2025-26-black-white-model-front_303fd694-8169-4bbd-9aa8-43cb60b00822.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – המחשת לבישה מקרוב, נוצרה ב־AI",
+      "watermark": true,
+      "watermark_variant": "v2",
+      "watermark_seed": 2876661518,
+      "watermark_placement": "person",
+      "source": "catalog/image-trial/out/manchester-city-half-zip-tracksuit-2025-26-black-white__model-front.jpg",
+      "source_sha256": "5ed74e169523294be267eb4c2417245769f4669c9535e316408746757bc50787",
+      "uploaded_sha256": "d237ccebba2cd671b0d415b9d2d365351c7d25fcf3db2ab38aa120dc2a557fca",
+      "shopify_original_sha256": "d237ccebba2cd671b0d415b9d2d365351c7d25fcf3db2ab38aa120dc2a557fca",
+      "cdn_mean_abs_diff": 0.43,
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46709492810032",
+      "shot": "flat-front",
+      "file": "sw-winter-manchester-city-half-zip-tracksuit-2025-26-black-white-flat-front.jpg",
+      "stored_as": "sw-winter-manchester-city-half-zip-tracksuit-2025-26-black-white-flat-front.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – תמונת מוצר מלפנים, נוצרה ב־AI",
+      "watermark": true,
+      "watermark_variant": "v2",
+      "watermark_seed": 1113848093,
+      "watermark_placement": "person",
+      "source": "catalog/image-trial/out/manchester-city-half-zip-tracksuit-2025-26-black-white__flat-front.jpg",
+      "source_sha256": "0ea8b988e6441f00d8db192b463a908514019527b4b212a148ee1d9c2209b750",
+      "uploaded_sha256": "6e5c6778a1dcf90e0d8375ebb26e2b9d08159bdae176ca7e1c6bbaea8ef4ac16",
+      "shopify_original_sha256": "6e5c6778a1dcf90e0d8375ebb26e2b9d08159bdae176ca7e1c6bbaea8ef4ac16",
+      "cdn_mean_abs_diff": 0.393,
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "set_a_removed": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46706803409200",
+      "file_id": "gid://shopify/MediaImage/46706803409200",
+      "file": "sw-winter-manchester-city-half-zip-tracksuit-2025-26-black-white-model-studio.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:35:17Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46706803441968",
+      "file_id": "gid://shopify/MediaImage/46706803441968",
+      "file": "sw-winter-manchester-city-half-zip-tracksuit-2025-26-black-white-model-front.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – המחשת לבישה מקרוב, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:35:17Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46706803474736",
+      "file_id": "gid://shopify/MediaImage/46706803474736",
+      "file": "manchester-city-half-zip-tracksuit-2025-26-black-white.png",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – תמונת מוצר מלפנים, נוצרה ב־AI",
+      "created_at": "2026-12-06T06:35:17Z",
+      "size": [
+       1254,
+       1254
+      ],
+      "file_kept_in_shopify_files": true
+     }
+    ],
+    "before_media": [
+     {
+      "position": 1,
+      "media_id": "gid://shopify/MediaImage/46706803409200",
+      "file": "sw-winter-manchester-city-half-zip-tracksuit-2025-26-black-white-model-studio.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI"
+     },
+     {
+      "position": 2,
+      "media_id": "gid://shopify/MediaImage/46706803441968",
+      "file": "sw-winter-manchester-city-half-zip-tracksuit-2025-26-black-white-model-front.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – המחשת לבישה מקרוב, נוצרה ב־AI"
+     },
+     {
+      "position": 3,
+      "media_id": "gid://shopify/MediaImage/46706803474736",
+      "file": "manchester-city-half-zip-tracksuit-2025-26-black-white.png",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – תמונת מוצר מלפנים, נוצרה ב־AI"
+     },
+     {
+      "position": 4,
+      "media_id": "gid://shopify/MediaImage/46700164645168",
+      "file": "sw-winter-w1898-a-01.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – חזית"
+     },
+     {
+      "position": 5,
+      "media_id": "gid://shopify/MediaImage/46700164677936",
+      "file": "sw-winter-w1898-a-02.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – תמונה 2"
+     },
+     {
+      "position": 6,
+      "media_id": "gid://shopify/MediaImage/46700164710704",
+      "file": "sw-winter-w1898-a-03.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – תמונה 3"
+     },
+     {
+      "position": 7,
+      "media_id": "gid://shopify/MediaImage/46700164743472",
+      "file": "sw-winter-w1898-a-04.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – תמונה 4"
+     },
+     {
+      "position": 8,
+      "media_id": "gid://shopify/MediaImage/46700164776240",
+      "file": "sw-winter-w1898-a-05.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – תמונה 5"
+     },
+     {
+      "position": 9,
+      "media_id": "gid://shopify/MediaImage/46700164809008",
+      "file": "sw-winter-w1898-a-06.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – תמונה 6"
+     },
+     {
+      "position": 10,
+      "media_id": "gid://shopify/MediaImage/46700164841776",
+      "file": "sw-winter-w1898-a-07.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – תמונה 7"
+     },
+     {
+      "position": 11,
+      "media_id": "gid://shopify/MediaImage/46700164874544",
+      "file": "sw-winter-w1898-a-08.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – תמונה 8"
+     },
+     {
+      "position": 12,
+      "media_id": "gid://shopify/MediaImage/46700164907312",
+      "file": "sw-winter-w1898-a-09.jpg",
+      "alt": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה – תמונה 9"
+     }
+    ],
+    "after_order": [
+     "gid://shopify/MediaImage/46709492744496",
+     "gid://shopify/MediaImage/46709492777264",
+     "gid://shopify/MediaImage/46709492810032",
+     "gid://shopify/MediaImage/46700164645168",
+     "gid://shopify/MediaImage/46700164677936",
+     "gid://shopify/MediaImage/46700164710704",
+     "gid://shopify/MediaImage/46700164743472",
+     "gid://shopify/MediaImage/46700164776240",
+     "gid://shopify/MediaImage/46700164809008",
+     "gid://shopify/MediaImage/46700164841776",
+     "gid://shopify/MediaImage/46700164874544",
+     "gid://shopify/MediaImage/46700164907312"
+    ],
+    "verified": true
+   }
+  ]
+ }
 }
