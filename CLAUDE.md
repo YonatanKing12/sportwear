@@ -101,6 +101,12 @@ Answer in Hebrew and address them in the plural (אתם) unless they say otherwi
   `sportwear.source_url`. Order from that album: albums of the same shirt can differ in sponsors
   (Galatasaray: PASIFIK HOLDING or SOCAR), and kids sets often carry another sponsor than the adult shirt,
   or none.
+- **The address message to the supplier** (owner, 2026-12-06: "חייב מהיום תמיד פרובידנס"): every order's shipping
+  address goes to the supplier in English and Chinese with these fields, Province always included: Name / 姓名,
+  Street / 街道 (with apartment), City / 城市, Province / 省 (the Israeli district in English: Northern, Haifa, Central,
+  Tel Aviv, Jerusalem or Southern District; Judea and Samaria Area for a settlement there), Zip code / 邮编 (7 digits),
+  Country / 国家: Israel, Phone / 电话 (+972 format). Then the item, size and quantity, and ask for the tracking number
+  and a photo of the goods before shipping.
 - **Scans of 2026-09-28** (the owner: "עברת על כל המוצרים וראית שהשמות תואמים למוצר עצמו"):
   - the 335 products of wave 2 and the shorts, photo by photo: 2 titles, 2 upside-down close-ups, 8 renders fixed in
     place (crest and sponsor lettering, sleeves, colours) and 11 front photos added where only a back showed
