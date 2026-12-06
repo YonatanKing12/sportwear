@@ -1192,6 +1192,150 @@
     "output_tokens": 1756
    },
    "cost_usd": 0.03513
+  },
+  {
+   "custom_id": "napoli-training-top-black__model-studio-v2",
+   "batch": null,
+   "via": "synchronous /v1/images/edits (remake, attempt 1 of max 2)",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 313,
+    "input_image_tokens": 3104,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.07908,
+   "review": "passed (checked against the supplier photos)"
+  },
+  {
+   "custom_id": "napoli-training-top-black__model-front-v2",
+   "batch": null,
+   "via": "synchronous /v1/images/edits (remake, attempt 1 of max 2)",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 310,
+    "input_image_tokens": 3104,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.07906,
+   "review": "passed (checked against the supplier photos)"
+  },
+  {
+   "custom_id": "atletico-madrid-tracksuit-2026-27-navy-red-kids__model-studio-v2",
+   "batch": null,
+   "via": "synchronous /v1/images/edits (remake, attempt 1 of max 2)",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 308,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.0706,
+   "review": "passed (checked against the supplier photos)"
+  },
+  {
+   "custom_id": "atletico-madrid-tracksuit-2026-27-navy-red-kids__model-front-v2",
+   "batch": null,
+   "via": "synchronous /v1/images/edits (remake, attempt 1 of max 2)",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 301,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.07057,
+   "review": "passed (checked against the supplier photos)"
+  },
+  {
+   "custom_id": "inter-miami-hoodie-beige__model-front-v2",
+   "batch": null,
+   "via": "synchronous /v1/images/edits (remake, attempt 1 of max 2)",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 270,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.06222,
+   "review": "passed (checked against the supplier photos)"
+  },
+  {
+   "custom_id": "inter-miami-hoodie-beige__flat-front-v2",
+   "batch": null,
+   "via": "synchronous /v1/images/edits (remake, attempt 1 of max 2)",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 245,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.0621,
+   "review": "passed (checked against the supplier photos)"
+  },
+  {
+   "custom_id": "mexico-tracksuit-2026-27-dark-green__model-studio-v2",
+   "batch": null,
+   "via": "synchronous /v1/images/edits (remake, attempt 1 of max 2)",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 296,
+    "input_image_tokens": 3456,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.08181,
+   "review": "passed (checked against the supplier photos)"
+  },
+  {
+   "custom_id": "mexico-tracksuit-2026-27-dark-green__model-front-v2",
+   "batch": null,
+   "via": "synchronous /v1/images/edits (remake, attempt 1 of max 2)",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 293,
+    "input_image_tokens": 3456,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.08179,
+   "review": "passed (checked against the supplier photos)"
+  },
+  {
+   "custom_id": "mexico-tracksuit-2026-27-dark-green__flat-front-v2",
+   "batch": null,
+   "via": "synchronous /v1/images/edits (remake, attempt 1 of max 2)",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 275,
+    "input_image_tokens": 3456,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.0817,
+   "review": "passed (checked against the supplier photos)"
   }
- ]
+ ],
+ "remakes_2026_12_06": {
+  "requests": 9,
+  "passed": 9,
+  "attempts_used": 1,
+  "rates": "synchronous, full price (2x the Batch rates: text $5, image in $8, image out $30 per 1M)",
+  "total_cost_usd": 0.6689,
+  "cost_per_image_usd": 0.0743,
+  "trial_plus_remakes_total_usd": 4.0971
+ }
 }
