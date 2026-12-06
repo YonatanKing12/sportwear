@@ -1,0 +1,40 @@
+{
+ "summary": {
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "high",
+  "size": "1024x1024",
+  "via": "Batch API /v1/images/edits",
+  "rates_per_1m_tokens_usd": {
+   "text_in": 2.5,
+   "image_in": 4.0,
+   "image_out": 15.0
+  },
+  "requests": 1,
+  "images_made": 1,
+  "failed": 0,
+  "tokens": {
+   "input_text": 250,
+   "input_image": 4096,
+   "output": 1756
+  },
+  "total_cost_usd": 0.0433,
+  "cost_per_image_usd": 0.0433,
+  "estimate_4000_images_usd": 173.4,
+  "estimate_note": "cost per successful image, so failed requests that were billed are spread over the images made"
+ },
+ "requests": [
+  {
+   "custom_id": "france-tracksuit-2024-25-navy-light-blue__model-studio",
+   "batch": "batch_6b151d1151c481908778df1315bcb1be",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 250,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04335
+  }
+ ]
+}
