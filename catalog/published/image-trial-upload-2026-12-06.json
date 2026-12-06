@@ -1,0 +1,2430 @@
+{
+ "date": "2026-12-06",
+ "instruction": "Owner 6.12: upload the AI photos that passed QA to their DRAFT winter products; remake the 9 that did not pass and upload them once they pass. Coordinator: leave the 13 products that already had an earlier AI set untouched (option a).",
+ "shop": "sfgzdp-1m.myshopify.com (checked with shop { myshopifyDomain } before the first write)",
+ "api": "Admin API 2025-10 through the store app (token never printed): stagedUploadsCreate (IMAGE, PUT), productUpdate(media: CreateMediaInput) to attach, productReorderMedia to put ours first",
+ "rules": {
+  "order": "model-studio, model-front, flat-front, then the supplier photos in their previous order (none deleted)",
+  "watermark": "V2 (scripts/images/watermark.py render(..., \"v2\", seed, name)) on photos 2 and 3, applied before upload; photo 1 clean (Google main image). Seed = first 8 hex of md5(file name), since the media id is not known before upload. The clean originals are the git blobs under catalog/image-trial/out/ (sha256 recorded per photo), so no Shopify backup was made.",
+  "supplier_photos": "not watermarked by this run (they were not before either: these DRAFTs were outside the 5.12 activation watermark run); the activation step watermarks them like the rest",
+  "alt": "\"{title} – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI\" / \"– המחשת לבישה מקרוב, נוצרה ב־AI\" / \"– תמונת מוצר מלפנים, נוצרה ב־AI\" (the pattern of the earlier AI set on the same products)",
+  "files": "sw-winter-<handle>-<shot>.jpg, 1024 x 1024 JPEG as rendered (not upscaled)",
+  "not_changed": "status (all DRAFT), price, stock, variants, channels, titles, descriptions, tags, the existing media, any theme"
+ },
+ "counts": {
+  "products_done": 17,
+  "photos_uploaded": 51,
+  "products_skipped_earlier_ai_set": 13
+ },
+ "remakes": {
+  "made_by": "the coordinator session (commit 62ae58b, scripts/images/trial-remake.py), synchronous, 1 attempt each, all 9 passed",
+  "cost_usd": 0.6689,
+  "cost_per_image_usd": 0.0743,
+  "uploaded_here": [
+   "mexico-tracksuit-2026-27-dark-green: model-studio, model-front, flat-front (rechecked here against the supplier photos: white-red-white tape on sleeves and pants, crest on the right chest and right thigh, trefoil opposite, green zip pull)"
+  ],
+  "not_uploaded": "napoli-training-top-black (studio, front), atletico-madrid-tracksuit-2026-27-navy-red-kids (studio, front), inter-miami-hoodie-beige (front, flat): their products are among the 13 left untouched"
+ },
+ "products": [
+  {
+   "product_id": "gid://shopify/Product/15482815545648",
+   "handle": "mexico-winter-coat-2026-black",
+   "title": "מעיל חורף נבחרת מקסיקו 2026 שחור",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:33Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709050179888",
+     "shot": "model-studio",
+     "file": "sw-winter-mexico-winter-coat-2026-black-model-studio.jpg",
+     "alt": "מעיל חורף נבחרת מקסיקו 2026 שחור – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/mexico-winter-coat-2026-black__model-studio.jpg",
+     "source_sha256": "43fc7d3421194ff3406f975cdb88c0b02fb53e2f5eac9159cc6057275e4d6ab0",
+     "uploaded_sha256": "43fc7d3421194ff3406f975cdb88c0b02fb53e2f5eac9159cc6057275e4d6ab0",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709050212656",
+     "shot": "model-front",
+     "file": "sw-winter-mexico-winter-coat-2026-black-model-front.jpg",
+     "alt": "מעיל חורף נבחרת מקסיקו 2026 שחור – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 1114202791,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/mexico-winter-coat-2026-black__model-front.jpg",
+     "source_sha256": "5f4938701c70609b4dbc10d4c98a3969907a9636226071be3e6f16aa70ad9f00",
+     "uploaded_sha256": "80b9dcc7c7a8c9683ffc8c7052d9753bc13813c4577d70f67773626e08f99016",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709050245424",
+     "shot": "flat-front",
+     "file": "sw-winter-mexico-winter-coat-2026-black-flat-front.jpg",
+     "alt": "מעיל חורף נבחרת מקסיקו 2026 שחור – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 1726254298,
+     "watermark_placement": "flat",
+     "source": "catalog/image-trial/out/mexico-winter-coat-2026-black__flat-front.jpg",
+     "source_sha256": "63d70d6b850cc0a30760065d17f56e605c7923f57a62cdf42f65ca9b868b2a7a",
+     "uploaded_sha256": "52816cc31de0098192f1e365a69f817b1c4378bd4d30edbe128f5078da891f71",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46700725633328",
+     "file": "sw-winter-w2422-a-01.jpg",
+     "alt": "מעיל חורף נבחרת מקסיקו 2026 שחור – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46700725666096",
+     "file": "sw-winter-w2422-a-02.jpg",
+     "alt": "מעיל חורף נבחרת מקסיקו 2026 שחור – תמונה 2"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46700725698864",
+     "file": "sw-winter-w2422-a-03.jpg",
+     "alt": "מעיל חורף נבחרת מקסיקו 2026 שחור – תמונה 3"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46700725731632",
+     "file": "sw-winter-w2422-a-04.jpg",
+     "alt": "מעיל חורף נבחרת מקסיקו 2026 שחור – תמונה 4"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46700725764400",
+     "file": "sw-winter-w2422-a-05.jpg",
+     "alt": "מעיל חורף נבחרת מקסיקו 2026 שחור – תמונה 5"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46700725797168",
+     "file": "sw-winter-w2422-a-06.jpg",
+     "alt": "מעיל חורף נבחרת מקסיקו 2026 שחור – תמונה 6"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46700725829936",
+     "file": "sw-winter-w2422-a-07.jpg",
+     "alt": "מעיל חורף נבחרת מקסיקו 2026 שחור – תמונה 7"
+    },
+    {
+     "position": 8,
+     "media_id": "gid://shopify/MediaImage/46700725862704",
+     "file": "sw-winter-w2422-a-08.jpg",
+     "alt": "מעיל חורף נבחרת מקסיקו 2026 שחור – תמונה 8"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709050179888",
+    "gid://shopify/MediaImage/46709050212656",
+    "gid://shopify/MediaImage/46709050245424",
+    "gid://shopify/MediaImage/46700725633328",
+    "gid://shopify/MediaImage/46700725666096",
+    "gid://shopify/MediaImage/46700725698864",
+    "gid://shopify/MediaImage/46700725731632",
+    "gid://shopify/MediaImage/46700725764400",
+    "gid://shopify/MediaImage/46700725797168",
+    "gid://shopify/MediaImage/46700725829936",
+    "gid://shopify/MediaImage/46700725862704"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15483039908144",
+   "handle": "borussia-dortmund-half-zip-tracksuit-2024-25-yellow-black-kids-2",
+   "title": "חליפת אימון חצי רוכסן בורוסיה דורטמונד 24/25 צהובה ושחורה – ילדים",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:34Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709050409264",
+     "shot": "model-studio",
+     "file": "sw-winter-borussia-dortmund-half-zip-tracksuit-2024-25-yellow-black-kids-2-model-studio.jpg",
+     "alt": "חליפת אימון חצי רוכסן בורוסיה דורטמונד 24/25 צהובה ושחורה – ילדים – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/borussia-dortmund-half-zip-tracksuit-2024-25-yellow-black-kids-2__model-studio.jpg",
+     "source_sha256": "c8cfff7475916c0ecdf10438777f7596578692fe10e5a0f351d604426ce49f54",
+     "uploaded_sha256": "c8cfff7475916c0ecdf10438777f7596578692fe10e5a0f351d604426ce49f54",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709050442032",
+     "shot": "model-front",
+     "file": "sw-winter-borussia-dortmund-half-zip-tracksuit-2024-25-yellow-black-kids-2-model-front.jpg",
+     "alt": "חליפת אימון חצי רוכסן בורוסיה דורטמונד 24/25 צהובה ושחורה – ילדים – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 1669249399,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/borussia-dortmund-half-zip-tracksuit-2024-25-yellow-black-kids-2__model-front.jpg",
+     "source_sha256": "c9f67e306afc652dc11c01d4baaf115fce4f27f4c25051982fc0c8ccac1ed4ec",
+     "uploaded_sha256": "1417e9882502f1093d0165f0228f5b5b2da21aa9800ea20003a64e6b37a45d27",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709050474800",
+     "shot": "flat-front",
+     "file": "sw-winter-borussia-dortmund-half-zip-tracksuit-2024-25-yellow-black-kids-2-flat-front.jpg",
+     "alt": "חליפת אימון חצי רוכסן בורוסיה דורטמונד 24/25 צהובה ושחורה – ילדים – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 1682782826,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/borussia-dortmund-half-zip-tracksuit-2024-25-yellow-black-kids-2__flat-front.jpg",
+     "source_sha256": "7f3c694ac979942af13dcd22e1a974e96babfadced4356e363dda4c04e22b4b2",
+     "uploaded_sha256": "60a127e1216d2727a8f94b81ac2d85b8477d0e82f28481b724b5bb6ef65ab07c",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46701626655024",
+     "file": "sw-winter-w2587-k-01.jpg",
+     "alt": "חליפת אימון חצי רוכסן בורוסיה דורטמונד 24/25 צהובה ושחורה – ילדים – חזית"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709050409264",
+    "gid://shopify/MediaImage/46709050442032",
+    "gid://shopify/MediaImage/46709050474800",
+    "gid://shopify/MediaImage/46701626655024"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482865090864",
+   "handle": "mexico-hoodie-cream",
+   "title": "קפוצ'ון נבחרת מקסיקו שמנת | נשר זהב רקום",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:36Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709050507568",
+     "shot": "model-studio",
+     "file": "sw-winter-mexico-hoodie-cream-model-studio.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו שמנת | נשר זהב רקום – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/mexico-hoodie-cream__model-studio.jpg",
+     "source_sha256": "e899681bc28f1472ffdc7dd0ea2504bd127dba4caf480056ba34edfc0017d8c3",
+     "uploaded_sha256": "e899681bc28f1472ffdc7dd0ea2504bd127dba4caf480056ba34edfc0017d8c3",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709050540336",
+     "shot": "model-front",
+     "file": "sw-winter-mexico-hoodie-cream-model-front.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו שמנת | נשר זהב רקום – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 3581927782,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/mexico-hoodie-cream__model-front.jpg",
+     "source_sha256": "ea7b3a40e52ce92c9e10eee2c9958ebfc39bb7e949c63b6819186b447fbac142",
+     "uploaded_sha256": "96b5dfda204b81834f7038c29911411c201d7e4c57ec65d712efeba32a22cdc3",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709050573104",
+     "shot": "flat-front",
+     "file": "sw-winter-mexico-hoodie-cream-flat-front.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו שמנת | נשר זהב רקום – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 837465469,
+     "watermark_placement": "flat",
+     "source": "catalog/image-trial/out/mexico-hoodie-cream__flat-front.jpg",
+     "source_sha256": "4574fa0c6c8bf8eb9f7153c4dfdd4f0b68e77a94c874f52c4e75ae00ccc61d90",
+     "uploaded_sha256": "8a9a28542d48d5173c42adc3a9b035ae397fa1d42d888576dd8905327109c447",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46700994232624",
+     "file": "sw-winter-w3437-a-13-01.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו שמנת | נשר זהב רקום – חזית"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709050507568",
+    "gid://shopify/MediaImage/46709050540336",
+    "gid://shopify/MediaImage/46709050573104",
+    "gid://shopify/MediaImage/46700994232624"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482916503856",
+   "handle": "inter-milan-tracksuit-2024-25-light-blue-blue",
+   "title": "חליפת אימון אינטר 24/25 תכלת וכחולה",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:37Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709050736944",
+     "shot": "model-studio",
+     "file": "sw-winter-inter-milan-tracksuit-2024-25-light-blue-blue-model-studio.jpg",
+     "alt": "חליפת אימון אינטר 24/25 תכלת וכחולה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/inter-milan-tracksuit-2024-25-light-blue-blue__model-studio.jpg",
+     "source_sha256": "ce8a3ce47bbfd9a89c4558cd7a5e461416d11952ba1d76183de4f56d9a429d8d",
+     "uploaded_sha256": "ce8a3ce47bbfd9a89c4558cd7a5e461416d11952ba1d76183de4f56d9a429d8d",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709050769712",
+     "shot": "model-front",
+     "file": "sw-winter-inter-milan-tracksuit-2024-25-light-blue-blue-model-front.jpg",
+     "alt": "חליפת אימון אינטר 24/25 תכלת וכחולה – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 2618188269,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/inter-milan-tracksuit-2024-25-light-blue-blue__model-front.jpg",
+     "source_sha256": "77a187796556903861a6fee7ac2181c6eed26068b0c06c07fa4a767a8318aadd",
+     "uploaded_sha256": "015013b1b11338061a302c868a500d246a09d5e55a046bb817fedf28f154e0c1",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709050802480",
+     "shot": "flat-front",
+     "file": "sw-winter-inter-milan-tracksuit-2024-25-light-blue-blue-flat-front.jpg",
+     "alt": "חליפת אימון אינטר 24/25 תכלת וכחולה – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 4284933166,
+     "watermark_placement": "flat",
+     "source": "catalog/image-trial/out/inter-milan-tracksuit-2024-25-light-blue-blue__flat-front.jpg",
+     "source_sha256": "15c027297af3293b8b29c2a9ec8ab537f7eea00236b84fa0455a39b365672859",
+     "uploaded_sha256": "ff809d4b11e3b892ace7bd9c01c4ea92c38f47ae00b4d0e570998884a1a79f1f",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46701207388464",
+     "file": "sw-winter-w1992-a-01.jpg",
+     "alt": "חליפת אימון אינטר 24/25 תכלת וכחולה – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46701207421232",
+     "file": "sw-winter-w1992-a-02.jpg",
+     "alt": "חליפת אימון אינטר 24/25 תכלת וכחולה – תמונה 2"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46701207454000",
+     "file": "sw-winter-w1992-a-03.jpg",
+     "alt": "חליפת אימון אינטר 24/25 תכלת וכחולה – תמונה 3"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709050736944",
+    "gid://shopify/MediaImage/46709050769712",
+    "gid://shopify/MediaImage/46709050802480",
+    "gid://shopify/MediaImage/46701207388464",
+    "gid://shopify/MediaImage/46701207421232",
+    "gid://shopify/MediaImage/46701207454000"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15483061633328",
+   "handle": "tigres-windbreaker-2024-25-yellow-black",
+   "title": "מעיל רוח טיגרס 24/25 צהוב ושחור",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:38Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709050900784",
+     "shot": "model-studio",
+     "file": "sw-winter-tigres-windbreaker-2024-25-yellow-black-model-studio.jpg",
+     "alt": "מעיל רוח טיגרס 24/25 צהוב ושחור – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/tigres-windbreaker-2024-25-yellow-black__model-studio.jpg",
+     "source_sha256": "6a1542affb1a388857a1b61a15766f00c466524bdf7464d8fe3bbf4107df51a7",
+     "uploaded_sha256": "6a1542affb1a388857a1b61a15766f00c466524bdf7464d8fe3bbf4107df51a7",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709050933552",
+     "shot": "model-front",
+     "file": "sw-winter-tigres-windbreaker-2024-25-yellow-black-model-front.jpg",
+     "alt": "מעיל רוח טיגרס 24/25 צהוב ושחור – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 4288724417,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/tigres-windbreaker-2024-25-yellow-black__model-front.jpg",
+     "source_sha256": "26ee395bb05169eeaf6037b04d739cc1a9d1417e47affcc0b4465127c1813f45",
+     "uploaded_sha256": "8b23c8c1098c325fb3f94308be228f3eec95790adde0566988c2cc4a5244ef58",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709050966320",
+     "shot": "flat-front",
+     "file": "sw-winter-tigres-windbreaker-2024-25-yellow-black-flat-front.jpg",
+     "alt": "מעיל רוח טיגרס 24/25 צהוב ושחור – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 2639157129,
+     "watermark_placement": "flat",
+     "source": "catalog/image-trial/out/tigres-windbreaker-2024-25-yellow-black__flat-front.jpg",
+     "source_sha256": "399f8ce458cb4c743a727f8b5c0c50be4b2d84ae2784f0d188082c405bb08034",
+     "uploaded_sha256": "fc134526be462e3c7c5016fc86f80b74421a882e623653eb327fa4bbe2c75c3f",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46701700383024",
+     "file": "sw-winter-w3152-a-01.jpg",
+     "alt": "מעיל רוח טיגרס 24/25 צהוב ושחור – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46701700415792",
+     "file": "sw-winter-w3152-a-02.jpg",
+     "alt": "מעיל רוח טיגרס 24/25 צהוב ושחור – תמונה 2"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46701700448560",
+     "file": "sw-winter-w3152-a-03.jpg",
+     "alt": "מעיל רוח טיגרס 24/25 צהוב ושחור – תמונה 3"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46701700481328",
+     "file": "sw-winter-w3152-a-04.jpg",
+     "alt": "מעיל רוח טיגרס 24/25 צהוב ושחור – תמונה 4"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46701700514096",
+     "file": "sw-winter-w3152-a-05.jpg",
+     "alt": "מעיל רוח טיגרס 24/25 צהוב ושחור – תמונה 5"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46701700546864",
+     "file": "sw-winter-w3152-a-06.jpg",
+     "alt": "מעיל רוח טיגרס 24/25 צהוב ושחור – תמונה 6"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709050900784",
+    "gid://shopify/MediaImage/46709050933552",
+    "gid://shopify/MediaImage/46709050966320",
+    "gid://shopify/MediaImage/46701700383024",
+    "gid://shopify/MediaImage/46701700415792",
+    "gid://shopify/MediaImage/46701700448560",
+    "gid://shopify/MediaImage/46701700481328",
+    "gid://shopify/MediaImage/46701700514096",
+    "gid://shopify/MediaImage/46701700546864"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482860503344",
+   "handle": "mexico-hoodie-beige",
+   "title": "קפוצ'ון נבחרת מקסיקו בז׳",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:39Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709051130160",
+     "shot": "model-studio",
+     "file": "sw-winter-mexico-hoodie-beige-model-studio.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו בז׳ – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/mexico-hoodie-beige__model-studio.jpg",
+     "source_sha256": "e1f77e4552803ea1ea9a4db7467829159261dc24e15e9d9b8050eb373130cd06",
+     "uploaded_sha256": "e1f77e4552803ea1ea9a4db7467829159261dc24e15e9d9b8050eb373130cd06",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709051162928",
+     "shot": "model-front",
+     "file": "sw-winter-mexico-hoodie-beige-model-front.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו בז׳ – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 1037724713,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/mexico-hoodie-beige__model-front.jpg",
+     "source_sha256": "7ff8a62c70a1fbe70e993a8e619a4c62d8a982e4143daed0a89e20b8d6a0a592",
+     "uploaded_sha256": "12fad18fedf5e81af5ee92c8c4e03d03658f4d68f29a85d0e09da45d4a6bf43a",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709051195696",
+     "shot": "flat-front",
+     "file": "sw-winter-mexico-hoodie-beige-flat-front.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו בז׳ – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 1632803527,
+     "watermark_placement": "flat",
+     "source": "catalog/image-trial/out/mexico-hoodie-beige__flat-front.jpg",
+     "source_sha256": "c3aac519ba43155241a38a8f30a64bd93d8acb3a3d8f9c7f90e95a0de0d4c3d8",
+     "uploaded_sha256": "db36b94475c8f5c1cbd2c13426c5203496c338567d4da820f238e49c47e42464",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46700980240688",
+     "file": "sw-winter-w3437-a-5-01.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו בז׳ – חזית"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709051130160",
+    "gid://shopify/MediaImage/46709051162928",
+    "gid://shopify/MediaImage/46709051195696",
+    "gid://shopify/MediaImage/46700980240688"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482830094640",
+   "handle": "manchester-city-tracksuit-2024-25-light-blue-navy",
+   "title": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:40Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709051261232",
+     "shot": "model-studio",
+     "file": "sw-winter-manchester-city-tracksuit-2024-25-light-blue-navy-model-studio.jpg",
+     "alt": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/manchester-city-tracksuit-2024-25-light-blue-navy__model-studio.jpg",
+     "source_sha256": "4d28cb628b1c398b304537ce8e5414d83897604d44adb635f0c9c3a4710cebf9",
+     "uploaded_sha256": "4d28cb628b1c398b304537ce8e5414d83897604d44adb635f0c9c3a4710cebf9",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709051294000",
+     "shot": "model-front",
+     "file": "sw-winter-manchester-city-tracksuit-2024-25-light-blue-navy-model-front.jpg",
+     "alt": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 823144143,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/manchester-city-tracksuit-2024-25-light-blue-navy__model-front.jpg",
+     "source_sha256": "ecfecc856640b74d57bd462c687e40d616d9c16c89b27ac8b2dee315e238e2b2",
+     "uploaded_sha256": "305c092b4055fc2403cd734f2aa3b57d20afd4d2d15c1f4f16866a6fcde8b685",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709051326768",
+     "shot": "flat-front",
+     "file": "sw-winter-manchester-city-tracksuit-2024-25-light-blue-navy-flat-front.jpg",
+     "alt": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 800232826,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/manchester-city-tracksuit-2024-25-light-blue-navy__flat-front.jpg",
+     "source_sha256": "16450285c6cdf8826b21ad737a2de1420fb007a0240ae52e02afff89fb3d45ee",
+     "uploaded_sha256": "9a87d3ce78c520be19b8715081495fa3ee20bd43f571ed04b3c8088543618259",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46700807848240",
+     "file": "sw-winter-w1931-a-01.jpg",
+     "alt": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46700807881008",
+     "file": "sw-winter-w1931-a-02.jpg",
+     "alt": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה – תמונה 2"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46700807913776",
+     "file": "sw-winter-w1931-a-03.jpg",
+     "alt": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה – תמונה 3"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46700807946544",
+     "file": "sw-winter-w1931-a-04.jpg",
+     "alt": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה – תמונה 4"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46700807979312",
+     "file": "sw-winter-w1931-a-05.jpg",
+     "alt": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה – תמונה 5"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46700808012080",
+     "file": "sw-winter-w1931-a-06.jpg",
+     "alt": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה – תמונה 6"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46700808044848",
+     "file": "sw-winter-w1931-a-07.jpg",
+     "alt": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה – תמונה 7"
+    },
+    {
+     "position": 8,
+     "media_id": "gid://shopify/MediaImage/46700808077616",
+     "file": "sw-winter-w1931-a-08.jpg",
+     "alt": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה – תמונה 8"
+    },
+    {
+     "position": 9,
+     "media_id": "gid://shopify/MediaImage/46700808110384",
+     "file": "sw-winter-w1931-a-09.jpg",
+     "alt": "חליפת אימון מנצ׳סטר סיטי 24/25 תכלת וכחולה כהה – תמונה 9"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709051261232",
+    "gid://shopify/MediaImage/46709051294000",
+    "gid://shopify/MediaImage/46709051326768",
+    "gid://shopify/MediaImage/46700807848240",
+    "gid://shopify/MediaImage/46700807881008",
+    "gid://shopify/MediaImage/46700807913776",
+    "gid://shopify/MediaImage/46700807946544",
+    "gid://shopify/MediaImage/46700807979312",
+    "gid://shopify/MediaImage/46700808012080",
+    "gid://shopify/MediaImage/46700808044848",
+    "gid://shopify/MediaImage/46700808077616",
+    "gid://shopify/MediaImage/46700808110384"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15483039973680",
+   "handle": "club-america-jacket-2024-25-light-blue-grey",
+   "title": "ג'קט קלוב אמריקה 24/25 תכלת ואפור",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:41Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709051392304",
+     "shot": "model-studio",
+     "file": "sw-winter-club-america-jacket-2024-25-light-blue-grey-model-studio.jpg",
+     "alt": "ג'קט קלוב אמריקה 24/25 תכלת ואפור – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/club-america-jacket-2024-25-light-blue-grey__model-studio.jpg",
+     "source_sha256": "2f3382e7ecdf29ff5d0dd11f1501edb0d556685459a496041a93dca33dafdf1c",
+     "uploaded_sha256": "2f3382e7ecdf29ff5d0dd11f1501edb0d556685459a496041a93dca33dafdf1c",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709051425072",
+     "shot": "model-front",
+     "file": "sw-winter-club-america-jacket-2024-25-light-blue-grey-model-front.jpg",
+     "alt": "ג'קט קלוב אמריקה 24/25 תכלת ואפור – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 3213926692,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/club-america-jacket-2024-25-light-blue-grey__model-front.jpg",
+     "source_sha256": "f041fa87675532f971e9c4188c4b439377255f96c70195a7f4e5a44609ce3984",
+     "uploaded_sha256": "70e081e3cd0a30f1590b297c2ac06c5f322d5a9e07af07a97d414470e41fa124",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709051457840",
+     "shot": "flat-front",
+     "file": "sw-winter-club-america-jacket-2024-25-light-blue-grey-flat-front.jpg",
+     "alt": "ג'קט קלוב אמריקה 24/25 תכלת ואפור – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 2959497101,
+     "watermark_placement": "flat",
+     "source": "catalog/image-trial/out/club-america-jacket-2024-25-light-blue-grey__flat-front.jpg",
+     "source_sha256": "0fc751a6c0e9d47087c93c23723d77048f3e62bd6fc028a49b6d0ab76e7e5ce0",
+     "uploaded_sha256": "24c230bb1d8fadd6bf7bb4f8310d94fbb766f269af87e9a23b6a9f253a467a1e",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46701626687792",
+     "file": "sw-winter-w2767-a-01.jpg",
+     "alt": "ג'קט קלוב אמריקה 24/25 תכלת ואפור – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46701626720560",
+     "file": "sw-winter-w2767-a-02.jpg",
+     "alt": "ג'קט קלוב אמריקה 24/25 תכלת ואפור – תמונה 2"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709051392304",
+    "gid://shopify/MediaImage/46709051425072",
+    "gid://shopify/MediaImage/46709051457840",
+    "gid://shopify/MediaImage/46701626687792",
+    "gid://shopify/MediaImage/46701626720560"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482868793648",
+   "handle": "mexico-hoodie-white-2",
+   "title": "קפוצ'ון נבחרת מקסיקו לבן | נשר זהב רקום",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:42Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709051588912",
+     "shot": "model-studio",
+     "file": "sw-winter-mexico-hoodie-white-2-model-studio.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו לבן | נשר זהב רקום – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/mexico-hoodie-white-2__model-studio.jpg",
+     "source_sha256": "fa1b84210780874870b72c7b9d3c2cc64d7e8bcce54ea792f3caba7bb4f2d645",
+     "uploaded_sha256": "fa1b84210780874870b72c7b9d3c2cc64d7e8bcce54ea792f3caba7bb4f2d645",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709051621680",
+     "shot": "model-front",
+     "file": "sw-winter-mexico-hoodie-white-2-model-front.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו לבן | נשר זהב רקום – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 3348064831,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/mexico-hoodie-white-2__model-front.jpg",
+     "source_sha256": "f86a7e68f6cac5a1ea7d83322b663208493cd5033822b21ac366923ea680bedb",
+     "uploaded_sha256": "51eb1a7be95528fdd96c729d80e16e22e586b7fb438dcc6d4f861fc248cf8efa",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709051654448",
+     "shot": "flat-front",
+     "file": "sw-winter-mexico-hoodie-white-2-flat-front.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו לבן | נשר זהב רקום – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 3427090267,
+     "watermark_placement": "flat",
+     "source": "catalog/image-trial/out/mexico-hoodie-white-2__flat-front.jpg",
+     "source_sha256": "e94cc94a816ee40b0ddb09e66537e4764d63926a3a64fa2935a63a010830dd48",
+     "uploaded_sha256": "4361a66d027b735a09f115f14addfd39da3c485f1812dbc6915c889f0e74dc59",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46701012549936",
+     "file": "sw-winter-w3437-a-17-01.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו לבן | נשר זהב רקום – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46701012582704",
+     "file": "sw-winter-w3437-a-17-02.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו לבן | נשר זהב רקום – תמונה 2"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46701012615472",
+     "file": "sw-winter-w3437-a-17-03.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו לבן | נשר זהב רקום – תמונה 3"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709051588912",
+    "gid://shopify/MediaImage/46709051621680",
+    "gid://shopify/MediaImage/46709051654448",
+    "gid://shopify/MediaImage/46701012549936",
+    "gid://shopify/MediaImage/46701012582704",
+    "gid://shopify/MediaImage/46701012615472"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482821148976",
+   "handle": "inter-milan-hoodie-tracksuit-2024-25-black",
+   "title": "חליפת קפוצ'ון אינטר 24/25 שחורה",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:44Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709051719984",
+     "shot": "model-studio",
+     "file": "sw-winter-inter-milan-hoodie-tracksuit-2024-25-black-model-studio.jpg",
+     "alt": "חליפת קפוצ'ון אינטר 24/25 שחורה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/inter-milan-hoodie-tracksuit-2024-25-black__model-studio.jpg",
+     "source_sha256": "76f53f71cd78f1b4f0a2a37a1c072c326ee848f797474ae79e22d6e35b467b57",
+     "uploaded_sha256": "76f53f71cd78f1b4f0a2a37a1c072c326ee848f797474ae79e22d6e35b467b57",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709051752752",
+     "shot": "model-front",
+     "file": "sw-winter-inter-milan-hoodie-tracksuit-2024-25-black-model-front.jpg",
+     "alt": "חליפת קפוצ'ון אינטר 24/25 שחורה – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 2432466701,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/inter-milan-hoodie-tracksuit-2024-25-black__model-front.jpg",
+     "source_sha256": "5ceeb4882965779828263f8f07fec9f877d2cc806cedb72a78d67dfee3106fd0",
+     "uploaded_sha256": "69d90354b2e4b7f79b4bc388238d92794c1ec8983543f3fe09e762735176cf20",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709051785520",
+     "shot": "flat-front",
+     "file": "sw-winter-inter-milan-hoodie-tracksuit-2024-25-black-flat-front.jpg",
+     "alt": "חליפת קפוצ'ון אינטר 24/25 שחורה – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 3020006111,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/inter-milan-hoodie-tracksuit-2024-25-black__flat-front.jpg",
+     "source_sha256": "9290da9595df95d954491b3ac712358dd31740882b71ce43f4950f88d403c27f",
+     "uploaded_sha256": "68126a6bb007b138e7a923292002db806052a8c3a247e743da08b7f8f03db7d9",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46700778914096",
+     "file": "sw-winter-w1980-a-01.jpg",
+     "alt": "חליפת קפוצ'ון אינטר 24/25 שחורה – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46700778946864",
+     "file": "sw-winter-w1980-a-02.jpg",
+     "alt": "חליפת קפוצ'ון אינטר 24/25 שחורה – תמונה 2"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46700778979632",
+     "file": "sw-winter-w1980-a-03.jpg",
+     "alt": "חליפת קפוצ'ון אינטר 24/25 שחורה – תמונה 3"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46700779012400",
+     "file": "sw-winter-w1980-a-04.jpg",
+     "alt": "חליפת קפוצ'ון אינטר 24/25 שחורה – תמונה 4"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46700779045168",
+     "file": "sw-winter-w1980-a-05.jpg",
+     "alt": "חליפת קפוצ'ון אינטר 24/25 שחורה – תמונה 5"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46700779077936",
+     "file": "sw-winter-w1980-a-06.jpg",
+     "alt": "חליפת קפוצ'ון אינטר 24/25 שחורה – תמונה 6"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46700779110704",
+     "file": "sw-winter-w1980-a-07.jpg",
+     "alt": "חליפת קפוצ'ון אינטר 24/25 שחורה – תמונה 7"
+    },
+    {
+     "position": 8,
+     "media_id": "gid://shopify/MediaImage/46700779143472",
+     "file": "sw-winter-w1980-a-08.jpg",
+     "alt": "חליפת קפוצ'ון אינטר 24/25 שחורה – תמונה 8"
+    },
+    {
+     "position": 9,
+     "media_id": "gid://shopify/MediaImage/46700779176240",
+     "file": "sw-winter-w1980-a-09.jpg",
+     "alt": "חליפת קפוצ'ון אינטר 24/25 שחורה – תמונה 9"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709051719984",
+    "gid://shopify/MediaImage/46709051752752",
+    "gid://shopify/MediaImage/46709051785520",
+    "gid://shopify/MediaImage/46700778914096",
+    "gid://shopify/MediaImage/46700778946864",
+    "gid://shopify/MediaImage/46700778979632",
+    "gid://shopify/MediaImage/46700779012400",
+    "gid://shopify/MediaImage/46700779045168",
+    "gid://shopify/MediaImage/46700779077936",
+    "gid://shopify/MediaImage/46700779110704",
+    "gid://shopify/MediaImage/46700779143472",
+    "gid://shopify/MediaImage/46700779176240"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482886455600",
+   "handle": "inter-milan-training-top-2026-27-blue-black",
+   "title": "עליונית אימון אינטר 26/27 כחולה ושחורה",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:45Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709052047664",
+     "shot": "model-studio",
+     "file": "sw-winter-inter-milan-training-top-2026-27-blue-black-model-studio.jpg",
+     "alt": "עליונית אימון אינטר 26/27 כחולה ושחורה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/inter-milan-training-top-2026-27-blue-black__model-studio.jpg",
+     "source_sha256": "3f07d96791ec8f54f4c9c25bce44a4ab7fcd9cc092a90023849d8bea6cec26fc",
+     "uploaded_sha256": "3f07d96791ec8f54f4c9c25bce44a4ab7fcd9cc092a90023849d8bea6cec26fc",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709052080432",
+     "shot": "model-front",
+     "file": "sw-winter-inter-milan-training-top-2026-27-blue-black-model-front.jpg",
+     "alt": "עליונית אימון אינטר 26/27 כחולה ושחורה – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 1684755910,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/inter-milan-training-top-2026-27-blue-black__model-front.jpg",
+     "source_sha256": "ddaf70783fc2eab82051b4ecfbc630408430e82cc86aedb04cf9c7fafb2e9554",
+     "uploaded_sha256": "3f3bedcd41750f4df39e0f96c4616d6c9cbd7382dd32d2f9ef1e21e5a39ee2cf",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709052113200",
+     "shot": "flat-front",
+     "file": "sw-winter-inter-milan-training-top-2026-27-blue-black-flat-front.jpg",
+     "alt": "עליונית אימון אינטר 26/27 כחולה ושחורה – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 143964692,
+     "watermark_placement": "flat",
+     "source": "catalog/image-trial/out/inter-milan-training-top-2026-27-blue-black__flat-front.jpg",
+     "source_sha256": "762ad0d6e00967c84a1029cc89d7734cb68e0b0736d5163bf0061bd24509e336",
+     "uploaded_sha256": "0db062b632e2add542d18af7e124af94c975d69fd476a784047ffd0a928c79b8",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46701095321904",
+     "file": "sw-winter-w1986-a-01.jpg",
+     "alt": "עליונית אימון אינטר 26/27 כחולה ושחורה – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46701095354672",
+     "file": "sw-winter-w1986-a-02.jpg",
+     "alt": "עליונית אימון אינטר 26/27 כחולה ושחורה – תמונה 2"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46701095387440",
+     "file": "sw-winter-w1986-a-03.jpg",
+     "alt": "עליונית אימון אינטר 26/27 כחולה ושחורה – תמונה 3"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46701095420208",
+     "file": "sw-winter-w1986-a-04.jpg",
+     "alt": "עליונית אימון אינטר 26/27 כחולה ושחורה – תמונה 4"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46701095452976",
+     "file": "sw-winter-w1986-a-05.jpg",
+     "alt": "עליונית אימון אינטר 26/27 כחולה ושחורה – תמונה 5"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46701095485744",
+     "file": "sw-winter-w1986-a-06.jpg",
+     "alt": "עליונית אימון אינטר 26/27 כחולה ושחורה – תמונה 6"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709052047664",
+    "gid://shopify/MediaImage/46709052080432",
+    "gid://shopify/MediaImage/46709052113200",
+    "gid://shopify/MediaImage/46701095321904",
+    "gid://shopify/MediaImage/46701095354672",
+    "gid://shopify/MediaImage/46701095387440",
+    "gid://shopify/MediaImage/46701095420208",
+    "gid://shopify/MediaImage/46701095452976",
+    "gid://shopify/MediaImage/46701095485744"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482915422512",
+   "handle": "mexico-windbreaker-2025-dark-green-white",
+   "title": "מעיל רוח נבחרת מקסיקו 2025 ירוק כהה ולבן",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:46Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709052145968",
+     "shot": "model-studio",
+     "file": "sw-winter-mexico-windbreaker-2025-dark-green-white-model-studio.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 ירוק כהה ולבן – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/mexico-windbreaker-2025-dark-green-white__model-studio.jpg",
+     "source_sha256": "defce656e789bc749a247a6e9be4481888f16a8d2585824a44d57f0249144a54",
+     "uploaded_sha256": "defce656e789bc749a247a6e9be4481888f16a8d2585824a44d57f0249144a54",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709052178736",
+     "shot": "model-front",
+     "file": "sw-winter-mexico-windbreaker-2025-dark-green-white-model-front.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 ירוק כהה ולבן – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 1475939063,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/mexico-windbreaker-2025-dark-green-white__model-front.jpg",
+     "source_sha256": "3854897b02aafa99c790ef51cc7b7740e45dfbdc93b92bcd7e485858a5fe9754",
+     "uploaded_sha256": "591b66118638e5ba57098ddfdd7c2f916bf00d5e8bd3d720a945f282516aa554",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709052211504",
+     "shot": "flat-front",
+     "file": "sw-winter-mexico-windbreaker-2025-dark-green-white-flat-front.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 ירוק כהה ולבן – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 3478711113,
+     "watermark_placement": "flat",
+     "source": "catalog/image-trial/out/mexico-windbreaker-2025-dark-green-white__flat-front.jpg",
+     "source_sha256": "5f7cd0730fec10545a11dcaf935e7a33c4a0c565a41e68754fc76d2e72906a7f",
+     "uploaded_sha256": "bc1185068db1bbdcffca9ae3f64677571422e2d9db2e354c0ce033367925aebd",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46701204046128",
+     "file": "sw-winter-w2450-a-01.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 ירוק כהה ולבן – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46701204078896",
+     "file": "sw-winter-w2450-a-02.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 ירוק כהה ולבן – תמונה 2"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46701204111664",
+     "file": "sw-winter-w2450-a-03.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 ירוק כהה ולבן – תמונה 3"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46701204144432",
+     "file": "sw-winter-w2450-a-04.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 ירוק כהה ולבן – תמונה 4"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46701204177200",
+     "file": "sw-winter-w2450-a-05.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 ירוק כהה ולבן – תמונה 5"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46701204209968",
+     "file": "sw-winter-w2450-a-06.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 ירוק כהה ולבן – תמונה 6"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46701204242736",
+     "file": "sw-winter-w2450-a-07.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 ירוק כהה ולבן – תמונה 7"
+    },
+    {
+     "position": 8,
+     "media_id": "gid://shopify/MediaImage/46701204275504",
+     "file": "sw-winter-w2450-a-08.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 ירוק כהה ולבן – תמונה 8"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709052145968",
+    "gid://shopify/MediaImage/46709052178736",
+    "gid://shopify/MediaImage/46709052211504",
+    "gid://shopify/MediaImage/46701204046128",
+    "gid://shopify/MediaImage/46701204078896",
+    "gid://shopify/MediaImage/46701204111664",
+    "gid://shopify/MediaImage/46701204144432",
+    "gid://shopify/MediaImage/46701204177200",
+    "gid://shopify/MediaImage/46701204209968",
+    "gid://shopify/MediaImage/46701204242736",
+    "gid://shopify/MediaImage/46701204275504"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482893173040",
+   "handle": "tottenham-hotspur-half-zip-tracksuit-2026-27-light-blue-navy-kids",
+   "title": "חליפת אימון חצי רוכסן טוטנהאם 26/27 תכלת וכחולה כהה – ילדים",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:47Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709052342576",
+     "shot": "model-studio",
+     "file": "sw-winter-tottenham-hotspur-half-zip-tracksuit-2026-27-light-blue-navy-kids-model-studio.jpg",
+     "alt": "חליפת אימון חצי רוכסן טוטנהאם 26/27 תכלת וכחולה כהה – ילדים – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/tottenham-hotspur-half-zip-tracksuit-2026-27-light-blue-navy-kids__model-studio.jpg",
+     "source_sha256": "05008fd6136e15566fef5569eded75a92d660c4c8cdd0d4e38e6b41b50e32840",
+     "uploaded_sha256": "05008fd6136e15566fef5569eded75a92d660c4c8cdd0d4e38e6b41b50e32840",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709052375344",
+     "shot": "model-front",
+     "file": "sw-winter-tottenham-hotspur-half-zip-tracksuit-2026-27-light-blue-navy-kids-model-front.jpg",
+     "alt": "חליפת אימון חצי רוכסן טוטנהאם 26/27 תכלת וכחולה כהה – ילדים – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 3740191015,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/tottenham-hotspur-half-zip-tracksuit-2026-27-light-blue-navy-kids__model-front.jpg",
+     "source_sha256": "1ead59dd9822b7291638940e745d6680ff1250ad9b1ebf45504e6e63ff3c4a6d",
+     "uploaded_sha256": "c3e2b489e9bc28196bfe2e9f16723a34208eff2c6bf77115de81bf8ceb8ce89d",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709052408112",
+     "shot": "flat-front",
+     "file": "sw-winter-tottenham-hotspur-half-zip-tracksuit-2026-27-light-blue-navy-kids-flat-front.jpg",
+     "alt": "חליפת אימון חצי רוכסן טוטנהאם 26/27 תכלת וכחולה כהה – ילדים – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 179382779,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/tottenham-hotspur-half-zip-tracksuit-2026-27-light-blue-navy-kids__flat-front.jpg",
+     "source_sha256": "899deabbf1aa25191ad2a4f8436fbb8e8468d5e29aecd8d891fd3414825b53a9",
+     "uploaded_sha256": "a542d173650ea5373febbf61bd7039c62751090a97a1c50393dad36b015f163b",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46701120848176",
+     "file": "sw-winter-w2487-k-01.jpg",
+     "alt": "חליפת אימון חצי רוכסן טוטנהאם 26/27 תכלת וכחולה כהה – ילדים – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46701120880944",
+     "file": "sw-winter-w2487-k-02.jpg",
+     "alt": "חליפת אימון חצי רוכסן טוטנהאם 26/27 תכלת וכחולה כהה – ילדים – תמונה 2"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709052342576",
+    "gid://shopify/MediaImage/46709052375344",
+    "gid://shopify/MediaImage/46709052408112",
+    "gid://shopify/MediaImage/46701120848176",
+    "gid://shopify/MediaImage/46701120880944"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482944913712",
+   "handle": "mexico-tracksuit-2026-27-dark-green",
+   "title": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:45:34Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709055815984",
+     "shot": "model-studio",
+     "file": "sw-winter-mexico-tracksuit-2026-27-dark-green-model-studio.jpg",
+     "alt": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/mexico-tracksuit-2026-27-dark-green__model-studio-v2.jpg (commit 62ae58b)",
+     "source_sha256": "f3e630a06dd9e460336e557c74b8264e5219731295dfb182c75797a9d1fda76f",
+     "uploaded_sha256": "f3e630a06dd9e460336e557c74b8264e5219731295dfb182c75797a9d1fda76f",
+     "qa": "PASS (remake -v2, checked against the supplier photos)",
+     "remade": true
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709055848752",
+     "shot": "model-front",
+     "file": "sw-winter-mexico-tracksuit-2026-27-dark-green-model-front.jpg",
+     "alt": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 3058084840,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/mexico-tracksuit-2026-27-dark-green__model-front-v2.jpg (commit 62ae58b)",
+     "source_sha256": "156dc8b79996e40c47f14c1395eb82425e4d15f41cf25a4ff11a6eed447a0cdc",
+     "uploaded_sha256": "4e4e09bf4c5111f06fdf3ab57794d06dcbe0003f83c03c5f9c725eae60909754",
+     "qa": "PASS (remake -v2, checked against the supplier photos)",
+     "remade": true
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709055881520",
+     "shot": "flat-front",
+     "file": "sw-winter-mexico-tracksuit-2026-27-dark-green-flat-front.jpg",
+     "alt": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 3987832587,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/mexico-tracksuit-2026-27-dark-green__flat-front-v2.jpg (commit 62ae58b)",
+     "source_sha256": "f02275e3accf707a7b26902ee5c01475b0e8692a1353ea709dfbafef2d86efa1",
+     "uploaded_sha256": "d4b210e61c95290e3b4352a884f331892edfa92c74688d13c1e6211143d32ed1",
+     "qa": "PASS (remake -v2, checked against the supplier photos)",
+     "remade": true
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46701312999728",
+     "file": "sw-winter-w2464-a-01.jpg",
+     "alt": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46701313032496",
+     "file": "sw-winter-w2464-a-02.jpg",
+     "alt": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה – תמונה 2"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46701313065264",
+     "file": "sw-winter-w2464-a-03.jpg",
+     "alt": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה – תמונה 3"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46701313098032",
+     "file": "sw-winter-w2464-a-04.jpg",
+     "alt": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה – תמונה 4"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46701313130800",
+     "file": "sw-winter-w2464-a-05.jpg",
+     "alt": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה – תמונה 5"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46701313163568",
+     "file": "sw-winter-w2464-a-06.jpg",
+     "alt": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה – תמונה 6"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46701313196336",
+     "file": "sw-winter-w2464-a-07.jpg",
+     "alt": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה – תמונה 7"
+    },
+    {
+     "position": 8,
+     "media_id": "gid://shopify/MediaImage/46701313229104",
+     "file": "sw-winter-w2464-a-08.jpg",
+     "alt": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה – תמונה 8"
+    },
+    {
+     "position": 9,
+     "media_id": "gid://shopify/MediaImage/46701313261872",
+     "file": "sw-winter-w2464-a-09.jpg",
+     "alt": "חליפת אימון נבחרת מקסיקו 26/27 ירוקה כהה – תמונה 9"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709055815984",
+    "gid://shopify/MediaImage/46709055848752",
+    "gid://shopify/MediaImage/46709055881520",
+    "gid://shopify/MediaImage/46701312999728",
+    "gid://shopify/MediaImage/46701313032496",
+    "gid://shopify/MediaImage/46701313065264",
+    "gid://shopify/MediaImage/46701313098032",
+    "gid://shopify/MediaImage/46701313130800",
+    "gid://shopify/MediaImage/46701313163568",
+    "gid://shopify/MediaImage/46701313196336",
+    "gid://shopify/MediaImage/46701313229104",
+    "gid://shopify/MediaImage/46701313261872"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482898284848",
+   "handle": "mexico-windbreaker-2025-black-green",
+   "title": "מעיל רוח נבחרת מקסיקו 2025 שחור וירוק",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:48Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709052604720",
+     "shot": "model-studio",
+     "file": "sw-winter-mexico-windbreaker-2025-black-green-model-studio.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 שחור וירוק – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/mexico-windbreaker-2025-black-green__model-studio.jpg",
+     "source_sha256": "76bf5bd9cfeb5e3c6ec87f5b511666a0f3ae02ff19b16e896b4979fbb42cafce",
+     "uploaded_sha256": "76bf5bd9cfeb5e3c6ec87f5b511666a0f3ae02ff19b16e896b4979fbb42cafce",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709052637488",
+     "shot": "model-front",
+     "file": "sw-winter-mexico-windbreaker-2025-black-green-model-front.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 שחור וירוק – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 3120114324,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/mexico-windbreaker-2025-black-green__model-front.jpg",
+     "source_sha256": "d39c0bef074f3fd783ff633ff589dbe6329cab6dc00627e086ffbb98af491922",
+     "uploaded_sha256": "77aacccad4599385d186c25c72207566431d49a36368076e8efb70a106d19ae5",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709052670256",
+     "shot": "flat-front",
+     "file": "sw-winter-mexico-windbreaker-2025-black-green-flat-front.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 שחור וירוק – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 2579545730,
+     "watermark_placement": "flat",
+     "source": "catalog/image-trial/out/mexico-windbreaker-2025-black-green__flat-front.jpg",
+     "source_sha256": "88546095d530e4ea0f32fb39dd60acce145ad092ba241e1ea4d192628920054e",
+     "uploaded_sha256": "bdf0ec05342899d8d399a5ae56047f1bb2b39f7701e99df8cf9a4351da0201ac",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46701140836656",
+     "file": "sw-winter-w2448-a-01.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 שחור וירוק – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46701140869424",
+     "file": "sw-winter-w2448-a-02.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 שחור וירוק – תמונה 2"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46701140902192",
+     "file": "sw-winter-w2448-a-03.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 שחור וירוק – תמונה 3"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46701140934960",
+     "file": "sw-winter-w2448-a-04.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 שחור וירוק – תמונה 4"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46701140967728",
+     "file": "sw-winter-w2448-a-05.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 שחור וירוק – תמונה 5"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46701141000496",
+     "file": "sw-winter-w2448-a-06.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 שחור וירוק – תמונה 6"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46701141033264",
+     "file": "sw-winter-w2448-a-07.jpg",
+     "alt": "מעיל רוח נבחרת מקסיקו 2025 שחור וירוק – תמונה 7"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709052604720",
+    "gid://shopify/MediaImage/46709052637488",
+    "gid://shopify/MediaImage/46709052670256",
+    "gid://shopify/MediaImage/46701140836656",
+    "gid://shopify/MediaImage/46701140869424",
+    "gid://shopify/MediaImage/46701140902192",
+    "gid://shopify/MediaImage/46701140934960",
+    "gid://shopify/MediaImage/46701140967728",
+    "gid://shopify/MediaImage/46701141000496",
+    "gid://shopify/MediaImage/46701141033264"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482821017904",
+   "handle": "italy-tracksuit-2026-27-light-blue-navy-kids",
+   "title": "חליפת אימון נבחרת איטליה 26/27 תכלת וכחולה כהה – ילדים",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:49Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709052703024",
+     "shot": "model-studio",
+     "file": "sw-winter-italy-tracksuit-2026-27-light-blue-navy-kids-model-studio.jpg",
+     "alt": "חליפת אימון נבחרת איטליה 26/27 תכלת וכחולה כהה – ילדים – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/italy-tracksuit-2026-27-light-blue-navy-kids__model-studio.jpg",
+     "source_sha256": "8998cb1dbb8691964e5cab4973206cf3b8f7095279c1e92ed91ad5adc7331696",
+     "uploaded_sha256": "8998cb1dbb8691964e5cab4973206cf3b8f7095279c1e92ed91ad5adc7331696",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709052735792",
+     "shot": "model-front",
+     "file": "sw-winter-italy-tracksuit-2026-27-light-blue-navy-kids-model-front.jpg",
+     "alt": "חליפת אימון נבחרת איטליה 26/27 תכלת וכחולה כהה – ילדים – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 1301867286,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/italy-tracksuit-2026-27-light-blue-navy-kids__model-front.jpg",
+     "source_sha256": "0f58a8b39f057f35a420716f629f0ced54454a46e55d0a42bd543d9e28976a60",
+     "uploaded_sha256": "9537edf08e66e69f5b300c19b004c0ac4edce12f770df17e3d3ad4e1018151a2",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709052768560",
+     "shot": "flat-front",
+     "file": "sw-winter-italy-tracksuit-2026-27-light-blue-navy-kids-flat-front.jpg",
+     "alt": "חליפת אימון נבחרת איטליה 26/27 תכלת וכחולה כהה – ילדים – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 558725706,
+     "watermark_placement": "flat",
+     "source": "catalog/image-trial/out/italy-tracksuit-2026-27-light-blue-navy-kids__flat-front.jpg",
+     "source_sha256": "e7e8a67e1e8e3cf9c3118d611915e4d4b6c39d13dee540fe0ed0b6b272118693",
+     "uploaded_sha256": "647ff6475194cde7ebdc20fb02180bb5eda2cb2051d5f4579ece00ccb17cad05",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46700778160432",
+     "file": "sw-winter-w2227-k-01.jpg",
+     "alt": "חליפת אימון נבחרת איטליה 26/27 תכלת וכחולה כהה – ילדים – חזית"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46700778193200",
+     "file": "sw-winter-w2227-k-02.jpg",
+     "alt": "חליפת אימון נבחרת איטליה 26/27 תכלת וכחולה כהה – ילדים – תמונה 2"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709052703024",
+    "gid://shopify/MediaImage/46709052735792",
+    "gid://shopify/MediaImage/46709052768560",
+    "gid://shopify/MediaImage/46700778160432",
+    "gid://shopify/MediaImage/46700778193200"
+   ],
+   "verified": true
+  },
+  {
+   "product_id": "gid://shopify/Product/15482866663728",
+   "handle": "mexico-hoodie-black-2",
+   "title": "קפוצ'ון נבחרת מקסיקו שחור | נשר זהב רקום",
+   "status": "DRAFT (unchanged)",
+   "uploaded_at": "2026-12-06T11:44:06Z",
+   "media_added": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46709048213808",
+     "shot": "model-studio",
+     "file": "sw-winter-mexico-hoodie-black-2-model-studio.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו שחור | נשר זהב רקום – המחשת לבישה בגוף מלא בסטודיו, נוצרה ב־AI",
+     "watermark": false,
+     "source": "catalog/image-trial/out/mexico-hoodie-black-2__model-studio.jpg",
+     "source_sha256": "e843fe4157bde8fd01ea5f2e1056b8166e5ae81c187069a018f783d8c37a13c9",
+     "uploaded_sha256": "e843fe4157bde8fd01ea5f2e1056b8166e5ae81c187069a018f783d8c37a13c9",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46709048246576",
+     "shot": "model-front",
+     "file": "sw-winter-mexico-hoodie-black-2-model-front.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו שחור | נשר זהב רקום – המחשת לבישה מקרוב, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 1830176177,
+     "watermark_placement": "person",
+     "source": "catalog/image-trial/out/mexico-hoodie-black-2__model-front.jpg",
+     "source_sha256": "7b8cb226ba0987c36fd5299aff658d69cd3a839fa89ccdbb2567abc2c17e84cc",
+     "uploaded_sha256": "ab40446ff92e26f6fb680a6fe1ca7f2db342fc67ec8574479513382040acd23b",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46709048279344",
+     "shot": "flat-front",
+     "file": "sw-winter-mexico-hoodie-black-2-flat-front.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו שחור | נשר זהב רקום – תמונת מוצר מלפנים, נוצרה ב־AI",
+     "watermark": true,
+     "watermark_variant": "v2",
+     "watermark_seed": 4040701401,
+     "watermark_placement": "flat",
+     "source": "catalog/image-trial/out/mexico-hoodie-black-2__flat-front.jpg",
+     "source_sha256": "7a8f445620e9a15bf360bfea699f210b771d9313c92525e425b265a044133977",
+     "uploaded_sha256": "9ab93b55a3676d1b8eba5a040712f9d69f6652da1e6ec17a8ea581d56608aeff",
+     "qa": "PASS (trial QA)",
+     "remade": false
+    }
+   ],
+   "before_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46701001474352",
+     "file": "sw-winter-w3437-a-15-01.jpg",
+     "alt": "קפוצ'ון נבחרת מקסיקו שחור | נשר זהב רקום – חזית"
+    }
+   ],
+   "after_order": [
+    "gid://shopify/MediaImage/46709048213808",
+    "gid://shopify/MediaImage/46709048246576",
+    "gid://shopify/MediaImage/46709048279344",
+    "gid://shopify/MediaImage/46701001474352"
+   ],
+   "verified": true
+  }
+ ],
+ "skipped_products": [
+  {
+   "product_id": "gid://shopify/Product/15482666582320",
+   "handle": "france-tracksuit-2024-25-navy-light-blue",
+   "title": "חליפת אימון נבחרת צרפת 24/25 כחולה כהה ותכלת",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706677907760",
+     "file": "sw-winter-france-tracksuit-2024-25-navy-light-blue-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706677940528",
+     "file": "sw-winter-france-tracksuit-2024-25-navy-light-blue-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706677973296",
+     "file": "france-tracksuit-2024-25-navy-light-blue.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46699680301360",
+     "file": "sw-winter-w2082-a-01.jpg"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46699680334128",
+     "file": "sw-winter-w2082-a-02.jpg"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46699680366896",
+     "file": "sw-winter-w2082-a-03.jpg"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46699680399664",
+     "file": "sw-winter-w2082-a-04.jpg"
+    },
+    {
+     "position": 8,
+     "media_id": "gid://shopify/MediaImage/46699680432432",
+     "file": "sw-winter-w2082-a-05.jpg"
+    },
+    {
+     "position": 9,
+     "media_id": "gid://shopify/MediaImage/46699680465200",
+     "file": "sw-winter-w2082-a-06.jpg"
+    },
+    {
+     "position": 10,
+     "media_id": "gid://shopify/MediaImage/46699680497968",
+     "file": "sw-winter-w2082-a-07.jpg"
+    },
+    {
+     "position": 11,
+     "media_id": "gid://shopify/MediaImage/46699680530736",
+     "file": "sw-winter-w2082-a-08.jpg"
+    },
+    {
+     "position": 12,
+     "media_id": "gid://shopify/MediaImage/46699680563504",
+     "file": "sw-winter-w2082-a-09.jpg"
+    },
+    {
+     "position": 13,
+     "media_id": "gid://shopify/MediaImage/46699680596272",
+     "file": "sw-winter-w2082-a-10.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/france-tracksuit-2024-25-navy-light-blue__model-studio.jpg"
+    },
+    "model-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/france-tracksuit-2024-25-navy-light-blue__model-front.jpg"
+    },
+    "flat-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/france-tracksuit-2024-25-navy-light-blue__flat-front.jpg"
+    }
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15483017330992",
+   "handle": "england-windbreaker-2026-beige-grey",
+   "title": "מעיל רוח נבחרת אנגליה 2026 אפור",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706878185776",
+     "file": "sw-winter-england-windbreaker-2026-beige-grey-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706878218544",
+     "file": "sw-winter-england-windbreaker-2026-beige-grey-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706878251312",
+     "file": "england-windbreaker-2026-beige-grey.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46701556367664",
+     "file": "sw-winter-w3458-a-01.jpg"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46701556400432",
+     "file": "sw-winter-w3458-a-02.jpg"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46701556433200",
+     "file": "sw-winter-w3458-a-03.jpg"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46701556465968",
+     "file": "sw-winter-w3458-a-04.jpg"
+    },
+    {
+     "position": 8,
+     "media_id": "gid://shopify/MediaImage/46701556498736",
+     "file": "sw-winter-w3458-a-05.jpg"
+    },
+    {
+     "position": 9,
+     "media_id": "gid://shopify/MediaImage/46701556531504",
+     "file": "sw-winter-w3458-a-06.jpg"
+    },
+    {
+     "position": 10,
+     "media_id": "gid://shopify/MediaImage/46701556564272",
+     "file": "sw-winter-w3458-a-07.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/england-windbreaker-2026-beige-grey__model-studio.jpg"
+    },
+    "model-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/england-windbreaker-2026-beige-grey__model-front.jpg"
+    },
+    "flat-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/england-windbreaker-2026-beige-grey__flat-front.jpg"
+    }
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15482809090352",
+   "handle": "manchester-city-training-top-2026-light-blue-white",
+   "title": "עליונית אימון מנצ׳סטר סיטי 2026 תכלת ולבנה",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706840797488",
+     "file": "sw-winter-manchester-city-training-top-2026-light-blue-white-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706840830256",
+     "file": "sw-winter-manchester-city-training-top-2026-light-blue-white-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706840863024",
+     "file": "manchester-city-training-top-2026-light-blue-white.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46700645351728",
+     "file": "sw-winter-w1927-a-01.jpg"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46700645384496",
+     "file": "sw-winter-w1927-a-02.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/manchester-city-training-top-2026-light-blue-white__model-studio.jpg"
+    },
+    "model-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/manchester-city-training-top-2026-light-blue-white__model-front.jpg"
+    },
+    "flat-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/manchester-city-training-top-2026-light-blue-white__flat-front.jpg"
+    }
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15482678608176",
+   "handle": "napoli-tracksuit-2026-27-cream-navy-kids",
+   "title": "חליפת אימון נאפולי 26/27 שמנת וכחולה כהה – ילדים",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706742821168",
+     "file": "sw-winter-napoli-tracksuit-2026-27-cream-navy-kids-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706742853936",
+     "file": "sw-winter-napoli-tracksuit-2026-27-cream-navy-kids-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706742886704",
+     "file": "napoli-tracksuit-2026-27-cream-navy-kids.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46699769954608",
+     "file": "sw-winter-w1794-k-01.jpg"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46699769987376",
+     "file": "sw-winter-w1794-k-02.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/napoli-tracksuit-2026-27-cream-navy-kids__model-studio.jpg"
+    },
+    "model-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/napoli-tracksuit-2026-27-cream-navy-kids__model-front.jpg"
+    },
+    "flat-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/napoli-tracksuit-2026-27-cream-navy-kids__flat-front.jpg"
+    }
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15482682048816",
+   "handle": "napoli-training-top-black",
+   "title": "עליונית אימון נאפולי שחורה",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706794823984",
+     "file": "sw-winter-napoli-training-top-black-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706794856752",
+     "file": "sw-winter-napoli-training-top-black-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706794889520",
+     "file": "napoli-training-top-black.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46699786469680",
+     "file": "sw-winter-w3396-a-01.jpg"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46699786502448",
+     "file": "sw-winter-w3396-a-02.jpg"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46699786535216",
+     "file": "sw-winter-w3396-a-03.jpg"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46699786567984",
+     "file": "sw-winter-w3396-a-04.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "MINOR",
+     "file": "catalog/image-trial/out/napoli-training-top-black__model-studio.jpg",
+     "remake": "catalog/image-trial/out/napoli-training-top-black__model-studio-v2.jpg",
+     "remake_verdict": "PASS (coordinator)"
+    },
+    "model-front": {
+     "verdict": "MINOR",
+     "file": "catalog/image-trial/out/napoli-training-top-black__model-front.jpg",
+     "remake": "catalog/image-trial/out/napoli-training-top-black__model-front-v2.jpg",
+     "remake_verdict": "PASS (coordinator)"
+    },
+    "flat-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/napoli-training-top-black__flat-front.jpg"
+    }
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15482968736048",
+   "handle": "inter-milan-tracksuit-2024-25-blue-black-kids",
+   "title": "חליפת אימון אינטר 24/25 כחולה ושחורה – ילדים | הדפס פסים",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706852036912",
+     "file": "sw-winter-inter-milan-tracksuit-2024-25-blue-black-kids-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706852069680",
+     "file": "sw-winter-inter-milan-tracksuit-2024-25-blue-black-kids-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706852102448",
+     "file": "inter-milan-tracksuit-2024-25-blue-black-kids.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46701392429360",
+     "file": "sw-winter-w2004-k-01.jpg"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46701392462128",
+     "file": "sw-winter-w2004-k-02.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/inter-milan-tracksuit-2024-25-blue-black-kids__model-studio.jpg"
+    },
+    "model-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/inter-milan-tracksuit-2024-25-blue-black-kids__model-front.jpg"
+    },
+    "flat-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/inter-milan-tracksuit-2024-25-blue-black-kids__flat-front.jpg"
+    }
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15482677231920",
+   "handle": "ac-milan-training-top-2025-26-red-black",
+   "title": "עליונית אימון מילאן 25/26 אדומה ושחורה",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706742624560",
+     "file": "sw-winter-ac-milan-training-top-2025-26-red-black-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706742657328",
+     "file": "sw-winter-ac-milan-training-top-2025-26-red-black-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706742690096",
+     "file": "ac-milan-training-top-2025-26-red-black.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46699761074480",
+     "file": "sw-winter-w2142-a-01.jpg"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46699761107248",
+     "file": "sw-winter-w2142-a-02.jpg"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46699761140016",
+     "file": "sw-winter-w2142-a-03.jpg"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46699761172784",
+     "file": "sw-winter-w2142-a-04.jpg"
+    },
+    {
+     "position": 8,
+     "media_id": "gid://shopify/MediaImage/46699761205552",
+     "file": "sw-winter-w2142-a-05.jpg"
+    },
+    {
+     "position": 9,
+     "media_id": "gid://shopify/MediaImage/46699761238320",
+     "file": "sw-winter-w2142-a-06.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/ac-milan-training-top-2025-26-red-black__model-studio.jpg"
+    },
+    "model-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/ac-milan-training-top-2025-26-red-black__model-front.jpg"
+    },
+    "flat-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/ac-milan-training-top-2025-26-red-black__flat-front.jpg"
+    }
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15482990494000",
+   "handle": "england-jacket-retro-2005-06-black-gold",
+   "title": "ג'קט רטרו נבחרת אנגליה 2005/06 שחור וזהב",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706870911280",
+     "file": "sw-winter-england-jacket-retro-2005-06-black-gold-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706870944048",
+     "file": "sw-winter-england-jacket-retro-2005-06-black-gold-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706870976816",
+     "file": "england-jacket-retro-2005-06-black-gold.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46701465141552",
+     "file": "sw-winter-w2635-a-01.jpg"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46701465174320",
+     "file": "sw-winter-w2635-a-02.jpg"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46701465207088",
+     "file": "sw-winter-w2635-a-03.jpg"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46701465239856",
+     "file": "sw-winter-w2635-a-04.jpg"
+    },
+    {
+     "position": 8,
+     "media_id": "gid://shopify/MediaImage/46701465272624",
+     "file": "sw-winter-w2635-a-05.jpg"
+    },
+    {
+     "position": 9,
+     "media_id": "gid://shopify/MediaImage/46701465305392",
+     "file": "sw-winter-w2635-a-06.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/england-jacket-retro-2005-06-black-gold__model-studio.jpg"
+    },
+    "model-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/england-jacket-retro-2005-06-black-gold__model-front.jpg"
+    },
+    "flat-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/england-jacket-retro-2005-06-black-gold__flat-front.jpg"
+    }
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15483035746608",
+   "handle": "atletico-madrid-tracksuit-2026-27-navy-red-kids",
+   "title": "חליפת אימון אתלטיקו מדריד 26/27 כחולה כהה ואדומה – ילדים",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706896011568",
+     "file": "sw-winter-atletico-madrid-tracksuit-2026-27-navy-red-kids-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706896044336",
+     "file": "sw-winter-atletico-madrid-tracksuit-2026-27-navy-red-kids-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706896077104",
+     "file": "atletico-madrid-tracksuit-2026-27-navy-red-kids.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46701611254064",
+     "file": "sw-winter-w2578-k-01.jpg"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46701611286832",
+     "file": "sw-winter-w2578-k-02.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "FAIL",
+     "file": "catalog/image-trial/out/atletico-madrid-tracksuit-2026-27-navy-red-kids__model-studio.jpg",
+     "remake": "catalog/image-trial/out/atletico-madrid-tracksuit-2026-27-navy-red-kids__model-studio-v2.jpg",
+     "remake_verdict": "PASS (coordinator)"
+    },
+    "model-front": {
+     "verdict": "FAIL",
+     "file": "catalog/image-trial/out/atletico-madrid-tracksuit-2026-27-navy-red-kids__model-front.jpg",
+     "remake": "catalog/image-trial/out/atletico-madrid-tracksuit-2026-27-navy-red-kids__model-front-v2.jpg",
+     "remake_verdict": "PASS (coordinator)"
+    },
+    "flat-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/atletico-madrid-tracksuit-2026-27-navy-red-kids__flat-front.jpg"
+    }
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15482978861360",
+   "handle": "inter-miami-hoodie-beige",
+   "title": "קפוצ'ון אינטר מיאמי בז׳",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706691375408",
+     "file": "sw-winter-inter-miami-hoodie-beige-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706691408176",
+     "file": "sw-winter-inter-miami-hoodie-beige-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706691440944",
+     "file": "inter-miami-hoodie-beige.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46701427851568",
+     "file": "sw-winter-w2684-a-5-01.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/inter-miami-hoodie-beige__model-studio.jpg"
+    },
+    "model-front": {
+     "verdict": "MINOR",
+     "file": "catalog/image-trial/out/inter-miami-hoodie-beige__model-front.jpg",
+     "remake": "catalog/image-trial/out/inter-miami-hoodie-beige__model-front-v2.jpg",
+     "remake_verdict": "PASS (coordinator)"
+    },
+    "flat-front": {
+     "verdict": "MINOR",
+     "file": "catalog/image-trial/out/inter-miami-hoodie-beige__flat-front.jpg",
+     "remake": "catalog/image-trial/out/inter-miami-hoodie-beige__flat-front-v2.jpg",
+     "remake_verdict": "PASS (coordinator)"
+    }
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15482735460656",
+   "handle": "inter-milan-half-zip-tracksuit-2025-26-cream-navy",
+   "title": "חליפת אימון חצי רוכסן אינטר 25/26 שמנת וכחולה כהה",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706842730800",
+     "file": "sw-winter-inter-milan-half-zip-tracksuit-2025-26-cream-navy-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706842763568",
+     "file": "sw-winter-inter-milan-half-zip-tracksuit-2025-26-cream-navy-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706842796336",
+     "file": "inter-milan-half-zip-tracksuit-2025-26-cream-navy.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46700118933808",
+     "file": "sw-winter-w1963-a-01.jpg"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46700118966576",
+     "file": "sw-winter-w1963-a-02.jpg"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46700118999344",
+     "file": "sw-winter-w1963-a-03.jpg"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46700119032112",
+     "file": "sw-winter-w1963-a-04.jpg"
+    },
+    {
+     "position": 8,
+     "media_id": "gid://shopify/MediaImage/46700119064880",
+     "file": "sw-winter-w1963-a-05.jpg"
+    },
+    {
+     "position": 9,
+     "media_id": "gid://shopify/MediaImage/46700119097648",
+     "file": "sw-winter-w1963-a-06.jpg"
+    },
+    {
+     "position": 10,
+     "media_id": "gid://shopify/MediaImage/46700119130416",
+     "file": "sw-winter-w1963-a-07.jpg"
+    },
+    {
+     "position": 11,
+     "media_id": "gid://shopify/MediaImage/46700119163184",
+     "file": "sw-winter-w1963-a-08.jpg"
+    },
+    {
+     "position": 12,
+     "media_id": "gid://shopify/MediaImage/46700119195952",
+     "file": "sw-winter-w1963-a-09.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/inter-milan-half-zip-tracksuit-2025-26-cream-navy__model-studio.jpg"
+    },
+    "model-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/inter-milan-half-zip-tracksuit-2025-26-cream-navy__model-front.jpg"
+    },
+    "flat-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/inter-milan-half-zip-tracksuit-2025-26-cream-navy__flat-front.jpg"
+    }
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15482669564208",
+   "handle": "ac-milan-hoodie-white",
+   "title": "קפוצ'ון מילאן לבן",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706814943536",
+     "file": "sw-winter-ac-milan-hoodie-white-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706814976304",
+     "file": "sw-winter-ac-milan-hoodie-white-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706815009072",
+     "file": "ac-milan-hoodie-white.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46699710185776",
+     "file": "sw-winter-w2139-a-3-01.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/ac-milan-hoodie-white__model-studio.jpg"
+    },
+    "model-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/ac-milan-hoodie-white__model-front.jpg"
+    },
+    "flat-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/ac-milan-hoodie-white__flat-front.jpg"
+    }
+   }
+  },
+  {
+   "product_id": "gid://shopify/Product/15482742440240",
+   "handle": "manchester-city-half-zip-tracksuit-2025-26-black-white",
+   "title": "חליפת אימון חצי רוכסן מנצ׳סטר סיטי 25/26 שחורה ולבנה",
+   "reason": "already carries an earlier AI set (3 photos, created 2026-12-06 06:23-06:42Z, not recorded in the repo); coordinator: leave untouched, the owner chooses later",
+   "existing_media": [
+    {
+     "position": 1,
+     "media_id": "gid://shopify/MediaImage/46706803409200",
+     "file": "sw-winter-manchester-city-half-zip-tracksuit-2025-26-black-white-model-studio.jpg"
+    },
+    {
+     "position": 2,
+     "media_id": "gid://shopify/MediaImage/46706803441968",
+     "file": "sw-winter-manchester-city-half-zip-tracksuit-2025-26-black-white-model-front.jpg"
+    },
+    {
+     "position": 3,
+     "media_id": "gid://shopify/MediaImage/46706803474736",
+     "file": "manchester-city-half-zip-tracksuit-2025-26-black-white.png"
+    },
+    {
+     "position": 4,
+     "media_id": "gid://shopify/MediaImage/46700164645168",
+     "file": "sw-winter-w1898-a-01.jpg"
+    },
+    {
+     "position": 5,
+     "media_id": "gid://shopify/MediaImage/46700164677936",
+     "file": "sw-winter-w1898-a-02.jpg"
+    },
+    {
+     "position": 6,
+     "media_id": "gid://shopify/MediaImage/46700164710704",
+     "file": "sw-winter-w1898-a-03.jpg"
+    },
+    {
+     "position": 7,
+     "media_id": "gid://shopify/MediaImage/46700164743472",
+     "file": "sw-winter-w1898-a-04.jpg"
+    },
+    {
+     "position": 8,
+     "media_id": "gid://shopify/MediaImage/46700164776240",
+     "file": "sw-winter-w1898-a-05.jpg"
+    },
+    {
+     "position": 9,
+     "media_id": "gid://shopify/MediaImage/46700164809008",
+     "file": "sw-winter-w1898-a-06.jpg"
+    },
+    {
+     "position": 10,
+     "media_id": "gid://shopify/MediaImage/46700164841776",
+     "file": "sw-winter-w1898-a-07.jpg"
+    },
+    {
+     "position": 11,
+     "media_id": "gid://shopify/MediaImage/46700164874544",
+     "file": "sw-winter-w1898-a-08.jpg"
+    },
+    {
+     "position": 12,
+     "media_id": "gid://shopify/MediaImage/46700164907312",
+     "file": "sw-winter-w1898-a-09.jpg"
+    }
+   ],
+   "trial_shots": {
+    "model-studio": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/manchester-city-half-zip-tracksuit-2025-26-black-white__model-studio.jpg"
+    },
+    "model-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/manchester-city-half-zip-tracksuit-2025-26-black-white__model-front.jpg"
+    },
+    "flat-front": {
+     "verdict": "PASS",
+     "file": "catalog/image-trial/out/manchester-city-half-zip-tracksuit-2025-26-black-white__flat-front.jpg"
+    }
+   }
+  }
+ ]
+}
