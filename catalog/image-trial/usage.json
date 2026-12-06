@@ -9,20 +9,319 @@
    "image_in": 4.0,
    "image_out": 15.0
   },
-  "requests": 1,
-  "images_made": 1,
+  "requests": 90,
+  "images_made": 90,
   "failed": 0,
   "tokens": {
-   "input_text": 250,
-   "input_image": 4096,
-   "output": 1756
+   "input_text": 20593,
+   "input_image": 251520,
+   "output": 158040
   },
-  "total_cost_usd": 0.0433,
-  "cost_per_image_usd": 0.0433,
-  "estimate_4000_images_usd": 173.4,
+  "total_cost_usd": 3.4282,
+  "cost_per_image_usd": 0.0381,
+  "estimate_4000_images_usd": 152.36,
   "estimate_note": "cost per successful image, so failed requests that were billed are spread over the images made"
  },
  "requests": [
+  {
+   "custom_id": "ac-milan-hoodie-white__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 189,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03091
+  },
+  {
+   "custom_id": "ac-milan-hoodie-white__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 214,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03097
+  },
+  {
+   "custom_id": "ac-milan-hoodie-white__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 217,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03098
+  },
+  {
+   "custom_id": "ac-milan-training-top-2025-26-red-black__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 220,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04327
+  },
+  {
+   "custom_id": "ac-milan-training-top-2025-26-red-black__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 245,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04334
+  },
+  {
+   "custom_id": "ac-milan-training-top-2025-26-red-black__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 248,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04334
+  },
+  {
+   "custom_id": "atletico-madrid-tracksuit-2026-27-navy-red-kids__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 208,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03505
+  },
+  {
+   "custom_id": "atletico-madrid-tracksuit-2026-27-navy-red-kids__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 234,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03512
+  },
+  {
+   "custom_id": "atletico-madrid-tracksuit-2026-27-navy-red-kids__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 237,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03512
+  },
+  {
+   "custom_id": "borussia-dortmund-half-zip-tracksuit-2024-25-yellow-black-kids-2__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 198,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03093
+  },
+  {
+   "custom_id": "borussia-dortmund-half-zip-tracksuit-2024-25-yellow-black-kids-2__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 224,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.031
+  },
+  {
+   "custom_id": "borussia-dortmund-half-zip-tracksuit-2024-25-yellow-black-kids-2__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 227,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.031
+  },
+  {
+   "custom_id": "club-america-jacket-2024-25-light-blue-grey__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 201,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03503
+  },
+  {
+   "custom_id": "club-america-jacket-2024-25-light-blue-grey__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 226,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.0351
+  },
+  {
+   "custom_id": "club-america-jacket-2024-25-light-blue-grey__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 229,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.0351
+  },
+  {
+   "custom_id": "england-jacket-retro-2005-06-black-gold__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 220,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04327
+  },
+  {
+   "custom_id": "england-jacket-retro-2005-06-black-gold__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 245,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04334
+  },
+  {
+   "custom_id": "england-jacket-retro-2005-06-black-gold__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 248,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04334
+  },
+  {
+   "custom_id": "england-windbreaker-2026-beige-grey__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 220,
+    "input_image_tokens": 3456,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04071
+  },
+  {
+   "custom_id": "england-windbreaker-2026-beige-grey__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 245,
+    "input_image_tokens": 3456,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04078
+  },
+  {
+   "custom_id": "england-windbreaker-2026-beige-grey__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 248,
+    "input_image_tokens": 3456,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04078
+  },
+  {
+   "custom_id": "france-tracksuit-2024-25-navy-light-blue__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 229,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.0433
+  },
+  {
+   "custom_id": "france-tracksuit-2024-25-navy-light-blue__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 247,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04334
+  },
   {
    "custom_id": "france-tracksuit-2024-25-navy-light-blue__model-studio",
    "batch": "batch_6b151d1151c481908778df1315bcb1be",
@@ -35,6 +334,864 @@
     "output_tokens": 1756
    },
    "cost_usd": 0.04335
+  },
+  {
+   "custom_id": "inter-miami-hoodie-beige__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 189,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03091
+  },
+  {
+   "custom_id": "inter-miami-hoodie-beige__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 214,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03097
+  },
+  {
+   "custom_id": "inter-miami-hoodie-beige__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 217,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03098
+  },
+  {
+   "custom_id": "inter-milan-half-zip-tracksuit-2025-26-cream-navy__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 228,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04329
+  },
+  {
+   "custom_id": "inter-milan-half-zip-tracksuit-2025-26-cream-navy__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 246,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04334
+  },
+  {
+   "custom_id": "inter-milan-half-zip-tracksuit-2025-26-cream-navy__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 249,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04335
+  },
+  {
+   "custom_id": "inter-milan-hoodie-tracksuit-2024-25-black__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 227,
+    "input_image_tokens": 3776,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04201
+  },
+  {
+   "custom_id": "inter-milan-hoodie-tracksuit-2024-25-black__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 245,
+    "input_image_tokens": 3776,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04206
+  },
+  {
+   "custom_id": "inter-milan-hoodie-tracksuit-2024-25-black__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 248,
+    "input_image_tokens": 3776,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04206
+  },
+  {
+   "custom_id": "inter-milan-tracksuit-2024-25-blue-black-kids__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 208,
+    "input_image_tokens": 1888,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03441
+  },
+  {
+   "custom_id": "inter-milan-tracksuit-2024-25-blue-black-kids__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 234,
+    "input_image_tokens": 1888,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03448
+  },
+  {
+   "custom_id": "inter-milan-tracksuit-2024-25-blue-black-kids__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 237,
+    "input_image_tokens": 1888,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03448
+  },
+  {
+   "custom_id": "inter-milan-tracksuit-2024-25-light-blue-blue__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 219,
+    "input_image_tokens": 2816,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03815
+  },
+  {
+   "custom_id": "inter-milan-tracksuit-2024-25-light-blue-blue__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 237,
+    "input_image_tokens": 2816,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.0382
+  },
+  {
+   "custom_id": "inter-milan-tracksuit-2024-25-light-blue-blue__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 240,
+    "input_image_tokens": 2816,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.0382
+  },
+  {
+   "custom_id": "inter-milan-training-top-2026-27-blue-black__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 220,
+    "input_image_tokens": 3840,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04225
+  },
+  {
+   "custom_id": "inter-milan-training-top-2026-27-blue-black__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 245,
+    "input_image_tokens": 3840,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04231
+  },
+  {
+   "custom_id": "inter-milan-training-top-2026-27-blue-black__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 248,
+    "input_image_tokens": 3840,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04232
+  },
+  {
+   "custom_id": "italy-tracksuit-2026-27-light-blue-navy-kids__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 209,
+    "input_image_tokens": 2016,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03493
+  },
+  {
+   "custom_id": "italy-tracksuit-2026-27-light-blue-navy-kids__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 235,
+    "input_image_tokens": 2016,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03499
+  },
+  {
+   "custom_id": "italy-tracksuit-2026-27-light-blue-navy-kids__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 238,
+    "input_image_tokens": 2016,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.035
+  },
+  {
+   "custom_id": "manchester-city-half-zip-tracksuit-2025-26-black-white__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 228,
+    "input_image_tokens": 3488,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04086
+  },
+  {
+   "custom_id": "manchester-city-half-zip-tracksuit-2025-26-black-white__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 246,
+    "input_image_tokens": 3488,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04091
+  },
+  {
+   "custom_id": "manchester-city-half-zip-tracksuit-2025-26-black-white__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 249,
+    "input_image_tokens": 3488,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04091
+  },
+  {
+   "custom_id": "manchester-city-tracksuit-2024-25-light-blue-navy__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 229,
+    "input_image_tokens": 3808,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04214
+  },
+  {
+   "custom_id": "manchester-city-tracksuit-2024-25-light-blue-navy__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 247,
+    "input_image_tokens": 3808,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04219
+  },
+  {
+   "custom_id": "manchester-city-tracksuit-2024-25-light-blue-navy__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 250,
+    "input_image_tokens": 3808,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.0422
+  },
+  {
+   "custom_id": "manchester-city-training-top-2026-light-blue-white__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 201,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03503
+  },
+  {
+   "custom_id": "manchester-city-training-top-2026-light-blue-white__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 226,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.0351
+  },
+  {
+   "custom_id": "manchester-city-training-top-2026-light-blue-white__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 229,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.0351
+  },
+  {
+   "custom_id": "mexico-hoodie-beige__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 189,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03091
+  },
+  {
+   "custom_id": "mexico-hoodie-beige__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 214,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03097
+  },
+  {
+   "custom_id": "mexico-hoodie-beige__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 217,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03098
+  },
+  {
+   "custom_id": "mexico-hoodie-black-2__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 189,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03091
+  },
+  {
+   "custom_id": "mexico-hoodie-black-2__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 214,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03097
+  },
+  {
+   "custom_id": "mexico-hoodie-black-2__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 217,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03098
+  },
+  {
+   "custom_id": "mexico-hoodie-cream__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 189,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03091
+  },
+  {
+   "custom_id": "mexico-hoodie-cream__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 214,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03097
+  },
+  {
+   "custom_id": "mexico-hoodie-cream__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 217,
+    "input_image_tokens": 1024,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03098
+  },
+  {
+   "custom_id": "mexico-hoodie-white-2__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 209,
+    "input_image_tokens": 3072,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03915
+  },
+  {
+   "custom_id": "mexico-hoodie-white-2__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 234,
+    "input_image_tokens": 3072,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03921
+  },
+  {
+   "custom_id": "mexico-hoodie-white-2__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 237,
+    "input_image_tokens": 3072,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03922
+  },
+  {
+   "custom_id": "mexico-tracksuit-2026-27-dark-green__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 228,
+    "input_image_tokens": 3456,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04073
+  },
+  {
+   "custom_id": "mexico-tracksuit-2026-27-dark-green__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 246,
+    "input_image_tokens": 3456,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04078
+  },
+  {
+   "custom_id": "mexico-tracksuit-2026-27-dark-green__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 249,
+    "input_image_tokens": 3456,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04079
+  },
+  {
+   "custom_id": "mexico-windbreaker-2025-black-green__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 220,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04327
+  },
+  {
+   "custom_id": "mexico-windbreaker-2025-black-green__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 245,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04334
+  },
+  {
+   "custom_id": "mexico-windbreaker-2025-black-green__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 248,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04334
+  },
+  {
+   "custom_id": "mexico-windbreaker-2025-dark-green-white__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 221,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04328
+  },
+  {
+   "custom_id": "mexico-windbreaker-2025-dark-green-white__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 246,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04334
+  },
+  {
+   "custom_id": "mexico-windbreaker-2025-dark-green-white__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 249,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04335
+  },
+  {
+   "custom_id": "mexico-winter-coat-2026-black__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 219,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04327
+  },
+  {
+   "custom_id": "mexico-winter-coat-2026-black__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 244,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04333
+  },
+  {
+   "custom_id": "mexico-winter-coat-2026-black__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 247,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04334
+  },
+  {
+   "custom_id": "napoli-tracksuit-2026-27-cream-navy-kids__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 208,
+    "input_image_tokens": 2016,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03492
+  },
+  {
+   "custom_id": "napoli-tracksuit-2026-27-cream-navy-kids__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 234,
+    "input_image_tokens": 2016,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03499
+  },
+  {
+   "custom_id": "napoli-tracksuit-2026-27-cream-navy-kids__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 237,
+    "input_image_tokens": 2016,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.035
+  },
+  {
+   "custom_id": "napoli-training-top-black__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 219,
+    "input_image_tokens": 3104,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.0393
+  },
+  {
+   "custom_id": "napoli-training-top-black__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 244,
+    "input_image_tokens": 3104,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03937
+  },
+  {
+   "custom_id": "napoli-training-top-black__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 247,
+    "input_image_tokens": 3104,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03937
+  },
+  {
+   "custom_id": "tigres-windbreaker-2024-25-yellow-black__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 220,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04327
+  },
+  {
+   "custom_id": "tigres-windbreaker-2024-25-yellow-black__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 245,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04334
+  },
+  {
+   "custom_id": "tigres-windbreaker-2024-25-yellow-black__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 248,
+    "input_image_tokens": 4096,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.04334
+  },
+  {
+   "custom_id": "tottenham-hotspur-half-zip-tracksuit-2026-27-light-blue-navy-kids__flat-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 209,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03505
+  },
+  {
+   "custom_id": "tottenham-hotspur-half-zip-tracksuit-2026-27-light-blue-navy-kids__model-front",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 235,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03512
+  },
+  {
+   "custom_id": "tottenham-hotspur-half-zip-tracksuit-2026-27-light-blue-navy-kids__model-studio",
+   "batch": "batch_6b1521a626d08190a277478f18d81fbf",
+   "status": "ok",
+   "http": 200,
+   "error": null,
+   "usage": {
+    "input_text_tokens": 238,
+    "input_image_tokens": 2048,
+    "output_tokens": 1756
+   },
+   "cost_usd": 0.03513
   }
  ]
 }
