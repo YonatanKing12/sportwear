@@ -7,7 +7,11 @@
      height for each of our kids sizes (5-6 ... 13-14 = 116 ... 164 cm), limited to the sizes this product
      has. A kids product with none of those sizes (e.g. the supplier's 16-28) gets the guidance below.
   3. Otherwise, short guidance on how to measure. A kids product sized in letters (S ... XL) first says
-     these are kids' sizes. No measurement is ever made up.
+     these are kids' sizes. A kids product (no chart) gets the store's own method, the one /pages/size-guide
+     uses: lay a shirt that fits the child flat and measure the shirt, not the body. Then an offer to confirm
+     the size before shipping from the child's height and age, on WhatsApp (Theme settings > Business
+     details) or, without a number, through the contact page (/pages/contact). No measurement is ever
+     made up.
 
   @param {product} product - The product
   @param {string} id - Unique id prefix for this instance
@@ -57,6 +61,16 @@
       assign last_size = product_sizes | last
     endif
   endif
+
+  # Kids products without measurements: where the parent sends the child's height and age.
+  if chart_table == blank and matched == 0 and audience == 'kids'
+    capture whatsapp_digits
+      render 'whatsapp-digits'
+    endcapture
+    assign kids_message = 'products.size_chart.kids_whatsapp_message' | t: shop: shop.name, title: plain_title
+    assign kids_message = kids_message | url_encode | replace: '+', '%20'
+    assign contact_page = pages.contact
+  endif
 -%}
 {%- if chart_table != blank -%}
   <div class="size-chart">
@@ -101,13 +115,41 @@
         {{- 'products.size_chart.kids_letters_html' | t: first: first_html, last: last_html -}}
       </p>
     {%- endif -%}
-    <{{ guide_tag }} class="size-chart__heading">{{ 'products.size_chart.measure_heading' | t }}</{{ guide_tag }}>
-    <ul class="size-chart__tips">
-      <li>{{ 'products.size_chart.measure_chest' | t }}</li>
-      <li>{{ 'products.size_chart.measure_length' | t }}</li>
-      <li>{{ 'products.size_chart.measure_tip' | t }}</li>
-    </ul>
-    <p class="size-chart__note">{{ 'products.size_chart.help' | t }}</p>
+    {%- if audience == 'kids' -%}
+      <{{ guide_tag }} class="size-chart__heading">
+        {{- 'products.size_chart.kids_measure_heading' | t -}}
+      </{{ guide_tag }}>
+      <ul class="size-chart__tips">
+        <li>{{ 'products.size_chart.kids_measure_flat' | t }}</li>
+        <li>{{ 'products.size_chart.kids_measure_chest' | t }}</li>
+        <li>{{ 'products.size_chart.kids_measure_length' | t }}</li>
+      </ul>
+      <p class="size-chart__confirm">{{ 'products.size_chart.kids_confirm' | t }}</p>
+      {%- if whatsapp_digits != blank -%}
+        <a
+          class="button button--secondary size-chart__contact"
+          href="https://wa.me/{{ whatsapp_digits }}?text={{ kids_message }}"
+          target="_blank"
+          rel="noopener"
+        >
+          {%- render 'icon', name: 'whatsapp', size: 20 -%}
+          <span>{{ 'products.size_chart.kids_whatsapp' | t }}</span>
+          <span class="visually-hidden">({{ 'accessibility.new_window' | t }})</span>
+        </a>
+      {%- elsif contact_page.url != blank -%}
+        <a class="button button--secondary size-chart__contact" href="{{ contact_page.url }}">
+          {{- 'products.size_chart.kids_contact' | t -}}
+        </a>
+      {%- endif -%}
+    {%- else -%}
+      <{{ guide_tag }} class="size-chart__heading">{{ 'products.size_chart.measure_heading' | t }}</{{ guide_tag }}>
+      <ul class="size-chart__tips">
+        <li>{{ 'products.size_chart.measure_chest' | t }}</li>
+        <li>{{ 'products.size_chart.measure_length' | t }}</li>
+        <li>{{ 'products.size_chart.measure_tip' | t }}</li>
+      </ul>
+      <p class="size-chart__note">{{ 'products.size_chart.help' | t }}</p>
+    {%- endif -%}
   </div>
 {%- endif -%}
 
@@ -198,6 +240,19 @@
 
   .size-chart__kids-letters {
     font-weight: 700;
+  }
+
+  .size-chart__confirm {
+    font-weight: 700;
+  }
+
+  /* Full width in the narrow size dialog, its own width on wider screens. */
+  .size-chart__contact {
+    justify-self: stretch;
+
+    @media screen and (min-width: 750px) {
+      justify-self: start;
+    }
   }
 
   .size-chart__heading {

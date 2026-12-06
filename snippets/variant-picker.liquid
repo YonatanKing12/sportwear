@@ -224,7 +224,12 @@
           assign kids_note = 'products.variant_picker.kids_note_short' | t
         endif
       elsif letter_sizes contains first_value.name
-        assign kids_note = 'products.variant_picker.kids_note_letters' | t
+        # With no chart, the size guide explains how to choose and offers to confirm the size.
+        if chart == blank and block.settings.show_size_guide
+          assign kids_note = 'products.variant_picker.kids_note_letters_guide' | t
+        else
+          assign kids_note = 'products.variant_picker.kids_note_letters' | t
+        endif
       endif
     -%}
     {%- if kids_note != blank -%}

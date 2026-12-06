@@ -1,0 +1,1487 @@
+{
+  "_note": "Kids size guidance, 2026-12-06 (owner: \"פשוט תטפל בזה\"). The 75 kids basketball jerseys of supplier 968-NBA (tags audience:kids + source:yupoo, product type Basketball Jersey) are sold in the supplier's own kids sizes S-XL and have no sportwear.size_chart. Part 1, product content: the sentence that told customers the supplier published no kids size chart was removed from the description of the 72 that had it (all ACTIVE), in Hebrew (descriptionHtml) and in the registered en/ar body_html translations (translationsRegister with the new digest, so none is outdated). Exactly one sentence per language, nothing else: no change to status, title, price, stock, tags, SEO or media (re-read after the run: 72 changed, 0 mismatches, 0 outdated translations; all 300 variants still ₪89, 5, DENY). The 3 DRAFT jerseys never had the sentence and are untouched. Undo: put the removed sentence back after \"S, M, L, XL.\" in the <li> (or restore the before text below), then register en/ar again with the new digest. Checked on the storefront (sportwear.co.il, live) in he/en/ar on two products. Part 2, theme: the size guide of kids products without a chart (theme \"SportWear — Kids sizes 2026-12-06\", unpublished, see theme below).",
+  "removed_sentence": {
+    "he": " הספק לא פרסם טבלת מידות לילדים.",
+    "en": " The supplier publishes no kids' size chart.",
+    "ar": " لم ينشر المورد جدول مقاسات للأطفال."
+  },
+  "shop": "sfgzdp-1m.myshopify.com",
+  "theme": {
+    "id": "gid://shopify/OnlineStoreTheme/191116312880",
+    "name": "SportWear — Kids sizes 2026-12-06",
+    "role": "UNPUBLISHED",
+    "made_from": "themeDuplicate of the live theme gid://shopify/OnlineStoreTheme/191098159408 \"SportWear | 35 ILS banner preview\" (MAIN) on 2026-12-06; checked identical file by file (209 checksums) before the upload",
+    "files_uploaded": [
+      "snippets/size-chart.liquid",
+      "snippets/variant-picker.liquid",
+      "locales/he.default.json",
+      "locales/en.json",
+      "locales/ar.json"
+    ],
+    "locales_note": "The live theme's locale files carry 3 keys that are not in the repo (home.hero_slideshow.copy.catalog.heading/text/button_label, from the 35 ILS banner work). The uploaded locales are the live files plus this branch's products.size_chart and products.variant_picker keys, so those 3 keys stay. The repo's locales do not have them.",
+    "preview_url": "https://sportwear.co.il/products/golden-state-warriors-30-stephen-curry-blue-jersey-kids-yellow-bridge-logo?preview_theme_id=191116312880",
+    "what_changed": "For a kids product without a size chart: the size guide (dialog and inline accordion) replaces the measure-the-body advice with the store's own method (lay a shirt that fits the child flat and measure the shirt: chest armpit to armpit, length from the high point of the shoulder to the hem), then invites the parent to send the child's height and age so the size is confirmed before shipping, with a button: WhatsApp when Theme settings > Business details has a WhatsApp number (none is set now), otherwise the contact page /pages/contact. Letter-sized kids products (S-XL) keep the \"these are kids' sizes\" line; the note under the sizes now also points to the size guide. Products with a chart and adult products are unchanged (checked against the live theme on a jerseyxie kids kit and an adult jersey)."
+  },
+  "products": {
+    "golden-state-warriors-30-stephen-curry-blue-jersey-kids-yellow-bridge-logo": {
+      "id": "gid://shopify/Product/15308678627632",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:11Z",
+      "he": {
+        "before_sha256": "9ea3adc30622bc54c52135f473c63ca9c37422409e2095463de61e51e77e306f",
+        "after_sha256": "52bfc84c75d31771e9e591fc2696cbdc5ab488c046ae2d49b7f50b51db099a46",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של גולדן סטייט ווריורס עם המספר 30 של סטפן קרי, בצבע כחול, במידות לילדים.</p>\n<p>הקבוצה: גולדן סטייט ווריורס, מ־NBA.</p>\n<ul>\n<li>פרט מזהה: סמל גשר צהוב.</li>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "3ed3f2924876cfe0b0ea53e7fa1a94842418f8a3e5c3bc18476b8e9905493067",
+        "after_sha256": "b7e3cc9a2c781ed593bb2b6aff46c5ff827dd033fd086156b55fda3a5dd1f026",
+        "before": "<p>Golden State Warriors basketball jersey with Stephen Curry's number 30, in blue, in kids' sizes.</p>\n<p>Team: Golden State Warriors, NBA.</p>\n<ul>\n<li>Look: Yellow Bridge Logo.</li>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "62fcd821b9938ec36961297f3ea1a27478800eb895529b833daee261a8ec3572",
+        "after_sha256": "449f751eb01c8d6f86596349c82433da36dc3a7f58a3aa624335eeb0a4822b94",
+        "before": "<p>قميص كرة سلة لفريق غولدن ستايت ووريرز بالرقم 30 الخاص بـستيفن كاري، باللون الأزرق، بمقاسات الأطفال.</p>\n<p>الفريق: غولدن ستايت ووريرز، NBA.</p>\n<ul>\n<li>التفاصيل: شعار جسر أصفر.</li>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "new-york-knicks-11-jalen-brunson-blue-jersey-kids": {
+      "id": "gid://shopify/Product/15308551422256",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:22Z",
+      "he": {
+        "before_sha256": "0dd51609a94f720bc999ac86e889cdb9b16d4b331cadd15a0c9e4c1bd59406bb",
+        "after_sha256": "70e232fb2a3d95ce7cc16999aa9d5a319c6b5512357c11f7ef3a0bad322981bd",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של ניו יורק ניקס בצבע כחול עם המספר 11 של ג׳יילן ברונסון, במידות לילדים.</p>\n<p>הקבוצה: ניו יורק ניקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "5cf937a0e26d3044b5966ab6d586b554f4d8e84eba58397b7d752af9232607bc",
+        "after_sha256": "e5506bffc52e4b819bac936e7d916c1408c7fe3175b39f65878b9592eb2e63a0",
+        "before": "<p>A New York Knicks jersey with Jalen Brunson's number 11, in blue, in kids' sizes.</p>\n<p>Team: New York Knicks, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "4c8d228af0e8f2e588f4bc72ac3b8e8437c921c9bc68e73566a33f204764ba3e",
+        "after_sha256": "6b57d4c15a24307190b02ca1043743e567e579a2ccfe1e3ca697d6faaff8cd03",
+        "before": "<p>قميص نيويورك نيكس باللون الأزرق بالرقم 11 الخاص بـجالين برونسون، بمقاسات الأطفال.</p>\n<p>الفريق: نيويورك نيكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "san-antonio-spurs-1-victor-wembanyama-black-jersey-kids": {
+      "id": "gid://shopify/Product/15308551455024",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:23Z",
+      "he": {
+        "before_sha256": "e1329a411b8cdcd850848c211a7fa02dabd75a4c99530c5ce7f1c8a52a3293df",
+        "after_sha256": "41fefdc6cf9fd06da1952b0cba71944e98e0491b383a8e8ebd051d551b122ad5",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של סן אנטוניו ספרס עם המספר 1 של ויקטור וומבניאמה, בצבע שחור, במידות לילדים.</p>\n<p>סן אנטוניו ספרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "713844bd8f9ac6505df830af94c0e6d27761f43bafeb3988a6220daf8a42c911",
+        "after_sha256": "18f8349f9cc69412c64aefdc4d87fc4c7e95dee6438fe924e2a0338e62f5f9eb",
+        "before": "<p>San Antonio Spurs basketball jersey with Victor Wembanyama's number 1, in black, in kids' sizes.</p>\n<p>San Antonio Spurs play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "24666840047a5701ef855caae49dfd24fa14fdab6d0dcd65b99fb658a0f4d85f",
+        "after_sha256": "364ddcc8e599c45adc4300914a9ae86a62e200a89083dde9e3edc9f83845eb61",
+        "before": "<p>قميص كرة سلة لفريق سان أنطونيو سبيرز بالرقم 1 الخاص بـفيكتور ويمبانياما، باللون الأسود، بمقاسات الأطفال.</p>\n<p>يلعب سان أنطونيو سبيرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "indiana-pacers-0-yellow-jersey-kids": {
+      "id": "gid://shopify/Product/15308559122736",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:25Z",
+      "he": {
+        "before_sha256": "3b2bacc0b0a38b6d575256fc75e09ec19bc43febda9378fb81d6ac5d28623a45",
+        "after_sha256": "ea854514abee49b0d5e682b6c849c2449250a43fed7029110c46bdbd5366c0e1",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של אינדיאנה פייסרס בצבע צהוב עם המספר 0, במידות לילדים.</p>\n<p>אינדיאנה פייסרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "2eec168bdbb251c096cc63df8796c1e3c18feab4bb39a50a85e1df2beb196490",
+        "after_sha256": "d68aec8f0f519e1ae9b35d95d7714e6e277d48c2412b077ea5f747bee28f2bd0",
+        "before": "<p>A Indiana Pacers jersey with number 0, in yellow, in kids' sizes.</p>\n<p>Indiana Pacers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "3cc0d123965234479a799576fb57c46c783d439fadd62b7087a1fd5d57cfae67",
+        "after_sha256": "811289594ac877181adf755d8df7f8032e82e9bf00d2cfb638f3dbd86910767a",
+        "before": "<p>قميص إنديانا بيسرز باللون الأصفر بالرقم 0، بمقاسات الأطفال.</p>\n<p>يلعب إنديانا بيسرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-77-luka-doncic-purple-jersey-kids": {
+      "id": "gid://shopify/Product/15308561219888",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:27Z",
+      "he": {
+        "before_sha256": "c8bfb3bc7e85c208b6e74e97bba6dc3cb494dcc401560b697e7ae41f58c80ad8",
+        "after_sha256": "8df57fe338ddeecc1bde6c6b99ed550e3a8e704d190b5452ba7441281e7fd2c8",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של לוס אנג׳לס לייקרס עם המספר 77 של לוקה דונצ׳יץ׳, בצבע סגול, במידות לילדים.</p>\n<p>הקבוצה: לוס אנג׳לס לייקרס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "371baf4fff63c73681a81a3ade19996e40f7cbddcf218df56ad02384f6b60676",
+        "after_sha256": "a21932f166db871c1f1d0acb93866df2a14f590435b91a8e271f6e6f396423e0",
+        "before": "<p>Los Angeles Lakers basketball jersey with Luka Dončić's number 77, in purple, in kids' sizes.</p>\n<p>Team: Los Angeles Lakers, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "febbf6c075150cbfca40d3257e4110923fef9428587fbad9238a1f4d6d370b80",
+        "after_sha256": "242c898a12c5f2f607b106e31968abb43c6319828f8d57a1070e6021fbaedbb7",
+        "before": "<p>قميص كرة سلة لفريق لوس أنجلوس ليكرز بالرقم 77 الخاص بـلوكا دونتشيتش، باللون البنفسجي، بمقاسات الأطفال.</p>\n<p>الفريق: لوس أنجلوس ليكرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-77-luka-doncic-snakeskin-jersey-kids": {
+      "id": "gid://shopify/Product/15308561285424",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:29Z",
+      "he": {
+        "before_sha256": "e27c864176b7acb8327e275e49d661279615b974172dc8aaa1938fcd1d863838",
+        "after_sha256": "0ac35e3d85e587ae363d636ac676ae5828fec9bffeeb29779ab07d6e78a93745",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של לוס אנג׳לס לייקרס בדוגמת עור נחש עם המספר 77 של לוקה דונצ׳יץ׳, במידות לילדים.</p>\n<p>לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "a7f2f0588676c2cae9ae4ea6d49e5319eb7236afaa5700a386e40b08fa622d15",
+        "after_sha256": "f9edea1597245cadde12814cec9748d5e45d0b8b1a9945a1f0d41ea1746998e1",
+        "before": "<p>A Los Angeles Lakers jersey with Luka Dončić's number 77, with a snakeskin pattern, in kids' sizes.</p>\n<p>Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "41ad111bd8b3f3525c00fa18ed9ae5f14dae6bdf9c0d4d6477ebd2339df3b1eb",
+        "after_sha256": "e4f43f5d7da6709193e0442c7ab5646c358b5031dbb034e7b67fe0ee87c3b21f",
+        "before": "<p>قميص لوس أنجلوس ليكرز بنقشة جلد الثعبان بالرقم 77 الخاص بـلوكا دونتشيتش، بمقاسات الأطفال.</p>\n<p>يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-77-luka-doncic-yellow-jersey-kids": {
+      "id": "gid://shopify/Product/15308561318192",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:31Z",
+      "he": {
+        "before_sha256": "6a9251cd4f99508f19e4010e8f31aa3fc696159ba9b99643fdad492a1bd106cb",
+        "after_sha256": "43ed8bb1ea9867d758832cae606f94194e3c8a1bb699a25f8e401df8607e7d71",
+        "before": "<div dir=\"rtl\">\n<p>לוס אנג׳לס לייקרס, מספר 77 של לוקה דונצ׳יץ׳: גופיית כדורסל בצבע צהוב, במידות לילדים.</p>\n<p>לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "eeb11a660daca8f13e0590dd9bbf50ea9ed4af3a8ea222d584b2869a4a5f0425",
+        "after_sha256": "3e2e06f25fd52249d4502ab3e823c857d3d5d0db3b637c0d96cae7747933f0d0",
+        "before": "<p>Los Angeles Lakers #77 (Luka Dončić): a basketball jersey in yellow, in kids' sizes.</p>\n<p>Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "401627738701470d1cda64528465e1f9860732d24c6b6c874d52e8c3d12e431d",
+        "after_sha256": "d7e494adbaa32b8a8071cecc047a292ba056da14f7b2cdc7d1d6b893b3d831cc",
+        "before": "<p>لوس أنجلوس ليكرز، رقم 77 (لوكا دونتشيتش): قميص كرة سلة باللون الأصفر، بمقاسات الأطفال.</p>\n<p>يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-77-luka-doncic-white-jersey-kids": {
+      "id": "gid://shopify/Product/15308561383728",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:33Z",
+      "he": {
+        "before_sha256": "f7584074dd19fb211a7195f793a5dfb1d60f6823c504b3c15afd65c6787135e0",
+        "after_sha256": "564ab354221e248b468a9cea36bc17ed5a85c11be3641b868a5007c26e8778af",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של לוס אנג׳לס לייקרס עם המספר 77 של לוקה דונצ׳יץ׳, בצבע לבן, במידות לילדים.</p>\n<p>לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "74571ff9bb063119f6f405a1bb9a06635df40172f47ce138b560e7efafea4a2c",
+        "after_sha256": "08819edb4a48a271fc084ddd67ce0ec79552b0073d73f2480d1005dc9ee8a44e",
+        "before": "<p>Los Angeles Lakers basketball jersey with Luka Dončić's number 77, in white, in kids' sizes.</p>\n<p>Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "61da24ece7d5c0f346b572c4ce68feaeda257d7eb03f58f803fa85de144df003",
+        "after_sha256": "f279dfa36ff02cd609fae4a61902d94979025886c0fbd10e667adb64e4677368",
+        "before": "<p>قميص كرة سلة لفريق لوس أنجلوس ليكرز بالرقم 77 الخاص بـلوكا دونتشيتش، باللون الأبيض، بمقاسات الأطفال.</p>\n<p>يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "chicago-bulls-23-michael-jordan-red-jersey-kids": {
+      "id": "gid://shopify/Product/15308561416496",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:35Z",
+      "he": {
+        "before_sha256": "2204c45ab4d1dac3ec24721058955a136baaf543651578f29eb1ab95e72ddbb7",
+        "after_sha256": "538088ecdb1f022c5ea655aec6e29f3cbd70a1fc0b327edd0a88e426ec9b2a79",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של שיקגו בולס עם המספר 23 של מייקל ג׳ורדן, בצבע אדום, במידות לילדים.</p>\n<p>שיקגו בולס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "1d0c7950b61b1968f446ee10b84f31d7fcdd3bf047a43b2a2cb4a08db5b10a4a",
+        "after_sha256": "64b3aec9d2796a9c92f7cb14abc1b7363a342a3c330bad626fa15b3d3f90d870",
+        "before": "<p>Chicago Bulls basketball jersey with Michael Jordan's number 23, in red, in kids' sizes.</p>\n<p>Chicago Bulls play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "eb56045d4378279d7cd549347e68a2c3abdab4defe1f40de89c7f33903d742f8",
+        "after_sha256": "17879093c7c68d2f4110ef110bce46fe44483184b2f5a2e4359a9402f62bf5f9",
+        "before": "<p>قميص كرة سلة لفريق شيكاغو بولز بالرقم 23 الخاص بـمايكل جوردان، باللون الأحمر، بمقاسات الأطفال.</p>\n<p>يلعب شيكاغو بولز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-black-snakeskin-jersey-kids": {
+      "id": "gid://shopify/Product/15308592775472",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:37Z",
+      "he": {
+        "before_sha256": "75577b0160bf0249caf3e2b6c9fea8d571d83496fe8cd82a7ae3d36f45a92736",
+        "after_sha256": "9223ed5c3b9f3e870a097ced4f353d3c37913e65a4e8a6b1a829fd06bff84e2d",
+        "before": "<div dir=\"rtl\">\n<p>לוס אנג׳לס לייקרס: גופיית כדורסל בצבע שחור בדוגמת עור נחש, במידות לילדים.</p>\n<p>לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "de77c23824b88d91c84c3d40949da3aea840287c3e87c555b26d70afd596b1b0",
+        "after_sha256": "a86cb865969257fef55040a42c2748cebcc5cd08f4f62e23905203b35c5aa8c1",
+        "before": "<p>Los Angeles Lakers: a basketball jersey in black, with a snakeskin pattern, in kids' sizes.</p>\n<p>Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "45860c17374d9be9d5d66bacb8a06dfcb0e7156311bb064287e3678fe2618cce",
+        "after_sha256": "9aa278b76a5e592c0301fb2005bc99d15b73de4e9f2dbcc88db947c78b397e30",
+        "before": "<p>لوس أنجلوس ليكرز: قميص كرة سلة باللون الأسود بنقشة جلد الثعبان، بمقاسات الأطفال.</p>\n<p>يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-23-lebron-james-jersey-kids": {
+      "id": "gid://shopify/Product/15308593889584",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:39Z",
+      "he": {
+        "before_sha256": "a7dc4ee633edeb1c78addd832fa191affa3f1528993785fda6d6bbc293738b8a",
+        "after_sha256": "d460fe35d3cd828f36e664a05dbfaafa7ab81abadfbff02006f65e09b49bd0ce",
+        "before": "<div dir=\"rtl\">\n<p>לוס אנג׳לס לייקרס, מספר 23 של לברון ג׳יימס: גופיית כדורסל, במידות לילדים.</p>\n<p>הקבוצה: לוס אנג׳לס לייקרס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "ac25575e0cf399f19317675c8c5e307a8e6184e4175a8406618b128d5a760d5e",
+        "after_sha256": "0e674dcb9a72bd1a2182c0c165e374139923eca5d3cf4f2e818f6ff511440649",
+        "before": "<p>Los Angeles Lakers #23 (LeBron James): a basketball jersey, in kids' sizes.</p>\n<p>Team: Los Angeles Lakers, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "0ffc436974566a77963965ea48348af4d9e07c10c78b5b91dfdc338e9fc84c79",
+        "after_sha256": "e7ac328378abe6a6ac46ec393328fe1749615b25d1004e1ffe897c8026d7a8e0",
+        "before": "<p>لوس أنجلوس ليكرز، رقم 23 (ليبرون جيمس): قميص كرة سلة، بمقاسات الأطفال.</p>\n<p>الفريق: لوس أنجلوس ليكرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "dallas-mavericks-77-luka-doncic-blue-jersey-kids": {
+      "id": "gid://shopify/Product/15308594413872",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:41Z",
+      "he": {
+        "before_sha256": "d5f09521f19f4993d6c82c06363dd354d9f47c106cee4744f3020229f9624676",
+        "after_sha256": "db9c0525aa3697de66b0d1e723731761dbf63c4d1bd1e72f861a72c62238799e",
+        "before": "<div dir=\"rtl\">\n<p>דאלאס מאבריקס, מספר 77 של לוקה דונצ׳יץ׳: גופיית כדורסל בצבע כחול, במידות לילדים.</p>\n<p>הקבוצה: דאלאס מאבריקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "ca9af0cf4f6a7355a1f46543a7a97e5b958a2517e70c7cfcf4f82e1b626b7340",
+        "after_sha256": "55f88dfa7101b630891d7fa125278f0d602e7c3334883f683673801dc9748440",
+        "before": "<p>Dallas Mavericks #77 (Luka Dončić): a basketball jersey in blue, in kids' sizes.</p>\n<p>Team: Dallas Mavericks, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "d0b7c84073bd998c227ce57c38752a08a0abb8258cee71ba23699a12de59643f",
+        "after_sha256": "c76dcbb0e8925ddc901ced9a5893c43ebff3e218769c262a245571066aa72c4f",
+        "before": "<p>دالاس مافريكس، رقم 77 (لوكا دونتشيتش): قميص كرة سلة باللون الأزرق، بمقاسات الأطفال.</p>\n<p>الفريق: دالاس مافريكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "chicago-bulls-91-dennis-rodman-black-red-retro-pinstripe-jersey-kids": {
+      "id": "gid://shopify/Product/15308598903088",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:43Z",
+      "he": {
+        "before_sha256": "80aa2760236b54ce6b5a80543646d8f77301327ac3e9777231d9b285dba34479",
+        "after_sha256": "a6d29e9103fe70bc9933e5882432440bd299015cf2b922ac7c89fdf3537c0b60",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של שיקגו בולס בצבעים שחור ואדום בעיצוב רטרו עם פסים דקים לאורכה עם המספר 91 של דניס רודמן, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של שיקגו בולס. שיקגו בולס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "c03b130cb2c3bf5001909d8a12ddef1ede7cf9ccf51ca185a7c5924ef7c67b84",
+        "after_sha256": "7991300d09020b84fddef8df37c26d6680d1daaf2f7244ae3718087d163005c0",
+        "before": "<p>A Chicago Bulls jersey with Dennis Rodman's number 91, in black and red, in a retro design, with pinstripes, in kids' sizes.</p>\n<p>A retro design inspired by classic Chicago Bulls jerseys. Chicago Bulls play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "a916c9d802199b4e6eee92dfa1401d7d82757b62fdc7ef94ff0f9493f1cccc97",
+        "after_sha256": "357d3491534a25f0be010f9e230295b0c55813ee56526c18a4449e749c466ef3",
+        "before": "<p>قميص شيكاغو بولز باللونين الأسود والأحمر بتصميم ريترو بخطوط رفيعة طولية بالرقم 91 الخاص بـدينيس رودمان، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان شيكاغو بولز الكلاسيكية. يلعب شيكاغو بولز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "dallas-mavericks-11-kyrie-irving-blue-jersey-kids": {
+      "id": "gid://shopify/Product/15308599034160",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:45Z",
+      "he": {
+        "before_sha256": "2e09444a9e832ca786a241c3d4651b3c0bc1671ca4a1b0ca8a213bc300372cb5",
+        "after_sha256": "6c5d75c5d8bf3881c7fa25089782b52d8b695a094d25c846f1752f69aaaa7965",
+        "before": "<div dir=\"rtl\">\n<p>דאלאס מאבריקס, מספר 11 של קיירי אירווינג: גופיית כדורסל בצבע כחול, במידות לילדים.</p>\n<p>דאלאס מאבריקס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "b48e1736ad84ba1d9cf5a694222b20efa48585ff6a14ba88f219f4aaea4ac6f0",
+        "after_sha256": "02467519a33e465923a5a3525ceee7fb41b3c1404ac24a0b406b20308ae1d69b",
+        "before": "<p>Dallas Mavericks #11 (Kyrie Irving): a basketball jersey in blue, in kids' sizes.</p>\n<p>Dallas Mavericks play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "6b25ff892a9d83764312b49471733d1d11642606866c308442fd1e76acff9e9c",
+        "after_sha256": "b5f9b8e4c9562c62b7c3a6e0d5d096e1b2e40c1e97ca344f18c4c581548ddb26",
+        "before": "<p>دالاس مافريكس، رقم 11 (كايري إيرفينغ): قميص كرة سلة باللون الأزرق، بمقاسات الأطفال.</p>\n<p>يلعب دالاس مافريكس في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "miami-heat-3-dwyane-wade-black-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308599066928",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:46Z",
+      "he": {
+        "before_sha256": "d4f586458ba51d28da809d4e9a829747e4a17bffd579114f32ea0346c56bc0b7",
+        "after_sha256": "04815f90a30f664b3504fb9fdcbb4ddaea3abe44adf3ec2a62604e442240739b",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של מיאמי היט עם המספר 3 של דוויין וייד, בצבע שחור בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של מיאמי היט. הקבוצה: מיאמי היט, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "7d4aa362143915939796091c82c9f2532bcdd37a7d455fb9365b077f3b04d3ff",
+        "after_sha256": "576789eb76b7765418f2dd902c54405b3de0d313be453e47cb1be8be04948f4d",
+        "before": "<p>Miami Heat basketball jersey with Dwyane Wade's number 3, in black, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Miami Heat jerseys. Team: Miami Heat, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "7cccc5354d32f167dd3768a588d2fa8fda1b5b14501585d5427214d84e3f0860",
+        "after_sha256": "65f36c02acc1456630f14fdec7a772b96fb57dde54e8578a4e82fddadfd77941",
+        "before": "<p>قميص كرة سلة لفريق ميامي هيت بالرقم 3 الخاص بـدواين وايد، باللون الأسود بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان ميامي هيت الكلاسيكية. الفريق: ميامي هيت، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "dallas-mavericks-77-luka-doncic-dark-blue-jersey-kids": {
+      "id": "gid://shopify/Product/15308599296304",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:48Z",
+      "he": {
+        "before_sha256": "42ad0719db0a4d658dacc17ac28e471ca979374d1c4972c83e120e328926c04c",
+        "after_sha256": "5acab72be436b4f19d57e5db9ef7e33298ddcb36d3da4a76b43307b2b0c6e818",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של דאלאס מאבריקס בצבע כחול כהה עם המספר 77 של לוקה דונצ׳יץ׳, במידות לילדים.</p>\n<p>דאלאס מאבריקס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "124eb897d0bbfef334bc20cc43d3f7e48e7bbd861b56862005f4bf2a1d5f3650",
+        "after_sha256": "10d36f482779f16121b3812f3ed032fe3060bc0ceb0e8a8aa55e90d2faa71f0a",
+        "before": "<p>A Dallas Mavericks jersey with Luka Dončić's number 77, in dark blue, in kids' sizes.</p>\n<p>Dallas Mavericks play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "2312e81873f0ce16db495088b4395d149fb836fe15abb42a6d498cff08dc120e",
+        "after_sha256": "ff72882d81b6833de13a69abfedd550187141d7d0091c5c17f6261fd2027b106",
+        "before": "<p>قميص دالاس مافريكس باللون الأزرق الداكن بالرقم 77 الخاص بـلوكا دونتشيتش، بمقاسات الأطفال.</p>\n<p>يلعب دالاس مافريكس في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-9-yellow-jersey-kids": {
+      "id": "gid://shopify/Product/15308599361840",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:50Z",
+      "he": {
+        "before_sha256": "a92a89a5eedd2081e489d59fae47acc5f8c56132dbf63880dd1ae68968d67d67",
+        "after_sha256": "0cd529d123d9917d7f7a112c41435c78b4eebac205074c7b790ab2d50d8492ce",
+        "before": "<div dir=\"rtl\">\n<p>לוס אנג׳לס לייקרס, מספר 9: גופיית כדורסל בצבע צהוב, במידות לילדים.</p>\n<p>הקבוצה: לוס אנג׳לס לייקרס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "9c5d8837e367d5a48e8d2d2f1d8a87f76559be0eaedae0aa046362e66ff6f3dd",
+        "after_sha256": "ce47d7fa8d3a74301b608a6c4128d87bf99572e221b77d1e14e8259834626bbe",
+        "before": "<p>Los Angeles Lakers #9: a basketball jersey in yellow, in kids' sizes.</p>\n<p>Team: Los Angeles Lakers, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "fdc5ffcae3fe2cdec69680457419614ae39dc2ecc50d8d8c3ac1a664c9a695eb",
+        "after_sha256": "a1fa6838f556264a028dbbda5156e1718f0225184ac6f744c8e0c139110558cd",
+        "before": "<p>لوس أنجلوس ليكرز، رقم 9: قميص كرة سلة باللون الأصفر، بمقاسات الأطفال.</p>\n<p>الفريق: لوس أنجلوس ليكرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "dallas-mavericks-11-kyrie-irving-dark-blue-jersey-kids": {
+      "id": "gid://shopify/Product/15308601655600",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:52Z",
+      "he": {
+        "before_sha256": "43b5769ed603c37bb435d768f7ce2f90f87078ce98f60a3b8ad916fb58555e9e",
+        "after_sha256": "4c6ed8da50c928e94583dcbf2f76ebc7b3d09446d41cace934cc411910c92bfb",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של דאלאס מאבריקס עם המספר 11 של קיירי אירווינג, בצבע כחול כהה, במידות לילדים.</p>\n<p>הקבוצה: דאלאס מאבריקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "909894ef5d77a3428bead7a702c2fc964d1586b07169091a1a5409f16785b934",
+        "after_sha256": "7cfcc827d162afe8acbea0403fb65ccdfb26a539bad0d0291e6e9591765fbc8c",
+        "before": "<p>Dallas Mavericks basketball jersey with Kyrie Irving's number 11, in dark blue, in kids' sizes.</p>\n<p>Team: Dallas Mavericks, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "2408e5dbd14b68f74f133c1b26ceac83c5bd9286f3b1530f3701414ce2f1c389",
+        "after_sha256": "770fd8d4fa61f19dd70371adae8226de7dd65264dfb57043e54792b9accf5c86",
+        "before": "<p>قميص كرة سلة لفريق دالاس مافريكس بالرقم 11 الخاص بـكايري إيرفينغ، باللون الأزرق الداكن، بمقاسات الأطفال.</p>\n<p>الفريق: دالاس مافريكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "dallas-mavericks-11-kyrie-irving-light-blue-jersey-kids": {
+      "id": "gid://shopify/Product/15308601688368",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:54Z",
+      "he": {
+        "before_sha256": "e9f2775876fe270d09c47b28e3e2024ae7d975ac17bdb0a60c4240f7bb562f2b",
+        "after_sha256": "5da784882978438709bcd86250466adc7a3a8042caa4555762dbc049e6ef6e3d",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של דאלאס מאבריקס בצבע תכלת עם המספר 11 של קיירי אירווינג, במידות לילדים.</p>\n<p>הקבוצה: דאלאס מאבריקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "3ed81ba095ec68eb396538b26bf8f3d8e6d2b08022376cfd7d88162d0e4c1ecb",
+        "after_sha256": "d911d0e13bb1a1adef6c43783b78f2fc5b00e330d03d7199887825c717fbc759",
+        "before": "<p>A Dallas Mavericks jersey with Kyrie Irving's number 11, in light blue, in kids' sizes.</p>\n<p>Team: Dallas Mavericks, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "3ee629c226aa3de3f9122623554f6754238d16321e6a0d22273412fc9bb65100",
+        "after_sha256": "465be5e593078d4e8e11babca0ff6b3ead4a900cdd6a251acc65a11dc960722d",
+        "before": "<p>قميص دالاس مافريكس باللون السماوي بالرقم 11 الخاص بـكايري إيرفينغ، بمقاسات الأطفال.</p>\n<p>الفريق: دالاس مافريكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "indiana-fever-22-dark-blue-jersey-kids": {
+      "id": "gid://shopify/Product/15308602048816",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:56Z",
+      "he": {
+        "before_sha256": "62958ff718ee0ae68a89bdd57e0fcf79f5991fe1179b62e84cd3c5ee3435f45f",
+        "after_sha256": "e8fbd2722811e9ed5c944f63ad523d40d5ec1a7cf3e4af87cfb87611bf378b0d",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של אינדיאנה פיבר בצבע כחול כהה עם המספר 22, במידות לילדים.</p>\n<p>הקבוצה: אינדיאנה פיבר, מ־WNBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "9cc697e04cdcd9b54f990222a77bf740ec31a6afaee277eb45a946ce63f115c8",
+        "after_sha256": "9a45d3565c91e33f777673f91d990652057a86476459c2411b11b532d9f31d5d",
+        "before": "<p>A Indiana Fever jersey with number 22, in dark blue, in kids' sizes.</p>\n<p>Team: Indiana Fever, WNBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "7110940b5a475ba925c42be8d8fd085698d67b9bc725cf43fb03f12332d45478",
+        "after_sha256": "93cb3b4291c23527f0a18cc9c615b6ccff092dd325479978221a34905710ad75",
+        "before": "<p>قميص إنديانا فيفر باللون الأزرق الداكن بالرقم 22، بمقاسات الأطفال.</p>\n<p>الفريق: إنديانا فيفر، WNBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "san-antonio-spurs-1-victor-wembanyama-white-2024-jersey-kids": {
+      "id": "gid://shopify/Product/15308602474800",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:37:58Z",
+      "he": {
+        "before_sha256": "b8c0677c09e6987506723d4bd302bce030e3fdb55b0979eda6efb11d2f6cc836",
+        "after_sha256": "e53085ca933f104f3acf60ea2c7e6513570e41059282deb22c197c4ef5b2f391",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של סן אנטוניו ספרס עם המספר 1 של ויקטור וומבניאמה, בצבע לבן דגם 2024, במידות לילדים.</p>\n<p>סן אנטוניו ספרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "19c6689862e041dd34f87d87311b32eaef6284f1a2a09655b41c3eef52680565",
+        "after_sha256": "9af3609d7eb35fd50ecd8735bfb167ea85295be339904eb4d930de45da46d60c",
+        "before": "<p>San Antonio Spurs basketball jersey with Victor Wembanyama's number 1, in white, the 2024 version, in kids' sizes.</p>\n<p>San Antonio Spurs play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "c2ae6fbfaefc3df04cc55d20d08c7062676bd385ebc6f76bb02537dfcfb0a6a9",
+        "after_sha256": "6387437621d7117a94b250bf0aa06fd04ccf61206ea9b5c9435618538c0dba48",
+        "before": "<p>قميص كرة سلة لفريق سان أنطونيو سبيرز بالرقم 1 الخاص بـفيكتور ويمبانياما، باللون الأبيض إصدار 2024، بمقاسات الأطفال.</p>\n<p>يلعب سان أنطونيو سبيرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "dallas-mavericks-11-kyrie-irving-black-jersey-kids": {
+      "id": "gid://shopify/Product/15308602933552",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:00Z",
+      "he": {
+        "before_sha256": "92326ca75dfd76bbc2e984162b7b3be6af8ded63479ffde2a1281f23df3b3136",
+        "after_sha256": "82d12ab64d3bf2daa0e6469a521fcab0e57fe6d250b26bfdda6b9da538794a15",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של דאלאס מאבריקס בצבע שחור עם המספר 11 של קיירי אירווינג, במידות לילדים.</p>\n<p>הקבוצה: דאלאס מאבריקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "54118f4b1810c79ad97e8f7092a1a6feb3ed24b7b73e8615e3cff38e9b18a503",
+        "after_sha256": "40a25bfd0cc3c31b239bf88d97841f7544baea3e3462acc99b8774ca94a175c0",
+        "before": "<p>A Dallas Mavericks jersey with Kyrie Irving's number 11, in black, in kids' sizes.</p>\n<p>Team: Dallas Mavericks, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "616a5bb3c81a53344ef8ac71dcc832ed2daa92ac4785353338a9b2b161a99fff",
+        "after_sha256": "29518d89639894916f3c1960959de8f2c10b436038735d4bf6d71b3b78c939f2",
+        "before": "<p>قميص دالاس مافريكس باللون الأسود بالرقم 11 الخاص بـكايري إيرفينغ، بمقاسات الأطفال.</p>\n<p>الفريق: دالاس مافريكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "san-antonio-spurs-1-victor-wembanyama-turquoise-jersey-kids": {
+      "id": "gid://shopify/Product/15308603752752",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:02Z",
+      "he": {
+        "before_sha256": "441ff27ca619b40b2d273c0ec26d826594c08400145d4dd4452c2c2a6d4dbc3b",
+        "after_sha256": "cc756d27d07c415eaa686181c119c3ebc105c775abe3551c65e13b8067fd4165",
+        "before": "<div dir=\"rtl\">\n<p>סן אנטוניו ספרס, מספר 1 של ויקטור וומבניאמה: גופיית כדורסל בצבע טורקיז, במידות לילדים.</p>\n<p>סן אנטוניו ספרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "10ca4277850caf60cf5da01bc22f46bc423e80a9fd18e1ac0cf1e32618c95cd8",
+        "after_sha256": "74ee410ce17898792b23b4794f0f3295970bf691a41f2cb20ec45c7b3a6ad3be",
+        "before": "<p>San Antonio Spurs #1 (Victor Wembanyama): a basketball jersey in turquoise, in kids' sizes.</p>\n<p>San Antonio Spurs play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "8ed73f6e71e5f76574e83314e19f16251a1f9c5aa75b900dd9279100a0742732",
+        "after_sha256": "e9cf3d457b076d0473e9f808bb95e9a671603b4a15e169d7bb7d5fdaed52fdaa",
+        "before": "<p>سان أنطونيو سبيرز، رقم 1 (فيكتور ويمبانياما): قميص كرة سلة باللون الفيروزي، بمقاسات الأطفال.</p>\n<p>يلعب سان أنطونيو سبيرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "dallas-mavericks-77-luka-doncic-light-blue-jersey-kids": {
+      "id": "gid://shopify/Product/15308605849904",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:03Z",
+      "he": {
+        "before_sha256": "5fae2ab691eeccb4fb9647749ace40dab8b1a229870c522c73e73404b4513d52",
+        "after_sha256": "ddb2aff4dc47f2b523be2e3de8ae32ecae507640759d0f2bd6302c778f262530",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של דאלאס מאבריקס עם המספר 77 של לוקה דונצ׳יץ׳, בצבע תכלת, במידות לילדים.</p>\n<p>הקבוצה: דאלאס מאבריקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "b7fdd2e35bfca1bd722c1342d8e5ca866f33db7dd77cc2d904cb78d23da3fde2",
+        "after_sha256": "606958f06caaf91f29943d53396b53e5f9a3b0112405cd6df028bc4cce13b9a1",
+        "before": "<p>Dallas Mavericks basketball jersey with Luka Dončić's number 77, in light blue, in kids' sizes.</p>\n<p>Team: Dallas Mavericks, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "93e8f13d4c595684cc95bc6120421170b5da7696c49d810be5220ff277056424",
+        "after_sha256": "ac85310c5eb0371725ff67b70172f1a44a15cf25875df7e734aabd2798145267",
+        "before": "<p>قميص كرة سلة لفريق دالاس مافريكس بالرقم 77 الخاص بـلوكا دونتشيتش، باللون السماوي، بمقاسات الأطفال.</p>\n<p>الفريق: دالاس مافريكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "san-antonio-spurs-21-tim-duncan-white-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308607193392",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:05Z",
+      "he": {
+        "before_sha256": "90db23a1a4ef8804b1924fa587954ddca1c9af224072b7c1fd1ba9cdf656a329",
+        "after_sha256": "fe1f3b66a0380aa4b957b19500a86ad00d27dca88154608de43214222afcc85f",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של סן אנטוניו ספרס בצבע לבן בעיצוב רטרו עם המספר 21 של טים דאנקן, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של סן אנטוניו ספרס. סן אנטוניו ספרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "7a1b6aec6fbe0ddc42ecd55946ba3653ac1b374a286ba759e64c196ed4339674",
+        "after_sha256": "91d4af4e73c668aaa22cd0816bc314ed900c08fe29f765584631aff6cb866e9d",
+        "before": "<p>A San Antonio Spurs jersey with Tim Duncan's number 21, in white, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic San Antonio Spurs jerseys. San Antonio Spurs play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "46aa6b1b761852d4d24fa3f39131f70684fb0e97e555ea8f0f0733fde3f50168",
+        "after_sha256": "1796b338a1690d24cce3121e612e954a40783064dd78749df1a652579fe38ff8",
+        "before": "<p>قميص سان أنطونيو سبيرز باللون الأبيض بتصميم ريترو بالرقم 21 الخاص بـتيم دنكان، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان سان أنطونيو سبيرز الكلاسيكية. يلعب سان أنطونيو سبيرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "minnesota-timberwolves-5-anthony-edwards-white-jersey-kids": {
+      "id": "gid://shopify/Product/15308608667952",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:07Z",
+      "he": {
+        "before_sha256": "fb10b07d5ac865b9ddf43be3691d88ee23b296a51bddea1c7c2370890a9139da",
+        "after_sha256": "5fdd7f26b0624914a195fd54a0e43e8c141ca93b014820bbb5fd59182ebb680a",
+        "before": "<div dir=\"rtl\">\n<p>מינסוטה טימברוולבס, מספר 5 של אנתוני אדוארדס: גופיית כדורסל בצבע לבן, במידות לילדים.</p>\n<p>מינסוטה טימברוולבס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "745556fb375ead144e9bd1ce8adf5bc48937c3d3dd890f2a8b1a320bf27938fc",
+        "after_sha256": "07a5030d52dea94aee5a08fd08646988840d6297b2628695821f1e43997d3a7f",
+        "before": "<p>Minnesota Timberwolves #5 (Anthony Edwards): a basketball jersey in white, in kids' sizes.</p>\n<p>Minnesota Timberwolves play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "61b12058c183c79950cdc716270093f1c2be7026c347391bf612834ff61243d9",
+        "after_sha256": "1cbe1c87890452004ab7e6fde8de6938b5f1c58416a9fba6eb038893f47b6ef6",
+        "before": "<p>مينيسوتا تمبروولفز، رقم 5 (أنتوني إدواردز): قميص كرة سلة باللون الأبيض، بمقاسات الأطفال.</p>\n<p>يلعب مينيسوتا تمبروولفز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "miami-heat-22-jimmy-butler-black-city-edition-2022-jersey-kids": {
+      "id": "gid://shopify/Product/15308609356080",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:09Z",
+      "he": {
+        "before_sha256": "c42239a150bcfdda1fac4e89565f75616b973bb2bbcafe375e8ce71da336e243",
+        "after_sha256": "7d02136cb64c04bf4c9bf34429c65685fe811844d875e23710f9caf42426643d",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של מיאמי היט עם המספר 22 של ג׳ימי באטלר, בצבע שחור במהדורת העיר 2022, במידות לילדים.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. מיאמי היט משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "6e4515f8841d2dfec81f65d0406cdf486f1ad47fdae06832cf1c80483af5dcf0",
+        "after_sha256": "97acc8556e5bb7554a350d203076bb27f10ad015ed18f4229fbab4581b5831c5",
+        "before": "<p>Miami Heat basketball jersey with Jimmy Butler's number 22, in black, City Edition 2022, in kids' sizes.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Miami Heat play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "1424068e46ff89ce5caf45084646c03288241949176d92fcdc68427bb41f2bc4",
+        "after_sha256": "7645a03d016caba58caf05f7f39cddc1132f9d7b9c13c9087020ed4fb5d81899",
+        "before": "<p>قميص كرة سلة لفريق ميامي هيت بالرقم 22 الخاص بـجيمي باتلر، باللون الأسود بإصدار المدينة 2022، بمقاسات الأطفال.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. يلعب ميامي هيت في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "miami-heat-22-jimmy-butler-gradient-jersey-kids": {
+      "id": "gid://shopify/Product/15308609618224",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:11Z",
+      "he": {
+        "before_sha256": "892bf679e8db2810d35ef787e252e35f4cbb47c243d6c6533ca5ece57408ede0",
+        "after_sha256": "91abd5b5e3ad202db15ee9a1162570e4f5dbf9bc5b4a61bb3d77addde41b4bf9",
+        "before": "<div dir=\"rtl\">\n<p>מיאמי היט, מספר 22 של ג׳ימי באטלר: גופיית כדורסל בצבע מדורג, במידות לילדים.</p>\n<p>הקבוצה: מיאמי היט, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "dfae144d4dc686566e36d16f1709ab17e8016130b680628b6d193b77f9c5259c",
+        "after_sha256": "54f396a338ee9f045fb50e7b6e58f68a9b9275a7d24f1db4bd33080afb061b15",
+        "before": "<p>Miami Heat #22 (Jimmy Butler): a basketball jersey in gradient colours, in kids' sizes.</p>\n<p>Team: Miami Heat, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "897204d449c4b7ade05b64bf5ee9bd0a6ad36bd71a6247d849e0abeb0871d0b9",
+        "after_sha256": "560f3e676b50e43f39c6712e3ca9f6f75225f87067c7ca4f1133b79744d889f5",
+        "before": "<p>ميامي هيت، رقم 22 (جيمي باتلر): قميص كرة سلة بألوان متدرجة، بمقاسات الأطفال.</p>\n<p>الفريق: ميامي هيت، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "san-antonio-spurs-21-tim-duncan-black-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308609749296",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:13Z",
+      "he": {
+        "before_sha256": "84b12da48ad31e392bf3361dc07d47c1722c6498e907e0f4171c225c92cb4236",
+        "after_sha256": "65bc6bcb7b128d7a9dfc822b3c0ce9445a22b2ddf2fb54faea62049b56bceed5",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של סן אנטוניו ספרס עם המספר 21 של טים דאנקן, בצבע שחור בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של סן אנטוניו ספרס. הקבוצה: סן אנטוניו ספרס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "148631f015bc2bbacdf2169eaf70955360a1017c263776b2e6f805061aeec9eb",
+        "after_sha256": "0500ec100c874bd1f8245ccdf40a6d153515169730431a34100da829820596c9",
+        "before": "<p>San Antonio Spurs basketball jersey with Tim Duncan's number 21, in black, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic San Antonio Spurs jerseys. Team: San Antonio Spurs, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "fafdf8184d53601b636fc2ea51b8e531c0af329566f9aacf214a0dac9d5803dd",
+        "after_sha256": "1416188e58efffbabfa3437f214e9d74c6eaa471530dc7751c0818a08e5bf121",
+        "before": "<p>قميص كرة سلة لفريق سان أنطونيو سبيرز بالرقم 21 الخاص بـتيم دنكان، باللون الأسود بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان سان أنطونيو سبيرز الكلاسيكية. الفريق: سان أنطونيو سبيرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "philadelphia-76ers-3-allen-iverson-white-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308610142512",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:15Z",
+      "he": {
+        "before_sha256": "bbf63b407f8ee262d4c4312b975591ff7a9b82ac3aab3c319059eb1965f02c44",
+        "after_sha256": "0f3f3a2d71bb7c824cd243a3e50c46527dd307b9f85f151ddabbbc189ca5fe60",
+        "before": "<div dir=\"rtl\">\n<p>פילדלפיה 76׳, מספר 3 של אלן אייברסון: גופיית כדורסל בצבע לבן בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של פילדלפיה 76׳. הקבוצה: פילדלפיה 76׳, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "702c1a9470b0a705751ae68b388ae369c09ae7bdcaad76f0599a86dbdfd36bb0",
+        "after_sha256": "76872146aa3718cd8394c29ceee0e528865f772bdb47350e2678aa16bc75dbcc",
+        "before": "<p>Philadelphia 76ers #3 (Allen Iverson): a basketball jersey in white, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Philadelphia 76ers jerseys. Team: Philadelphia 76ers, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "659cc773714b3134514b530f6f8cb416a589a99dc8c74afe85fb5df6d799873c",
+        "after_sha256": "a9afc2a99c294b8fa23250af211a4eb59c9b566a5f7bbbaa0f3bc2ad3f7c964a",
+        "before": "<p>فيلادلفيا سفنتي سيكسرز، رقم 3 (ألين آيفرسون): قميص كرة سلة باللون الأبيض بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان فيلادلفيا سفنتي سيكسرز الكلاسيكية. الفريق: فيلادلفيا سفنتي سيكسرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "golden-state-warriors-30-stephen-curry-blue-jersey-kids-warriors-lettering": {
+      "id": "gid://shopify/Product/15308610797872",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:17Z",
+      "he": {
+        "before_sha256": "1aa26ff04ca4c086cd00545f843a2113573d6f221c9efc7b925710879d2bdbce",
+        "after_sha256": "69c4ce69f3f24d3590164845cf0e491c81383716ff7f35b7f98db3052474ae2a",
+        "before": "<div dir=\"rtl\">\n<p>גולדן סטייט ווריורס, מספר 30 של סטפן קרי: גופיית כדורסל בצבע כחול, במידות לילדים.</p>\n<p>הקבוצה: גולדן סטייט ווריורס, מ־NBA.</p>\n<ul>\n<li>פרט מזהה: כיתוב WARRIORS ומספר אדום.</li>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "f065e20c5d6354bf0b0dd26d9eabe1c339c3e6c11deb3c8a37382d6d939b7f8d",
+        "after_sha256": "92d9bac15776d58fd11505dfcb8555f27799a63865e3537db5f1f0aa0e42e5d0",
+        "before": "<p>Golden State Warriors #30 (Stephen Curry): a basketball jersey in blue, in kids' sizes.</p>\n<p>Team: Golden State Warriors, NBA.</p>\n<ul>\n<li>Look: WARRIORS Lettering and Red Number.</li>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "3af1c39df311b9bfd7d557193ba2d944a7c481332f52a03c8c8ac7e2ef775630",
+        "after_sha256": "f3bc76dc2a47ffdcb15da8d64d4842971f17fea6846b81bf2faeb6e824f11bc8",
+        "before": "<p>غولدن ستايت ووريرز، رقم 30 (ستيفن كاري): قميص كرة سلة باللون الأزرق، بمقاسات الأطفال.</p>\n<p>الفريق: غولدن ستايت ووريرز، NBA.</p>\n<ul>\n<li>التفاصيل: كتابة WARRIORS ورقم أحمر.</li>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "milwaukee-bucks-34-giannis-antetokounmpo-green-jersey-kids": {
+      "id": "gid://shopify/Product/15308615090480",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:19Z",
+      "he": {
+        "before_sha256": "05d2638f9b458ffbe9bbcc902534b0cc2723db5330892ce0c05d76c3ac19fa10",
+        "after_sha256": "b5c47ec5d3e0e217a5ee5fd01b88bd4fbb24dd818e097cda7e6bb9cb6c77596c",
+        "before": "<div dir=\"rtl\">\n<p>מילווקי באקס, מספר 34 של יאניס אנטטוקומפו: גופיית כדורסל בצבע ירוק, במידות לילדים.</p>\n<p>הקבוצה: מילווקי באקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "41f24541bf4f40f2fb1d9628e7ed122420ecc7dc51f62828cd913d42bf82ec0d",
+        "after_sha256": "2b480d91f23af72e0a25377ce4d382b17cc055f45cfe73b59b32968536d93298",
+        "before": "<p>Milwaukee Bucks #34 (Giannis Antetokounmpo): a basketball jersey in green, in kids' sizes.</p>\n<p>Team: Milwaukee Bucks, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "b2b6ef26ff19bc09c65dc24d70e9f3b62f52d6d0931b155706d43d998b7e7905",
+        "after_sha256": "94ac352439927b09760417600e518aa55b448cffdae5644a9aa33999da60a36d",
+        "before": "<p>ميلووكي باكس، رقم 34 (يانيس أنتيتوكونمبو): قميص كرة سلة باللون الأخضر، بمقاسات الأطفال.</p>\n<p>الفريق: ميلووكي باكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-8-kobe-bryant-blue-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308615156016",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:21Z",
+      "he": {
+        "before_sha256": "557c93ab73ae6ddf2bacd6f3565bbdd9884efc7aa83d788d52660f3b6a81e0c9",
+        "after_sha256": "e6fb8219931b824f2a39e71e9f042e6e6eff2b02c60f37688d867f0d73f8fcbc",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של לוס אנג׳לס לייקרס עם המספר 8 של קובי בראיינט, בצבע כחול בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של לוס אנג׳לס לייקרס. לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "d042f93790afba7d6b9a7d74274e71103d82f5ab39786f0eccdd540a526cd245",
+        "after_sha256": "8f3803bffb4acee4221045aff9a180da0e4653ee078d2214193c27f4701dc7a4",
+        "before": "<p>Los Angeles Lakers basketball jersey with Kobe Bryant's number 8, in blue, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Los Angeles Lakers jerseys. Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "c2fca3e122c5744665cb1bed79a9041b529565165abd77235c52a7fc478d5399",
+        "after_sha256": "8572f6c1c9d11591d563206ce54a645c21bc65537b171c365b4391f2edca316b",
+        "before": "<p>قميص كرة سلة لفريق لوس أنجلوس ليكرز بالرقم 8 الخاص بـكوبي براينت، باللون الأزرق بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان لوس أنجلوس ليكرز الكلاسيكية. يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-23-lebron-james-purple-city-edition-jersey-kids": {
+      "id": "gid://shopify/Product/15308615680304",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:22Z",
+      "he": {
+        "before_sha256": "c6a1e34d3da330e7363b55c34a0ed8b93c9cffdd4e42e079732327b031e6adc1",
+        "after_sha256": "acf58d8e2936ae34c48f7edf904996280ae5fe779f4b146d42c2a57877bc4951",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של לוס אנג׳לס לייקרס בצבע סגול במהדורת העיר עם המספר 23 של לברון ג׳יימס, במידות לילדים.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "d1f33aaaf9757d72232bf23e7875ac918a40e5e91bff508cdc1a55012ae840d8",
+        "after_sha256": "e0d43b1fc0b00e736ee5e8413e5cd5f68c95d7b2b616d97e9952100730d4bc44",
+        "before": "<p>A Los Angeles Lakers jersey with LeBron James's number 23, in purple, City Edition, in kids' sizes.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "a46102782563b16e3a53a977f17f37881f2f894806e877bd855ec4226a40731f",
+        "after_sha256": "2c86e73fd4e59b660c05bb01c14d71501c355777acf19cc33eb53aca0d5a740a",
+        "before": "<p>قميص لوس أنجلوس ليكرز باللون البنفسجي بإصدار المدينة بالرقم 23 الخاص بـليبرون جيمس، بمقاسات الأطفال.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "milwaukee-bucks-0-black-jersey-kids": {
+      "id": "gid://shopify/Product/15308617548080",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:24Z",
+      "he": {
+        "before_sha256": "bb22876fb2ed9672e0065e900267f45e60209f3adf9b227eecf9fa99a6bc9362",
+        "after_sha256": "2c044c4b1d792055201092ae8d2affcaf6b187ddf88503658c021d190045f9e1",
+        "before": "<div dir=\"rtl\">\n<p>מילווקי באקס, מספר 0: גופיית כדורסל בצבע שחור, במידות לילדים.</p>\n<p>הקבוצה: מילווקי באקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "bcd65bb3c88d1d6993f46d3491cd5efa56c1bc282b0e77de72d8542589bc52d8",
+        "after_sha256": "68ea8b10319844151ab42b4f64096ebd58fdddc171674422fc06cb83b0d4997b",
+        "before": "<p>Milwaukee Bucks #0: a basketball jersey in black, in kids' sizes.</p>\n<p>Team: Milwaukee Bucks, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "57baa3ff6f05f90790844362c7e0b662487c4613c1b009aa7c1f560f4893c129",
+        "after_sha256": "75808f87868fec3314f61c26d6fb96e2cb726820b752bcaed5c9212226a8bc80",
+        "before": "<p>ميلووكي باكس، رقم 0: قميص كرة سلة باللون الأسود، بمقاسات الأطفال.</p>\n<p>الفريق: ميلووكي باكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "boston-celtics-33-larry-bird-white-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308618334512",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:26Z",
+      "he": {
+        "before_sha256": "aae89b02cd625b675d01695805563eb0621b0a2524b15be612d876a1b9a8a1fd",
+        "after_sha256": "2bda08c255be7f583a7d4bdf251aabd31ea87e7ba0a37cb9e4785e993e7bb66d",
+        "before": "<div dir=\"rtl\">\n<p>בוסטון סלטיקס, מספר 33 של לארי בירד: גופיית כדורסל בצבע לבן בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של בוסטון סלטיקס. בוסטון סלטיקס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "42e58585b4e3f812399384e2421f75927f7589503ab5af9eda2df1c813e49a6f",
+        "after_sha256": "a29b6b16e0bdc4d5a18fb03de796bc212f307906e341b9dacc143d8a4d2999f6",
+        "before": "<p>Boston Celtics #33 (Larry Bird): a basketball jersey in white, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Boston Celtics jerseys. Boston Celtics play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "dc658fab02970baaf365f5c336da1d54e6e85e604611fed5d2a94107aa5fc283",
+        "after_sha256": "ccbecbbee7623194edf6df97b7830d565f203928d8919b60eb06da5e02cfe213",
+        "before": "<p>بوسطن سيلتيكس، رقم 33 (لاري بيرد): قميص كرة سلة باللون الأبيض بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان بوسطن سيلتيكس الكلاسيكية. يلعب بوسطن سيلتيكس في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "philadelphia-76ers-3-allen-iverson-black-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308618432816",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:28Z",
+      "he": {
+        "before_sha256": "60e3d63cdd5ceab05a41a1a7882e073345665dc4659c70f562e88480f7565272",
+        "after_sha256": "ed6ff095c0f01b8a077dd5826a032d18b58cb9dfa7b0a4d2a5ca038a706dacbd",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של פילדלפיה 76׳ עם המספר 3 של אלן אייברסון, בצבע שחור בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של פילדלפיה 76׳. פילדלפיה 76׳ משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "8ef3ed0f23f6c2ba3fdd0b947dcd8d0631387c8f8b5fcccce6d85f741ddff20a",
+        "after_sha256": "7c3a2e3cad0440885089b8d577286fdcc40584932bae395febb130bae4f8fe27",
+        "before": "<p>Philadelphia 76ers basketball jersey with Allen Iverson's number 3, in black, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Philadelphia 76ers jerseys. Philadelphia 76ers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "fb51e32de89cc66990ae1e95de46581b3a0796992ced6a10e1e0190aa5694404",
+        "after_sha256": "49a75f77a4a61074408f85d55d4f791e6542760907a3d703347bbb824ff28b67",
+        "before": "<p>قميص كرة سلة لفريق فيلادلفيا سفنتي سيكسرز بالرقم 3 الخاص بـألين آيفرسون، باللون الأسود بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان فيلادلفيا سفنتي سيكسرز الكلاسيكية. يلعب فيلادلفيا سفنتي سيكسرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-24-kobe-bryant-purple-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308622954800",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:30Z",
+      "he": {
+        "before_sha256": "70677423f2e4a2c519dd4bc3cdee2e25a012140c52a32979306e3e495297a0fb",
+        "after_sha256": "f0c97b9fa223cc3f2227662c97aeb6ca2251372658e417f6639ac10af400f793",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של לוס אנג׳לס לייקרס עם המספר 24 של קובי בראיינט, בצבע סגול בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של לוס אנג׳לס לייקרס. הקבוצה: לוס אנג׳לס לייקרס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "0da496f6b2a2bf32313d0ff895241d342882f98ae5d8bcdb3a058a14fcf4558f",
+        "after_sha256": "4170571fafbb09b1007c4eddc65aff51da38702ee7d6b1a2be799244e56d0fb7",
+        "before": "<p>Los Angeles Lakers basketball jersey with Kobe Bryant's number 24, in purple, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Los Angeles Lakers jerseys. Team: Los Angeles Lakers, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "b310b4ae1cf641bb17ac6c455d6f1d9e04d1927166b10d7984d1f88455671886",
+        "after_sha256": "44fbb205897957a3b1ad05730175398be640b5ccba8faaf561e50bdbad0ddc1c",
+        "before": "<p>قميص كرة سلة لفريق لوس أنجلوس ليكرز بالرقم 24 الخاص بـكوبي براينت، باللون البنفسجي بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان لوس أنجلوس ليكرز الكلاسيكية. الفريق: لوس أنجلوس ليكرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-32-magic-johnson-yellow-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308623216944",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:32Z",
+      "he": {
+        "before_sha256": "331fb501deb9413ecf429d2552a87b00cb3649fc75adc9e7f705548bf8f64e79",
+        "after_sha256": "864e599ef24be9be32be61469495617f8acb1fb6216bc33091679e4f0b9d38a8",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של לוס אנג׳לס לייקרס עם המספר 32 של מג׳יק ג׳ונסון, בצבע צהוב בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של לוס אנג׳לס לייקרס. לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "49e5a356a9a34a30ae0cce0037b4b49a5b04922147e7bcf63e042835efa5a7cd",
+        "after_sha256": "c0b63e873c7d135f408e7025ab1aed76268b5acc40812daf8e2ebd2cbf0039b0",
+        "before": "<p>Los Angeles Lakers basketball jersey with Magic Johnson's number 32, in yellow, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Los Angeles Lakers jerseys. Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "2f75de7ad39e70c39d7d69a3ee4244bf74332b2845b64893dcff3376838cb0ac",
+        "after_sha256": "9b621f732fd592fdab1ce09f9db3d3bbd96c0f3baccf5eb0c1be5936cc36c645",
+        "before": "<p>قميص كرة سلة لفريق لوس أنجلوس ليكرز بالرقم 32 الخاص بـماجيك جونسون، باللون الأصفر بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان لوس أنجلوس ليكرز الكلاسيكية. يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "philadelphia-76ers-21-joel-embiid-dark-blue-city-edition-2024-jersey-kids": {
+      "id": "gid://shopify/Product/15308623544624",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:34Z",
+      "he": {
+        "before_sha256": "5da871440f18726882432dd9018d83c1e237648861c12a8ce0c80ab06d715b33",
+        "after_sha256": "cee684e8ca71f988cce177127cd6635ec7ddf6b22af52c73f8caebee53bddd19",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של פילדלפיה 76׳ עם המספר 21 של ג׳ואל אמביד, בצבע כחול כהה במהדורת העיר 2024, במידות לילדים.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. הקבוצה: פילדלפיה 76׳, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "39e986f7057edf73b3060f00b016a77adae714db8bee8787d0a4301008052d47",
+        "after_sha256": "6887d05990c5ae80802c5c021ceb557072b32cc70fd404d24bb052ef0e42fa6b",
+        "before": "<p>Philadelphia 76ers basketball jersey with Joel Embiid's number 21, in dark blue, City Edition 2024, in kids' sizes.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Team: Philadelphia 76ers, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "d3728bff776c54cca5bd49c1ac75b0649da88ba85d3acad18bbf79aa90f0bc52",
+        "after_sha256": "46600bd6460fdea6d7cedfa1fddebc26cd88ab730a28d930bab4020802179366",
+        "before": "<p>قميص كرة سلة لفريق فيلادلفيا سفنتي سيكسرز بالرقم 21 الخاص بـجويل إمبيد، باللون الأزرق الداكن بإصدار المدينة 2024، بمقاسات الأطفال.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. الفريق: فيلادلفيا سفنتي سيكسرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "philadelphia-76ers-0-tyrese-maxey-dark-blue-city-edition-2024-jersey-kids": {
+      "id": "gid://shopify/Product/15308623610160",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:36Z",
+      "he": {
+        "before_sha256": "bc74fce881bf4df00f73f5d85cc13bdc2513b43d720bc4af159cf38bcb954393",
+        "after_sha256": "4d6bab1d4f90ea1d2bbe149172cfb3c72080a70426dfc0bf6acb29f1aa1bacb3",
+        "before": "<div dir=\"rtl\">\n<p>פילדלפיה 76׳, מספר 0 של טייריס מקסי: גופיית כדורסל בצבע כחול כהה במהדורת העיר 2024, במידות לילדים.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. הקבוצה: פילדלפיה 76׳, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "275eca3538370193eaa735408d1082a9bf7301037d80c4815cc786a049f4cff6",
+        "after_sha256": "5620d287e15cc5e1df5fc375156e64dbe5dbbddf76d622dc470e55e598702eb6",
+        "before": "<p>Philadelphia 76ers #0 (Tyrese Maxey): a basketball jersey in dark blue, City Edition 2024, in kids' sizes.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Team: Philadelphia 76ers, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "204be1cf74922ae65370dd0c084ad763ec4d0f704c194b9a6e4593a053ac77e2",
+        "after_sha256": "dce027f737cef1ae7e90cda17e60f7bc313a6be235903e921951e3da6ea4eb4c",
+        "before": "<p>فيلادلفيا سفنتي سيكسرز، رقم 0 (تايريس ماكسي): قميص كرة سلة باللون الأزرق الداكن بإصدار المدينة 2024، بمقاسات الأطفال.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. الفريق: فيلادلفيا سفنتي سيكسرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-23-lebron-james-black-jersey-kids": {
+      "id": "gid://shopify/Product/15308624494896",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:38Z",
+      "he": {
+        "before_sha256": "3064a937733c89a95826b836b7b780d0da204a5336d3c7ef852579f572c30ac3",
+        "after_sha256": "103cea3087db7a2cf2ade565b101b6f2e5c16986af4c373734a127ac38ef1637",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של לוס אנג׳לס לייקרס בצבע שחור עם המספר 23 של לברון ג׳יימס, במידות לילדים.</p>\n<p>לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "86310e09961c79847ce5f8e9b2a26be0d9afdfbb3ca3ab84046bda468c807950",
+        "after_sha256": "516bd51f7c4d5259f7a2c3f3e8e3d7fbea441901be390c38d1c8087a0b9411d4",
+        "before": "<p>A Los Angeles Lakers jersey with LeBron James's number 23, in black, in kids' sizes.</p>\n<p>Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "6e78703cfd7cce92eef92dd51b1a305bcfa22b181d4de899c8e07372c68ff810",
+        "after_sha256": "ac13b60d1e793e5c17bb43cfac0daf49f7ded9ada84a53d790a95a9c2d1c2811",
+        "before": "<p>قميص لوس أنجلوس ليكرز باللون الأسود بالرقم 23 الخاص بـليبرون جيمس، بمقاسات الأطفال.</p>\n<p>يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "chicago-bulls-23-michael-jordan-black-jersey-kids": {
+      "id": "gid://shopify/Product/15308624560432",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:40Z",
+      "he": {
+        "before_sha256": "de4277fa0ae1afecf2d7dabe306480d53f8525a452016c20d3356a474249a8a0",
+        "after_sha256": "9e1ecedf5c2db70ac6749c10b85312a7eaba831261057890eeb3e98e36593ddb",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של שיקגו בולס בצבע שחור עם המספר 23 של מייקל ג׳ורדן, במידות לילדים.</p>\n<p>הקבוצה: שיקגו בולס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "0d6cdab0e07aa9e4c6fa90943d889fd7263a15deb75147cbb0e4a612fd8c0261",
+        "after_sha256": "c6ce3b2dba7516b675d6c66885692a785e1bc044f6352a128ea1ed66dc88d156",
+        "before": "<p>A Chicago Bulls jersey with Michael Jordan's number 23, in black, in kids' sizes.</p>\n<p>Team: Chicago Bulls, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "d3e95d47a424f7475162e89a1292e94d970a81344d6bba0f06c1161dda1dc47d",
+        "after_sha256": "e7391df7a81f252b215898214510138e9f6293f0ca402d3042595efbd1ac17b9",
+        "before": "<p>قميص شيكاغو بولز باللون الأسود بالرقم 23 الخاص بـمايكل جوردان، بمقاسات الأطفال.</p>\n<p>الفريق: شيكاغو بولز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "milwaukee-bucks-0-white-jersey-kids": {
+      "id": "gid://shopify/Product/15308631605552",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:42Z",
+      "he": {
+        "before_sha256": "9da581a1ddf8dd8b3571b818c90404ecdb5db1889a721508d63ad05c742a9ae3",
+        "after_sha256": "012040820ee497fabcae7929567e96c954de8e46c0af387f28fa1c9cdff3b7e2",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של מילווקי באקס בצבע לבן עם המספר 0, במידות לילדים.</p>\n<p>הקבוצה: מילווקי באקס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "3a57254ff96eac910a5ed80fae8f3d9f2012839ea89095a8d5416941f3f88c8b",
+        "after_sha256": "414ce1c163e74f9570afe5c223c26b3c26f013ce141157a6aaa2423988adb5f3",
+        "before": "<p>A Milwaukee Bucks jersey with number 0, in white, in kids' sizes.</p>\n<p>Team: Milwaukee Bucks, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "07385293439b7f33e2cbe4b37bc6d6ea29495498f091f971b16834355d360c38",
+        "after_sha256": "51ad9f99484843d5ec196bfa02c0a61a8001ae8bb2f4e1ebdeb552096ff1d4df",
+        "before": "<p>قميص ميلووكي باكس باللون الأبيض بالرقم 0، بمقاسات الأطفال.</p>\n<p>الفريق: ميلووكي باكس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "phoenix-suns-1-devin-booker-purple-jersey-kids": {
+      "id": "gid://shopify/Product/15308632260912",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:44Z",
+      "he": {
+        "before_sha256": "1224bd9ada8bb89c7c67bb14a856480f5456d0b832353a9d47b4135ed2fa3b5c",
+        "after_sha256": "c504cf89ede77df7828ba033b5d8345954e77ef0232c6c7a7e2a728d4ca7b0eb",
+        "before": "<div dir=\"rtl\">\n<p>פיניקס סאנס, מספר 1 של דווין בוקר: גופיית כדורסל בצבע סגול, במידות לילדים.</p>\n<p>הקבוצה: פיניקס סאנס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "3f9d6608d2638ce0806e967a4cb1da4b1500f167e1f840f0eee4cca31afd6ae1",
+        "after_sha256": "d0346db5c0c3175b8a56b6ff899037979ce4724b7bd156d0abf6cc9af0238875",
+        "before": "<p>Phoenix Suns #1 (Devin Booker): a basketball jersey in purple, in kids' sizes.</p>\n<p>Team: Phoenix Suns, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "56fd00969a3c12bb0520431b6df36663db2ddb0f0e607a282f20d6157701ee7c",
+        "after_sha256": "117051071cf682fd3af4406453279cc12db9489c3532eba17cc15496496fd6da",
+        "before": "<p>فينيكس صنز، رقم 1 (ديفين بوكر): قميص كرة سلة باللون البنفسجي، بمقاسات الأطفال.</p>\n<p>الفريق: فينيكس صنز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-8-kobe-bryant-yellow-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308632555824",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:46Z",
+      "he": {
+        "before_sha256": "c83787d1fc9c14e97df9772b9ddfc94f00bb01ae0846dcae873158918e3656d9",
+        "after_sha256": "c7eb32f9e4168a555066bcbed0676c471f3dfafc1298649dea939f42b6a67d6d",
+        "before": "<div dir=\"rtl\">\n<p>לוס אנג׳לס לייקרס, מספר 8 של קובי בראיינט: גופיית כדורסל בצבע צהוב בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של לוס אנג׳לס לייקרס. הקבוצה: לוס אנג׳לס לייקרס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "43f644366d4c1f27f4674119e5e2ca0417e3ea781fad3de9dc7ceaac3cc24977",
+        "after_sha256": "9a45c3b55c3f333c2c4d59290787801b0c84d0c25a782d52624e4d45e8998e02",
+        "before": "<p>Los Angeles Lakers #8 (Kobe Bryant): a basketball jersey in yellow, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Los Angeles Lakers jerseys. Team: Los Angeles Lakers, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "ee2474c9cfa02fa8c979e18b79393be0c7cfc611009f9107eb855c8472a4b05a",
+        "after_sha256": "66517dee1be1b4a7f92ed1c65f4fb6f14afaacc364e77efe06e76dc6d72664c1",
+        "before": "<p>لوس أنجلوس ليكرز، رقم 8 (كوبي براينت): قميص كرة سلة باللون الأصفر بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان لوس أنجلوس ليكرز الكلاسيكية. الفريق: لوس أنجلوس ليكرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "orlando-magic-32-shaquille-oneal-retro-pinstripe-jersey-kids": {
+      "id": "gid://shopify/Product/15308632981808",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:48Z",
+      "he": {
+        "before_sha256": "baffaebe85f62876fa4fcbb3cc2d08e7925c680e63f9b075d75fdcabba3946a0",
+        "after_sha256": "464ca63c1d6ec6382720741e0a3630934c474d3cd5145bca1f48c869509a1e64",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של אורלנדו מג׳יק בעיצוב רטרו עם פסים דקים לאורכה עם המספר 32 של שאקיל אוניל, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של אורלנדו מג׳יק. אורלנדו מג׳יק משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "76a99f8d1878a3417296ab92ec7d507089821bd32cec0004e85fb076aefb5996",
+        "after_sha256": "ca8ab2c20683a4286d4563cfc8f3c6f4434c82d3dce8a62dd677bdfa617928c2",
+        "before": "<p>A Orlando Magic jersey with Shaquille O'Neal's number 32, in a retro design, with pinstripes, in kids' sizes.</p>\n<p>A retro design inspired by classic Orlando Magic jerseys. Orlando Magic play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "3c87401da634f48dee4c6424375225fe151a5b566e6b74afb8440ba1abdaeb1f",
+        "after_sha256": "8d5747d08a21f8edc70c9fae81b58694dfd3c3799ffeb506bec7e9e9d1607d16",
+        "before": "<p>قميص أورلاندو ماجيك بتصميم ريترو بخطوط رفيعة طولية بالرقم 32 الخاص بـشاكيل أونيل، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان أورلاندو ماجيك الكلاسيكية. يلعب أورلاندو ماجيك في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "chicago-bulls-91-dennis-rodman-red-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308633145648",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:50Z",
+      "he": {
+        "before_sha256": "2e3d559bc49a1f0c523f54abbfd10193c6483c4249ca7d49a41dabde8369dc0e",
+        "after_sha256": "3852c19b5f5762f8fe4dcff5f1b92e7836b3369c529960827fb8e99abe8f532f",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של שיקגו בולס בצבע אדום בעיצוב רטרו עם המספר 91 של דניס רודמן, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של שיקגו בולס. הקבוצה: שיקגו בולס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "915166814cd9b176f693f8c4fc265822d11bdc459eabe72b33de1f66aa6cfd09",
+        "after_sha256": "4f0027e8778ed07c587fbc0ed8e5553dbb74468d9adc247a544f3371196b8b62",
+        "before": "<p>A Chicago Bulls jersey with Dennis Rodman's number 91, in red, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Chicago Bulls jerseys. Team: Chicago Bulls, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "fc3168d8d44501700e39c9b0b429c77a4755254d40f21107b348a40f5afdc303",
+        "after_sha256": "140763d969595d1ada05d36678c2c76df44e46bdc6efac4e97ea22e96785ed2e",
+        "before": "<p>قميص شيكاغو بولز باللون الأحمر بتصميم ريترو بالرقم 91 الخاص بـدينيس رودمان، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان شيكاغو بولز الكلاسيكية. الفريق: شيكاغو بولز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-jersey-kids": {
+      "id": "gid://shopify/Product/15308634784048",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:52Z",
+      "he": {
+        "before_sha256": "f5bc3bd1ace8a8befafdcea5752ec03de691016b3cfccaa53674ef094bae2711",
+        "after_sha256": "8afcf829ad89b81ccde191385e7168b8e6e41c1683203eeb004c5b4759d70535",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של לוס אנג׳לס לייקרס, במידות לילדים.</p>\n<p>לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "0e413bbc0cb83f98e00d65a78be37539bcbc38515d44bccf7c4bd5ac4beb8121",
+        "after_sha256": "bbc0c4c1f8198f645a5d1dcf932cc77760e9d47cd321a38953559a1aaf2f09f9",
+        "before": "<p>Los Angeles Lakers basketball jersey, in kids' sizes.</p>\n<p>Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "3b1cab96d1df3585694d06576404642852e8733bcc836fbd22d9d4d4907e39b4",
+        "after_sha256": "2d468190c7d3810de982e21b2258fe06401ee14214ad3b01cd65d1a1a21572bb",
+        "before": "<p>قميص كرة سلة لفريق لوس أنجلوس ليكرز، بمقاسات الأطفال.</p>\n<p>يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "chicago-bulls-23-michael-jordan-red-retro-jersey-kids-bulls-lettering": {
+      "id": "gid://shopify/Product/15308639764784",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:54Z",
+      "he": {
+        "before_sha256": "f46cc971c2b76140cb80cef06c870ac2362d272b8a2a1a9eb1dcf293bf7fa65d",
+        "after_sha256": "1e8dbd396519b2b9bee5ea31212b2e6cd3a49dba747881a204eae3567fb390a3",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של שיקגו בולס עם המספר 23 של מייקל ג׳ורדן, בצבע אדום בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של שיקגו בולס. הקבוצה: שיקגו בולס, מ־NBA.</p>\n<ul>\n<li>פרט מזהה: כיתוב BULLS.</li>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "c2fec31578280928c671d319b7a9f54ff100972bcbd8f065544db0840a4d16ca",
+        "after_sha256": "9465c0b6230f3b321d4a38f9ddf1385e2421e255e1d1d6b980fadad0871d88b3",
+        "before": "<p>Chicago Bulls basketball jersey with Michael Jordan's number 23, in red, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Chicago Bulls jerseys. Team: Chicago Bulls, NBA.</p>\n<ul>\n<li>Look: BULLS Lettering.</li>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "c82649f89c11a178d858267bab8d45a135a4f290365308db4c0494e18182e72a",
+        "after_sha256": "2d2acc6bb9384bbb1e1345292b1ec7193e4a244d052b633ba92f5323564ac797",
+        "before": "<p>قميص كرة سلة لفريق شيكاغو بولز بالرقم 23 الخاص بـمايكل جوردان، باللون الأحمر بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان شيكاغو بولز الكلاسيكية. الفريق: شيكاغو بولز، NBA.</p>\n<ul>\n<li>التفاصيل: كتابة BULLS.</li>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "chicago-bulls-23-michael-jordan-red-retro-jersey-kids-script-chicago-lettering": {
+      "id": "gid://shopify/Product/15308640321840",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:56Z",
+      "he": {
+        "before_sha256": "005e9c879134a002d9a2a6144986325ad6592cc7540d5e231c0839e17d423948",
+        "after_sha256": "dcec9421702f970790d619fa11db90f4163d34db5b6cbc6f92c963ab495dda2d",
+        "before": "<div dir=\"rtl\">\n<p>שיקגו בולס, מספר 23 של מייקל ג׳ורדן: גופיית כדורסל בצבע אדום בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של שיקגו בולס. הקבוצה: שיקגו בולס, מ־NBA.</p>\n<ul>\n<li>פרט מזהה: כיתוב Chicago בכתב יד.</li>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "13682f83100069dc5cec67596ecf60746b75820fbc76a8b06da356b36f90eefa",
+        "after_sha256": "0bc3dedab1a15f673556db74c93f5fa2ff67ea092d1d1f1a47f7abd9057ecd02",
+        "before": "<p>Chicago Bulls #23 (Michael Jordan): a basketball jersey in red, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Chicago Bulls jerseys. Team: Chicago Bulls, NBA.</p>\n<ul>\n<li>Look: Script Chicago Lettering.</li>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "e97930d46f33197c9891f3276c12711a6fefaaf0f68f45050218820d8333de77",
+        "after_sha256": "8b6f170d1ed9c8c173fa7c15dc39dfa76b7b64f74e89012e966d766c6d9e338c",
+        "before": "<p>شيكاغو بولز، رقم 23 (مايكل جوردان): قميص كرة سلة باللون الأحمر بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان شيكاغو بولز الكلاسيكية. الفريق: شيكاغو بولز، NBA.</p>\n<ul>\n<li>التفاصيل: كتابة Chicago بخط اليد.</li>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "chicago-bulls-23-michael-jordan-black-red-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308641894704",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:58Z",
+      "he": {
+        "before_sha256": "b81c44f69e8fe530ee085a6c8325d3f305047c0df06c7e968f3bab7b0e8873a8",
+        "after_sha256": "0ca154c42d5b5311008c72d2fd943011562446dd74159b080af890804e6eab7c",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של שיקגו בולס בצבעים שחור ואדום בעיצוב רטרו עם המספר 23 של מייקל ג׳ורדן, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של שיקגו בולס. הקבוצה: שיקגו בולס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "adf9891a559dcac110f30006dadeb94b593ddabb39a0186b63181e80a91234ed",
+        "after_sha256": "5872df72cde5bc30d98a5954ce51ed20cb584d8ac992a62c17cecdef416abb4e",
+        "before": "<p>A Chicago Bulls jersey with Michael Jordan's number 23, in black and red, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Chicago Bulls jerseys. Team: Chicago Bulls, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "3e030e143c56de7c553cde1a53220210d3dac4c2674a01a0b5ad8870acc5ff38",
+        "after_sha256": "42182cfbef8640b64e273a185eb3dd1f5fde4088a3bbbdddb7a6b15b2ee82bc3",
+        "before": "<p>قميص شيكاغو بولز باللونين الأسود والأحمر بتصميم ريترو بالرقم 23 الخاص بـمايكل جوردان، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان شيكاغو بولز الكلاسيكية. الفريق: شيكاغو بولز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "miami-heat-3-dwyane-wade-dark-pink-jersey-kids": {
+      "id": "gid://shopify/Product/15308647694640",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:38:59Z",
+      "he": {
+        "before_sha256": "d646922e05b8909fd35332980e15155db312a02001f07cc2a23dcccc720b47e0",
+        "after_sha256": "d909df9f8db939e62b6280386d7d1b5364c87502de538c9dab951a2a11bb40d3",
+        "before": "<div dir=\"rtl\">\n<p>מיאמי היט, מספר 3 של דוויין וייד: גופיית כדורסל בצבע ורוד כהה, במידות לילדים.</p>\n<p>מיאמי היט משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "dcf6cf2b2c2f28def61b23441647e5ee4c8792a3a1d4414fb985991c198e6d87",
+        "after_sha256": "bd1322559ec6c4ddd76a95c75a4fe01a461f046b0cdd21de7508d6c5a83f5b10",
+        "before": "<p>Miami Heat #3 (Dwyane Wade): a basketball jersey in dark pink, in kids' sizes.</p>\n<p>Miami Heat play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "43d1506892bce1a6a97cff35e184b8972dbf68f920aed5bfce3cff5e379d6ee4",
+        "after_sha256": "eee3630ac97083769b825207c0d468d42003e803f93d724dbe116891531a81d7",
+        "before": "<p>ميامي هيت، رقم 3 (دواين وايد): قميص كرة سلة باللون الوردي الداكن، بمقاسات الأطفال.</p>\n<p>يلعب ميامي هيت في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "memphis-grizzlies-12-ja-morant-dark-blue-jersey-kids": {
+      "id": "gid://shopify/Product/15308648546608",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:01Z",
+      "he": {
+        "before_sha256": "e3b96fe6567b841194a4d997b9f427dd08492a7bc3980c0d06a992bd9df1b46c",
+        "after_sha256": "a203170a0ea41a6da4651b11ca8e2cc7dc17c0f3c6846a5063c6fc5978017c65",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של ממפיס גריזליס עם המספר 12 של ג׳ה מוראנט, בצבע כחול כהה, במידות לילדים.</p>\n<p>ממפיס גריזליס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "7243b5b49a57fe63ea7ea6785ff92f3ea102f475e6023f846f0a0a76d5f66969",
+        "after_sha256": "6b973598427eee36987bbe2e6834df03023e84542833e5479696440cfc366354",
+        "before": "<p>Memphis Grizzlies basketball jersey with Ja Morant's number 12, in dark blue, in kids' sizes.</p>\n<p>Memphis Grizzlies play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "e8cb0c763a8d4bf4edfed476d7d3d3916f752451c2c150a006accdc7e28275c9",
+        "after_sha256": "9675d8b39ccc3e1b01b8714faa7a3b90833608d240229765ee2bb28c5434d900",
+        "before": "<p>قميص كرة سلة لفريق ممفيس غريزليز بالرقم 12 الخاص بـجا مورانت، باللون الأزرق الداكن، بمقاسات الأطفال.</p>\n<p>يلعب ممفيس غريزليز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-24-kobe-bryant-yellow-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308649431344",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:03Z",
+      "he": {
+        "before_sha256": "9d0f80bf1efb24164229e34e9d988e6988c56e8c02514ea6fa29d092bdfd32b6",
+        "after_sha256": "d6e5a64c23667f5d8767744032e111cff309383b8f2225da58690d2144ed94d2",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של לוס אנג׳לס לייקרס בצבע צהוב בעיצוב רטרו עם המספר 24 של קובי בראיינט, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של לוס אנג׳לס לייקרס. לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "c7bfdaff460df253ece0f6f5829a428ab5382a5446bc362762146edc3adaa65e",
+        "after_sha256": "d5b478affee270b8da75aa4db7c334115702b38b5dc4e46044ccfe1ea339cc2e",
+        "before": "<p>A Los Angeles Lakers jersey with Kobe Bryant's number 24, in yellow, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Los Angeles Lakers jerseys. Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "6cf6b4dc0cee8ffb88413196dbb7f0744557bf8cbdf96cf3912a5a0509f9dea1",
+        "after_sha256": "870dd824f74597c785f0959793026c679e23beef4c3601fbbc38da6e0ed81660",
+        "before": "<p>قميص لوس أنجلوس ليكرز باللون الأصفر بتصميم ريترو بالرقم 24 الخاص بـكوبي براينت، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان لوس أنجلوس ليكرز الكلاسيكية. يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-24-kobe-bryant-black-jersey-kids": {
+      "id": "gid://shopify/Product/15308650676528",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:05Z",
+      "he": {
+        "before_sha256": "5b27fb4130969c6837c32de15cc82a8bb35425db8cc7b240c1f8291ac6dbdd31",
+        "after_sha256": "56cde91ca1f78eeccf536c39d091e2ff3af9348d2ca619aab9d17d49233151d7",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של לוס אנג׳לס לייקרס בצבע שחור עם המספר 24 של קובי בראיינט, במידות לילדים.</p>\n<p>הקבוצה: לוס אנג׳לס לייקרס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "d0a18ae27d4248775e35d3db0cc7fc4041414b29354ed9ee9ad423ac8b639e97",
+        "after_sha256": "78f8f4c562348666b059a1ba223f4327cb15ade37513ecee52d3d3ea52267361",
+        "before": "<p>A Los Angeles Lakers jersey with Kobe Bryant's number 24, in black, in kids' sizes.</p>\n<p>Team: Los Angeles Lakers, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "f7b9143c2ff6d6b4bd2b385f687dd1299bc58ef7049f7e4f5cca8c4e742d092d",
+        "after_sha256": "5f4ef30d87a3a258dff416f49d6990f9d15823e8530153ef8ffae5edc43282d9",
+        "before": "<p>قميص لوس أنجلوس ليكرز باللون الأسود بالرقم 24 الخاص بـكوبي براينت، بمقاسات الأطفال.</p>\n<p>الفريق: لوس أنجلوس ليكرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-24-kobe-bryant-dark-blue-jersey-kids": {
+      "id": "gid://shopify/Product/15308651036976",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:07Z",
+      "he": {
+        "before_sha256": "0bfc024806c93cc55aa096a6d29a9a11630df22310e6305ed3d5ea0ee13d59b9",
+        "after_sha256": "7eeb622e45ea285088763f44c59f7e362da8aefab8666e20c2142093501134c5",
+        "before": "<div dir=\"rtl\">\n<p>לוס אנג׳לס לייקרס, מספר 24 של קובי בראיינט: גופיית כדורסל בצבע כחול כהה, במידות לילדים.</p>\n<p>הקבוצה: לוס אנג׳לס לייקרס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "e9dd2231e849b8d7c0bd1a0fc5e406d2a98255e23ff6e3da7eafbffd4c8fae22",
+        "after_sha256": "103bcb9c876c4b694b0827bf86e1b48364a83bf65ef4c28acaa36c9e9a83c177",
+        "before": "<p>Los Angeles Lakers #24 (Kobe Bryant): a basketball jersey in dark blue, in kids' sizes.</p>\n<p>Team: Los Angeles Lakers, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "120ed276c3092727fcb72bfe46a465b5861378b3b0285af292fb6ff2929acaf9",
+        "after_sha256": "2b2b56f361631935fe69441a0f025dfddbc9f6a0c6fb716f374c453218ea94f0",
+        "before": "<p>لوس أنجلوس ليكرز، رقم 24 (كوبي براينت): قميص كرة سلة باللون الأزرق الداكن، بمقاسات الأطفال.</p>\n<p>الفريق: لوس أنجلوس ليكرز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-24-kobe-bryant-black-gold-jersey-kids": {
+      "id": "gid://shopify/Product/15308655722800",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:09Z",
+      "he": {
+        "before_sha256": "611d96ef2bf7027ecb05ddc1aacdf44fc6f57e2baaef89b80e934fae6b7506cb",
+        "after_sha256": "7fa623a7cfc453add25b821c09212c8c1522b204ec7abc07962c5972cada5226",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של לוס אנג׳לס לייקרס בצבעים שחור וזהב עם המספר 24 של קובי בראיינט, במידות לילדים.</p>\n<p>לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "2eaa95dfbb262d8c6915ea6981956d0df80f0a17f1d30f1781debbff4923caa0",
+        "after_sha256": "16c1e8fa46ac5e8cb94005a1a3c06570489903ed211dd0c3f0b178636367a704",
+        "before": "<p>A Los Angeles Lakers jersey with Kobe Bryant's number 24, in black and gold, in kids' sizes.</p>\n<p>Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "28e77c7fc907cc40b5d3edf6ed6a19bb1b7b6dce1c8a87013c6b2b7d265e169e",
+        "after_sha256": "c8c181be277c587b4901a9f5dc9d3d4c92f1e4f65570704361456fe4d58984a1",
+        "before": "<p>قميص لوس أنجلوس ليكرز باللونين الأسود والذهبي بالرقم 24 الخاص بـكوبي براينت، بمقاسات الأطفال.</p>\n<p>يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "miami-heat-3-dwyane-wade-light-blue-jersey-kids": {
+      "id": "gid://shopify/Product/15308658475312",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:11Z",
+      "he": {
+        "before_sha256": "94c7912aba028380ce27bf62c452c395c731ceea0d4c0aabd6371ad0395f2c89",
+        "after_sha256": "2e589a11baa14e65b53707b617f6d1479751261125e0d0e701fb9b4c52046f65",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של מיאמי היט עם המספר 3 של דוויין וייד, בצבע תכלת, במידות לילדים.</p>\n<p>מיאמי היט משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "29d25676e078f000d46920ab07d450d756f102c6aaeebfcba12d4c5acdd36b96",
+        "after_sha256": "32ead3db27c9b45dd53df0946ed7891d9ddf4fa769642571686b36bd8a5c25ae",
+        "before": "<p>Miami Heat basketball jersey with Dwyane Wade's number 3, in light blue, in kids' sizes.</p>\n<p>Miami Heat play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "384783eef56f889f25ba6e238aad8785bcb0710cbdb39aa89ccd7eea61e37555",
+        "after_sha256": "975aa73af4947557d21aba2f0cd6bc2518e2b6e0e6bdeb8e3614b6f0660d3d6b",
+        "before": "<p>قميص كرة سلة لفريق ميامي هيت بالرقم 3 الخاص بـدواين وايد، باللون السماوي، بمقاسات الأطفال.</p>\n<p>يلعب ميامي هيت في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "space-jam-2-white-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308658606384",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:13Z",
+      "he": {
+        "before_sha256": "d8095f008ab21dc645453c8f7ecefbcd2e72acfd00c9e2d28c2c61c1e9dd6220",
+        "after_sha256": "904bd73ace4133beb30c2801cf19196bddb5dbdc5207112c38e0cd3518d804d8",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של ספייס ג׳אם בצבע לבן בעיצוב רטרו עם המספר 2, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של ספייס ג׳אם.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "c8b556e66ccc2bd6aa642a300b324bb3258d546fb4d77567bbd6d3ddf857c7ca",
+        "after_sha256": "5a4e8882b89c70995991d1401e88e6ee974229637a87c8623d5cb9572f63e22d",
+        "before": "<p>A Space Jam jersey with number 2, in white, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Space Jam jerseys.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "f637d798a571f99d740d6a2ad3431b555ba86c3b4e7cd591d5610db52a918ef4",
+        "after_sha256": "38ff29ac87bc5c84372204f027a846894f1ef7014240206c0fcbc95052b789c8",
+        "before": "<p>قميص سبيس جام باللون الأبيض بتصميم ريترو بالرقم 2، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان سبيس جام الكلاسيكية.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "boston-celtics-0-jayson-tatum-green-jersey-kids": {
+      "id": "gid://shopify/Product/15308659654960",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:15Z",
+      "he": {
+        "before_sha256": "d082742b7226f323b8cacb00db01a889a930cdab3f88a7caeb75e6c216b79afb",
+        "after_sha256": "878d43e203206338f44471fadf55f8dc59ebdcec02d57d2281faef6249bf9666",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של בוסטון סלטיקס עם המספר 0 של ג׳ייסון טייטום, בצבע ירוק, במידות לילדים.</p>\n<p>בוסטון סלטיקס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "bf5223a5d996412e55e552631043820874495e31b3027a843aa85c3fa80f72dc",
+        "after_sha256": "e8f36925080fe4b6170b21f772d67a23282481d3b55361a7cc9bb008567385ef",
+        "before": "<p>Boston Celtics basketball jersey with Jayson Tatum's number 0, in green, in kids' sizes.</p>\n<p>Boston Celtics play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "46faf764373fc83c9114e0a4970d9451081f42b7e6bd3079a2efdc842bda1bf1",
+        "after_sha256": "7154bb0dfd36ec991e5a2ec8e20f452c66c468656d97bb1d2305240f57d16307",
+        "before": "<p>قميص كرة سلة لفريق بوسطن سيلتيكس بالرقم 0 الخاص بـجايسون تاتوم، باللون الأخضر، بمقاسات الأطفال.</p>\n<p>يلعب بوسطن سيلتيكس في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "all-star-23-turquoise-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308660048176",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:17Z",
+      "he": {
+        "before_sha256": "3d8b546f0cec3e6b57700c4ebf374a00d317818ae7c97c6eb13ff35b597203e1",
+        "after_sha256": "c85767c31eb21b7c0faf82133ef023cd74b0dea2875194a35df332f45c168f49",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של אולסטאר עם המספר 23, בצבע טורקיז בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של אולסטאר. הקבוצה: אולסטאר, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "f9d89ee00bc062b0dcc852f8ec696088daae986f57c94fc298e8cd04b6ab619b",
+        "after_sha256": "3459a8f609ce528a7d5f5a5193f259835460ef1543988ae9bfbe768f2041f428",
+        "before": "<p>NBA All-Star basketball jersey with number 23, in turquoise, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic NBA All-Star jerseys. Team: NBA All-Star, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "138ecb3f379d79bb052487e9faa2fdb67b1fc765eb37bd45e423aedc3982493c",
+        "after_sha256": "cbfc0d6dbfc0cfe9693b2836de9317946030ced482ed3a60ed10b3f23712f228",
+        "before": "<p>قميص كرة سلة لفريق كل النجوم NBA بالرقم 23، باللون الفيروزي بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان كل النجوم NBA الكلاسيكية. الفريق: كل النجوم NBA، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "miami-heat-3-dwyane-wade-black-jersey-kids": {
+      "id": "gid://shopify/Product/15308660244784",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:19Z",
+      "he": {
+        "before_sha256": "4a4aa1166805a28757182f0dfc930fd5cc0ebe42fbe40e170ba66a4fae3598ae",
+        "after_sha256": "bf25630a09640d7f5ba743796dee693a730247e1cb9060ab543f28465ff053f2",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של מיאמי היט עם המספר 3 של דוויין וייד, בצבע שחור, במידות לילדים.</p>\n<p>מיאמי היט משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "980609ddf7eb07a7044f20273b4a519104582a4a279ceaf529360ffd9fa46814",
+        "after_sha256": "a9526268cb7609e4860f82eb5255ae2a21e9d51181bcfcd43fcf63675bc34725",
+        "before": "<p>Miami Heat basketball jersey with Dwyane Wade's number 3, in black, in kids' sizes.</p>\n<p>Miami Heat play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "ae6284d8167764a3e8962dc0001bc31df2cb416761fc325ef04500719e3aa0e0",
+        "after_sha256": "0f85f9136a07950cd73f2efc6a7e09a5c8c12d1bb14be38e2010fe460d4325f7",
+        "before": "<p>قميص كرة سلة لفريق ميامي هيت بالرقم 3 الخاص بـدواين وايد، باللون الأسود، بمقاسات الأطفال.</p>\n<p>يلعب ميامي هيت في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "all-star-3-white-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308664242480",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:21Z",
+      "he": {
+        "before_sha256": "1106ce00aafde72ab2397b166e777c2bb10360fa2a8cb0a993329dd40b054cf9",
+        "after_sha256": "506717674986122f68b4691cd73c289d7e376b009ec74ec1730f06ff53d5fea3",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של אולסטאר בצבע לבן בעיצוב רטרו עם המספר 3, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של אולסטאר. הקבוצה: אולסטאר, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "99c8f4e9bafa9d3e2120cacb887cd4dbffff9e5ec565dc9885b49f83558a75c6",
+        "after_sha256": "a42a749ed1bb9f96ffacd25c67569f6727fa4bc5123114806a36755659d9add3",
+        "before": "<p>A NBA All-Star jersey with number 3, in white, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic NBA All-Star jerseys. Team: NBA All-Star, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "1e0b0603a150e8858215615ed54585e5307e13416091045e5c98607df5bd2044",
+        "after_sha256": "9e90531177f9d758ff53ddadfbb6121cb4313b730d47a5d9392775c91a812fe7",
+        "before": "<p>قميص كل النجوم NBA باللون الأبيض بتصميم ريترو بالرقم 3، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان كل النجوم NBA الكلاسيكية. الفريق: كل النجوم NBA، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-23-lebron-james-yellow-jersey-kids": {
+      "id": "gid://shopify/Product/15308671385904",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:23Z",
+      "he": {
+        "before_sha256": "c2787a807097424ca7e06696f6ddb39b182291a1bd9217f841e40fc5817aa1a1",
+        "after_sha256": "4f28d0e6886e1d16de4947a36f96323d6e15820b4a7918852cf3ff0ce4096611",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של לוס אנג׳לס לייקרס בצבע צהוב עם המספר 23 של לברון ג׳יימס, במידות לילדים.</p>\n<p>לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "323c131aee17dce42e241cd9f3f64954523e16bb4f1ae49c295f8710419f06b2",
+        "after_sha256": "8e6240c9dbc7bd08b74a7e32e986cdab347b1152398277d55f51a4a2f01e9cd4",
+        "before": "<p>A Los Angeles Lakers jersey with LeBron James's number 23, in yellow, in kids' sizes.</p>\n<p>Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "3d63c1b318e86b1f095bcdaabf39c34d1ad287822f789ee069a3959aa6f512b8",
+        "after_sha256": "a8448d9857edb607e7ee8ddee54304821a99e067b7dd406620766a9968d52e99",
+        "before": "<p>قميص لوس أنجلوس ليكرز باللون الأصفر بالرقم 23 الخاص بـليبرون جيمس، بمقاسات الأطفال.</p>\n<p>يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "los-angeles-lakers-24-kobe-bryant-black-city-edition-snakeskin-jersey-kids": {
+      "id": "gid://shopify/Product/15308671549744",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:25Z",
+      "he": {
+        "before_sha256": "fef7de816154fd41ec316421a880a8e75e76699a6ea0ea60a4ab7090e43f2c34",
+        "after_sha256": "577b71b8ee003d78af5dfe340e4d1db3afb45c4971d2bf0b8935121b913c997e",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של לוס אנג׳לס לייקרס עם המספר 24 של קובי בראיינט, בצבע שחור במהדורת העיר בדוגמת עור נחש, במידות לילדים.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. לוס אנג׳לס לייקרס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "5dae0616fb8b0fe83fd908e15de7deccae3efee0a96115745fb7ca1bd86f956f",
+        "after_sha256": "9727fbff3fe068f94b566b4c38f2d11aa8921a14bf4c6f620440f9aebff21880",
+        "before": "<p>Los Angeles Lakers basketball jersey with Kobe Bryant's number 24, in black, City Edition, with a snakeskin pattern, in kids' sizes.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Los Angeles Lakers play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "cb671c048dda97c008125827710c03c7016753ad9f437b3d5f1e1e41422343f1",
+        "after_sha256": "b0ea2d1779ec44a63d6aa51f7e3adcbda783a4aa736de23b3358869c8e05f7a5",
+        "before": "<p>قميص كرة سلة لفريق لوس أنجلوس ليكرز بالرقم 24 الخاص بـكوبي براينت، باللون الأسود بإصدار المدينة بنقشة جلد الثعبان، بمقاسات الأطفال.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. يلعب لوس أنجلوس ليكرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "charlotte-hornets-1-lamelo-ball-white-jersey-kids": {
+      "id": "gid://shopify/Product/15308676661552",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:27Z",
+      "he": {
+        "before_sha256": "5bd14493e642ec3e8d2116a639b24b19e8800e7fb530eb9c984e7645454fe01b",
+        "after_sha256": "7a57f20e624bb6416c603f4e34059b00204bcb41726af998a519f66e2dd4b6e9",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של שארלוט הורנטס בצבע לבן עם המספר 1 של למלו בול, במידות לילדים.</p>\n<p>הקבוצה: שארלוט הורנטס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "beaf8897a1dda7b05dc4f704ae7e84c9f2f90c8f16c656e20686274571c7f1d0",
+        "after_sha256": "f3b57ae9f630a1de8110d7319f6ebb3f457e01de0085fc856daefb4acaf61499",
+        "before": "<p>A Charlotte Hornets jersey with LaMelo Ball's number 1, in white, in kids' sizes.</p>\n<p>Team: Charlotte Hornets, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "d48ac391f2fd38641eaef2ac672141e1380ae38d797fe4e76709170129195bb1",
+        "after_sha256": "c650d14f07ea8ebda3eb39d01e99e3bef744bdf53ad03070e13b84f096e93e06",
+        "before": "<p>قميص شارلوت هورنتس باللون الأبيض بالرقم 1 الخاص بـلاميلو بول، بمقاسات الأطفال.</p>\n<p>الفريق: شارلوت هورنتس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "charlotte-hornets-1-lamelo-ball-light-green-jersey-kids": {
+      "id": "gid://shopify/Product/15308677284144",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:29Z",
+      "he": {
+        "before_sha256": "73dc60bd3787189a4b278d038c1539448950c8e3eb0698630af71a94e6f4f38d",
+        "after_sha256": "c7a75bd9e2081cb4bcb410c5ba82d096782f40ca523ccb24fc4b1c806597b190",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של שארלוט הורנטס בצבע ירוק בהיר עם המספר 1 של למלו בול, במידות לילדים.</p>\n<p>הקבוצה: שארלוט הורנטס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "8bcfef290d68249b1751d575ec7db722681f03c2faaacd2ee01d878c06ef6053",
+        "after_sha256": "ad51242dc35ff04e109cf9bf5bc86bdda2c4af23057a22e336cfcf7bfdeff21a",
+        "before": "<p>A Charlotte Hornets jersey with LaMelo Ball's number 1, in light green, in kids' sizes.</p>\n<p>Team: Charlotte Hornets, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "38aed499c6deeaf92f04e56ee59c095ba9ae0abe2562ba4e70ec9bdceec829c2",
+        "after_sha256": "ef12572c63ce9521cde32712b43141daec2c10f75c6f8a0a174eff88f5b8d3bf",
+        "before": "<p>قميص شارلوت هورنتس باللون الأخضر الفاتح بالرقم 1 الخاص بـلاميلو بول، بمقاسات الأطفال.</p>\n<p>الفريق: شارلوت هورنتس، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "chicago-bulls-23-michael-jordan-black-retro-jersey-kids": {
+      "id": "gid://shopify/Product/15308678070576",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:31Z",
+      "he": {
+        "before_sha256": "dccac8093fb0dc7ce2b45aba5ad7bde4a6b7504a59308922b092764f4c004344",
+        "after_sha256": "6d243795c3ee6888a41eeee4261615c59626950f7813846b5ab7fc3d984fe923",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של שיקגו בולס עם המספר 23 של מייקל ג׳ורדן, בצבע שחור בעיצוב רטרו, במידות לילדים.</p>\n<p>עיצוב רטרו בהשראת הגופיות הקלאסיות של שיקגו בולס. שיקגו בולס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "1cd513663bca1763ec4a975f727903c98aa096ea15145160173de39102fcbc3c",
+        "after_sha256": "8a890a594cadc2187bb45790f6ebf9b1b0a5c3122d626c899ba590f8d318b1f0",
+        "before": "<p>Chicago Bulls basketball jersey with Michael Jordan's number 23, in black, in a retro design, in kids' sizes.</p>\n<p>A retro design inspired by classic Chicago Bulls jerseys. Chicago Bulls play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "3d1c07145eb83ac4dd958486acd63029bc791bbe6755cfb66cfd52069de8171a",
+        "after_sha256": "d1e24095c585ca8a4d5d73114bbde213125d920b3a4004b8070be5a3025bfbf1",
+        "before": "<p>قميص كرة سلة لفريق شيكاغو بولز بالرقم 23 الخاص بـمايكل جوردان، باللون الأسود بتصميم ريترو، بمقاسات الأطفال.</p>\n<p>تصميم ريترو مستوحى من قمصان شيكاغو بولز الكلاسيكية. يلعب شيكاغو بولز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "miami-heat-14-tyler-herro-city-edition-jersey-kids": {
+      "id": "gid://shopify/Product/15308691538224",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:32Z",
+      "he": {
+        "before_sha256": "1fbd0b9b46fe62de4fdd160762c2ff43ecca16cd26a36dc6d5da7402da7a6160",
+        "after_sha256": "95e7594208ffb3c6b771ad3d436f36ff3c4e8e8daeb6f6423787345246073cac",
+        "before": "<div dir=\"rtl\">\n<p>גופיית כדורסל של מיאמי היט עם המספר 14 של טיילר הירו, במהדורת העיר, במידות לילדים.</p>\n<p>מהדורת העיר היא העיצוב העונתי של הקבוצה לכבוד העיר שלה. מיאמי היט משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "f1fb58f6634bc8fc372612ce1c1981ca726f515f509658d627e48a8379e577e0",
+        "after_sha256": "bf136ca52161bee573d9b2d0404cdc447f68bf09f1461f4a0e4a14883b61d248",
+        "before": "<p>Miami Heat basketball jersey with Tyler Herro's number 14, City Edition, in kids' sizes.</p>\n<p>The City Edition is the team's seasonal design in honour of its city. Miami Heat play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "1e752ef06c864cd55bc4a088739f51b7bdf18baa3064b24ad115f7d95a7b9db3",
+        "after_sha256": "ff5930c975205b9abd6728f5a2b8ec6206d7f9537636c79d7c1a7c3cc064bd93",
+        "before": "<p>قميص كرة سلة لفريق ميامي هيت بالرقم 14 الخاص بـتايلر هيرو، بإصدار المدينة، بمقاسات الأطفال.</p>\n<p>إصدار المدينة هو تصميم الفريق الموسمي تكريمًا لمدينته. يلعب ميامي هيت في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "memphis-grizzlies-12-ja-morant-jersey-kids": {
+      "id": "gid://shopify/Product/15308692652336",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:34Z",
+      "he": {
+        "before_sha256": "f285f8638794c8e3d9be1b37fb797aad0086cbc302182f445bfc366ef16f1242",
+        "after_sha256": "e96df2704a8c171d8ac105d0e2e1eec401b6c3daa28bc8fd4cde08b1c297bdf7",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של ממפיס גריזליס עם המספר 12 של ג׳ה מוראנט, במידות לילדים.</p>\n<p>הקבוצה: ממפיס גריזליס, מ־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "bca7483464c9e4bed85968d0b20f8b81e9db0a870384024bb1de02d86a0a7321",
+        "after_sha256": "7d3ef5eca70d9bf5e73f9ae31f2284c64177943fba4f1aed1202f5f474be8dab",
+        "before": "<p>A Memphis Grizzlies jersey with Ja Morant's number 12, in kids' sizes.</p>\n<p>Team: Memphis Grizzlies, NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "542f993b4af94f4af4acfecb8271e64f6f817ec6299955d387ccf025e058da0f",
+        "after_sha256": "5ae82a9bb41fede4030a03637ab29af3d0373cd9dbd1ca66aac6ffe6fc39527d",
+        "before": "<p>قميص ممفيس غريزليز بالرقم 12 الخاص بـجا مورانت، بمقاسات الأطفال.</p>\n<p>الفريق: ممفيس غريزليز، NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    },
+    "golden-state-warriors-30-stephen-curry-black-gold-jersey-kids": {
+      "id": "gid://shopify/Product/15308697141552",
+      "status": "ACTIVE",
+      "updated_at": "2026-12-06T13:39:36Z",
+      "he": {
+        "before_sha256": "5bb27ea5c12bc0c5047e310f459e038e2fe89840d15af98af599818aa44c2530",
+        "after_sha256": "baa885286c36da15b7bddfd1fc03d40bef7a41cd953e86b1014f81009931ffc9",
+        "before": "<div dir=\"rtl\">\n<p>גופייה של גולדן סטייט ווריורס בצבעים שחור וזהב עם המספר 30 של סטפן קרי, במידות לילדים.</p>\n<p>גולדן סטייט ווריורס משחקת ב־NBA.</p>\n<ul>\n<li>גופייה ללא שרוולים, לילדים.</li>\n<li>מידות ילדים: S, M, L, XL. הספק לא פרסם טבלת מידות לילדים.</li>\n</ul>\n</div>"
+      },
+      "en": {
+        "before_sha256": "d2e5df78d980e10af100f409a2bedfc6fa474cb45e48564bed728c6c23937794",
+        "after_sha256": "aede3c5ad8c07be4c9212222a5c3fe414d5847088718f96790a6b8ee60fa2752",
+        "before": "<p>A Golden State Warriors jersey with Stephen Curry's number 30, in black and gold, in kids' sizes.</p>\n<p>Golden State Warriors play in the NBA.</p>\n<ul>\n<li>Sleeveless, kids' jersey.</li>\n<li>Kids' sizes: S, M, L, XL. The supplier publishes no kids' size chart.</li>\n</ul>"
+      },
+      "ar": {
+        "before_sha256": "99006ba18c736bdcf1af5272407ab4bb791a08992f6ea1178b45a97293b4b7ba",
+        "after_sha256": "40f27be73dbe81d908832942f83e009838b5b3b3cb3ece74845d1c6eeb7670c5",
+        "before": "<p>قميص غولدن ستايت ووريرز باللونين الأسود والذهبي بالرقم 30 الخاص بـستيفن كاري، بمقاسات الأطفال.</p>\n<p>يلعب غولدن ستايت ووريرز في NBA.</p>\n<ul>\n<li>قميص بلا أكمام للأطفال.</li>\n<li>مقاسات الأطفال: S، M، L، XL. لم ينشر المورد جدول مقاسات للأطفال.</li>\n</ul>"
+      }
+    }
+  },
+  "untouched": [
+    {
+      "handle": "sw-jerseys-181434323",
+      "id": "gid://shopify/Product/15308592513328",
+      "status": "DRAFT",
+      "reason": "description has no such sentence (\"מידות: S, M, L, XL\" only)"
+    },
+    {
+      "handle": "sw-jerseys-168712198",
+      "id": "gid://shopify/Product/15308614041904",
+      "status": "DRAFT",
+      "reason": "description has no such sentence (\"מידות: S, M, L, XL\" only)"
+    },
+    {
+      "handle": "sw-jerseys-168443359",
+      "id": "gid://shopify/Product/15308614140208",
+      "status": "DRAFT",
+      "reason": "description has no such sentence (\"מידות: S, M, L, XL\" only)"
+    }
+  ]
+}
