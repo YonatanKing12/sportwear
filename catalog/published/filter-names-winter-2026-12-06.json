@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-06T00:08:03Z",
+  "what": "Shop metafield sportwear.filter_names (gid://shopify/Metafield/189562572308784): added the six winter and long-sleeve product types so the product-type filter shows them in he/en/ar instead of the English type names",
+  "added_product_types": ["Long Sleeve Jersey", "Tracksuit", "Jacket", "Training Top", "Winter Coat", "Hockey Jersey"],
+  "changed_or_removed": "none (checked by a key-by-key diff against the live value before writing)",
+  "source": "catalog/taxonomy.json product_types + ENUM_ORDER.product_type in scripts/lib/filter-names.mjs",
+  "checked": "https://sportwear.co.il/collections/winter shows חליפת אימון, ג׳קט, עליונית אימון in the filter"
+}

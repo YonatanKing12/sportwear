@@ -87,6 +87,54 @@
         "ar": "قميص كرة القدم الأمريكية {team.ar} رقم {number} {colour.ar}[ ريترو][ | detail]{kids_suffix.ar}"
       },
       "note": "NFL jerseys from the supplier nfl-cyq888 (owner, 2026-10-04: adults ₪139, kids ₪89; a selection of each team's stars). The player's name is printed on the back; it is in the tags (player:<slug> plus names in he/en/ar) and the description, not the title, as for basketball jerseys. Sizes S–XL (kids: youth S–XL)."
+    },
+    "Jacket": {
+      "code": "JK",
+      "sport": "football",
+      "he": "ג׳קט",
+      "en": "Jacket",
+      "ar": "جاكيت",
+      "note": "Winter and long-sleeve products (scripts/catalog/winter-drafts.py, owner 2026-12-05); titles come from that tool."
+    },
+    "Tracksuit": {
+      "code": "TS",
+      "sport": "football",
+      "he": "חליפת אימון",
+      "en": "Tracksuit",
+      "ar": "بدلة رياضية",
+      "note": "Winter and long-sleeve products (scripts/catalog/winter-drafts.py, owner 2026-12-05); titles come from that tool."
+    },
+    "Training Top": {
+      "code": "TT",
+      "sport": "football",
+      "he": "עליונית אימון",
+      "en": "Training Top",
+      "ar": "توب تدريب",
+      "note": "Winter and long-sleeve products (scripts/catalog/winter-drafts.py, owner 2026-12-05); titles come from that tool."
+    },
+    "Winter Coat": {
+      "code": "WC",
+      "sport": "football",
+      "he": "מעיל חורף",
+      "en": "Winter Coat",
+      "ar": "معطف شتوي",
+      "note": "Winter and long-sleeve products (scripts/catalog/winter-drafts.py, owner 2026-12-05); titles come from that tool."
+    },
+    "Long Sleeve Jersey": {
+      "code": "LS",
+      "sport": "football",
+      "he": "חולצה שרוול ארוך",
+      "en": "Long Sleeve Jersey",
+      "ar": "قميص بأكمام طويلة",
+      "note": "Winter and long-sleeve products (scripts/catalog/winter-drafts.py, owner 2026-12-05); titles come from that tool."
+    },
+    "Hockey Jersey": {
+      "code": "HJ",
+      "sport": "hockey",
+      "he": "חולצת הוקי",
+      "en": "Hockey Jersey",
+      "ar": "قميص هوكي",
+      "note": "Winter and long-sleeve products (scripts/catalog/winter-drafts.py, owner 2026-12-05); titles come from that tool."
     }
   },
   "title_rules": {
