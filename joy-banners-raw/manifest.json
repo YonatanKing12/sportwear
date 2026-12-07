@@ -1,0 +1,478 @@
+{
+ "model": "gpt-image-2.6-sunburst",
+ "size": "1536x1024",
+ "quality": "high",
+ "format": "WebP q90",
+ "images": 66,
+ "api_calls": 68,
+ "output_tokens_per_image": [
+  1372
+ ],
+ "total_cost_estimate_usd": 2.85,
+ "cost_note": "estimate: the measured token usage at $5 text in / $30 image out per 1M tokens (full price, 2x the Batch rates); the price list for gpt-image-2.6-sunburst was not checked",
+ "checked": "every image at full size, and the logo-risk ones (phones, consoles, cameras, keyboards, storage, cases) up close at 1:1: no readable text, letters, numbers or brand logos; products centered with space left and right",
+ "items": [
+  {
+   "key": "smartphones",
+   "file": "smartphones.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "phones-apple",
+   "file": "phones-apple.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "iphone-18-pro",
+   "file": "iphone-18-pro.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "tablets",
+   "file": "tablets.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "tablets-samsung",
+   "file": "tablets-samsung.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "watches",
+   "file": "watches.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "watches-apple",
+   "file": "watches-apple.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "audio",
+   "file": "audio.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "apple-audio",
+   "file": "apple-audio.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "earbuds",
+   "file": "earbuds.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "speakers",
+   "file": "speakers.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "computers",
+   "file": "computers.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 3,
+   "notes": "try 1 rejected: small wordmark on the laptop bezel under the screen; try 2 rejected: small marks on the laptop bezel and the monitor chin; try 3 accepted: nothing readable (a faint, unreadable dot remains on the monitor chin)"
+  },
+  {
+   "key": "laptops",
+   "file": "laptops.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "monitors",
+   "file": "monitors.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "consoles",
+   "file": "consoles.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "appliances",
+   "file": "appliances.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "vacuums",
+   "file": "vacuums.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "dyson",
+   "file": "dyson.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "robot-vacuums",
+   "file": "robot-vacuums.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "drones",
+   "file": "drones.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "accessories",
+   "file": "accessories.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "cases",
+   "file": "cases.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "metziaon",
+   "file": "metziaon.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "general",
+   "file": "general.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "phones-used",
+   "file": "phones-used.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "phones-xiaomi",
+   "file": "phones-xiaomi.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "phones-google",
+   "file": "phones-google.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "tablets-kids",
+   "file": "tablets-kids.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "tablet-accessories",
+   "file": "tablet-accessories.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "watches-samsung",
+   "file": "watches-samsung.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "watch-accessories",
+   "file": "watch-accessories.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "headphones",
+   "file": "headphones.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "gaming-headsets",
+   "file": "gaming-headsets.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "galaxy-buds",
+   "file": "galaxy-buds.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "desktops",
+   "file": "desktops.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "razer",
+   "file": "razer.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "games",
+   "file": "games.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "controllers",
+   "file": "controllers.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "roborock",
+   "file": "roborock.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "kitchen",
+   "file": "kitchen.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "ninja",
+   "file": "ninja.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "grooming",
+   "file": "grooming.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "perfumes",
+   "file": "perfumes.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "photo",
+   "file": "photo.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "cameras",
+   "file": "cameras.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "otterbox",
+   "file": "otterbox.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "protectors",
+   "file": "protectors.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "chargers",
+   "file": "chargers.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "collectibles",
+   "file": "collectibles.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "building",
+   "file": "building.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "phones-infinix",
+   "file": "phones-infinix.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "phones-oneplus",
+   "file": "phones-oneplus.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "watches-infinix",
+   "file": "watches-infinix.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "apple-headphones",
+   "file": "apple-headphones.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "wired-audio",
+   "file": "wired-audio.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "airpods-cases",
+   "file": "airpods-cases.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "mice",
+   "file": "mice.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "keyboards",
+   "file": "keyboards.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "storage",
+   "file": "storage.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "sandisk",
+   "file": "sandisk.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "puregear",
+   "file": "puregear.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "cables",
+   "file": "cables.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "power-banks",
+   "file": "power-banks.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "car",
+   "file": "car.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "stands",
+   "file": "stands.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  },
+  {
+   "key": "water",
+   "file": "water.webp",
+   "model": "gpt-image-2.6-sunburst",
+   "tries": 1,
+   "notes": "passed first check"
+  }
+ ]
+}
