@@ -1,0 +1,164 @@
+{
+ "model": "gpt-image-2.6-sunburst",
+ "quality": "high",
+ "generated_at_native_size": {
+  "desktop": "2400x1008 -> center crop 2400x1000",
+  "phone": "1088x1664 -> center crop 1080x1660"
+ },
+ "formats": "WebP q82 + JPG q88",
+ "api_calls": 12,
+ "rejected": 0,
+ "total_cost_estimate_usd": 0.46,
+ "cost_note": "estimate: measured tokens at $5 text in / $30 image out per 1M; the gpt-image-2.6-sunburst price list was not checked",
+ "recommended": [
+  "shelf-ink",
+  "foil-teal",
+  "studio-sand"
+ ],
+ "items": [
+  {
+   "id": "foil-ink-desktop",
+   "files": [
+    "foil-ink-desktop.webp",
+    "foil-ink-desktop.jpg"
+   ],
+   "size": [
+    2400,
+    1000
+   ],
+   "output_tokens": 1061
+  },
+  {
+   "id": "foil-ink-phone",
+   "files": [
+    "foil-ink-phone.webp",
+    "foil-ink-phone.jpg"
+   ],
+   "size": [
+    1080,
+    1660
+   ],
+   "output_tokens": 1418
+  },
+  {
+   "id": "foil-teal-desktop",
+   "files": [
+    "foil-teal-desktop.webp",
+    "foil-teal-desktop.jpg"
+   ],
+   "size": [
+    2400,
+    1000
+   ],
+   "output_tokens": 1061
+  },
+  {
+   "id": "foil-teal-phone",
+   "files": [
+    "foil-teal-phone.webp",
+    "foil-teal-phone.jpg"
+   ],
+   "size": [
+    1080,
+    1660
+   ],
+   "output_tokens": 1418
+  },
+  {
+   "id": "shelf-ink-desktop",
+   "files": [
+    "shelf-ink-desktop.webp",
+    "shelf-ink-desktop.jpg"
+   ],
+   "size": [
+    2400,
+    1000
+   ],
+   "output_tokens": 1061
+  },
+  {
+   "id": "shelf-ink-phone",
+   "files": [
+    "shelf-ink-phone.webp",
+    "shelf-ink-phone.jpg"
+   ],
+   "size": [
+    1080,
+    1660
+   ],
+   "output_tokens": 1418
+  },
+  {
+   "id": "shelf-teal-desktop",
+   "files": [
+    "shelf-teal-desktop.webp",
+    "shelf-teal-desktop.jpg"
+   ],
+   "size": [
+    2400,
+    1000
+   ],
+   "output_tokens": 1061
+  },
+  {
+   "id": "shelf-teal-phone",
+   "files": [
+    "shelf-teal-phone.webp",
+    "shelf-teal-phone.jpg"
+   ],
+   "size": [
+    1080,
+    1660
+   ],
+   "output_tokens": 1418
+  },
+  {
+   "id": "studio-ink-desktop",
+   "files": [
+    "studio-ink-desktop.webp",
+    "studio-ink-desktop.jpg"
+   ],
+   "size": [
+    2400,
+    1000
+   ],
+   "output_tokens": 1061
+  },
+  {
+   "id": "studio-ink-phone",
+   "files": [
+    "studio-ink-phone.webp",
+    "studio-ink-phone.jpg"
+   ],
+   "size": [
+    1080,
+    1660
+   ],
+   "output_tokens": 1418
+  },
+  {
+   "id": "studio-sand-desktop",
+   "files": [
+    "studio-sand-desktop.webp",
+    "studio-sand-desktop.jpg"
+   ],
+   "size": [
+    2400,
+    1000
+   ],
+   "output_tokens": 1061
+  },
+  {
+   "id": "studio-sand-phone",
+   "files": [
+    "studio-sand-phone.webp",
+    "studio-sand-phone.jpg"
+   ],
+   "size": [
+    1080,
+    1660
+   ],
+   "output_tokens": 1418
+  }
+ ]
+}
