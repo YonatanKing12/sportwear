@@ -1,0 +1,101 @@
+{
+ "status": "partial: slide 2 (One Piece OP-16) delivered; slides 1 and 3 wait for complete product images",
+ "model": "gpt-image-2.6-sunburst via /v1/images/edits (input_fidelity is not supported by this model)",
+ "method": "layout with the real cut-outs at final position and scale -> scene generated around them -> original cut-outs put back on top at the same place, with a light tint and falloff to match the scene",
+ "blocking_issue": {
+  "jc-cut-asc-exbox.webp": "alpha has holes: the grey banner behind MEGA EMBOAR ex BOX and other areas are transparent with zeroed colour",
+  "jc-cut-c30-upc.webp": "alpha has a large hole: the dark lid area of the box is transparent with zeroed colour",
+  "jc-cut-c30-extin.webp": "white glitter areas at the top of the tins are transparent but their colour survived: fixable here",
+  "effect": "the model fills the holes with its own version of the packaging, so the box is not exact (doubled MEGA EMBOAR text seen in s1 phone images)"
+ },
+ "also_seen": "3 of 6 phone images of slides 1 and 3 had a fake gold button drawn in the bottom area; those will be regenerated with the new sources",
+ "api_calls_so_far": 18,
+ "cost_so_far_usd": 0.93,
+ "cost_note": "estimate: $5 text / $8 image in / $30 image out per 1M tokens",
+ "items": [
+  {
+   "id": "op16-desktop-rtl-a",
+   "slide": "One Piece OP-16",
+   "size": [
+    2400,
+    1000
+   ],
+   "files": [
+    "op16-desktop-rtl-a.webp",
+    "op16-desktop-rtl-a.jpg"
+   ],
+   "packaging": "original cut-outs placed over the generated scene at the layout position (no drift visible)",
+   "output_tokens": 1061
+  },
+  {
+   "id": "op16-desktop-ltr-a",
+   "slide": "One Piece OP-16",
+   "size": [
+    2400,
+    1000
+   ],
+   "files": [
+    "op16-desktop-ltr-a.webp",
+    "op16-desktop-ltr-a.jpg"
+   ],
+   "packaging": "original cut-outs placed over the generated scene at the layout position (no drift visible)",
+   "output_tokens": 1061
+  },
+  {
+   "id": "op16-phone-a",
+   "slide": "One Piece OP-16",
+   "size": [
+    1080,
+    1200
+   ],
+   "files": [
+    "op16-phone-a.webp",
+    "op16-phone-a.jpg"
+   ],
+   "packaging": "original cut-outs placed over the generated scene at the layout position (no drift visible)",
+   "output_tokens": 1746
+  },
+  {
+   "id": "op16-desktop-rtl-b",
+   "slide": "One Piece OP-16",
+   "size": [
+    2400,
+    1000
+   ],
+   "files": [
+    "op16-desktop-rtl-b.webp",
+    "op16-desktop-rtl-b.jpg"
+   ],
+   "packaging": "original cut-outs placed over the generated scene at the layout position (no drift visible)",
+   "output_tokens": 1061
+  },
+  {
+   "id": "op16-desktop-ltr-b",
+   "slide": "One Piece OP-16",
+   "size": [
+    2400,
+    1000
+   ],
+   "files": [
+    "op16-desktop-ltr-b.webp",
+    "op16-desktop-ltr-b.jpg"
+   ],
+   "packaging": "original cut-outs placed over the generated scene at the layout position (no drift visible)",
+   "output_tokens": 1061
+  },
+  {
+   "id": "op16-phone-b",
+   "slide": "One Piece OP-16",
+   "size": [
+    1080,
+    1200
+   ],
+   "files": [
+    "op16-phone-b.webp",
+    "op16-phone-b.jpg"
+   ],
+   "packaging": "original cut-outs placed over the generated scene at the layout position (no drift visible)",
+   "output_tokens": 1746
+  }
+ ]
+}
