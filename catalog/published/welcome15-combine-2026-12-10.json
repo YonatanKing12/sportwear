@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-10",
+  "owner_approval": "כן (to letting WELCOME15 combine with the free-shipping discount)",
+  "discount": "gid://shopify/DiscountCodeNode/1629059547440",
+  "code": "WELCOME15",
+  "before": {"combinesWith": {"orderDiscounts": false, "productDiscounts": false, "shippingDiscounts": false}},
+  "after": {"combinesWith": {"orderDiscounts": false, "productDiscounts": false, "shippingDiscounts": true}},
+  "why": "A first order with 2+ items lost the automatic free shipping when WELCOME15 was used (shipping ₪29)."
+}
