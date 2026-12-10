@@ -81,6 +81,8 @@
 {% stylesheet %}
   .main-blog__header {
     display: grid;
+    /* minmax(0, 1fr): the topic chips scroll inside the page instead of widening it on phones */
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-5);
     margin-block-end: var(--space-8);
   }
