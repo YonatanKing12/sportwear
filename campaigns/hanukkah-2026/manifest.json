@@ -1,9 +1,9 @@
 {
  "campaign": "Hanukkah sale until 12.12.2026",
  "model": "gpt-image-2.6-sunburst, high",
- "checked": "no text except SALE on square/story (spelled correctly), no logos or crests on the jerseys, 9-branch menorahs, cream text area clean",
+ "checked": "9-branch menorahs, SALE spelled right (square/story), no site watermark reproduced, no added text",
  "shopify_files": "not uploaded: the Shopify connector in this session needs re-authentication",
- "cost_estimate_usd": 0.2,
+ "cost_estimate_usd": 0.53,
  "items": [
   {
    "file": "sw-hanukkah-gpt-rtl.jpg",
@@ -40,5 +40,6 @@
     1920
    ]
   }
- ]
+ ],
+ "version": "v2: the owner rejected v1 (blank jerseys looked fake); v2 shows the store's real shirts (Real Madrid home 26/27, Barcelona home 26/27, Argentina home 2026) from the site's product photos as references, in a realistic shop scene"
 }
