@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-11",
+  "owner_instruction": "Owner, 11.12 (in the conversation): raise every product by ₪200 and show the current price as the sale price. Warned first about the Consumer Protection Law risk of a reference price never charged; the owner confirmed: the current prices are discount prices elsewhere in the company.",
+  "change": "compareAtPrice = price + 200 on every variant of every ACTIVE product. Selling prices (price) unchanged.",
+  "scope": { "products": 6128, "variants": 31544 },
+  "before": "compareAtPrice was empty on all 31,544 variants (full export kept outside the repo, scratchpad sw_compare/before-2026-12-11.json)",
+  "verified": "31,544 of 31,544 active variants read back with compareAtPrice = price + 200; 0 errors",
+  "undo": "productVariantsBulkUpdate with compareAtPrice: null per product",
+  "same_session_theme_changes_live_theme_191098159408": [
+    "templates/index.json: the winter row moved below football and NBA",
+    "sections/hero-slideshow.liquid: phones, the Hanukkah banner at 4:3 so the first product row shows on the first screen",
+    "layout/theme.liquid: favicon at 48, 96, 192 and an apple-touch-icon 180"
+  ]
+}
