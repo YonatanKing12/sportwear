@@ -8,7 +8,8 @@
   - Desktop (1200px and up): the main menu (snippets/header-menu) at the start, whose top-level links
     with sub-links open full-width mega panels (snippets/header-mega-panel); the logo in the center;
     then the search field, account, language and cart at the end. The two sides share the width
-    equally, so the logo stays centered.
+    equally, so the logo stays centered; when the menu is wider than its half, its side grows and the
+    search field narrows instead of the menu running under the logo.
   The search field (snippets/header-search) is one real form for every width: it submits to the
   search page, and shows suggestions under the field while typing.
   "Hide empty categories" leaves links to collections without products out of the menu, the mega
@@ -214,12 +215,14 @@
     margin-inline: auto;
     padding-inline: var(--space-2);
 
-    /* Menu and actions share the sides equally, so the logo sits in the exact center. */
+    /* Menu and actions share the sides equally, so the logo sits in the exact center. When the menu
+       needs more than its half, its column grows to fit it and the search field narrows, so the menu
+       never runs under the logo. */
     @media screen and (min-width: 1200px) {
       --header-bar-height: 72px;
 
       grid-template-areas: 'nav logo end';
-      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      grid-template-columns: minmax(max-content, 1fr) auto minmax(0, 1fr);
       grid-template-rows: auto;
       column-gap: 28px;
       min-block-size: var(--header-bar-height);

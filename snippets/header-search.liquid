@@ -119,6 +119,8 @@
     /* 16px at least, or iOS zooms the page when the field gets focus. */
     font-size: max(16px, var(--text-base));
     font-weight: 500;
+    /* A narrow field ends the placeholder with an ellipsis instead of cutting a word. */
+    text-overflow: ellipsis;
     line-height: 1.2;
     -webkit-appearance: none;
     appearance: none;
