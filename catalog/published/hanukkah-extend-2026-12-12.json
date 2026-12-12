@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-12",
+  "owner_instruction": "Owner, 12.12 (in the conversation): extend the Hanukkah sale to the end of next week.",
+  "change": "The Hanukkah sale (25% off from 3 items) ends on Saturday 19.12.2026 at 23:59 Israel time instead of 12.12.",
+  "discount": {
+    "id": "gid://shopify/DiscountAutomaticNode/1645296582960",
+    "title": "מבצעי חנוכה: 25% מ-3 פריטים",
+    "endsAt_before": "2026-12-12T21:59:59Z",
+    "endsAt_after": "2026-12-19T21:59:59Z"
+  },
+  "unchanged": "Free shipping from 2 items (gid://shopify/DiscountAutomaticNode/1645296517424) has no end date. The home page Hanukkah hero slide has no date and stays.",
+  "live_theme_191098159408": [
+    "config/settings_data.json: promo_ends_at 2026-12-12T23:59:59+02:00 -> 2026-12-19T23:59:59+02:00 (announcement bar and cart bar)",
+    "snippets/meta-tags.liquid: the Hebrew Hanukkah share image until 1797717599 (19.12 21:59:59Z) instead of 1797112799"
+  ],
+  "before_copies": "kept outside the repo (scratchpad sw_before_1912/)",
+  "verified": "Both files read back with the new values; the storefront shows the sale on 12.12.",
+  "undo": "Set the discount endsAt and the two theme values back."
+}
