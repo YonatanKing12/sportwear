@@ -787,11 +787,11 @@
     "_note": "Changed on 2026-09-26 per the owner: free shipping on every order, delivery within up to 10 business days, Israel only. Before: Israel ₪35 'רגיל', free at ₪250 and above, plus an international zone.",
     "Israel": {
       "method": "משלוח חינם עד הבית",
-      "description": "עד 10 ימי עסקים",
+      "description": "עד 21 ימי עסקים. חינם מ-2 פריטים",
       "price": 0,
       "conditions": "none",
       "method_definition_id": "gid://shopify/DeliveryMethodDefinition/1175770366256",
-      "translations": "en 'Free home delivery' / 'Within 10 business days'; ar 'توصيل مجاني إلى المنزل' / 'خلال 10 أيام عمل'"
+      "translations": "en 'Home delivery' / 'Up to 21 business days. Free from 2 items'; ar 'توصيل حتى البيت' / 'حتى 21 يوم عمل. مجاني من قطعتين' (2026-12-14)"
     },
     "International (27 countries)": {
       "status": "deleted on 2026-09-26 per the owner: 'כן, חינם לכולם ורק בישראל אנחנו עובדים'",

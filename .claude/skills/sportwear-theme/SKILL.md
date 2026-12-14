@@ -120,19 +120,19 @@ locales/he.default.json, en.json, ar.json, en.default.schema.json, he.schema.jso
     counterpart product through the metafield `sportwear.counterpart`.
 - **"Complete the set"**: shorts ↔ tank via the metafield `sportwear.complements`.
 - **Shipping terms** (owner, 2026-09-26): shipping is free on every order, and delivery takes up to
-  10 business days ("עד 10 ימי עסקים"). Stock is held in Israel. No other delivery promises (no
+  21 business days ("עד 21 ימי עסקים"; owner, 2026-12-14, was 10). Stock is held in Israel. No other delivery promises (no
   express, tracking or dates).
 - **Free shipping** comes from the theme setting `free_shipping_threshold` (ILS), kept in sync with
   the shipping rates in admin:
   - `0` = free on every order (the store's setting now): the cart shows the line "משלוח חינם בכל
-    הזמנה" (with "עד 10 ימי עסקים") instead of a progress bar, the summary shows "Shipping: Free",
+    הזמנה" (with "עד 21 ימי עסקים") instead of a progress bar, the summary shows "Shipping: Free",
     and the announcement bar, trust badges, product page and FAQ say shipping is free.
   - A positive amount = free from that amount: the progress bar, the "Shipping: Free" row once it is
     reached, and the set and upsell notes.
   - Empty = no free-shipping messages at all.
   - Every free-shipping message reads the state through `snippets/free-shipping-cents.liquid` and shows
     to visitors in Israel only (the only zone with a free rate); others see the delivery time alone.
-- **Trust strip:** free home delivery (or delivery within 10 business days where free shipping does
+- **Trust strip:** free home delivery (or delivery within 21 business days where free shipping does
   not apply) · returns up to 45 days · stock held in Israel · secure payment (credit card, Apple Pay,
   Google Pay). Never an originality claim ("100% original", "authentic"): the owner ruled it out.
 - **Payment logos:** Shopify's official artwork only (`snippets/payment-icons.liquid`), listed in Theme

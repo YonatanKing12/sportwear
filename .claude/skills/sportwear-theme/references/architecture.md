@@ -200,7 +200,7 @@ import {
   the setting directly. It prints `-1` when every order ships free (setting 0), the threshold in cents (agorot) when
   orders ship free from an amount, and `0` when no promise applies (setting empty, visitor outside Israel, other
   currency); an empty or failed render also reads as `0`, so it never turns into a claim. Delivery time copy (up to
-  10 business days) is shown to everyone.
+  21 business days) is shown to everyone.
 
 ## 5. Section conventions
 

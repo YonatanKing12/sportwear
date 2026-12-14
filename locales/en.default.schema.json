@@ -375,7 +375,7 @@
                 "none": "None",
                 "volume": "Personal quote",
                 "sizes": "Adult and kids' sizes",
-                "delivery": "Delivery within 10 business days"
+                "delivery": "Delivery within 21 business days"
               }
             },
             "icon": {
@@ -595,7 +595,7 @@
           "name": "Message",
           "settings": {
             "default_text": {
-              "content": "The default message follows \"Free shipping from\" in Theme settings > Cart: at 0 it says shipping is free on every order, above 0 it gives the amount, and when the field is empty it shows only the delivery time (within 10 business days)."
+              "content": "The default message follows \"Free shipping from\" in Theme settings > Cart: at 0 it says shipping is free on every order, above 0 it gives the amount, and when the field is empty it shows only the delivery time (within 21 business days)."
             },
             "icon": {
               "label": "Icon",

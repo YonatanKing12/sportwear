@@ -257,8 +257,8 @@
         "text": "Adult and kids' sizes in one order. In football, kids' sets come in sizes 16 to 28 (ages about 2 to 13)."
       },
       "delivery": {
-        "title": "Delivery within 10 business days",
-        "text": "Items in stock are delivered to your door within 10 business days."
+        "title": "Delivery within 21 business days",
+        "text": "Items in stock are delivered to your door within 21 business days."
       }
     },
     "form": {
@@ -286,8 +286,8 @@
     "presets": {
       "delivery": {
         "question": "How long does delivery take?",
-        "answer_html": "<p>We deliver to your door within 10 business days. The shipping cost is shown in the cart and at checkout, before you pay. We ship to addresses in Israel only.</p>",
-        "answer_free_html": "<p>We deliver to your door within 10 business days, and shipping is free on every order. We ship to addresses in Israel only.</p>",
+        "answer_html": "<p>We deliver to your door within 21 business days. The shipping cost is shown in the cart and at checkout, before you pay. We ship to addresses in Israel only.</p>",
+        "answer_free_html": "<p>We deliver to your door within 21 business days, and shipping is free on every order. We ship to addresses in Israel only.</p>",
         "link": "Read our shipping policy"
       },
       "returns": {
@@ -474,13 +474,13 @@
       "tagged": "Tagged \"{{ tags }}\"",
       "page": "Page {{ page }}",
       "home_title": "{{ shop }} | Football and Basketball Jerseys",
-      "home_description": "Football and basketball jerseys and shorts of your favorite teams, for adults and kids. Free home delivery within 10 business days, returns within 45 days."
+      "home_description": "Football and basketball jerseys and shorts of your favorite teams, for adults and kids. Free home delivery within 21 business days, returns within 45 days."
     },
     "placeholders": {
       "product_title": "Product name"
     },
     "trust": {
-      "shipping": "Delivery in up to 10 business days",
+      "shipping": "Delivery in up to 21 business days",
       "shipping_free": "Free home delivery",
       "returns": "Returns within 45 days",
       "stock": "Stock held in Israel",
@@ -528,9 +528,9 @@
       "next": "Next announcement",
       "pause": "Pause announcements",
       "play": "Play announcements",
-      "free_shipping": "Free shipping from {{ amount }} · Up to 10 business days",
-      "free_shipping_all": "Free shipping on every order · Up to 10 business days",
-      "delivery": "Delivered within 10 business days"
+      "free_shipping": "Free shipping from {{ amount }} · Up to 21 business days",
+      "free_shipping_all": "Free shipping on every order · Up to 21 business days",
+      "delivery": "Delivered within 21 business days"
     },
     "menu": {
       "open": "Menu",
@@ -591,7 +591,7 @@
       "eyebrow": "Season 2026/27 is here",
       "heading": "Football and basketball jerseys",
       "heading_highlight": "For adults and kids",
-      "subheading": "In stock in Israel, delivered to your door within 10 business days",
+      "subheading": "In stock in Israel, delivered to your door within 21 business days",
       "button_label": "Football jerseys",
       "secondary_button_label": "Basketball jerseys"
     },
@@ -698,7 +698,7 @@
     "rich_text": {
       "eyebrow": "Why {{ shop }}",
       "heading": "Stock held in Israel",
-      "text": "Orders ship from our stock in Israel and reach your door within 10 business days. Returns are accepted within 45 days.",
+      "text": "Orders ship from our stock in Israel and reach your door within 21 business days. Returns are accepted within 45 days.",
       "button_label": "Shop all"
     },
     "category_tiles": {
@@ -915,7 +915,7 @@
     },
     "shipping_returns": {
       "heading": "Shipping & returns",
-      "delivery": "We deliver to your door within 10 business days of your order.",
+      "delivery": "We deliver to your door within 21 business days of your order.",
       "free_shipping": "Shipping is free on orders from {{ amount }}.",
       "free_shipping_all": "Shipping is free on every order.",
       "returns": "You can return items within 45 days.",
@@ -1009,7 +1009,7 @@
       },
       "delivery": {
         "label": "Delivery time",
-        "ours": "Up to 10 business days",
+        "ours": "Up to 21 business days",
         "ours_note": "From our stock in Israel, to your door",
         "theirs": "Up to 14-35 business days",
         "theirs_note": "At most of them, some or all orders ship from abroad"
