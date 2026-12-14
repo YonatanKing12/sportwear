@@ -1,0 +1,52 @@
+[
+ {
+  "order": "1036",
+  "customer": "gid://shopify/Customer/31638035464496",
+  "code": "SW40-1036",
+  "result": {
+   "discountCodeBasicCreate": {
+    "codeDiscountNode": {
+     "id": "gid://shopify/DiscountCodeNode/1646336770352",
+     "codeDiscount": {
+      "title": "פיצוי על עיכוב במשלוח, הזמנה #1036: 40%",
+      "status": "ACTIVE",
+      "codes": {
+       "nodes": [
+        {
+         "code": "SW40-1036"
+        }
+       ]
+      },
+      "endsAt": "2027-03-31T21:59:59Z"
+     }
+    },
+    "userErrors": []
+   }
+  }
+ },
+ {
+  "order": "1037",
+  "customer": "gid://shopify/Customer/31688394244400",
+  "code": "SW40-1037",
+  "result": {
+   "discountCodeBasicCreate": {
+    "codeDiscountNode": {
+     "id": "gid://shopify/DiscountCodeNode/1646336803120",
+     "codeDiscount": {
+      "title": "פיצוי על עיכוב במשלוח, הזמנה #1037: 40%",
+      "status": "ACTIVE",
+      "codes": {
+       "nodes": [
+        {
+         "code": "SW40-1037"
+        }
+       ]
+      },
+      "endsAt": "2027-03-31T21:59:59Z"
+     }
+    },
+    "userErrors": []
+   }
+  }
+ }
+]
