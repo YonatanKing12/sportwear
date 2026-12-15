@@ -366,5 +366,17 @@
    "note": "No Liverpool football shirt in store (only tracksuits, hoodies, jackets and a kids retro 1992/93 set)."
   }
  ],
- "stock_note": "Warehouse stock is 1 L + 1 XL per item (some designs appear twice in the file). Shopify inventory left unchanged (placeholder 5, the products also sell from the supplier). Take a size out of the promo once it sells from the warehouse."
+ "stock_note": "Warehouse stock is 1 L + 1 XL per item (some designs appear twice in the file). Shopify inventory left unchanged (placeholder 5, the products also sell from the supplier). Take a size out of the promo once it sells from the warehouse.",
+ "theme_cart_bar": {
+  "files": [
+   "snippets/free-shipping-bar.liquid",
+   "locales/he.default.json",
+   "locales/en.json",
+   "locales/ar.json"
+  ],
+  "why": "owner 15.12 (screenshot): the cart bar said 'free shipping + 25%' for a cart of 1+1 items, which the 25% no longer covers",
+  "change": "the promotion step counts only items without the promo:1plus1 tag (and no print add-on lines); with 1+1 items in the cart the next-step text says the items must be outside the 1+1 deal (new key cart.free_shipping.promo_next_excl_html in he/en/ar)",
+  "checked": "storefront /cart he+ar: 3 deal items -> '3 more items outside the 1+1 deal for 25%'; 3 regular -> 'free shipping + 25%'; 2 deal + 1 regular -> '2 more outside the deal'",
+  "before_copies": "kept in the session scratchpad (promo11/*.before.*)"
+ }
 }
