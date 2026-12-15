@@ -289,6 +289,15 @@
       "match": ["ארסנל"],
       "keywords": ["arsenal", "آرسنال", "أرسنال"]
     },
+    "liverpool": {
+      "sport": "football",
+      "league": "premier-league",
+      "he": "ליברפול",
+      "en": "Liverpool",
+      "ar": "ليفربول",
+      "match": ["ליברפול"],
+      "keywords": ["liverpool", "ليفربول"]
+    },
     "chelsea": {
       "sport": "football",
       "league": "premier-league",
@@ -3006,6 +3015,34 @@
       "keywords": ["alvin kamara", "kamara", "ألفين كامارا"],
       "match": ["אלווין קמארה"]
     },
+    "jalon-walker": {
+      "he": "ג׳יילון ווקר",
+      "en": "Jalon Walker",
+      "ar": "جالون ووكر",
+      "keywords": ["jalon walker", "جالون ووكر"],
+      "match": ["ג׳יילון ווקר"]
+    },
+    "nick-foles": {
+      "he": "ניק פולס",
+      "en": "Nick Foles",
+      "ar": "نيك فولز",
+      "keywords": ["nick foles", "foles", "نيك فولز"],
+      "match": ["ניק פולס"]
+    },
+    "dexter-lawrence": {
+      "he": "דקסטר לורנס",
+      "en": "Dexter Lawrence",
+      "ar": "دكستر لورانس",
+      "keywords": ["dexter lawrence", "دكستر لورانس"],
+      "match": ["דקסטר לורנס"]
+    },
+    "jared-verse": {
+      "he": "ג׳ארד ורס",
+      "en": "Jared Verse",
+      "ar": "جاريد فيرس",
+      "keywords": ["jared verse", "verse", "جاريد فيرس"],
+      "match": ["ג׳ארד ורס"]
+    },
     "tyler-shough": {
       "he": "טיילר שאף",
       "en": "Tyler Shough",
@@ -3422,7 +3459,7 @@
       "1": "zion-williamson"
     },
     "arizona-cardinals": { "1": "kyler-murray", "18": "marvin-harrison-jr" },
-    "atlanta-falcons": { "5": "drake-london", "7": "bijan-robinson", "9": "michael-penix-jr" },
+    "atlanta-falcons": { "5": "drake-london", "11": "jalon-walker", "7": "bijan-robinson", "9": "michael-penix-jr" },
     "baltimore-ravens": {
       "4": "zay-flowers",
       "8": "lamar-jackson",
@@ -3439,8 +3476,13 @@
       "34": "walter-payton",
       "84": "colston-loveland"
     },
-    "cincinnati-bengals": { "1": "jamarr-chase", "5": "tee-higgins", "9": "joe-burrow" },
-    "cleveland-browns": { "10": "quinshon-judkins", "12": "shedeur-sanders", "95": "myles-garrett" },
+    "cincinnati-bengals": { "1": "jamarr-chase", "5": "tee-higgins", "9": "joe-burrow", "97": "dexter-lawrence" },
+    "cleveland-browns": {
+      "8": "jared-verse",
+      "10": "quinshon-judkins",
+      "12": "shedeur-sanders",
+      "95": "myles-garrett"
+    },
     "dallas-cowboys": { "3": "george-pickens", "4": "dak-prescott", "13": "caleb-downs", "88": "ceedee-lamb" },
     "denver-broncos": {
       "2": "patrick-surtain-ii",
@@ -3482,6 +3524,7 @@
     "minnesota-vikings": { "3": "jordan-addison", "9": "jj-mccarthy", "18": "justin-jefferson", "87": "tj-hockenson" },
     "new-england-patriots": {
       "0": "christian-gonzalez",
+      "1": "aj-brown",
       "8": "stefon-diggs",
       "10": "drake-maye",
       "12": "tom-brady",

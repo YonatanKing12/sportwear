@@ -1,0 +1,1849 @@
+{
+  "date": "2026-12-15",
+  "request": "Owner in the conversation (relayed by the main session): \"תפתח טיוטות לפריטים שאין להם עמוד באתר\", for the 21 warehouse items (Omer's sheet) with no product page.",
+  "shop": "sfgzdp-1m.myshopify.com",
+  "what_was_set": {
+    "status": "DRAFT, on no sales channel",
+    "vendor": "SportWear",
+    "option": "מידה",
+    "prices": "catalog/pricing.json: adult football shirt and NFL jersey 139, NBA jersey 149, NBA shorts 119; compareAtPrice = price + 200 as on the current products (owner, 2026-12-11)",
+    "sizes": "S to XXL; the two jerseyxie football shirts S to 4XL like the other jerseyxie adult shirts",
+    "inventory": "tracked, inventoryPolicy DENY, 5 available per size at Tlalim, as on the comparable products of each source",
+    "tags": "family tags of the comparable products, keyword tags from scripts/catalog/classify.mjs, plus import:2026-12-15 and promo:1plus1; review:photo on the products whose photo needs replacing",
+    "metafields": "sportwear.audience/team_handle/league_handle, sportwear.player (named players), sportwear.source_url (NFL, jerseyxie, xingkong), sportwear.season/kit (jerseyxie), sportwear.size_chart jerseyxie-football-adult-fan on the PSG shirt only, sportwear.counterpart on the Inter Miami shirt, shopify.age-group adult, shopify.target-gender unisex, shopify.color-pattern, mm-google-shopping.custom_product true, SEO description where the family has one",
+    "translations": "EN and AR title, body_html and meta_description (where set) registered with translationsRegister",
+    "images": "supplier photos (no studio render: OPENAI_API_KEY is not set) placed unchanged on a 1254x1254 #F4F4F4 square; NFL photos that show front and back side by side were cut in half; scripts/images/normalize.py only for the two images on a plain white background (items 32 and 58)"
+  },
+  "not_done": [
+    "The 1+1 automatic discount (L/XL variants) was not extended to these variants; the tag promo:1plus1 puts them in the promo-1-plus-1 collection only.",
+    "The shop metafield sportwear.filter_names was not rewritten: the new names (team liverpool; players jalon-walker, nick-foles, dexter-lawrence, jared-verse) are in catalog/taxonomy.json and need scripts/lib/filter-names.mjs before the drafts go live.",
+    "Collection order (scripts/catalog/collection-order.py) not run: the products are drafts.",
+    "Counterpart back-link on inter-miami-third-kit-2026-27-kids not set (existing product left unchanged)."
+  ],
+  "products": [
+    {
+      "item": 4,
+      "handle": "inter-miami-third-jersey-2026-27",
+      "product_id": "gid://shopify/Product/15517485465904",
+      "status": "DRAFT",
+      "product_type": "Football Jersey",
+      "title": {
+        "he": "חולצה שלישית אינטר מיאמי 26/27",
+        "en": "Inter Miami Third Jersey 26/27",
+        "ar": "قميص إنتر ميامي الثالث 26/27"
+      },
+      "price": "139.00",
+      "compare_at_price": "339.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880092987696",
+          "sku": "SW-FJ-MIA-T-2627-A-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880093020464",
+          "sku": "SW-FJ-MIA-T-2627-A-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880093053232",
+          "sku": "SW-FJ-MIA-T-2627-A-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880093086000",
+          "sku": "SW-FJ-MIA-T-2627-A-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880093118768",
+          "sku": "SW-FJ-MIA-T-2627-A-XXL",
+          "available": 5
+        },
+        {
+          "size": "3XL",
+          "id": "gid://shopify/ProductVariant/68880093151536",
+          "sku": "SW-FJ-MIA-T-2627-A-3XL",
+          "available": 5
+        },
+        {
+          "size": "4XL",
+          "id": "gid://shopify/ProductVariant/68880093184304",
+          "sku": "SW-FJ-MIA-T-2627-A-4XL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:251141397",
+        "source:jerseyxie",
+        "audience:adult",
+        "kit:third",
+        "league:mls",
+        "season:2026-27",
+        "sport:football",
+        "team:inter-miami",
+        "new",
+        "import:2026-12-15",
+        "promo:1plus1",
+        "חולצה",
+        "חולצת כדורגל",
+        "jersey",
+        "football shirt",
+        "soccer jersey",
+        "قميص",
+        "inter miami",
+        "إنتر ميامي",
+        "mls",
+        "الدوري الأمريكي لكرة القدم"
+      ],
+      "colors": ["white"],
+      "player": null,
+      "size_chart": null,
+      "counterpart": "gid://shopify/Product/15309486948656",
+      "images": ["inter-miami-third-jersey-2026-27.png", "inter-miami-third-jersey-2026-27__back.png"],
+      "image_source": "jerseyxie album 251141397 (supplier photos on a dress form; the album is the player version)",
+      "translations": [
+        "ar:body_html",
+        "ar:meta_description",
+        "ar:title",
+        "en:body_html",
+        "en:meta_description",
+        "en:title"
+      ],
+      "flags": [
+        "The Excel photo shows the shirt with shorts; this draft is the adult shirt only, as the store sells its other adult shirts.",
+        "The photos come from jerseyxie album 251141397, a player-version album (no adult fan-version album was found), so the description names no version and no size chart is attached. Check the warehouse shirt is the same version and that sizes S to 4XL are right.",
+        "Counterpart set one way only (adult to inter-miami-third-kit-2026-27-kids); the kids product was not changed, so its back-link is still missing."
+      ]
+    },
+    {
+      "item": 18,
+      "handle": "paris-saint-germain-home-jersey-2025-26",
+      "product_id": "gid://shopify/Product/15517485564208",
+      "status": "DRAFT",
+      "product_type": "Football Jersey",
+      "title": {
+        "he": "חולצת בית פריז סן ז׳רמן 25/26",
+        "en": "Paris Saint-Germain Home Jersey 25/26",
+        "ar": "قميص باريس سان جيرمان الأساسي 25/26"
+      },
+      "price": "139.00",
+      "compare_at_price": "339.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880093282608",
+          "sku": "SW-FJ-PSG-H-2526-A-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880093315376",
+          "sku": "SW-FJ-PSG-H-2526-A-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880093348144",
+          "sku": "SW-FJ-PSG-H-2526-A-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880093380912",
+          "sku": "SW-FJ-PSG-H-2526-A-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880093413680",
+          "sku": "SW-FJ-PSG-H-2526-A-XXL",
+          "available": 5
+        },
+        {
+          "size": "3XL",
+          "id": "gid://shopify/ProductVariant/68880093446448",
+          "sku": "SW-FJ-PSG-H-2526-A-3XL",
+          "available": 5
+        },
+        {
+          "size": "4XL",
+          "id": "gid://shopify/ProductVariant/68880093479216",
+          "sku": "SW-FJ-PSG-H-2526-A-4XL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:222141793",
+        "source:jerseyxie",
+        "audience:adult",
+        "kit:home",
+        "league:ligue-1",
+        "season:2025-26",
+        "sport:football",
+        "team:paris-saint-germain",
+        "new",
+        "import:2026-12-15",
+        "promo:1plus1",
+        "חולצה",
+        "חולצת כדורגל",
+        "jersey",
+        "football shirt",
+        "soccer jersey",
+        "قميص",
+        "paris saint-germain",
+        "psg",
+        "باريس سان جيرمان",
+        "باريس",
+        "ligue 1",
+        "الدوري الفرنسي"
+      ],
+      "colors": ["navy"],
+      "player": null,
+      "size_chart": "gid://shopify/Metaobject/282968949040",
+      "counterpart": null,
+      "images": ["paris-saint-germain-home-jersey-2025-26.png", "paris-saint-germain-home-jersey-2025-26__back.png"],
+      "image_source": "jerseyxie album 222141793 (supplier photos, front and back)",
+      "translations": [
+        "ar:body_html",
+        "ar:meta_description",
+        "ar:title",
+        "en:body_html",
+        "en:meta_description",
+        "en:title"
+      ],
+      "flags": [
+        "The Excel photo shows the shirt with shorts; this draft is the adult shirt only.",
+        "Season 25/26 from the supplier album \"25-26 Paris Home\"; the store's 26/27 PSG home is a different design."
+      ]
+    },
+    {
+      "item": 28,
+      "handle": "charlotte-hornets-teal-shorts",
+      "product_id": "gid://shopify/Product/15517485629744",
+      "status": "DRAFT",
+      "product_type": "Basketball Shorts",
+      "title": {
+        "he": "מכנסי כדורסל שארלוט הורנטס | טורקיז עם סמל הצרעה",
+        "en": "Charlotte Hornets Basketball Shorts – Teal with the hornet logo",
+        "ar": "شورت كرة سلة شارلوت هورنتس فيروزي مع شعار الدبور"
+      },
+      "price": "119.00",
+      "compare_at_price": "319.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880093544752",
+          "sku": "SW-S-219156332-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880093577520",
+          "sku": "SW-S-219156332-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880093610288",
+          "sku": "SW-S-219156332-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880093643056",
+          "sku": "SW-S-219156332-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880093675824",
+          "sku": "SW-S-219156332-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "audience:adult",
+        "league:nba",
+        "nba",
+        "shorts",
+        "sport:basketball",
+        "team:charlotte-hornets",
+        "מכנס",
+        "מכנסיים",
+        "الدوري الأمريكي لكرة السلة",
+        "شورت",
+        "import:2026-12-15",
+        "promo:1plus1",
+        "album:219156332",
+        "source:yupoo",
+        "supplier:mingfei",
+        "charlotte hornets",
+        "hornets",
+        "شارلوت هورنتس",
+        "هورنتس"
+      ],
+      "colors": ["turquoise"],
+      "player": null,
+      "size_chart": null,
+      "counterpart": null,
+      "images": ["charlotte-hornets-teal-shorts.png", "charlotte-hornets-teal-shorts__2.png"],
+      "image_source": "mingfei888 album 219156332 (supplier photos)",
+      "translations": ["ar:body_html", "ar:title", "en:body_html", "en:title"],
+      "flags": []
+    },
+    {
+      "item": 29,
+      "handle": "houston-rockets-white-red-shorts",
+      "product_id": "gid://shopify/Product/15517485695280",
+      "status": "DRAFT",
+      "product_type": "Basketball Shorts",
+      "title": {
+        "he": "מכנסי כדורסל יוסטון רוקטס | לבן עם פאנלים אדומים",
+        "en": "Houston Rockets Basketball Shorts – White with red side panels",
+        "ar": "شورت كرة سلة هيوستن روكتس أبيض مع ألواح جانبية حمراء"
+      },
+      "price": "119.00",
+      "compare_at_price": "319.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880093741360",
+          "sku": "SW-S-219156356-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880093774128",
+          "sku": "SW-S-219156356-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880093806896",
+          "sku": "SW-S-219156356-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880093839664",
+          "sku": "SW-S-219156356-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880093872432",
+          "sku": "SW-S-219156356-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "audience:adult",
+        "league:nba",
+        "nba",
+        "shorts",
+        "sport:basketball",
+        "team:houston-rockets",
+        "מכנס",
+        "מכנסיים",
+        "الدوري الأمريكي لكرة السلة",
+        "شورت",
+        "import:2026-12-15",
+        "promo:1plus1",
+        "album:219156356",
+        "source:yupoo",
+        "supplier:mingfei",
+        "houston rockets",
+        "rockets",
+        "هيوستن روكتس",
+        "روكتس"
+      ],
+      "colors": ["white", "red"],
+      "player": null,
+      "size_chart": null,
+      "counterpart": null,
+      "images": ["houston-rockets-white-red-shorts.png", "houston-rockets-white-red-shorts__2.png"],
+      "image_source": "mingfei888 album 219156356 (supplier photos)",
+      "translations": ["ar:body_html", "ar:title", "en:body_html", "en:title"],
+      "flags": []
+    },
+    {
+      "item": 30,
+      "handle": "milwaukee-bucks-white-cream-shorts",
+      "product_id": "gid://shopify/Product/15517485728048",
+      "status": "DRAFT",
+      "product_type": "Basketball Shorts",
+      "title": {
+        "he": "מכנסי כדורסל מילווקי באקס | לבן ושמנת עם פס ירוק",
+        "en": "Milwaukee Bucks Basketball Shorts – White and cream with a green stripe",
+        "ar": "شورت كرة سلة ميلووكي باكس أبيض وكريمي مع شريط أخضر"
+      },
+      "price": "119.00",
+      "compare_at_price": "319.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880093905200",
+          "sku": "SW-S-219156209-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880093937968",
+          "sku": "SW-S-219156209-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880093970736",
+          "sku": "SW-S-219156209-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880094003504",
+          "sku": "SW-S-219156209-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880094036272",
+          "sku": "SW-S-219156209-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "audience:adult",
+        "league:nba",
+        "nba",
+        "shorts",
+        "sport:basketball",
+        "team:milwaukee-bucks",
+        "מכנס",
+        "מכנסיים",
+        "الدوري الأمريكي لكرة السلة",
+        "شورت",
+        "import:2026-12-15",
+        "promo:1plus1",
+        "album:219156209",
+        "source:yupoo",
+        "supplier:mingfei",
+        "milwaukee bucks",
+        "bucks",
+        "ميلووكي باكس",
+        "باكس"
+      ],
+      "colors": ["white", "cream"],
+      "player": null,
+      "size_chart": null,
+      "counterpart": null,
+      "images": ["milwaukee-bucks-white-cream-shorts.png", "milwaukee-bucks-white-cream-shorts__2.png"],
+      "image_source": "mingfei888 album 219156209 (supplier photos)",
+      "translations": ["ar:body_html", "ar:title", "en:body_html", "en:title"],
+      "flags": []
+    },
+    {
+      "item": 31,
+      "handle": "san-antonio-spurs-white-fiesta-shorts",
+      "product_id": "gid://shopify/Product/15517485793584",
+      "status": "DRAFT",
+      "product_type": "Basketball Shorts",
+      "title": {
+        "he": "מכנסי כדורסל סן אנטוניו ספרס | לבן עם עיטורי פיאסטה בוורוד, צהוב ותכלת",
+        "en": "San Antonio Spurs Basketball Shorts – White with pink, yellow and light blue fiesta trim",
+        "ar": "شورت كرة سلة سان أنطونيو سبيرز أبيض مع زخارف فييستا وردية وصفراء وزرقاء فاتحة"
+      },
+      "price": "119.00",
+      "compare_at_price": "319.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880094134576",
+          "sku": "SW-S-SAS-FIESTA-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880094167344",
+          "sku": "SW-S-SAS-FIESTA-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880094200112",
+          "sku": "SW-S-SAS-FIESTA-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880094232880",
+          "sku": "SW-S-SAS-FIESTA-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880094265648",
+          "sku": "SW-S-SAS-FIESTA-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "audience:adult",
+        "league:nba",
+        "nba",
+        "shorts",
+        "sport:basketball",
+        "team:san-antonio-spurs",
+        "מכנס",
+        "מכנסיים",
+        "الدوري الأمريكي لكرة السلة",
+        "شورت",
+        "import:2026-12-15",
+        "promo:1plus1",
+        "review:photo",
+        "san antonio spurs",
+        "spurs",
+        "سان أنطونيو سبيرز",
+        "سبيرز"
+      ],
+      "colors": ["white"],
+      "player": null,
+      "size_chart": null,
+      "counterpart": null,
+      "images": ["san-antonio-spurs-white-fiesta-shorts.png"],
+      "image_source": "Excel photo from the owner, upscaled (no supplier photo found)",
+      "translations": ["ar:body_html", "ar:title", "en:body_html", "en:title"],
+      "flags": [
+        "No supplier photo found: the image is the owner's Excel photo (286x242), upscaled. Needs a better photo."
+      ]
+    },
+    {
+      "item": 32,
+      "handle": "boston-celtics-green-lettered-shorts",
+      "product_id": "gid://shopify/Product/15517485859120",
+      "status": "DRAFT",
+      "product_type": "Basketball Shorts",
+      "title": {
+        "he": "מכנסי כדורסל בוסטון סלטיקס | ירוק עם כיתוב CELTICS",
+        "en": "Boston Celtics Basketball Shorts – Green with CELTICS lettering",
+        "ar": "شورت كرة سلة بوسطن سيلتيكس أخضر مع كتابة CELTICS"
+      },
+      "price": "119.00",
+      "compare_at_price": "319.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880094363952",
+          "sku": "SW-S-BOS-CELTICS-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880094396720",
+          "sku": "SW-S-BOS-CELTICS-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880094429488",
+          "sku": "SW-S-BOS-CELTICS-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880094462256",
+          "sku": "SW-S-BOS-CELTICS-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880094495024",
+          "sku": "SW-S-BOS-CELTICS-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "audience:adult",
+        "league:nba",
+        "nba",
+        "shorts",
+        "sport:basketball",
+        "team:boston-celtics",
+        "מכנס",
+        "מכנסיים",
+        "الدوري الأمريكي لكرة السلة",
+        "شورت",
+        "import:2026-12-15",
+        "promo:1plus1",
+        "review:photo",
+        "boston celtics",
+        "celtics",
+        "بوسطن سيلتيكس",
+        "سيلتيكس"
+      ],
+      "colors": ["green", "white"],
+      "player": null,
+      "size_chart": null,
+      "counterpart": null,
+      "images": ["boston-celtics-green-lettered-shorts.png"],
+      "image_source": "Excel photo from the owner, upscaled (no supplier photo found)",
+      "translations": ["ar:body_html", "ar:title", "en:body_html", "en:title"],
+      "flags": [
+        "No supplier photo found: the image is the owner's Excel photo (349x287, a product render), upscaled. Needs a better photo."
+      ]
+    },
+    {
+      "item": 33,
+      "handle": "san-antonio-spurs-white-lettered-shorts",
+      "product_id": "gid://shopify/Product/15517485957424",
+      "status": "DRAFT",
+      "product_type": "Basketball Shorts",
+      "title": {
+        "he": "מכנסי כדורסל סן אנטוניו ספרס | לבן עם כיתוב SPURS וכיסים",
+        "en": "San Antonio Spurs Basketball Shorts – White with SPURS lettering and pockets",
+        "ar": "شورت كرة سلة سان أنطونيو سبيرز أبيض مع كتابة SPURS وجيوب"
+      },
+      "price": "119.00",
+      "compare_at_price": "319.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880094626096",
+          "sku": "SW-S-219161697-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880094658864",
+          "sku": "SW-S-219161697-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880094691632",
+          "sku": "SW-S-219161697-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880094724400",
+          "sku": "SW-S-219161697-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880094757168",
+          "sku": "SW-S-219161697-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "audience:adult",
+        "league:nba",
+        "nba",
+        "shorts",
+        "sport:basketball",
+        "team:san-antonio-spurs",
+        "מכנס",
+        "מכנסיים",
+        "الدوري الأمريكي لكرة السلة",
+        "شورت",
+        "import:2026-12-15",
+        "promo:1plus1",
+        "album:219161697",
+        "source:yupoo",
+        "supplier:mingfei",
+        "san antonio spurs",
+        "spurs",
+        "سان أنطونيو سبيرز",
+        "سبيرز"
+      ],
+      "colors": ["white", "turquoise"],
+      "player": null,
+      "size_chart": null,
+      "counterpart": null,
+      "images": ["san-antonio-spurs-white-lettered-shorts.png", "san-antonio-spurs-white-lettered-shorts__2.png"],
+      "image_source": "mingfei888 album 219161697 (supplier photos)",
+      "translations": ["ar:body_html", "ar:title", "en:body_html", "en:title"],
+      "flags": [
+        "Matched to mingfei888 album 219161697 by design (SPURS lettering, pink and orange waistband, teal panels); probable, not certain."
+      ]
+    },
+    {
+      "item": 37,
+      "handle": "atlanta-falcons-jalon-walker-11-red-jersey",
+      "product_id": "gid://shopify/Product/15517485302064",
+      "status": "DRAFT",
+      "product_type": "NFL Jersey",
+      "title": {
+        "he": "חולצת פוטבול אטלנטה פאלקונס ג׳יילון ווקר מספר 11 אדום",
+        "en": "Atlanta Falcons Jalon Walker #11 NFL Jersey – Red",
+        "ar": "قميص كرة القدم الأمريكية أتلانتا فالكونز جالون ووكر رقم 11 أحمر"
+      },
+      "price": "139.00",
+      "compare_at_price": "339.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880092397872",
+          "sku": "SW-NJ-ATL-11-RED-A-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880092430640",
+          "sku": "SW-NJ-ATL-11-RED-A-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880092463408",
+          "sku": "SW-NJ-ATL-11-RED-A-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880092496176",
+          "sku": "SW-NJ-ATL-11-RED-A-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880092528944",
+          "sku": "SW-NJ-ATL-11-RED-A-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:150115330",
+        "source:nfl-cyq888",
+        "import:2026-12-15",
+        "new",
+        "player:jalon-walker",
+        "sport:american-football",
+        "team:atlanta-falcons",
+        "league:nfl",
+        "audience:adult",
+        "promo:1plus1",
+        "ג׳יילון ווקר",
+        "חולצה",
+        "חולצת פוטבול",
+        "פוטבול",
+        "jersey",
+        "nfl jersey",
+        "american football",
+        "قميص",
+        "كرة القدم الأمريكية",
+        "atlanta falcons",
+        "falcons",
+        "أتلانتا فالكونز",
+        "فالكونز",
+        "nfl",
+        "دوري كرة القدم الأمريكية",
+        "jalon walker",
+        "جالون ووكر"
+      ],
+      "colors": ["red"],
+      "player": ["jalon-walker"],
+      "size_chart": null,
+      "counterpart": null,
+      "images": [
+        "atlanta-falcons-jalon-walker-11-red-jersey.png",
+        "atlanta-falcons-jalon-walker-11-red-jersey__back.png"
+      ],
+      "image_source": "nfl-cyq888 album 150115330 (supplier photo of front and back side by side, cut in half)",
+      "translations": [
+        "ar:body_html",
+        "ar:meta_description",
+        "ar:title",
+        "en:body_html",
+        "en:meta_description",
+        "en:title"
+      ],
+      "flags": []
+    },
+    {
+      "item": 38,
+      "handle": "new-orleans-saints-tyler-shough-6-white-jersey",
+      "product_id": "gid://shopify/Product/15517486088496",
+      "status": "DRAFT",
+      "product_type": "NFL Jersey",
+      "title": {
+        "he": "חולצת פוטבול ניו אורלינס סיינטס טיילר שאף מספר 6 לבן",
+        "en": "New Orleans Saints Tyler Shough #6 NFL Jersey – White",
+        "ar": "قميص كرة القدم الأمريكية نيو أورلينز سينتس تايلر شوف رقم 6 أبيض"
+      },
+      "price": "139.00",
+      "compare_at_price": "339.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880094888240",
+          "sku": "SW-NJ-NO-6-WHT-A-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880094921008",
+          "sku": "SW-NJ-NO-6-WHT-A-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880094953776",
+          "sku": "SW-NJ-NO-6-WHT-A-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880094986544",
+          "sku": "SW-NJ-NO-6-WHT-A-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880095019312",
+          "sku": "SW-NJ-NO-6-WHT-A-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:174508308",
+        "source:nfl-cyq888",
+        "import:2026-12-15",
+        "new",
+        "player:tyler-shough",
+        "sport:american-football",
+        "team:new-orleans-saints",
+        "league:nfl",
+        "audience:adult",
+        "promo:1plus1",
+        "טיילר שאף",
+        "חולצה",
+        "חולצת פוטבול",
+        "פוטבול",
+        "jersey",
+        "nfl jersey",
+        "american football",
+        "قميص",
+        "كرة القدم الأمريكية",
+        "new orleans saints",
+        "saints",
+        "نيو أورلينز سينتس",
+        "سينتس",
+        "nfl",
+        "دوري كرة القدم الأمريكية",
+        "tyler shough",
+        "shough",
+        "تايلر شوف"
+      ],
+      "colors": ["white"],
+      "player": ["tyler-shough"],
+      "size_chart": null,
+      "counterpart": null,
+      "images": [
+        "new-orleans-saints-tyler-shough-6-white-jersey.png",
+        "new-orleans-saints-tyler-shough-6-white-jersey__back.png"
+      ],
+      "image_source": "nfl-cyq888 album 174508308 (supplier photo of front and back side by side, cut in half)",
+      "translations": [
+        "ar:body_html",
+        "ar:meta_description",
+        "ar:title",
+        "en:body_html",
+        "en:meta_description",
+        "en:title"
+      ],
+      "flags": []
+    },
+    {
+      "item": 39,
+      "handle": "new-england-patriots-aj-brown-1-white-jersey",
+      "product_id": "gid://shopify/Product/15517486186800",
+      "status": "DRAFT",
+      "product_type": "NFL Jersey",
+      "title": {
+        "he": "חולצת פוטבול ניו אינגלנד פטריוטס איי ג׳יי בראון מספר 1 לבן",
+        "en": "New England Patriots A.J. Brown #1 NFL Jersey – White",
+        "ar": "قميص كرة القدم الأمريكية نيو إنجلاند باتريوتس إيه جيه براون رقم 1 أبيض"
+      },
+      "price": "139.00",
+      "compare_at_price": "339.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880095117616",
+          "sku": "SW-NJ-NE-1-WHT-A-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880095150384",
+          "sku": "SW-NJ-NE-1-WHT-A-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880095183152",
+          "sku": "SW-NJ-NE-1-WHT-A-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880095215920",
+          "sku": "SW-NJ-NE-1-WHT-A-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880095248688",
+          "sku": "SW-NJ-NE-1-WHT-A-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:149954872",
+        "source:nfl-cyq888",
+        "import:2026-12-15",
+        "new",
+        "player:aj-brown",
+        "sport:american-football",
+        "team:new-england-patriots",
+        "league:nfl",
+        "audience:adult",
+        "promo:1plus1",
+        "איי ג׳יי בראון",
+        "חולצה",
+        "חולצת פוטבול",
+        "פוטבול",
+        "jersey",
+        "nfl jersey",
+        "american football",
+        "قميص",
+        "كرة القدم الأمريكية",
+        "new england patriots",
+        "patriots",
+        "نيو إنجلاند باتريوتس",
+        "باتريوتس",
+        "nfl",
+        "دوري كرة القدم الأمريكية",
+        "aj brown",
+        "إيه جيه براون"
+      ],
+      "colors": ["white"],
+      "player": ["aj-brown"],
+      "size_chart": null,
+      "counterpart": null,
+      "images": [
+        "new-england-patriots-aj-brown-1-white-jersey.png",
+        "new-england-patriots-aj-brown-1-white-jersey__back.png"
+      ],
+      "image_source": "nfl-cyq888 album 149954872 (supplier photo of front and back side by side, cut in half)",
+      "translations": [
+        "ar:body_html",
+        "ar:meta_description",
+        "ar:title",
+        "en:body_html",
+        "en:meta_description",
+        "en:title"
+      ],
+      "flags": [
+        "A.J. Brown with number 1 for the Patriots: he joined them from the Eagles in 2026 (checked on the web)."
+      ]
+    },
+    {
+      "item": 40,
+      "handle": "philadelphia-eagles-saquon-barkley-26-black-jersey",
+      "product_id": "gid://shopify/Product/15517486285104",
+      "status": "DRAFT",
+      "product_type": "NFL Jersey",
+      "title": {
+        "he": "חולצת פוטבול פילדלפיה איגלס סקוואן בארקלי מספר 26 שחור",
+        "en": "Philadelphia Eagles Saquon Barkley #26 NFL Jersey – Black",
+        "ar": "قميص كرة القدم الأمريكية فيلادلفيا إيغلز ساكوان باركلي رقم 26 أسود"
+      },
+      "price": "139.00",
+      "compare_at_price": "339.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880095346992",
+          "sku": "SW-NJ-PHI-26-BLK-A-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880095379760",
+          "sku": "SW-NJ-PHI-26-BLK-A-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880095412528",
+          "sku": "SW-NJ-PHI-26-BLK-A-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880095445296",
+          "sku": "SW-NJ-PHI-26-BLK-A-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880095478064",
+          "sku": "SW-NJ-PHI-26-BLK-A-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:147832428",
+        "source:nfl-cyq888",
+        "import:2026-12-15",
+        "new",
+        "player:saquon-barkley",
+        "sport:american-football",
+        "team:philadelphia-eagles",
+        "league:nfl",
+        "audience:adult",
+        "promo:1plus1",
+        "סקוואן בארקלי",
+        "חולצה",
+        "חולצת פוטבול",
+        "פוטבול",
+        "jersey",
+        "nfl jersey",
+        "american football",
+        "قميص",
+        "كرة القدم الأمريكية",
+        "philadelphia eagles",
+        "eagles",
+        "فيلادلفيا إيغلز",
+        "إيغلز",
+        "nfl",
+        "دوري كرة القدم الأمريكية",
+        "saquon barkley",
+        "barkley",
+        "ساكوان باركلي"
+      ],
+      "colors": ["black"],
+      "player": ["saquon-barkley"],
+      "size_chart": null,
+      "counterpart": null,
+      "images": [
+        "philadelphia-eagles-saquon-barkley-26-black-jersey.png",
+        "philadelphia-eagles-saquon-barkley-26-black-jersey__back.png"
+      ],
+      "image_source": "nfl-cyq888 album 147832428 (supplier photo of front and back side by side, cut in half)",
+      "translations": [
+        "ar:body_html",
+        "ar:meta_description",
+        "ar:title",
+        "en:body_html",
+        "en:meta_description",
+        "en:title"
+      ],
+      "flags": []
+    },
+    {
+      "item": 41,
+      "handle": "philadelphia-eagles-nick-foles-9-midnight-green-jersey",
+      "product_id": "gid://shopify/Product/15517486350640",
+      "status": "DRAFT",
+      "product_type": "NFL Jersey",
+      "title": {
+        "he": "חולצת פוטבול פילדלפיה איגלס ניק פולס מספר 9 ירוק כהה",
+        "en": "Philadelphia Eagles Nick Foles #9 NFL Jersey – Midnight Green",
+        "ar": "قميص كرة القدم الأمريكية فيلادلفيا إيغلز نيك فولز رقم 9 أخضر داكن"
+      },
+      "price": "139.00",
+      "compare_at_price": "339.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880096657712",
+          "sku": "SW-NJ-PHI-9-MGR-A-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880096690480",
+          "sku": "SW-NJ-PHI-9-MGR-A-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880096723248",
+          "sku": "SW-NJ-PHI-9-MGR-A-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880096756016",
+          "sku": "SW-NJ-PHI-9-MGR-A-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880096788784",
+          "sku": "SW-NJ-PHI-9-MGR-A-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:147832428",
+        "source:nfl-cyq888",
+        "import:2026-12-15",
+        "new",
+        "player:nick-foles",
+        "sport:american-football",
+        "team:philadelphia-eagles",
+        "league:nfl",
+        "audience:adult",
+        "promo:1plus1",
+        "ניק פולס",
+        "חולצה",
+        "חולצת פוטבול",
+        "פוטבול",
+        "jersey",
+        "nfl jersey",
+        "american football",
+        "قميص",
+        "كرة القدم الأمريكية",
+        "philadelphia eagles",
+        "eagles",
+        "فيلادلفيا إيغلز",
+        "إيغلز",
+        "nfl",
+        "دوري كرة القدم الأمريكية",
+        "nick foles",
+        "foles",
+        "نيك فولز"
+      ],
+      "colors": ["midnight-green"],
+      "player": ["nick-foles"],
+      "size_chart": null,
+      "counterpart": null,
+      "images": [
+        "philadelphia-eagles-nick-foles-9-midnight-green-jersey.png",
+        "philadelphia-eagles-nick-foles-9-midnight-green-jersey__back.png"
+      ],
+      "image_source": "nfl-cyq888 album 147832428 (supplier photo of front and back side by side, cut in half)",
+      "translations": [
+        "ar:body_html",
+        "ar:meta_description",
+        "ar:title",
+        "en:body_html",
+        "en:meta_description",
+        "en:title"
+      ],
+      "flags": ["Nick Foles wore 9 for the Eagles (2012-14, 2017-18); a legacy jersey of a retired player."]
+    },
+    {
+      "item": 42,
+      "handle": "new-england-patriots-aj-brown-1-navy-jersey",
+      "product_id": "gid://shopify/Product/15517486416176",
+      "status": "DRAFT",
+      "product_type": "NFL Jersey",
+      "title": {
+        "he": "חולצת פוטבול ניו אינגלנד פטריוטס איי ג׳יי בראון מספר 1 כחול כהה",
+        "en": "New England Patriots A.J. Brown #1 NFL Jersey – Navy",
+        "ar": "قميص كرة القدم الأمريكية نيو إنجلاند باتريوتس إيه جيه براون رقم 1 كحلي"
+      },
+      "price": "139.00",
+      "compare_at_price": "339.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880096854320",
+          "sku": "SW-NJ-NE-1-NVY-A-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880096887088",
+          "sku": "SW-NJ-NE-1-NVY-A-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880096919856",
+          "sku": "SW-NJ-NE-1-NVY-A-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880096952624",
+          "sku": "SW-NJ-NE-1-NVY-A-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880096985392",
+          "sku": "SW-NJ-NE-1-NVY-A-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:149954872",
+        "source:nfl-cyq888",
+        "import:2026-12-15",
+        "new",
+        "player:aj-brown",
+        "sport:american-football",
+        "team:new-england-patriots",
+        "league:nfl",
+        "audience:adult",
+        "promo:1plus1",
+        "איי ג׳יי בראון",
+        "חולצה",
+        "חולצת פוטבול",
+        "פוטבול",
+        "jersey",
+        "nfl jersey",
+        "american football",
+        "قميص",
+        "كرة القدم الأمريكية",
+        "new england patriots",
+        "patriots",
+        "نيو إنجلاند باتريوتس",
+        "باتريوتس",
+        "nfl",
+        "دوري كرة القدم الأمريكية",
+        "aj brown",
+        "إيه جيه براون"
+      ],
+      "colors": ["navy"],
+      "player": ["aj-brown"],
+      "size_chart": null,
+      "counterpart": null,
+      "images": [
+        "new-england-patriots-aj-brown-1-navy-jersey.png",
+        "new-england-patriots-aj-brown-1-navy-jersey__back.png"
+      ],
+      "image_source": "nfl-cyq888 album 149954872 (supplier photo of front and back side by side, cut in half)",
+      "translations": [
+        "ar:body_html",
+        "ar:meta_description",
+        "ar:title",
+        "en:body_html",
+        "en:meta_description",
+        "en:title"
+      ],
+      "flags": ["A.J. Brown with number 1 for the Patriots (see item 39)."]
+    },
+    {
+      "item": 43,
+      "handle": "cincinnati-bengals-dexter-lawrence-97-orange-jersey",
+      "product_id": "gid://shopify/Product/15517486547248",
+      "status": "DRAFT",
+      "product_type": "NFL Jersey",
+      "title": {
+        "he": "חולצת פוטבול סינסינטי בנגלס דקסטר לורנס מספר 97 כתום",
+        "en": "Cincinnati Bengals Dexter Lawrence #97 NFL Jersey – Orange",
+        "ar": "قميص كرة القدم الأمريكية سينسيناتي بنغالز دكستر لورانس رقم 97 برتقالي"
+      },
+      "price": "139.00",
+      "compare_at_price": "339.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880097214768",
+          "sku": "SW-NJ-CIN-97-ORG-A-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880097247536",
+          "sku": "SW-NJ-CIN-97-ORG-A-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880097280304",
+          "sku": "SW-NJ-CIN-97-ORG-A-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880097313072",
+          "sku": "SW-NJ-CIN-97-ORG-A-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880097345840",
+          "sku": "SW-NJ-CIN-97-ORG-A-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:149773411",
+        "source:nfl-cyq888",
+        "import:2026-12-15",
+        "new",
+        "player:dexter-lawrence",
+        "sport:american-football",
+        "team:cincinnati-bengals",
+        "league:nfl",
+        "audience:adult",
+        "promo:1plus1",
+        "דקסטר לורנס",
+        "חולצה",
+        "חולצת פוטבול",
+        "פוטבול",
+        "jersey",
+        "nfl jersey",
+        "american football",
+        "قميص",
+        "كرة القدم الأمريكية",
+        "cincinnati bengals",
+        "bengals",
+        "سينسيناتي بنغالز",
+        "بنغالز",
+        "nfl",
+        "دوري كرة القدم الأمريكية",
+        "dexter lawrence",
+        "دكستر لورانس"
+      ],
+      "colors": ["orange"],
+      "player": ["dexter-lawrence"],
+      "size_chart": null,
+      "counterpart": null,
+      "images": [
+        "cincinnati-bengals-dexter-lawrence-97-orange-jersey.png",
+        "cincinnati-bengals-dexter-lawrence-97-orange-jersey__back.png"
+      ],
+      "image_source": "nfl-cyq888 album 149773411 (supplier photo of front and back side by side, cut in half)",
+      "translations": [
+        "ar:body_html",
+        "ar:meta_description",
+        "ar:title",
+        "en:body_html",
+        "en:meta_description",
+        "en:title"
+      ],
+      "flags": [
+        "Dexter Lawrence II, number 97, traded from the Giants to the Bengals in April 2026 (checked on the web)."
+      ]
+    },
+    {
+      "item": 44,
+      "handle": "miami-dolphins-devon-achane-28-black-jersey",
+      "product_id": "gid://shopify/Product/15517486645552",
+      "status": "DRAFT",
+      "product_type": "NFL Jersey",
+      "title": {
+        "he": "חולצת פוטבול מיאמי דולפינס דה׳וון אשיין מספר 28 שחור",
+        "en": "Miami Dolphins De'Von Achane #28 NFL Jersey – Black",
+        "ar": "قميص كرة القدم الأمريكية ميامي دولفينز ديفون أشين رقم 28 أسود"
+      },
+      "price": "139.00",
+      "compare_at_price": "339.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880097902896",
+          "sku": "SW-NJ-MIA-28-BLK-A-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880097935664",
+          "sku": "SW-NJ-MIA-28-BLK-A-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880097968432",
+          "sku": "SW-NJ-MIA-28-BLK-A-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880098001200",
+          "sku": "SW-NJ-MIA-28-BLK-A-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880098033968",
+          "sku": "SW-NJ-MIA-28-BLK-A-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:149341557",
+        "source:nfl-cyq888",
+        "import:2026-12-15",
+        "new",
+        "player:devon-achane",
+        "sport:american-football",
+        "team:miami-dolphins",
+        "league:nfl",
+        "audience:adult",
+        "promo:1plus1",
+        "דה׳וון אשיין",
+        "חולצה",
+        "חולצת פוטבול",
+        "פוטבול",
+        "jersey",
+        "nfl jersey",
+        "american football",
+        "قميص",
+        "كرة القدم الأمريكية",
+        "miami dolphins",
+        "dolphins",
+        "ميامي دولفينز",
+        "دولفينز",
+        "nfl",
+        "دوري كرة القدم الأمريكية",
+        "de'von achane",
+        "achane",
+        "ديفون أشين"
+      ],
+      "colors": ["black"],
+      "player": ["devon-achane"],
+      "size_chart": null,
+      "counterpart": null,
+      "images": [
+        "miami-dolphins-devon-achane-28-black-jersey.png",
+        "miami-dolphins-devon-achane-28-black-jersey__back.png"
+      ],
+      "image_source": "nfl-cyq888 album 149341557 (supplier photo of front and back side by side, cut in half)",
+      "translations": [
+        "ar:body_html",
+        "ar:meta_description",
+        "ar:title",
+        "en:body_html",
+        "en:meta_description",
+        "en:title"
+      ],
+      "flags": []
+    },
+    {
+      "item": 45,
+      "handle": "cleveland-browns-jared-verse-8-brown-jersey",
+      "product_id": "gid://shopify/Product/15517486711088",
+      "status": "DRAFT",
+      "product_type": "NFL Jersey",
+      "title": {
+        "he": "חולצת פוטבול קליבלנד בראונס ג׳ארד ורס מספר 8 חום",
+        "en": "Cleveland Browns Jared Verse #8 NFL Jersey – Brown",
+        "ar": "قميص كرة القدم الأمريكية كليفلاند براونز جاريد فيرس رقم 8 بني"
+      },
+      "price": "139.00",
+      "compare_at_price": "339.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880098132272",
+          "sku": "SW-NJ-CLE-8-BRN-A-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880098165040",
+          "sku": "SW-NJ-CLE-8-BRN-A-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880098197808",
+          "sku": "SW-NJ-CLE-8-BRN-A-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880098230576",
+          "sku": "SW-NJ-CLE-8-BRN-A-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880098263344",
+          "sku": "SW-NJ-CLE-8-BRN-A-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:153267479",
+        "source:nfl-cyq888",
+        "import:2026-12-15",
+        "new",
+        "player:jared-verse",
+        "sport:american-football",
+        "team:cleveland-browns",
+        "league:nfl",
+        "audience:adult",
+        "promo:1plus1",
+        "ג׳ארד ורס",
+        "חולצה",
+        "חולצת פוטבול",
+        "פוטבול",
+        "jersey",
+        "nfl jersey",
+        "american football",
+        "قميص",
+        "كرة القدم الأمريكية",
+        "cleveland browns",
+        "browns",
+        "كليفلاند براونز",
+        "براونز",
+        "nfl",
+        "دوري كرة القدم الأمريكية",
+        "jared verse",
+        "verse",
+        "جاريد فيرس"
+      ],
+      "colors": ["brown"],
+      "player": ["jared-verse"],
+      "size_chart": null,
+      "counterpart": null,
+      "images": [
+        "cleveland-browns-jared-verse-8-brown-jersey.png",
+        "cleveland-browns-jared-verse-8-brown-jersey__back.png"
+      ],
+      "image_source": "nfl-cyq888 album 153267479 (supplier photo of front and back side by side, cut in half)",
+      "translations": [
+        "ar:body_html",
+        "ar:meta_description",
+        "ar:title",
+        "en:body_html",
+        "en:meta_description",
+        "en:title"
+      ],
+      "flags": ["Jared Verse, number 8, came to the Browns in the Myles Garrett trade (checked on the web)."]
+    },
+    {
+      "item": 49,
+      "handle": "milwaukee-bucks-34-giannis-antetokounmpo-black-jersey-chest-stripes",
+      "product_id": "gid://shopify/Product/15517486809392",
+      "status": "DRAFT",
+      "product_type": "Basketball Jersey",
+      "title": {
+        "he": "גופיית כדורסל מילווקי באקס יאניס אנטטוקומפו מספר 34 שחור | פסים לרוחב החזה",
+        "en": "Milwaukee Bucks Giannis Antetokounmpo #34 Basketball Jersey – Black, chest stripes",
+        "ar": "قميص كرة سلة ميلووكي باكس يانيس أنتيتوكونمبو رقم 34 أسود، خطوط على الصدر"
+      },
+      "price": "149.00",
+      "compare_at_price": "349.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880098328880",
+          "sku": "SW-J-MIL-34-BLK-STRIPES-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880098361648",
+          "sku": "SW-J-MIL-34-BLK-STRIPES-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880098394416",
+          "sku": "SW-J-MIL-34-BLK-STRIPES-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880098427184",
+          "sku": "SW-J-MIL-34-BLK-STRIPES-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880098459952",
+          "sku": "SW-J-MIL-34-BLK-STRIPES-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "audience:adult",
+        "league:nba",
+        "nba",
+        "sport:basketball",
+        "team:milwaukee-bucks",
+        "player:giannis-antetokounmpo",
+        "import:2026-12-15",
+        "promo:1plus1",
+        "review:photo",
+        "יאניס אנטטוקומפו",
+        "גופייה",
+        "גופיה",
+        "חולצה",
+        "jersey",
+        "basketball jersey",
+        "قميص",
+        "milwaukee bucks",
+        "bucks",
+        "ميلووكي باكس",
+        "باكس",
+        "الدوري الأمريكي لكرة السلة",
+        "giannis antetokounmpo",
+        "giannis",
+        "يانيس أنتيتوكونمبو"
+      ],
+      "colors": ["black"],
+      "player": ["giannis-antetokounmpo"],
+      "size_chart": null,
+      "counterpart": null,
+      "images": ["milwaukee-bucks-34-giannis-antetokounmpo-black-jersey-chest-stripes.png"],
+      "image_source": "Excel photo from the owner, upscaled (no supplier photo of this exact jersey found)",
+      "translations": ["ar:body_html", "ar:title", "en:body_html", "en:title"],
+      "flags": [
+        "No supplier photo of this exact jersey (Jordan brand, horizontal chest stripes) found: the image is the owner's Excel photo (484x615), upscaled. Needs a better photo. The front shows 34 only; the player is named from the Bucks number 34."
+      ]
+    },
+    {
+      "item": 51,
+      "handle": "los-angeles-lakers-3-anthony-davis-yellow-jersey",
+      "product_id": "gid://shopify/Product/15517486907696",
+      "status": "DRAFT",
+      "product_type": "Basketball Jersey",
+      "title": {
+        "he": "גופיית כדורסל לוס אנג׳לס לייקרס אנתוני דייוויס מספר 3 צהוב",
+        "en": "Los Angeles Lakers Anthony Davis #3 Basketball Jersey – Yellow",
+        "ar": "قميص كرة سلة لوس أنجلوس ليكرز أنتوني ديفيس رقم 3 أصفر"
+      },
+      "price": "149.00",
+      "compare_at_price": "349.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880098558256",
+          "sku": "SW-J-133345211-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880098591024",
+          "sku": "SW-J-133345211-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880098623792",
+          "sku": "SW-J-133345211-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880098656560",
+          "sku": "SW-J-133345211-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880098689328",
+          "sku": "SW-J-133345211-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:133345211",
+        "source:xingkong-sports",
+        "audience:adult",
+        "league:nba",
+        "nba",
+        "sport:basketball",
+        "team:los-angeles-lakers",
+        "player:anthony-davis",
+        "import:2026-12-15",
+        "promo:1plus1",
+        "אנתוני דייוויס",
+        "גופייה",
+        "גופיה",
+        "חולצה",
+        "jersey",
+        "basketball jersey",
+        "قميص",
+        "los angeles lakers",
+        "lakers",
+        "لوس أنجلوس ليكرز",
+        "ليكرز",
+        "الدوري الأمريكي لكرة السلة",
+        "anthony davis",
+        "أنتوني ديفيس"
+      ],
+      "colors": ["yellow"],
+      "player": ["anthony-davis"],
+      "size_chart": null,
+      "counterpart": null,
+      "images": [
+        "los-angeles-lakers-3-anthony-davis-yellow-jersey.png",
+        "los-angeles-lakers-3-anthony-davis-yellow-jersey__back.png"
+      ],
+      "image_source": "xingkong-sports album 133345211 (supplier photos, front and back)",
+      "translations": ["ar:body_html", "ar:title", "en:body_html", "en:title"],
+      "flags": [
+        "Supplier album 133345211 calls it the 2023 season yellow round-neck jersey; no sponsor patch, as in the Excel photo. No season in the title."
+      ]
+    },
+    {
+      "item": 58,
+      "handle": "minnesota-timberwolves-5-anthony-edwards-blue-jersey-green-numbers",
+      "product_id": "gid://shopify/Product/15517487006000",
+      "status": "DRAFT",
+      "product_type": "Basketball Jersey",
+      "title": {
+        "he": "גופיית כדורסל מינסוטה טימברוולבס אנתוני אדוארדס מספר 5 כחול | מספרים ירוקים",
+        "en": "Minnesota Timberwolves Anthony Edwards #5 Basketball Jersey – Blue, green numbers",
+        "ar": "قميص كرة سلة مينيسوتا تمبروولفز أنتوني إدواردز رقم 5 أزرق، أرقام خضراء"
+      },
+      "price": "149.00",
+      "compare_at_price": "349.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880098787632",
+          "sku": "SW-J-257069804-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880098820400",
+          "sku": "SW-J-257069804-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880098853168",
+          "sku": "SW-J-257069804-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880098885936",
+          "sku": "SW-J-257069804-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880098918704",
+          "sku": "SW-J-257069804-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "album:257069804",
+        "source:yupoo",
+        "audience:adult",
+        "league:nba",
+        "nba",
+        "sport:basketball",
+        "team:minnesota-timberwolves",
+        "player:anthony-edwards",
+        "import:2026-12-15",
+        "promo:1plus1",
+        "review:photo",
+        "אנתוני אדוארדס",
+        "גופייה",
+        "גופיה",
+        "חולצה",
+        "jersey",
+        "basketball jersey",
+        "قميص",
+        "minnesota timberwolves",
+        "timberwolves",
+        "مينيسوتا تمبروولفز",
+        "تمبروولفز",
+        "الدوري الأمريكي لكرة السلة",
+        "anthony edwards",
+        "أنتوني إدواردز"
+      ],
+      "colors": ["royal-blue", "green"],
+      "player": ["anthony-edwards"],
+      "size_chart": null,
+      "counterpart": null,
+      "images": ["minnesota-timberwolves-5-anthony-edwards-blue-jersey-green-numbers.png"],
+      "image_source": "1464316803 album 257069804 (a product render, back and front together; looks like a retail image, needs a real photo)",
+      "translations": ["ar:body_html", "ar:title", "en:body_html", "en:title"],
+      "flags": [
+        "The only photo (1464316803 album 257069804) is a product render showing back and front together, identical to the Excel image; it looks like a retail image. Needs a real photo."
+      ]
+    },
+    {
+      "item": 74,
+      "handle": "liverpool-red-white-pattern-jersey",
+      "product_id": "gid://shopify/Product/15517487071536",
+      "status": "DRAFT",
+      "product_type": "Football Jersey",
+      "title": {
+        "he": "חולצת כדורגל ליברפול אדומה עם דוגמה לבנה",
+        "en": "Liverpool Jersey – Red with White Pattern",
+        "ar": "قميص ليفربول أحمر بنقشة بيضاء"
+      },
+      "price": "139.00",
+      "compare_at_price": "339.00",
+      "variants": [
+        {
+          "size": "S",
+          "id": "gid://shopify/ProductVariant/68880098984240",
+          "sku": "SW-F-LIV-RED-PATTERN-S",
+          "available": 5
+        },
+        {
+          "size": "M",
+          "id": "gid://shopify/ProductVariant/68880099017008",
+          "sku": "SW-F-LIV-RED-PATTERN-M",
+          "available": 5
+        },
+        {
+          "size": "L",
+          "id": "gid://shopify/ProductVariant/68880099049776",
+          "sku": "SW-F-LIV-RED-PATTERN-L",
+          "available": 5
+        },
+        {
+          "size": "XL",
+          "id": "gid://shopify/ProductVariant/68880099082544",
+          "sku": "SW-F-LIV-RED-PATTERN-XL",
+          "available": 5
+        },
+        {
+          "size": "XXL",
+          "id": "gid://shopify/ProductVariant/68880099115312",
+          "sku": "SW-F-LIV-RED-PATTERN-XXL",
+          "available": 5
+        }
+      ],
+      "tags": [
+        "audience:adult",
+        "league:premier-league",
+        "sport:football",
+        "team:liverpool",
+        "import:2026-12-15",
+        "promo:1plus1",
+        "review:photo",
+        "חולצה",
+        "חולצת כדורגל",
+        "jersey",
+        "football shirt",
+        "soccer jersey",
+        "قميص",
+        "liverpool",
+        "ليفربول",
+        "premier league",
+        "الدوري الإنجليزي"
+      ],
+      "colors": ["red", "white"],
+      "player": null,
+      "size_chart": null,
+      "counterpart": null,
+      "images": ["liverpool-red-white-pattern-jersey.png"],
+      "image_source": "Excel photo from the owner, upscaled (no supplier photo found)",
+      "translations": ["ar:body_html", "ar:title", "en:body_html", "en:title"],
+      "flags": [
+        "No supplier photo found and the kit season is not identified (adidas, Standard Chartered, red with a white line pattern): the image is the owner's Excel photo (375x500), upscaled. Needs a better photo."
+      ]
+    }
+  ]
+}
