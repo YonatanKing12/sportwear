@@ -378,5 +378,22 @@
   "change": "the promotion step counts only items without the promo:1plus1 tag (and no print add-on lines); with 1+1 items in the cart the next-step text says the items must be outside the 1+1 deal (new key cart.free_shipping.promo_next_excl_html in he/en/ar)",
   "checked": "storefront /cart he+ar: 3 deal items -> '3 more items outside the 1+1 deal for 25%'; 3 regular -> 'free shipping + 25%'; 2 deal + 1 regular -> '2 more outside the deal'",
   "before_copies": "kept in the session scratchpad (promo11/*.before.*)"
- }
+ },
+ "changes": [
+  {
+   "at": "2026-12-16T05:10Z",
+   "by_owner": "\"זאתי לא במלאי בארץ אפשר להוריד\"",
+   "what": "barcelona-away-jersey-26-27 (gid://shopify/Product/15308632523056) taken out of the promotion: not in stock in Israel (file row 40, item 36)",
+   "tag_removed": "promo:1plus1",
+   "bxgy_variants_removed": [
+    "gid://shopify/ProductVariant/67854703001904",
+    "gid://shopify/ProductVariant/67854703034672"
+   ],
+   "after": {
+    "bxgy_variants": 90,
+    "storefront_collection_products": 45,
+    "in_not_promo_collection": true
+   }
+  }
+ ]
 }
